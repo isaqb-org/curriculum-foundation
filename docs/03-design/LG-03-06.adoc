@@ -9,7 +9,7 @@ Sie:
 * kennen und verstehen unterschiedliche Arten der Kopplung von Bausteinen (beispielsweise  Kopplung über Benutzung/Delegation, Nachrichten/Ereignisse, Komposition, Erzeugung, Vererbung, zeitliche Kopplung, Kopplung über Daten, Datentypen oder Hardware)
 * verstehen, wie Abhängigkeiten die Kopplung vergrößern
 * können mindestens die folgenden Arten von Kopplung unterscheiden:
-** statische und dynamische Kopplung 
+** {glossary_url}static-coupling[statische] und {glossary_url}dynamic-coupling[dynamische] Kopplung
 ** eingehende und ausgehende Abhängigkeiten
 * wissen, dass auf statische Kopplung zu verzichten und stattdessen dynamische Kopplung einzusetzen, die zugrundeliegende Kopplung nicht notwendigerweise reduziert
 * können Kopplung erkennen und ihre Auswirkungen bewerten
@@ -26,7 +26,7 @@ Software architects understand dependencies and coupling between building blocks
 * know and understand different types of dependencies of building blocks (e.g. coupling via use/delegation, messaging/events, composition, creation, inheritance, temporal coupling, coupling via data, data types or hardware)
 * understand how dependencies increase coupling
 * can differentiate between at least the following categories of coupling:
-** static and dynamic coupling 
+** {glossary_url}static-coupling[static] and {glossary_url}dynamic-coupling[dynamic] coupling
 ** incoming and outgoing dependencies
 * know that forgoing static dependencies in favor of dynamic dependencies does not necessarily reduce the underlying coupling
 * can identify coupling and assess its consequences
