@@ -4,7 +4,7 @@
 == Entwurf und Entwicklung von Softwarearchitekturen
 
 |===
-| Dauer: 270 Min. | Übungszeit: 90 Min.
+| Dauer: 210 Min. | Übungszeit: 90 Min.
 |===
 
 === Zielsetzung
@@ -37,7 +37,7 @@ iterativer Entwurf
 == Design and Development of Software Architectures
 
 |===
-| Duration: 270 min. | Excercises: 90 min.
+| Duration: 210 min. | Excercises: 90 min.
 |===
 
 === Purpose
