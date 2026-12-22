@@ -8,11 +8,11 @@ Softwarearchitekt:innen können folgende Architektursichten anwenden:
   ** bei Bedarf differenziert nach fachlichem und technischem Kontext
 
 * Baustein- oder Komponentensicht (Aufbau des Systems aus Softwarebausteinen)
+** Technologie-Stacks, spezifische Frameworks, Bibliotheken oder andere Produkte, die bei der Entwicklung oder dem Betrieb von Systemen zum Einsatz kommen
+** Interne Schnittstellen, einschließlich technischer Kanäle/Protokolle für die Kommunikation (REST, AMQP, JDBC) sowie Nachrichtenformate
+** Authentifizierungsmechanismen
 * Laufzeitsicht (dynamische Sicht, Zusammenwirken der Softwarebausteine zur Laufzeit, Zustandsmodelle)
 * Verteilungs-/Deploymentsicht (Hardware und technische Infrastruktur sowie Abbildung von Softwarebausteinen auf diese Infrastruktur)
-* Technologie-Stacks, spezifische Frameworks, Bibliotheken oder andere Produkte, die bei der Entwicklung oder dem Betrieb von Systemen zum Einsatz kommen
-* Interne und externe Schnittstellen, einschließlich technischer Kanäle/Protokolle für die Kommunikation (REST, AMQP, JDBC) sowie Nachrichtenformate
-* Authentifizierungsmechanismen
 
 Zusätzliche Sichten können nach Bedarf verwendet werden, um weitere Anliegen oder Anforderungen von Stakeholdern zu berücksichtigen.  (R3)
 // end::DE[]
@@ -27,11 +27,12 @@ Software architects are able to use the following architectural views:
   ** when appropriate differentiated according to business and technical context
 
 * building block or component view (composition of software building blocks)
+** technology stacks, specific frameworks, libraries or other products used in development or operation of systems
+** internal interfaces, including technical channels/protocols used for communication  (REST, AMQP, JDBC), and message formats
+** authentication mechanisms
 * runtime view (dynamic view, interaction between software building blocks at runtime, state machines)
 * deployment view (hardware and technical infrastructure as well as the mapping of software building blocks onto the infrastructure)
-* technology stacks, specific frameworks, libraries or other products used in development or operation of systems
-* internal and external interfaces, including technical channels/protocols used for communication  (REST, AMQP, JDBC), and message formats
-* authentication mechanisms
+
 
 Additional views might be used as needed to address further stakeholder concerns and requirements. (R3)
 // end::EN[]
