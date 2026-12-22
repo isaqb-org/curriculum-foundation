@@ -1,0 +1,25 @@
+
+// tag::DE[]
+[[LG-05-03]]
+==== LZ 05-03: FIXME
+
+FIXME
+
+// end::DE[]
+
+// tag::EN[]
+[[LG-05-03]]
+==== LG 05-03: Data Access and Data Evolution (R2, R3)
+
+Software architects can explain how data is accessed from code and how data models evolve over time. They
+
+* can describe the mapping between the code model and the stored data model, and explain the impedance mismatch between object-oriented or functional models and relational or document storage. (R2)
+* can describe the performance pitfalls of object-relational mappers such as lazy loading and N+1 queries. (R3)
+* can explain that data usually outlives code, and describe approaches for schema and data migration: versioned, scripted migrations (e.g. Flyway, Liquibase), backward- and forward-compatible changes, expand/contract (parallel change). (R2)
+* can explain the consequences of model changes on stored data and transport formats, and justify measures to keep them compatible (e.g. schema versioning, optional fields). (R2)
+
+// end::EN[]
+
+===== {references}
+
+<<fowler>>, <<kleppmann>>, <<wlaschin>>

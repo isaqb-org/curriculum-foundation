@@ -115,6 +115,8 @@
 // U
 - [[[uml,UML]]] "The UML reading room," collection of UML resources. [Online]. Available: <https://www.omg.org/technology/readingroom/UML.htm>. See also <https://www.uml-diagrams.org/>.
 
+// W
+- [[[wlaschin,Wlaschin 2018]]] S. Wlaschin, _Domain Modeling Made Functional_, Pragmatic Bookshelf, 2018.
 
 // Y
 - [[[yorgey,Yorgey 2012]]] B. A. Yorgey, "Monoids: Theme and Variations," in _Proc. 2012 Haskell Symposium_, Sep. 2012, doi: <https://doi.org/10.1145/2364506.2364520>

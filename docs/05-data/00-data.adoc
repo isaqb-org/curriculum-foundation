@@ -1,9 +1,8 @@
-// header file for curriculum section 5:
-// Use and Risks of Artificial Intelligence
+// structure  file for curriculum section 5: Data Modeling
 // (c) iSAQB e.V. (https://isaqb.org)
 // ====================================================
 
-include::./01-ai-duration-terms.adoc[{include_configuration}]
+include::./01-basics-duration-terms.adoc[{include_configuration}]
 
 === {learning-goals}
 
@@ -12,3 +11,4 @@ include::./LG-05-01.adoc[{include_configuration}]
 include::./LG-05-02.adoc[{include_configuration}]
 
 include::./LG-05-03.adoc[{include_configuration}]
+

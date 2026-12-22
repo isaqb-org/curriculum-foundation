@@ -1,0 +1,27 @@
+
+// tag::DE[]
+[[LG-05-01]]
+==== LZ 05-01: Datenmodelle entwerfen (R1, R2)
+
+FIXME
+
+// end::DE[]
+
+// tag::EN[]
+[[LG-05-01]]
+==== LG 05-01: Design Data Models (R1, R2)
+
+Software architects can design conceptual data models that are independent of their physical representation. They
+
+* can apply the basic elements of conceptual data models: entities (with state, identified by keys), attributes, relationships with cardinalities, and value objects (compared by value, without identity). (R1)
+* can describe entity-relationship models as a notation for conceptual data models and transfer such a model into a relational schema. (R2)
+* can model data as combinations of {glossary_url}product[products] ("and"-data: records, structs, tuples) and {glossary_url}sum[sums] ("or"-data: alternatives, discriminated unions). (R2)
+* can design data models such that invalid states cannot be represented ("make illegal states unrepresentable") and explain why this reduces the need for validation and defensive code. (R2)
+* can describe the difference between validation (checking data against a schema or constraints) and plausibility checks, and decide where in a system these should take place. (R3)
+* can explain that common representations like relational tables and JSON natively support only products, and can describe approaches to represent sums in these formats (e.g. discriminator columns, nullable columns, separate tables). (R3)
+* can describe common formats for data transport and serialization (e.g. CSV, XML, JSON, binary formats like Protocol Buffers or Avro) and compare them with respect to schema support, human readability, size and compatibility. (R3)
+
+// end::EN[]
+
+===== {references}
+<<felleisenetal>>, <<sperberklaeren>>, <<sperberwehr>>, <<kleppmann>>, <<fordhardparts>>
