@@ -1,8 +1,8 @@
 
 // tag::DE[]
 
-[[LG-03-12]]
-==== LZ 03-12: Technische und geschäftliche Sichten verwenden können (R3)
+[[LG-03-10]]
+==== LZ 03-10: Technische und geschäftliche Sichten verwenden können (R3)
 Softwarearchitekt:innen:
 
 
@@ -11,8 +11,8 @@ Softwarearchitekt:innen:
 
 // tag::EN[]
 
-[[LG-03-12]]
-==== LG 03-12: Business and technical views (R3)
+[[LG-03-10]]
+==== LG 03-10: Business and technical views (R3)
 
 Software architects know that the distinction between business (aka _domain_) and technical aspects or perspectives is a useful prerequisites for designing systems.
 
