@@ -29,9 +29,7 @@ Abhängigkeiten;
 Kopplung; 
 Kohäsion; 
 Top-down- und Bottom-up-Vorgehen;
-modellbasierter Entwurf; 
-iterativer Entwurf; 
-Domain-Driven Design
+iterativer Entwurf
 
 // end::DE[]
 
@@ -61,8 +59,6 @@ dependencies;
 coupling; 
 cohesion; 
 top-down and bottom-up approaches; 
-model-based design; 
-iterative design; 
-domain-driven design
+iterative design
 
 // end::EN[]
