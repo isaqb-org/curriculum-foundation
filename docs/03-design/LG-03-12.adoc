@@ -2,35 +2,32 @@
 // tag::DE[]
 
 [[LG-03-10]]
-==== LZ 03-10: Technische und geschäftliche Sichten verwenden können (R3)
-Softwarearchitekt:innen:
+==== LZ 03-10: Geschäftliche Perspektiven verwenden (R3)
+Softwarearchitekt:innen wissen, dass geschäftliche (bzw. Domänen-) Perspektiven für die Systemgestaltung von Nutzen ist.
 
+* **Geschäftliche Perspektiven** helfen, geschäftliche Anforderungen und den Umfang zu identifizieren und zu klären. Die geschäftliche Perspektive enthält die folgenden Aspekte:
 
+** Geschäftliche Ziele, Kennzahlen und SLAs
+** Externe Akteure: Nutzer, Partnerorganisationen, Aufsichtsbehörden
+** Geschäftskomponenten: Geschäftsdomänen, -fähigkeiten und/oder -funktionen; Prozesse oder Prozessschritte; Geschäftsobjekte; Geschäftsregeln und -richtlinien; Geschäftsrollen und Personas; Organisationseinheiten
+** In Domänen-/Geschäftsbegriffen ausgedrückte Beziehungen: Datenflüsse, Serviceabhängigkeiten, Datenhoheit
+** Geschäftsereignisse und Ereignisabläufe, Transaktionsgrenzen
 
 // end::DE[]
 
 // tag::EN[]
 
 [[LG-03-10]]
-==== LG 03-10: Business and technical views (R3)
+==== LG 03-10: Use of business perspective (R3)
 
-Software architects know that the distinction between business (aka _domain_) and technical aspects or perspectives is a useful prerequisites for designing systems.
+Software architects know that the business (aka domain, non-technical) perspective is useful for designing systems.
 
-* **Business perspectives** are often created or clarified first, as they help to identify missing requirements and clarify scope.
+* **Business perspectives** help to identify and clarify business requirements and scope. The business perspective contains the following aspects:
 
-** External actors: users, partner organizations, regulatory bodies, adjacent business systems
-** Relationships expressed in domain/business terms: data flows, service dependencies, business events
-
-** The target audience are product owners, business stakeholders, domain experts.
-
-
-* **Technical perspectives** contain structural or crosscutting decisions on, for example:
-
-** Technology stacks, specific frameworks, libraries or other products used in development or operation of systems
-** Technical channels/protocols used for communication
-** Protocols (REST, AMQP, JDBC), message formats, authentication mechanisms
-** Techncial infrastructure
-** Target audience: developers, architects, infrastructure teams
-
+** Business Objectives, Metrics, and Service-Level Agreements (SLAs)
+** External actors: users, partner organizations, regulatory bodies
+** Business components: business domains, capabilities, and/or functions; processes or process steps; business objects; business rules and policies; business roles and personas; organizational units
+** Relationships expressed in business terms: data flows, service dependencies, information ownership
+** Business events and event flows, transaction boundaries
 
 // end::EN[]
