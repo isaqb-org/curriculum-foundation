@@ -1,7 +1,7 @@
 
 // tag::DE[]
-[[LG-01-07]]
-==== LZ 01-07: Bedeutung von Daten und Datenmodellen (R2)
+[[LG-01-05]]
+==== LZ 01-05: Bedeutung von Daten und Datenmodellen (R2)
 
 Softwarearchitekt:innen verstehen die Bedeutung von Daten und Datenmodellen (unabhängig von ihrer physischen Repräsentation) für die Architektur. 
 Sie
@@ -18,8 +18,8 @@ Softwarearchitekt:innen
 // end::DE[]
 
 // tag::EN[]
-[[LG-01-07]]
-==== LG 01-07: Importance of Data and Data Models (R2)
+[[LG-01-05]]
+==== LG 01-05: Importance of Data and Data Models (R2)
 
 Software architects understand the importance of data and data models (independently of the physical representation) for the architecture.  
 They

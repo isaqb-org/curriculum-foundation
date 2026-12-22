@@ -6,7 +6,7 @@
 
 Softwarearchitekt:innen können typische Querschnittsthemen und die dazugehörigen Lösungskonzepte (Querschnittskonzepte) adäquat dokumentieren und kommunizieren, z.{nbsp}B. Persistenz, Ablaufsteuerung, UI, Verteilung/Integration, Protokollierung.
 
-Siehe auch <<LG-03-10>>.
+Siehe auch <<LG-03-09>>.
 
 // end::DE[]
 
@@ -16,5 +16,5 @@ Siehe auch <<LG-03-10>>.
 
 Software architects are able to adequately document and communicate typical cross-cutting concerns and the corresponding solution concepts (cross-cutting concepts), e.g., persistence, workflow management, UI, deployment/integration, logging.
 
-See also <<LG-03-10>>
+See also <<LG-03-09>>
 // end::EN[]
