@@ -11,19 +11,17 @@ Insbesondere die Art (fachliche und technische Domänen) der Beispiele und Übun
 
 | Inhalt | Empfohlene Dauer (min)
 
-| 1. Grundlagen | 120
+| 1. Grundlagen | 105
 
 | 2. Anforderungen und Randbedingungen | 180
 
-| 3. Entwurf und Entwicklung | 360
+| 3. Entwurf und Entwicklung | 300
 
 | 4. Beschreibung und Kommunikation | 240
 
-| 5. Einsatz und Risiken von Künstlicher Intelligenz | 60
-
 | 6. Beispiele | 90
 
-| Summe | 1050
+| Summe | 915
 
 |===
 
@@ -46,19 +44,17 @@ The types (domains and technologies) of examples and exercises can be determined
 
 | Content | Recommended Duration (min)
 
-| 1. Basic Concepts of Software Architecture | 120
+| 1. Basic Concepts of Software Architecture | 105
 
 | 2. Requirements and Constraints | 180
 
-| 3. Design and Development | 360
+| 3. Design and Development | 300
 
 | 4. Specification and Communication | 240
 
-| 5. Use and Risks of Artificial Intelligence | 60
-
 | 6. Examples | 90
 
-| Total | 1050
+| Total | 915
 
 |===
 
