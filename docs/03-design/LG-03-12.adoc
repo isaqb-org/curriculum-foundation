@@ -1,8 +1,8 @@
 
 // tag::DE[]
 
-[[LG-03-12]]
-==== LZ 03-12: Geschäftliche Perspektiven verwenden (R3)
+[[LG-03-10]]
+==== LZ 03-10: Geschäftliche Perspektiven verwenden (R3)
 Softwarearchitekt:innen wissen, dass geschäftliche (bzw. Domänen-) Perspektiven für die Systemgestaltung von Nutzen ist.
 
 * **Geschäftliche Perspektiven** helfen, geschäftliche Anforderungen und den Umfang zu identifizieren und zu klären. Die geschäftliche Perspektive enthält die folgenden Aspekte:
@@ -17,8 +17,8 @@ Softwarearchitekt:innen wissen, dass geschäftliche (bzw. Domänen-) Perspektive
 
 // tag::EN[]
 
-[[LG-03-12]]
-==== LG 03-12: Use of business perspective (R3)
+[[LG-03-10]]
+==== LG 03-10: Use of business perspective (R3)
 
 Software architects know that the business (aka domain, non-technical) perspective is useful for designing systems.
 

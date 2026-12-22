@@ -1,29 +1,21 @@
 
 // tag::DE[]
 [[LG-03-03]]
-==== LZ 03-03: Vorgehen und Heuristiken zur Architekturentwicklung auswählen und anwenden können (R1,R3)
+==== LZ 03-03: Vorgehen und Heuristiken zur Architekturentwicklung auswählen und anwenden können (R1)
 
 Softwarearchitekt:innen können Vorgehensweisen, die Architekturentwicklung unterstützen, benennen erklären und anwenden, beispielsweise:
 
 * Top-down- und Bottom-up-Vorgehen, siehe <<gharbietal>>, <<starke>> (R1)
 * Architektursichten (R1)
-* Domain-Driven Design, siehe <<evans>> (R3)
-* Evolutionäre Architektur, siehe <<ford>> (R3)
-* Quality-Driven Software Architecture, siehe <<quality-driven-software-architecture>>, <<bass>> (R3)
-* Funktionale Softwarearchitektur, siehe <<isaqbfunar>> (R3)
 
 // end::DE[]
 
 // tag::EN[]
 [[LG-03-03]]
-==== LG 03-03: Select and Use Approaches and Heuristics for Architecture Development (R1,R3)
+==== LG 03-03: Select and Use Approaches and Heuristics for Architecture Development (R1)
 Software architects are able to name, explain, and use approaches that support architecture development, for example:
 
 * top-down and bottom-up approaches, see <<gharbietal>>, <<starke>> (R1)
 * architectural views (R1)
-* domain-driven design, see <<evans>> (R3)
-* evolutionary architecture, see <<ford>> (R3)
-* quality-driven software architecture, see <<quality-driven-software-architecture>>, <<bass>> (R3)
-* functional software architecture, see <<isaqbfunar>> (R3)
 
 // end::EN[]

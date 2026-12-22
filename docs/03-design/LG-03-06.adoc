@@ -14,14 +14,6 @@ Sie:
 * wissen, dass auf statische Kopplung zu verzichten und stattdessen dynamische Kopplung einzusetzen, die zugrundeliegende Kopplung nicht notwendigerweise reduziert
 * können Kopplung erkennen und ihre Auswirkungen bewerten
 * können begründete Entscheidungen treffen, ob eine Abhängigkeit in Anbetracht der Anforderungen und Randbedingungen angemessen ist oder entfernt werden sollte
-* kennen Möglichkeiten zur Auflösung bzw. Reduktion von Kopplung und können diese anwenden, beispielsweise:
-** Muster
-// (siehe <<LZ-2-5, LZ 2-5>>)
-** Grundlegende Entwurfsprinzipien
-// (siehe <<LZ-2-6, LZ 2-6>>)
-** Externalisierung von Abhängigkeiten, d.h. konkrete Abhängigkeiten erst zur Installations- oder Laufzeit festlegen, etwa durch Anwendung von
-{glossary_url}dependency-injection[Dependency Injection] (R1) (siehe auch <<LG-03-08>>).
-
 
 // end::DE[]
 
@@ -39,13 +31,6 @@ Software architects understand dependencies and coupling between building blocks
 * know that forgoing static dependencies in favor of dynamic dependencies does not necessarily reduce the underlying coupling
 * can identify coupling and assess its consequences
 * can make justified decisions whether a dependency is appropriate or should be removed in view of the requirements and constraints
-* know and can apply possibilities to reduce or eliminate coupling, for example:
-** patterns
-// (refer to <<LG-2-5, LG 2-5>>)
-** fundamental design principles
-// (refer to <<LG-2-6, LG 2-6>>)
-** externalization of dependencies, i.e. defining concrete dependencies at installation- or runtime, for example by using
-{glossary_url}dependency-injection[Dependency Injection] (R1) (see also <<LG-03-08>>).
 
 // end::EN[]
 
