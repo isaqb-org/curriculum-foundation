@@ -24,6 +24,4 @@ include::./LG-03-08.adoc[{include_configuration}]
 
 include::./LG-03-10.adoc[{include_configuration}]
 
-include::./LG-03-11.adoc[{include_configuration}]
-
 include::./LG-03-12.adoc[{include_configuration}]
