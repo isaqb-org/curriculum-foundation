@@ -62,10 +62,9 @@ Please check the LG references in your slides and exercises:
 
 | LG | 2025.1 | 2027.1-RC1 |
 |:--|:--|:--|
-| 01-05 | Distinction from other architectural domains (R3) | *vacant* |
 | 03-08 | Important **Architectural** Patterns (R1, R3) | Important Patterns (R1, R3), including the former LG 03-09 |
 | 03-09 | Important Design Patterns (R3) | Analyze Architecture (R1), formerly LG 05-01 |
-| 03-12 | Challenges of Distributed Systems (R3) | *deleted* |
+| 03-12 | Challenges of Distributed Systems (R3) | Use of business perspective (R3) |
 | 05-01 | Know Reasons for Architecture Analysis (R1) | Deciding on the Use of AI in Architecture Work (R1, R2) |
 | 05-02 | Analyze the Qualities of a Software System (R1, R3) | Verification of AI-generated Artifacts (R1, R2) |
 | 05-03 | Evaluate Conformance to Architectural Decisions (R2) | Recognize the risks, ethical and societal externalities of AI (R2, R3) |
@@ -117,7 +116,12 @@ Please check the LG references in your slides and exercises:
 
 | Former LG / item | Level | Note |
 |:--|:--|:--|
-| LG 01-05 Distinction from other architectural domains | R3 | [#787](https://github.com/isaqb-org/curriculum-foundation/issues/787). The LG number is vacant. |
+| LG 01-05 Distinction from other architectural domains | R3 | [#787](https://github.com/isaqb-org/curriculum-foundation/issues/787). |
+| LG 01-06 Relate the Role of Software Architects to Other Stakeholders | R1 | [#862](https://github.com/isaqb-org/curriculum-foundation/issues/862). |
+| in 03-03 Domain-Driven Design, Evolutionary Architecture | R3 | [#862](https://github.com/isaqb-org/curriculum-foundation/issues/862). |
+| in 03-04 Liskov, Expect Errors, Make illegal states unrepresentable | R2, R3 | [#862](https://github.com/isaqb-org/curriculum-foundation/issues/862). |
+| in 03-06 patterns, fundamental design principles, externalization of dependencies | R1 | [#862](https://github.com/isaqb-org/curriculum-foundation/issues/862). |
+| in 03-07 implementation approaches for service interfaces | R3 | [#862](https://github.com/isaqb-org/curriculum-foundation/issues/862). |
 | LG 03-12 Challenges of distributed systems | R3 | Moved to "FL II" by FLWG decision ([#828](https://github.com/isaqb-org/curriculum-foundation/issues/828)) |
 | LG 05-02 Analyze the qualities of a software system: analysis methods (acceptance tests, run-time measurement, scenario-based analysis, metrics, ATAM, …) and sources of information for quality analysis | **R1**, R3 | [#791](https://github.com/isaqb-org/curriculum-foundation/issues/791). Covered by the Advanced Level (IMPROVE, AWERT). Static analysis now appears only as a verification approach in LG 05-02 (AI). |
 | LG 05-03 Evaluate conformance to architectural decisions | **R2** | [#791](https://github.com/isaqb-org/curriculum-foundation/issues/791) |
