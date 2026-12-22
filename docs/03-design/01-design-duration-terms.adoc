@@ -12,7 +12,7 @@ Dieser Abschnitt zielt darauf ab, die Teilnehmenden in die Lage zu versetzen, Ar
 Sie lernen, Architekturentwürfe zu entwickeln, fundierte Entscheidungen zur Systemzerlegung zu treffen und Abhängigkeiten zwischen Bausteinen zu gestalten.
 Zu diesem Zweck lernen sie, grundlegende Ansätze und Heuristiken bei der Architekturentwicklung anzuwenden.
 Sie erkennen die Bedeutung von Entwurfsprinzipien und Lösungsmustern und können diese anwenden.
-Darüber hinaus werden in diesem Abschnitt der Umgang mit Querschnittsthemen, die Prinzipien des Software-Deployments und die Herausforderungen verteilter Systeme thematisiert.
+Darüber hinaus wird in diesem Abschnitt der Umgang mit Querschnittsthemen thematisiert.
 
 === Wesentliche Begriffe
 
@@ -45,7 +45,7 @@ This section aims to enable participants to take architectural decisions in a wa
 They will learn to develop architectural designs, make informed decisions on system decomposition and shape dependencies between building blocks.
 To this end, they learn to apply basic approaches and heuristics in architecture development.
 They recognize the importance of design principles and solution patterns and are able to apply them.
-In addition, this section addresses the management of cross-cutting concerns, the principles of software deployment and the challenges of distributed systems.
+In addition, this section addresses the management of cross-cutting concerns.
 
 === Relevant Terms
 Design; design approach; {glossary_url}architectural-decision[architecture decision]; views; 
