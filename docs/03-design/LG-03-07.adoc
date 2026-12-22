@@ -30,10 +30,6 @@ Sie kennen:
 ** Funktionsaufruf (etwa: Remote Procedure Call) oder Nachrichtenaustausch
 ** Batch, Request/Response oder Streaming
 
-* Implementierungsansätze für synchrone {glossary_url}service[Remote-Service-Schnittstellen], etwa (R3):
-** prozedurorientiert (etwa: GraphQL, WS-*/SOAP-basierte Webservices)
-** ressourcenorientiert (REST, REpresentational State Transfer)
-
 Siehe auch <<LG-04-06>>.
 // end::DE[]
 
@@ -67,13 +63,6 @@ They know:
 ** Function call (e.g. remote procedure call) or message exchange
 ** Batch, request/response or streaming
 
-* Implementation approaches for remote {glossary_url}service[service interfaces], such as (R3):
-** procedure-oriented (e.g. GraphQL or WS-*/SOAP-based web services)
-** resource-oriented (REST, REpresentational State Transfer)
-
 See also <<LG-04-06>>.
 
 // end::EN[]
-
-===== {references}
-<<zimmermann-api>>, <<geewax>>
