@@ -7,33 +7,18 @@ Softwarearchitekt:innen können die folgenden Muster erklären und Beispiele daf
 
 * {glossary_url}layer[Schichten (Layers)]
 * {glossary_url}pipes-and-filters[Pipes und Filter]
-* {glossary_url}microservices[Microservices]
-* {glossary_url}dependency-injection[Dependency Injection] (siehe auch <<LG-03-06>>)
+* {glossary_url}dependency-injection[Dependency Injection]
+* Schnittstellenmuster {glossary_url}adapter[Adapter] und {glossary_url}facade[Facade].
+  Architekt:innen sollten wissen, dass diese Muster unabhängig von bestimmten
+  Programmiersprachen oder Frameworks verwendet werden können.
 
 Softwarearchitekt:innen können einige der folgenden Muster erklären, ihre Relevanz für konkrete Systeme erläutern und Beispiele dafür liefern (R3):
 
 * {glossary_url}combinator[Combinator]
-* Schnittstellenmuster wie {glossary_url}adapter[Adapter], {glossary_url}facade[Facade],
-  und {glossary_url}proxy[Proxy].
-  Architekt:innen sollten wissen, dass diese Muster unabhängig von bestimmten
-  Programmiersprachen oder Frameworks verwendet werden können.
 * {glossary_url}interpreter[Interpreter]
 * {glossary_url}observer[Observer]
 * {glossary_url}template-method[Template Method] und {glossary_url}strategy[Strategy]
 * {glossary_url}visitor[Visitor]
-* {glossary_url}blackboard[Blackboard]
-* {glossary_url}broker[Broker]
-* {glossary_url}cqrs[CQRS (Command-Query-Responsibility-Segregation)]
-* {glossary_url}event-sourcing[Event sourcing]
-* Integrations und Messaging-Patterns (z.B. aus <<hohpe>>)
-* {glossary_url}remote-procedure-call[Remote procedure call]
-* {glossary_url}model-view-controller[MVC] (Model View Controller),
-  {glossary_url}model-view-viewmodel[MVVM] (Model View ViewModel),
-  {glossary_url}model-view-update[MVU] (Model View Update),
-  {glossary_url}presentation-abstraction-control[PAC] (Presentation Abstraction Control)
-* {glossary_url}plugin[Plugin]
-* {glossary_url}ports-and-adapters[Ports and Adapters] (Synonyme: Onion Architektur, Hexagonal Architektur, Clean Architektur)
-* {glossary_url}service-oriented-architecture[SOA] (Service-Oriented Architektur)
 
 Softwarearchitekt:innen kennen wesentliche Quellen für Muster, beispielsweise <<gof,GOF>> die POSA-Literatur (z.{nbsp}B. <<buschmanna>>) und PoEAA (<<fowler>>) (für Informationssysteme). (R3)
 
@@ -41,6 +26,8 @@ Softwarearchitekt:innen kennen wesentliche Quellen für Muster, beispielsweise <
 Sie wissen:
 
 * dass Muster ein Weg sind, bestimmte Qualitäten für gegebene Probleme und Anforderungen innerhalb gegebener Kontexte zu erreichen.
+* die Vor- und Nachteile von Mustern.
+* wie sie entscheiden, welche Muster in der Architektur eingesetzt werden.
 * zusätzliche Quellen für Muster, die sich auf ihre spezifische technische oder Anwendungsdomäne beziehen.
 
 // end::DE[]
@@ -54,40 +41,27 @@ Software architects can explain and provide examples for the following patterns 
 
 * {glossary_url}layer[Layers]
 * {glossary_url}pipes-and-filters[Pipes and Filters]
-* {glossary_url}microservice[Microservices]
-* {glossary_url}dependency-injection[Dependency Injection] (see also <<LG-03-06>>)
+* {glossary_url}dependency-injection[Dependency Injection]
+* Interfacing patterns {glossary_url}adapter[Adapter] and {glossary_url}facade[Facade].
+  Architects should know that these patterns can be used
+  independently of a particular programming language or framework.
 
 Software architects can explain several of the following patterns,
 explain their relevance for concrete systems, and provide examples. (R3)
 
 * {glossary_url}combinator[Combinator]
-* Interfacing patterns like {glossary_url}adapter[Adapter], {glossary_url}facade[Facade],
-  and {glossary_url}proxy[Proxy].
-  Architects should know that these patterns can be used
-  independently of a particular programming language or framework.
 * {glossary_url}interpreter[Interpreter]
 * {glossary_url}observer[Observer]
 * {glossary_url}template-method[Template Method] and {glossary_url}strategy[Strategy]
 * {glossary_url}visitor[Visitor]
-* {glossary_url}blackboard[Blackboard]
-* {glossary_url}broker[Broker]
-* {glossary_url}cqrs[CQRS (Command-Query-Responsibility-Segregation)]
-* {glossary_url}event-sourcing[Event sourcing]
-* Integration and messaging patterns (e.g. from <<hohpe>>)
-* {glossary_url}remote-procedure-call[Remote procedure call]
-* {glossary_url}model-view-controller[MVC] (Model View Controller),
-  {glossary_url}model-view-viewmodel[MVVM] (Model View ViewModel),
-  {glossary_url}model-view-update[MVU] (Model View Update),
-  {glossary_url}presentation-abstraction-control[PAC] (Presentation Abstraction Control)
-* {glossary_url}plugin[Plugin]
-* {glossary_url}ports-and-adapters[Ports and Adapters] (synonyms: Onion Architecture, Hexagonal Architecture, Clean Architecture)
-* {glossary_url}service-oriented-architecture[SOA] (Service-Oriented Architecture)
 
 Software architects know essential sources for patterns, such as <<gof,GOF>>, POSA (e.g. <<buschmanna>>) and PoEAA (<<fowler>>) (for information systems). (R3)
 
 They know:
 
 * that patterns are a way of achieving certain qualities for given problems and requirements within given contexts.
+* the advantages and disadvantages of patterns.
+* how to decide which patterns to use in the architecture.
 * additional sources of patterns that relate to their specific technical or application domain.
 // end::EN[]
 
