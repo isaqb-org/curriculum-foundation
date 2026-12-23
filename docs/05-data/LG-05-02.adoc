@@ -1,9 +1,20 @@
 
 // tag::DE[]
 [[LG-05-02]]
-==== LZ 05-02: 
+==== LZ 05-02: Speichermodelle und Datenbanksysteme auswählen (R2, R3)
 
-FIXME
+Softwarearchitekt:innen können angemessene Speichermodelle und Datenbanksysteme für eine gegebene Menge von Anforderungen auswählen.
+Sie
+
+* können grundlegende Speichermodelle beschreiben und typische Beispiele benennen: (R2)
+** relational (Tabellen und Spalten, SQL), zum Beispiel PostgreSQL, MySQL, SQLite
+** Dokument, zum Beispiel MongoDB, CouchDB
+** Key-Value und "wide-column", zum Beispiel Redis, Memcached, Cassandra
+** Graphen, zum Beispiel Neo4J
+** Dateien und Objektspeicher, zum Beispiel Dateisysteme, Amazon S3 und kompatible Speicher
+* können Schema-on-Write- (das Schema ist vor dem Schreiben definiert und gilt) und Schema-on-Read-Ansätze (Struktur wird beim Lesen interpretiert) vergleichen in bezug auf Datenqualität, Konsistenz, Aufwand für Schema-Evolution und Migration, Query-Komplexität und den Zeitpunkt, zu dem Fehler festgestellt werden. (R3)
+* können erklären, dass die Auswahl eines Speichermodells das Datenmodell beeinflusst und können Situationen identifizieren, wo mehrere Speichermodelle innerhalb eines Systems kombiniert werden (Polyglot-Persistenz). (R3)
+* können objekt-relationale Mapper (ORMs) (zum Beispiel JPA/Hibernate, Entity Framework) beschreiben und das Risiko exzessiver Kopplung, das sie mit sich bringen. (R3)
 
 // end::DE[]
 

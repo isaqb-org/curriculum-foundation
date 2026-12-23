@@ -1,9 +1,15 @@
 
 // tag::DE[]
 [[LG-05-03]]
-==== LZ 05-03: FIXME
+==== LZ 05-03: Datenzugriff und Evolution von Daten (R2, R3)
 
-FIXME
+Softwarearchitekt:innen können erklären, wie vom Code aus auf Daten zugegriffen wird und wie Datenmodelle sich über die Zeit entwickeln.
+Sie
+
+* können die Abbildung zwischen dem Code-Modell und dem gespeicherten Datenmodell beschreiben, und können die Fehlanpassung zwischen objektorierten oder funktionalen Modellen und relationalen oder dokumentbasierten Speichern erklären. (R2)
+* können die Performance-Fallstricke von objekt-relationalen Mappern (ORMs) beschreiben wie Lazy Loading und N+1-Queries. (R3)
+* können erklären, dass Daten normalerweise den Code überleben, und Ansätze für Schema- und Datenmigration beschreiben: versioniert, geskriptete Migrationen (zum Beispiel Flyway, Liquibase), rückwärts- und vorwärts-kompatible Änderungen, Expand/Contract (Parallel Change). (R2)
+* können die Konsequenzen von Modelländerungen auf gespeicherte Daten und Transport-Formate erklären, und Maßnahmen rechtfertigen, um sie kompatibel zu halten (zum Beispiel Schema-Versionierung, optionale Felder). (R2)
 
 // end::DE[]
 

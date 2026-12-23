@@ -20,7 +20,7 @@ Value Object;
 {glossary_url}sum[Summe];
 Serialisierung;
 Speichermodell;
-object-relational mapper;
+objekt-relationaler Mapper;
 Schema
 
 // end::DE[]

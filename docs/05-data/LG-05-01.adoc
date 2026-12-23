@@ -3,7 +3,16 @@
 [[LG-05-01]]
 ==== LZ 05-01: Datenmodelle entwerfen (R1, R2)
 
-FIXME
+Softwarearchitekt:innen können konzeptuelle Datenmodelle entwerfen, die unabhängig von ihrer physischen Repräsentation sind.
+Sie
+
+* können die grundlegenden Elemente konzeptueller Datenmodelle anwenden: Entitäten (mit Zustand, durch Schlüssel identifiziert), Attribute, Beziehungen mit Kardinalitäten und Value Objects (über den Inhalt verglichen, ohne Identität). (R1)
+* können Entity-Relationship-Modelle als Notation für konzeptuelle Datenmodelle beschrieben und solche Modelle in ein relationales Schema übertragen. (R2)
+* können Daten modellieren als Kombination von {glossary_url}product[Produkten] ("Und"-Daten: Records, Structs, Tupel) und {glossary_url}sum[Summen] ("Oder"-Daten: Alternativen, discriminated unions). (R2)
+* können Datenmodelle so entwerfen, das unzulässige Zustände nicht repräsentiert werden können ("make illegal states unrepresentable") und erklären, warum dies den Bedarf an Validierung und defensivem Code reduziert
+* können den Unterschied zwischen Validierung (Daten gegen ein Schema oder Constraints überprüfen) und Plausibilitäts-Prüfungen beschreiben und entscheiden, wo im System diese stattfinden sollen. (R3)
+* können erklären, dass übliche Repräsentationen wie relationale Tabellen und JSON inhärent nur Produkte unterstützen, und können Ansätze beschreiben, Summen in diesen Formaten zu repräsentieren (zum Beispiel Diskriminator-Spalten, Nullable-Spalten, separate Tabellen). (R3)
+* können übliche Formate für Datentransport und Serialisierung beschreiben (zum Beispiel CSV, XML, JSON, Binärformate wie Protocol Buffers und Avro) und sie im Hinblick auf Schema-Unterstützung, menschliche Lesbarkeit, Größe und Kompatibilität vergleichen. (R3)
 
 // end::DE[]
 
