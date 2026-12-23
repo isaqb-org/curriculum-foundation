@@ -39,10 +39,13 @@ include::03-design/00-design.adoc[]
 include::04-documentation/00-documentation.adoc[]
 
 <<<
-include::05-ai/00-ai.adoc[]
+include::05-data/00-data.adoc[]
 
 <<<
-include::06-examples/00-examples.adoc[]
+include::06-ai/00-ai.adoc[]
+
+<<<
+include::07-examples/00-examples.adoc[]
 
 <<<
 include::09-references/00-references.adoc[]

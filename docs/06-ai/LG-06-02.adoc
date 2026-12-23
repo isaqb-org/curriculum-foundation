@@ -1,6 +1,6 @@
 // tag::DE[]
-[[LG-05-02]]
-==== LZ 05-02: Verifikation von KI-generierten Artefakten (R1, R2)
+[[LG-06-02]]
+==== LZ 06-02: Verifikation von KI-generierten Artefakten (R1, R2)
 
 Softwarearchitekt:innen:
 
@@ -11,8 +11,8 @@ Softwarearchitekt:innen:
 // end::DE[]
 
 // tag::EN[]
-[[LG-05-02]]
-==== LG 05-02: Verification of AI-generated Artifacts (R1, R2)
+[[LG-06-02]]
+==== LG 06-02: Verification of AI-generated Artifacts (R1, R2)
 
 Software architects:
 

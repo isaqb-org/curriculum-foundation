@@ -1,0 +1,53 @@
+
+// tag::DE[]
+== Datenmodellierung und -persistenz
+
+|===
+| Dauer: 45 Min. | Übungszeit: 15min
+|===
+
+
+=== Zielsetzung
+
+FIXME
+
+=== Wesentliche Begriffe
+Datenmodell;
+Entität;
+Attribut;
+Value Object;
+{glossary_url}product[Produkt];
+{glossary_url}sum[Summe];
+Serialisierung;
+Speichermodell;
+objekt-relationaler Mapper;
+Schema
+
+// end::DE[]
+
+// tag::EN[]
+== Data Modeling and Persistence
+
+|===
+| Duration: 45 min. | Exercises: 15 min.
+|===
+
+
+=== Purpose
+The purpose of these section is to enable participants to design a data architecture for a system.
+This includes modeling the data independently of the physical representation as well as designing physical representation and storage models.
+
+=== Relevant Terms
+data model;
+entity;
+attribute;
+value object;
+{glossary_url}product[product];
+{glossary_url}sum[sum];
+serialization;
+storage model;
+object-relational mapper;
+schema
+
+// end::EN[]
+

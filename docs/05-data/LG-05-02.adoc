@@ -1,0 +1,42 @@
+
+// tag::DE[]
+[[LG-05-02]]
+==== LZ 05-02: Speichermodelle und Datenbanksysteme auswählen (R2, R3)
+
+Softwarearchitekt:innen können angemessene Speichermodelle und Datenbanksysteme für eine gegebene Menge von Anforderungen auswählen.
+Sie
+
+* können grundlegende Speichermodelle beschreiben und typische Beispiele benennen: (R2)
+** relational (Tabellen und Spalten, SQL), zum Beispiel PostgreSQL, MySQL, SQLite
+** Dokument, zum Beispiel MongoDB, CouchDB
+** Key-Value und "wide-column", zum Beispiel Redis, Memcached, Cassandra
+** Graphen, zum Beispiel Neo4J
+** Dateien und Objektspeicher, zum Beispiel Dateisysteme, Amazon S3 und kompatible Speicher
+* können Schema-on-Write- (das Schema ist vor dem Schreiben definiert und gilt) und Schema-on-Read-Ansätze (Struktur wird beim Lesen interpretiert) vergleichen in bezug auf Datenqualität, Konsistenz, Aufwand für Schema-Evolution und Migration, Query-Komplexität und den Zeitpunkt, zu dem Fehler festgestellt werden. (R3)
+* können erklären, dass die Auswahl eines Speichermodells das Datenmodell beeinflusst und können Situationen identifizieren, wo mehrere Speichermodelle innerhalb eines Systems kombiniert werden (Polyglot-Persistenz). (R3)
+* können objekt-relationale Mapper (ORMs) (zum Beispiel JPA/Hibernate, Entity Framework) beschreiben und das Risiko exzessiver Kopplung, das sie mit sich bringen. (R3)
+
+// end::DE[]
+
+// tag::EN[]
+[[LG-05-02]]
+==== LG 05-02: Select Storage Models and Database Systems (R2, R3)
+
+Software architects can select appropriate storage models and database systems for a given set of requirements. They
+
+* can describe the fundamental storage models and name typical representatives: (R2)
+** relational (tables and columns, SQL), e.g. PostgreSQL, MySQL, SQLite
+** document, e.g. MongoDB, CouchDB
+** key-value and wide-column, e.g. Redis, Memcached, Cassandra
+** graph, e.g. Neo4j
+** files and object storage, e.g. file systems, Amazon S3 and compatible stores
+* can compare schema-on-write (a schema is defined and enforced before writing) and schema-on-read (structure is interpreted while reading) approaches with respect to data quality, consistency, effort for schema evolution and migration, query complexity, and the time at which errors are detected. (R3)
+* can explain that the choice of a storage model influences the data model, and identify situations where several storage models are combined within one system (polyglot persistence). (R3)
+* can describe object-relational mappers (e.g. JPA/Hibernate, Entity Framework) and the risk of excessive coupling they incur. (R3)
+
+// end::EN[]
+
+===== {references}
+
+<<kleppmann>>
+

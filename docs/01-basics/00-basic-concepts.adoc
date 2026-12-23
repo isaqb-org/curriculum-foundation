@@ -13,5 +13,3 @@ include::./LG-01-02.adoc[{include_configuration}]
 include::./LG-01-03.adoc[{include_configuration}]
 
 include::./LG-01-04.adoc[{include_configuration}]
-
-include::./LG-01-07.adoc[{include_configuration}]
