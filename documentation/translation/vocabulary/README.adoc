@@ -27,17 +27,25 @@ Terms that only occur in the 2027.1 draft are included as `ai-proposed` with the
 * Where a human translation is inconsistent, the most frequent form was chosen; the others are in `note`.
 * German was consulted where the English meaning was ambiguous, e.g. to keep _cross-cutting concern_ (Querschnittsthema) and _cross-cutting concept_ (Querschnittskonzept) apart.
 
-== Provisional rule: clear mistranslations are corrected
+== Rule: clear mistranslations are corrected
 
 Where a human translation is clearly wrong, its term is *not* copied. The entry contains the corrected term with status `ai-proposed`, and `note` records the human wording.
 Examples from 2021.1-PT: _evolutionary architecture_ ("arquitetura orientada a modelos"), _table of contents_ ("Índice remissivo"), _business owner_ ("empresário"), _sign-off process_ ("cancelamento de assinatura").
 Examples from 2025.1-ES: titles carried over unchanged from 2021.1 (chapter 5, LG 04-01, 04-06, 06-02), text missing in the translation (_energy efficiency_ in LG 01-02 and 03-10).
 
-This rule is pending confirmation by the FLWG (issue #876). Reverting to "human term always wins" means swapping `es`/`pt` with the term in `note` for the affected `ai-proposed` entries.
+Decided in issue #876. Inconsistent but correct human terms are not errors: the most frequent form is used, the others go into `note`.
+
+== Changing a vocabulary
+
+* Every change must pass `python3 ../tools/check-vocabulary.py`.
+* A term confirmed or corrected by a native speaker gets status `reviewed`; the earlier term, the reviewer's GitHub handle and the date go into `note`. `reviewed` outranks `human`, and `human` outranks `ai-proposed`.
+* New English terms get an entry with status `ai-proposed` and the note "new in <release>".
+* Entries are not deleted when a term disappears from the English text.
+* After a change, the glossary is uploaded again and the translation tool is run, see link:../translation-concept.adoc[translation concept], sections "Keeping the vocabularies up to date" and "Human Review".
 
 == Notes for the DeepL export
 
-* Very short or ambiguous entries are kept for human reviewers but should *not* be uploaded to DeepL, because DeepL ignores context and part of speech. Examples: `IT` → `TI` (would match the pronoun "it"), `design` → `projeto`, single verbs like `use`, `know`, `apply`. The export script filters them.
+* Very short or ambiguous entries are kept for human reviewers but should *not* be uploaded to DeepL, because DeepL ignores context and part of speech. Examples: `IT` → `TI` (would match the pronoun "it"), `design` → `projeto`, single verbs like `use`, `know`, `apply`. They are listed in `deepl-exclude.txt`; the export script skips them.
 * In `en-es.csv`, verbs that are also nouns are entered as infinitives (`to document`, `to design`) for the same reason.
 * Different EN terms may share one target term (e.g. _assess_ / _evaluate_ → _avaliar_). DeepL allows that; reviewers should be aware of it.
 

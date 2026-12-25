@@ -23,11 +23,12 @@ Issue #876 asked how to handle these languages and decided for *option 1*: trans
 
 This concept covers:
 
-* the reference vocabulary per language (<<vocabulary>>),
+* the reference vocabulary per language and how it is kept up to date (<<vocabulary>>),
 * where everything is kept in the repository (<<layout>>),
-* how translations are stored in the AsciiDoc source (<<storage>>),
+* how translations are stored, separate from the German and English source (<<storage>>),
 * how AI-supported translations are marked (<<marking>>),
-* DeepL usage and API key handling (<<deepl>>, <<api-key>>),
+* how the DeepL API is used (<<deepl>>) and how its key is handled (<<api-key>>),
+* how people review and correct translations and vocabularies (<<review>>),
 * the work plan (<<work-plan>>).
 
 German and English are *not* AI-translated. They remain maintained by the FLWG.
@@ -40,6 +41,9 @@ German and English are *not* AI-translated. They remain maintained by the FLWG.
 . *AI-supported translations are always recognizable*, in the rendered output and in the source.
 . *Human review work is never lost.* Reviewed text is never overwritten automatically.
 . *In case of doubt, a term is included in the vocabulary.* A superfluous entry costs nothing, a missing one leads to inconsistent translations.
+. *Clear errors in human translations are corrected.* "Human terminology first" keeps established terms, not mistranslations. The corrected term gets status `ai-proposed`; the human wording stays visible in `note` (decided in #876).
+. *`docs/` contains only what the FLWG maintains: German and English.* AI-supported translations live in a tree of their own, `docs-ai/` (decided in #876, see <<storage>>).
+. *A reviewer's word outranks every other source.* In the vocabulary and in the translations, text confirmed by a native-speaking reviewer wins over earlier human translations and over AI output (<<review>>).
 
 [[sources]]
 == Human Translations Used as Sources
@@ -105,6 +109,12 @@ File-level information (sources, target variant, date of extraction) is kept in 
 
 Trade-offs: the EN terms are repeated in every file. `check-vocabulary.py` reports EN terms missing from any language. If needed, an all-languages overview can be generated from the individual files.
 
+=== Clear errors in human translations
+
+Where a human translation is clearly wrong, its term is not copied. The entry contains the corrected term with status `ai-proposed`, and `note` records the human wording.
+Examples from 2021.1-PT: _table of contents_ was translated as "Índice remissivo" (alphabetical index), _business owner_ as "empresário" (entrepreneur), _sign-off process_ as "cancelamento de assinatura" (cancelling a subscription).
+Inconsistent but correct human terms are not errors: the most frequent form is used, the others go into `note`.
+
 === Older vs newer human translation
 
 Where an older and a newer human translation differ (ES and IT have both 2021 and 2025), the newer one wins. The older term goes into `note`, so the change of terminology stays visible.
@@ -123,19 +133,74 @@ Where an older and a newer human translation differ (ES and IT have both 2021 an
 DeepL glossaries accept only two-column entries (source term, target term), as TSV or as CSV with optional language-code columns. Extra columns like `status` or `note` are not supported.
 So the vocabulary files are the source of truth for people, and `export-deepl-glossary.py` generates the DeepL glossary from them:
 
+* it skips the terms listed in `vocabulary/deepl-exclude.txt`: very short, generic or ambiguous entries (e.g. `IT`, which would match the pronoun "it", or didactic verbs like _understand_, whose translation depends on the sentence). They stay in the vocabulary for human reviewers;
 * it refuses duplicate EN terms, empty fields, leading or trailing whitespace and phrases longer than 1024 UTF-8 bytes, as DeepL requires;
 * `keep-as-is.csv` terms are exported as identical pairs (`arc42` → `arc42`) for every language;
 * if a term really needs different translations in different contexts, only the main translation goes to DeepL; alternatives stay in `note` for human reviewers;
-* it uses the DeepL v3 glossary API: one glossary "iSAQB CPSA Foundation" with one dictionary per language pair.
+* it uses the DeepL v3 glossary API: one glossary "iSAQB CPSA Foundation" with one dictionary per language pair;
+* dictionaries use base language codes (`pt`, not `pt-BR`). According to the DeepL v3 documentation, a base-code dictionary applies to all variants, which avoids the documented uncertainty about variant-specific glossaries. The translation itself requests `PT-BR`.
+
+Usage:
+
+[source,bash]
+----
+python3 documentation/translation/tools/check-vocabulary.py          # check the vocabulary files
+python3 documentation/translation/tools/export-deepl-glossary.py     # write build/deepl/en-<lang>.tsv, sends nothing
+python3 documentation/translation/tools/export-deepl-glossary.py --upload --languages es,pt   # needs DEEPL_AUTH_KEY
+----
+
+[[vocabulary-upkeep]]
+=== Keeping the vocabularies up to date
+
+A vocabulary changes for three reasons:
+
+[cols="2,5,2",options="header"]
+|===
+| Trigger | What happens | Who
+
+| The English text contains new terms (new release, changed learning goal)
+| `check-terms.py --coverage` lists the terms of the English text that have no entry: the link texts of glossary links, the items under "Relevant Terms", and the section and learning goal titles. Each gets an entry with status `ai-proposed` and the note "new in <release>". The proposal comes from a person or from DeepL (<<deepl-features>>). Composite items such as "stakeholders and their concerns" need no entry of their own when their parts have one.
+| FLWG maintainer
+
+| A reviewer corrects a term
+| The reviewer changes the entry, sets `status` to `reviewed` and moves the earlier term into `note`.
+| native-speaking reviewer, by pull request
+
+| A translation uses another term than the vocabulary
+| `check-terms.py` lists the translated blocks whose English text contains a vocabulary term while the translation does not contain its counterpart. Then either the block or the vocabulary is corrected.
+| reviewer or FLWG maintainer
+|===
+
+Rules:
+
+* Every change of a vocabulary file must pass `check-vocabulary.py`.
+* `reviewed` outranks `human`, and `human` outranks `ai-proposed`. A `reviewed` entry is changed only by a native speaker of that language.
+* Entries are not deleted when a term disappears from the English text. Earlier releases still use them, and a superfluous entry costs nothing.
+* A term that DeepL should not enforce (too short, ambiguous) stays in the vocabulary and is added to `deepl-exclude.txt`.
+
+How translations follow a vocabulary change:
+
+. The marker of every translated block records the fingerprint of the vocabulary it was translated with (`vocab`, see <<marker>>).
+. After a vocabulary change, the maintainer uploads the glossary again and runs the translation tool (<<deepl-run>>).
+. The tool looks at every block that was translated with an older vocabulary. If its terms still agree with the vocabulary, only the marker is updated and DeepL is not called. If they do not, an unreviewed block is translated again. A reviewed block is never changed: `check-terms.py` lists it for the reviewer.
+
+So a corrected term reaches all unreviewed blocks with one run, and no reviewed text is overwritten.
 
 [[layout]]
 == Repository Layout
 
 [source]
 ----
+docs/                                        ← curriculum in DE and EN, maintained by the FLWG
+docs-ai/                                     ← copy of the EN text plus the AI-supported translations
+├── README.adoc                              ← how to review a translation
+├── curriculum-foundation.adoc               ← main document of the AI-supported translations
+├── config/                                  ← titles, page header and section titles per language
+├── 00-preamble/ ... 09-references/          ← mirror of docs/: EN block plus ES, PT, ... blocks
+└── learning-objectives.adoc                 ← generated list of learning goals
 documentation/
 ├── decisions/
-│   └── 017-ai-supported-translation.md     ← decision record, points to this concept
+│   └── 017-ai-supported-translation.md      ← decision record, points to this concept
 └── translation/
     ├── translation-concept.adoc             ← this document
     ├── vocabulary/
@@ -144,55 +209,111 @@ documentation/
     │   ├── en-it.csv
     │   ├── en-pt.csv                        ← target pt-BR
     │   ├── en-zh.csv                        ← target zh-Hans
-    │   └── keep-as-is.csv
+    │   ├── keep-as-is.csv
+    │   └── deepl-exclude.txt                ← terms that are not uploaded to DeepL
     ├── sources/                             ← archived human translations, read-only
     │   ├── README.adoc
     │   └── *.pdf
     └── tools/
-        ├── check-vocabulary.py              ← missing terms, duplicates, DeepL rules
+        ├── check-vocabulary.py              ← duplicates, empty fields, DeepL rules
         ├── export-deepl-glossary.py         ← vocabulary/*.csv → DeepL v3 glossary
-        └── check-translations.py            ← fingerprints, stale blocks, review progress
+        ├── sync-ai-sources.py               ← docs/ → docs-ai/: EN copies, never the translations
+        ├── translate-curriculum.py          ← DeepL: translates missing and stale blocks
+        ├── check-translations.py            ← fingerprints, stale blocks, review progress
+        ├── check-terms.py                   ← terms without entry, translations that deviate
+        ├── translation_lib.py               ← shared code
+        └── tests/                           ← python3 -m unittest discover -s .../tools/tests
 ----
 
-`documentation/` already holds material _about_ the curriculum (decisions, tools, release process). `docs/` stays the curriculum source; the build does not need the vocabulary.
+`documentation/` already holds material _about_ the curriculum (decisions, tools, release process). `docs/` stays the curriculum source maintained by people; the build of DE and EN needs neither the vocabulary nor `docs-ai/`.
+The tools need Python 3.9 or later and no further packages.
 
 [[storage]]
-== Storing Translations in the AsciiDoc Source
+== Storing Translations: the `docs-ai/` Tree
 
-=== Language tags, consistent with DE and EN
+=== One tree for people, one for AI-supported translations
 
-Translations are stored like DE and EN today, as language tags in the existing AsciiDoc files:
+`docs/` contains German and English only. The AI-supported translations are stored in `docs-ai/`, which mirrors the content files of `docs/`.
+Every file there contains the lines that belong to all languages, a copy of the English block, and directly below it the translations:
 
 [source,asciidoc]
 ----
-// tag::DE[]
-=== LZ 01-01: ...
-// end::DE[]
+// Synced from docs/01-basics/LG-01-01.adoc by sync-ai-sources.py. Do not edit the EN block here: ...
 
 // tag::EN[]
-=== LG 01-01: ...
+[[LG-01-01]]
+==== LG 01-01: Understand Definitions of Software Architecture (R1)
+...
 // end::EN[]
 
 // tag::ES[]
-// translation: ai | en-hash: 3f9a1c2e | vocab: 2027-01 | reviewed: no
-=== OA 01-01: ...
+// translation: ai | en-hash: 3f9a1c2e | vocab: 5d2e9f10 | reviewed: no
+[[LG-01-01]]
+==== OA 01-01: ...
 // end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 3f9a1c2e | vocab: 77b0c4a1 | reviewed: no
+[[LG-01-01]]
+==== OA 01-01: ...
+// end::PT[]
+
+===== {references}
+<<iso42010>>, <<bass>>
 ----
 
-* The build already handles this: `include_configuration` (`tags=\**;{language};!*`) works for any language code, so adding the language to `LANGUAGES` in `build.config` is enough.
-* Per language, `docs/config/i18n-definitions.adoc` gets its tag block (section titles, quotes), and `docs/config/setup.adoc` and `docs/curriculum-foundation.adoc` get title and page header (<<marking>>).
-* The iSAQB glossary exists only in DE and EN. Other languages link to the English glossary.
+Why a separate tree:
 
-Alternatives considered:
+* The files the FLWG edits stay small and free of machine text. With four more languages, every file in `docs/` would hold six language blocks.
+* Pull requests on the curriculum show German and English only. Pull requests on a translation cannot break the official text.
+* The build of DE and EN does not change at all.
+* The whole tree can be regenerated, or dropped, without touching the official source.
 
-* _Translate fresh at each release without committing the result:_ rejected, because human corrections would be lost at every run, review status could not be recorded and DeepL output may differ between runs.
-* _A separate copy of `docs/` per language:_ rejected, because it duplicates the structure and needs a second include mechanism without benefit.
+Why the English text is copied into `docs-ai/`:
 
+* A reviewer sees source and translation in one file, the English text directly above the translation.
+* The fingerprint in the marker refers to exactly this copy. So the tree itself shows which English text a translation belongs to.
+* The same include mechanism as in `docs/` (`tags=!*;{language}`) builds the document.
+
+Files that exist only in `docs-ai/`, maintained by hand:
+
+[cols="2,5",options="header"]
+|===
+| File | Content
+
+| `curriculum-foundation.adoc` | main document: title per language, notice page, the same list of includes as `docs/curriculum-foundation.adoc`
+| `config/setup.adoc` | includes `docs/config/setup.adoc` and adds page header, title of the table of contents, translation base and sources per language
+| `config/i18n-definitions.adoc` | section titles per language. A language with a block in this file is a language of `docs-ai/`: the tools read their list of languages from here
+| `00-preamble/00-ai-translation-notice.adoc` | notice page (<<marking>>)
+| `learning-objectives.adoc` | list of learning goals, generated by `check-translations.py --lg-list`, because the Gradle task `includeLearningObjectives` only knows DE and EN
+| `README.adoc` | instructions for reviewers
+|===
+
+The iSAQB glossary exists only in DE and EN. Other languages link to the English glossary.
+
+[[sync]]
+=== Keeping `docs-ai/` in sync with `docs/`
+
+`sync-ai-sources.py` copies the current English blocks and the lines outside of language blocks from `docs/` to `docs-ai/`. German blocks are left out.
+Translation blocks stay exactly as they are, each below its English block. A translation follows its English block even when blocks are added or removed above it.
+
+[source,bash]
+----
+python3 documentation/translation/tools/sync-ai-sources.py           # after every change of the EN text
+python3 documentation/translation/tools/sync-ai-sources.py --check   # change nothing, exit code 1 if not in sync
+----
+
+* The script is run by a person, after a change of the English text, and its result is committed. It is *not* part of the build: a build should not change source files, and a change of the translation tree should be visible as a commit.
+* The build only warns. When ES or PT is built, it runs `check-translations.py` and prints a warning if `docs-ai/` is behind `docs/` or translations are missing or stale.
+* The script never touches the files that exist only in `docs-ai/`. If `docs/curriculum-foundation.adoc` includes a file that the main document of `docs-ai/` does not include, it reports that.
+* When an English block was removed, its unreviewed translations are dropped and reported. A file with a *reviewed* translation of a removed block is not rewritten: a person moves the text or confirms the removal with `--prune`.
+
+[[marker]]
 === Fingerprint marker
 
 [source]
 ----
-// translation: ai | en-hash: 3f9a1c2e | vocab: 2027-01 | reviewed: no
+// translation: ai | en-hash: 3f9a1c2e | vocab: 5d2e9f10 | reviewed: no
 ----
 
 [cols="1,4",options="header"]
@@ -200,30 +321,44 @@ Alternatives considered:
 | Field | Meaning
 
 | `translation` | `ai` = produced by DeepL with the reference vocabulary
-| `en-hash` | first 8 hex characters of the SHA-256 of the corresponding EN block, after normalizing whitespace and line endings
-| `vocab` | version of the reference vocabulary used
+| `en-hash` | first 8 hex characters of the SHA-256 of the English block, after normalizing whitespace and line endings
+| `vocab` | fingerprint of the vocabulary used: first 8 hex characters of the SHA-256 of the glossary exported for that language
 | `reviewed` | `no`, or `<github-handle>, <date>` after review by a native speaker
 |===
 
-The marker is an AsciiDoc comment and never appears in the rendered output.
+The marker is the first line of a translation block. It is an AsciiDoc comment and never appears in the rendered output.
 
 === When the English text changes
 
-`check-translations.py` recomputes the hash of every EN block and compares it with the markers:
+After a change in `docs/`, `sync-ai-sources.py` updates the English copy. `check-translations.py` then compares the hash of every English block with the markers:
 
 [cols="1,2,4",options="header"]
 |===
-| EN changed? | Status of the translation | Action
+| EN changed? | Status of the translation | Action of the translation tool
 
 | no | any | nothing to do
-| yes | `reviewed: no` | translate again automatically, update `en-hash`
-| yes | `reviewed: <handle>` | *not* overwritten: an AI proposal is added for the reviewer, the block is flagged as stale
+| yes | `reviewed: no` | translate again, update `en-hash`
+| yes | `reviewed: <handle>` | *not* overwritten: the block is reported as stale, and an AI proposal for the new English text is added to it as a comment (<<review-stale>>)
 | – | translation block missing | translate, add marker
 |===
 
-The script also reports the progress per language (blocks total, reviewed, stale) and can run in CI on every pull request.
+`check-translations.py` reports the state per language (blocks total, current, stale, missing, reviewed), and whether `docs-ai/` is in sync and the list of learning goals is up to date. With `--strict` it fails if anything is open, so it can run in CI on every pull request.
 
-Optionally, DE blocks carry the same `en-hash` (without `translation: ai`). The script then also reports DE blocks whose EN counterpart changed since the last alignment, a cheap safety net for the DE/EN consistency the FLWG is responsible for.
+[source,bash]
+----
+python3 documentation/translation/tools/check-translations.py --list              # every block that is not current
+python3 documentation/translation/tools/check-translations.py --json build/translation-state.json
+python3 documentation/translation/tools/check-translations.py --lg-list           # write docs-ai/learning-objectives.adoc
+python3 documentation/translation/tools/check-translations.py --strict            # exit code 1 if anything is open
+----
+
+Optionally, DE blocks in `docs/` carry the same `en-hash` (as `// en-hash: 3f9a1c2e`, without `translation: ai`). `check-translations.py --languages DE` then reports DE blocks whose English counterpart changed since the last alignment, a cheap safety net for the DE/EN consistency the FLWG is responsible for.
+
+=== Alternatives considered
+
+* _Language tags in the existing files of `docs/`, next to DE and EN:_ this was the first decision (#876, part 4). It was replaced by `docs-ai/` for the reasons above. Marker, language tags and include mechanism are unchanged; only the place differs.
+* _One tree per language (`docs-es/`, `docs-pt/`):_ rejected, because the English copy and the configuration would be repeated per language.
+* _Translate fresh at each release without committing the result:_ rejected, because human corrections would be lost at every run, review status could not be recorded and DeepL output may differ between runs.
 
 [[marking]]
 == Marking AI-Supported Translations
@@ -253,14 +388,141 @@ The English version of the notice lets readers, trainers and iSAQB verify the st
 
 === Implementation in the build
 
-* One attribute per language in `docs/config/i18n-definitions.adoc`, e.g. `:ai-translation: true`, plus the text of the notice in that language.
-* Title (`docs/curriculum-foundation.adoc`), page header (`:curriculum-header-title:` in `docs/config/setup.adoc`) and notice page are rendered only when `ai-translation` is set. DE and EN are not affected.
-* Later: a version suffix such as `2027.1-ES-AI-...`, which needs a change in the builder image.
+* Title (`docs-ai/curriculum-foundation.adoc`), page header (`:curriculum-header-title:` in `docs-ai/config/setup.adoc`) and notice page (`docs-ai/00-preamble/00-ai-translation-notice.adoc`) exist only in `docs-ai/`. DE and EN are not affected.
+* The license and copyright text is not translated: AI-supported translations include the English text (`:license_configuration:` in `docs-ai/config/setup.adoc`).
+* The notice also states that the translation has not yet been reviewed by native speakers.
+* Later: a version suffix such as `2027.1-ES-AI-...`, which needs a change in the build tooling.
 
-Once a language is fully reviewed (<<storage>>), the label "AI-supported" may be removed from title page and header. The notice page then says "AI-supported, reviewed by ...".
+Known limitation: the build tooling formats the validity date in the page footer in English for all languages except German ("valid from April 1, 2025").
+
+Building the AI-supported translations:
+
+* 2025.1 (Gradle): `./gradle-tools/gradlew buildDocs -PcurriculumLanguages=DE,EN,ES,PT`. Without the property, only DE and EN are built. `build.gradle` points the tasks of every language other than DE and EN to `docs-ai/`; the build tooling in `gradle-tools/` is unchanged.
+* 2027.1 (builder image): the builder needs the same switch of the source directory for these languages.
+
+Once a language is fully reviewed (<<review>>), the label "AI-supported" may be removed from title page and header. The notice page then says "AI-supported, reviewed by ...".
 
 [[deepl]]
-== DeepL Usage
+== Translating with DeepL
+
+DeepL does the translating. The tools in `documentation/translation/tools/` do everything around it, so that a run can be repeated, costs little and leaves a result that people can review.
+
+[[deepl-run]]
+=== A translation run
+
+[source,bash]
+----
+cd documentation/translation/tools
+python3 sync-ai-sources.py                                # 1. English copies in docs-ai/ up to date
+python3 check-vocabulary.py                               # 2. vocabulary files valid
+python3 export-deepl-glossary.py --upload --languages es,pt   # 3. glossary at DeepL up to date
+python3 translate-curriculum.py --dry-run                 # 4. which blocks, how many characters
+python3 translate-curriculum.py                           # 5. translate
+python3 check-terms.py                                    # 6. terms as in the vocabulary?
+python3 check-translations.py --lg-list --strict          # 7. list of learning goals, final state
+----
+
+Only steps 3 and 5 send anything to DeepL. They need the key in `DEEPL_AUTH_KEY` (<<api-key>>).
+
+`translate-curriculum.py` refuses to run when `docs-ai/` is not in sync with `docs/`, or when the glossary at DeepL is not the local vocabulary (missing dictionary, other number of entries). So a marker never claims a vocabulary that DeepL did not use.
+With `--only 01-basics` or `--limit 5` a run can be restricted to a few blocks, for a first trial.
+
+A run is incremental. `translate-curriculum.py` translates a block only if
+
+* it has no translation yet, or
+* its English text changed and the translation is not reviewed, or
+* the vocabulary changed, the translation is not reviewed and no longer agrees with the vocabulary (<<vocabulary-upkeep>>).
+
+A reviewed block is never changed (<<review-stale>>). After a small change of the English text, a run therefore sends a few hundred characters, not the whole curriculum.
+
+=== How the DeepL API is used
+
+[cols="2,3,4",options="header"]
+|===
+| Purpose | API | Remark
+
+| Translation
+| `POST /v2/translate` with `source_lang=EN` and `target_lang=ES` or `PT-BR`
+| One request per block.
+
+| Terminology
+| `glossary_id` of the v3 glossary "iSAQB CPSA Foundation"
+| The glossary is generated from the vocabulary files (<<vocabulary>>). This is what makes DeepL use the terms of the human translations.
+
+| Context
+| `context` = the English text of the whole block
+| Headings, table cells and list items are fragments. The context tells DeepL what they belong to. It is not translated and not billed.
+
+| Markup
+| `tag_handling=xml`
+| Before sending, inline markup is converted to XML tags, afterwards back to AsciiDoc. Link texts and emphasized text stay translatable inside a tag. Cross-references, URLs, attribute references and learning goal numbers become empty placeholder tags, so DeepL cannot change them.
+
+| Formatting
+| `preserve_formatting=true`
+| List items start in lower case and end without a full stop. DeepL must not "repair" that.
+
+| Consumption
+| `show_billed_characters`, `GET /v2/usage`
+| The tool prints the characters billed per run and the remaining quota. These figures decide between API Free and API Pro (<<free-or-pro>>).
+|===
+
+The unit of translation is one line of the source, or one table cell. A sentence that continues on the next line is sent as one unit. So the translation has the same lines as the English block, and both can be compared line by line.
+
+=== What is not left to DeepL
+
+* *Structure.* Lines without text are copied: anchors, block attributes, table and block delimiters, comments. Heading level, list marker and cell separator of a line are kept.
+* *Learning goal numbers.* `LG 03-05` becomes `OA 03-05`, with the abbreviation from the vocabulary entry `LG`. Relevance levels such as `(R1)` stay as they are.
+* *Exact vocabulary matches.* When a heading, a table cell or a whole line is exactly a vocabulary entry, the tool takes the translation from the vocabulary and does not ask DeepL. So section titles and learning goal titles keep the wording of the human translation.
+* *Everything that is not curriculum text:* title page, page header, notice page and section titles in `docs-ai/config/` are written by hand, the license stays English, the list of references is not translated.
+
+=== Checks after a run
+
+[cols="2,5,1",options="header"]
+|===
+| Check | What it finds | DeepL
+
+| Structure, inside `translate-curriculum.py`
+| A placeholder that is missing or doubled, unbalanced tags, a different number of lines. Such a block is not written but reported.
+| no
+
+| `check-terms.py`
+| Blocks in which the English text contains a vocabulary term while the translation does not contain its counterpart. The comparison tolerates plural and gender endings; its hits are candidates, to be judged by a person.
+| no
+
+| `check-translations.py`
+| Missing and stale blocks, review progress, `docs-ai/` not in sync.
+| no
+
+| `back-translate.py`
+| The translation is translated back into English, without the glossary. The report lists every line with a similarity value, the most different lines first. Without reviewers, this finds omissions and changed meaning. A low value is a reason to look at a line, not proof of an error.
+| yes
+|===
+
+For the proof of concept, the AI translation is additionally compared with the human translations, learning goal by learning goal (<<work-plan>>, step 8).
+
+[[deepl-features]]
+=== Further DeepL features
+
+[cols="2,4,2",options="header"]
+|===
+| Feature | Possible use | Status
+
+| Proposals for new vocabulary entries
+| A new English term is translated together with the sentence it occurs in (`context`). The result becomes an `ai-proposed` entry.
+| from 2027.1 on
+
+| Custom instructions (`custom_instructions`)
+| Up to ten short instructions per request, e.g. on register or on how to address the reader.
+| to be evaluated in the proof of concept
+
+| Translation memory (`translation_memory_id`)
+| Reviewed blocks could feed a translation memory, so that DeepL reuses reviewed sentences when the English text changes only slightly.
+| later; availability depends on the plan
+
+| Document translation (`/v2/document`)
+| Translates whole files such as PDF or DOCX.
+| not used: translations are needed as AsciiDoc source, block by block, with markers
+|===
 
 === Size estimate
 
@@ -269,6 +531,9 @@ Once a language is fully reviewed (<<storage>>), the label "AI-supported" may be
 * DeepL bills each target language separately: one full run into four languages is about 280,000 characters; with a back-translation check about 560,000.
 * Proof of concept (ES + PT with back-translation): about 280,000 characters.
 
+These figures were estimated before the tools existed, from the complete document. The translation tool sends less: `translate-curriculum.py --dry-run` counts about 40,000 characters per language for the 50 English blocks of 2025.1, because license, references and everything taken from the vocabulary are not sent. ES and PT with back-translation are about 160,000 characters.
+
+[[free-or-pro]]
 === DeepL API Free vs API Pro
 
 [cols="1,3,3",options="header"]
@@ -288,9 +553,80 @@ NOTE: The consumer "DeepL Pro" subscription for the web app does *not* include A
 
 === Open questions, to be answered in the proof of concept
 
-* Are glossaries applied when the text contains markup (AsciiDoc, protected by `tag_handling`)?
-* Can a glossary target `pt-BR` specifically? The DeepL documentation is contradictory on variant-specific glossaries.
-* Are glossaries available on the API Free plan, and with which limits?
+* Are glossary entries applied when the term stands inside or next to an XML tag? The DeepL documentation does not say.
+* Can a glossary target `pt-BR` specifically? The DeepL documentation is contradictory on variant-specific glossaries, so the dictionaries use base codes (<<vocabulary>>).
+* Are glossaries available on the API Free plan, and with which limits? Not documented.
+* Does DeepL apply long glossary entries such as learning goal titles, and does it match them regardless of upper and lower case?
+
+[[review]]
+== Human Review
+
+There are no native-speaking reviewers yet (<<work-plan>>). The process is designed for volunteers who know the subject and the language, but not the tooling: a GitHub account and the web editor are enough. `docs-ai/README.adoc` contains these instructions for reviewers.
+
+=== Roles
+
+[cols="2,5",options="header"]
+|===
+| Who | Does what
+
+| Reviewer: native speaker of the target language with a background in software architecture
+| corrects translations and vocabulary entries of that language, marks them as reviewed
+| FLWG maintainer
+| merges pull requests, runs the tools, keeps `docs-ai/` in sync. Does not judge the wording of a language they do not speak
+| Reader
+| reports errors in the public issue tracker; the link is on the notice page of every translation
+|===
+
+=== Reviewing a translation
+
+. Open a file in `docs-ai/`, for example `docs-ai/01-basics/LG-01-01.adoc`. The English text is at the top, the translations below it.
+. Correct the block of your language where needed. Do not change the English block: it is a copy and would be overwritten. Report errors in the English text as an issue.
+. In the first line of the block, replace `reviewed: no` by `reviewed: <your GitHub handle>, <date>`. Do this also when nothing had to be corrected. Leave the other fields as they are.
+. Open a pull request. It may contain one learning goal or many.
+
+From then on, no tool changes this block. `check-translations.py` counts it as reviewed. When every block of a language is reviewed, the label "AI-supported" can be removed from its title page and header (<<marking>>).
+
+If the correction replaces a *term*, change the vocabulary as well. Otherwise other blocks keep the old term, and `check-terms.py` reports the difference.
+
+[[review-stale]]
+=== When the English text of a reviewed block changes
+
+The translation tool does not overwrite the block. It adds a proposal for the new English text at the end of the block, as a comment that is not rendered:
+
+[source,asciidoc]
+----
+// tag::ES[]
+// translation: ai | en-hash: 3f9a1c2e | vocab: 5d2e9f10 | reviewed: ana, 2027-02-01
+... reviewed text ...
+
+////
+AI proposal for the changed English text. Merge what applies into the text above.
+Then replace the marker above by the one below, enter your review and delete this comment.
+// translation: ai | en-hash: 8c21d0aa | vocab: 5d2e9f10 | reviewed: no
+... new AI translation ...
+////
+// end::ES[]
+----
+
+Until a reviewer has done that, the block counts as `stale-reviewed` and the rendered document shows the reviewed text.
+
+=== Reviewing the vocabulary
+
+. Open `documentation/translation/vocabulary/en-<language>.csv`.
+. Change the term, set `status` to `reviewed`, and put the earlier term, your GitHub handle and the date into `note`.
+. Open a pull request. `check-vocabulary.py` must pass.
+
+After the merge, a maintainer uploads the glossary and runs the translation tool. Unreviewed blocks follow the corrected term. Reviewed blocks that still use the earlier term are listed by `check-terms.py`, for the reviewer to decide (<<vocabulary-upkeep>>).
+
+=== Feedback without git
+
+Readers report errors in the issue tracker. A reviewer or maintainer transfers the correction into `docs-ai/` or the vocabulary. An issue alone does not make a block reviewed.
+
+=== What the tools guarantee
+
+* No tool changes a reviewed translation block or a reviewed vocabulary entry.
+* Every automatic change arrives as a change in git, visible in a pull request.
+* The state of every language can be reported at any time: blocks total, current, stale, missing, reviewed.
 
 [[api-key]]
 == DeepL API Key Handling
@@ -342,15 +678,17 @@ There are no native-speaking reviewers yet. All AI translations therefore stay m
 | 1 | Write this concept and decision record 017, archive the human translations in `sources/` | `main` | no
 | 2 | Create the 2025.1 branch from `2025.1-rev2`, carrying the concept | branch | no
 | 3 | Build the vocabularies `en-es.csv` and `en-pt.csv` (pt-BR) from 2021.1-ES, 2025.1-ES and 2021.1-PT, plus `keep-as-is.csv` | branch | no
-| 4 | Tools: `check-vocabulary.py`, `export-deepl-glossary.py`, `check-translations.py` | branch, later `main` | no
-| 5 | Build setup for ES and PT: language attributes, title, page header, notice page | branch | no
+| 4 | Tools: `check-vocabulary.py`, `export-deepl-glossary.py`, `sync-ai-sources.py`, `check-translations.py`, `translate-curriculum.py`, `check-terms.py`, `back-translate.py` | branch, later `main` | no
+| 5 | `docs-ai/` tree and build setup for ES and PT: title, page header, notice page, section titles | branch | no
 | 6 | Set up the DeepL account and API key (<<api-key>>), create the glossary | – | yes
-| 7 | Translate ES and PT block by block; insert `tag::ES[]` / `tag::PT[]` blocks with fingerprint markers | branch | yes
-| 8 | Quality check without reviewers: ES against the human 2025.1-ES, LG by LG; PT against 2021.1-PT where content is unchanged; back-translation into EN. Fix the vocabulary, translate again where needed | branch | yes
+| 7 | Translate ES and PT block by block into `docs-ai/`, with fingerprint markers (<<deepl-run>>) | branch | yes
+| 8 | Quality check without reviewers: `check-terms.py`; ES against the human 2025.1-ES, LG by LG; PT against 2021.1-PT where content is unchanged; back-translation into EN. Fix the vocabulary, translate again where needed | branch | yes
 | 9 | Release ES and PT as a 2025.1 revision, marked as AI-supported | branch | no
 | 10 | Decide DeepL Free vs API Pro, based on actual usage in steps 7–8 | – | –
 | 11 | Repeat for 2027.1 on `main`; extend to IT (2021.1-IT, 2025.1-IT) and ZH (2023.1-CN) | `main` | yes
 | 12 | Cleanup: remove outdated 2021 PDFs from `docs-ext/` and `index.adoc`, fix the broken 2023.1 download links | `main` | no
+| 13 | Run the tests of the tools, `check-vocabulary.py` and `check-translations.py --strict` in CI for pull requests that touch `docs-ai/` or `documentation/translation/` | `main` | no
+| 14 | Find native-speaking reviewers (<<review>>) | – | no
 |===
 
 == Known Issues Found While Preparing This Concept
@@ -364,3 +702,6 @@ There are no native-speaking reviewers yet. All AI translations therefore stay m
 * DeepL: https://developers.deepl.com/docs/customize/managing-glossaries[Managing glossaries] (entry formats, limits and restrictions)
 * DeepL: https://developers.deepl.com/api-reference/multilingual-glossaries[Multilingual glossaries API (v3)]
 * DeepL: https://developers.deepl.com/docs/customize/customizations-for-variants[Customizations for language variants]
+* DeepL: https://developers.deepl.com/api-reference/translate[Translate text (v2)]
+* DeepL: https://developers.deepl.com/docs/xml-and-html-handling/xml[XML handling]
+* DeepL: https://developers.deepl.com/docs/best-practices/working-with-context[Working with context]
