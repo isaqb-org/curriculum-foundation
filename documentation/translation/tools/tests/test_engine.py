@@ -1,0 +1,243 @@
+"""Tests for translation_engine: AsciiDoc markup protection and block translation."""
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import translation_engine as te  # noqa: E402
+
+
+class FakeTranslator:
+    """Stands in for DeepL: known texts are looked up, all others get the prefix 'ES:'."""
+
+    def __init__(self, known=None):
+        self.known = known or {}
+        self.calls = []
+
+    def translate(self, texts, context):
+        self.calls.append({"texts": list(texts), "context": context})
+        return [self.known.get(t, "ES:" + t) for t in texts]
+
+    @property
+    def sent(self):
+        return [t for call in self.calls for t in call["texts"]]
+
+
+VOCAB = {
+    "LG": "OA",
+    "relevant terms": "términos fundamentales",
+    "correlation between feedback loops and risks": "correlación entre los bucles de retroalimentación y los riesgos",
+}
+
+
+def translate(lines, known=None, vocab=VOCAB):
+    translator = FakeTranslator(known)
+    return te.translate_block(lines, vocab, translator), translator
+
+
+class ProtectTest(unittest.TestCase):
+
+    def roundtrip(self, text, lg="OA"):
+        xml, slots = te.protect(text, lg)
+        return te.restore(xml, slots)
+
+    def test_link_text_stays_translatable_and_target_is_hidden(self):
+        xml, slots = te.protect("{glossary_url}building-block[components/building blocks] with interfaces", "OA")
+
+        self.assertEqual('<g id="1">components/building blocks</g> with interfaces', xml)
+        self.assertEqual("{glossary_url}building-block[componentes/bloques] con interfaces",
+                         te.restore('<g id="1">componentes/bloques</g> con interfaces', slots))
+
+    def test_url_with_link_text_is_a_link(self):
+        xml, _ = te.protect("the official https://public.isaqb.org/curriculum-foundation/[download page] is", "OA")
+
+        self.assertEqual('the official <g id="1">download page</g> is', xml)
+
+    def test_cross_reference_becomes_a_placeholder(self):
+        xml, slots = te.protect("see <<gof,GOF>> and <<bass>>.", "OA")
+
+        self.assertEqual('see <x id="1"/> and <x id="2"/>.', xml)
+        self.assertEqual("véase <<gof,GOF>> y <<bass>>.", te.restore('véase <x id="1"/> y <x id="2"/>.', slots))
+
+    def test_bare_url_becomes_a_placeholder_without_trailing_punctuation(self):
+        xml, slots = te.protect("by IREB e. V., https://ireb.org, International", "OA")
+
+        self.assertEqual('by IREB e. V., <x id="1"/>, International', xml)
+        self.assertEqual("https://ireb.org", slots[0]["literal"])
+
+    def test_attribute_reference_becomes_a_placeholder(self):
+        xml, _ = te.protect("=== {learning_goals} overview", "OA")
+
+        self.assertEqual('=== <x id="1"/> overview', xml)
+
+    def test_emphasis_stays_translatable(self):
+        xml, slots = te.protect("Contents *will be* part of (_Postel's law_).", "OA")
+
+        self.assertEqual('Contents <g id="1">will be</g> part of (<g id="2">Postel\'s law</g>).', xml)
+        self.assertEqual("El contenido *formará* parte de (_ley de Postel_).",
+                         te.restore('El contenido <g id="1">formará</g> parte de (<g id="2">ley de Postel</g>).', slots))
+
+    def test_learning_goal_number_gets_the_abbreviation_of_the_target_language(self):
+        self.assertEqual("previously OA 1-6 and OA 03-05", self.roundtrip("previously LG 1-6 and LG 03-05"))
+
+    def test_relevance_levels_are_placeholders(self):
+        xml, _ = te.protect("coupling (R1) of building blocks (R1, R3) and (R1-R3)", "OA")
+
+        self.assertEqual('coupling <x id="1"/> of building blocks <x id="2"/> and <x id="3"/>', xml)
+
+    def test_xml_special_characters_survive(self):
+        xml, slots = te.protect("A & B, x < y > z", "OA")
+
+        self.assertEqual("A &amp; B, x &lt; y &gt; z", xml)
+        self.assertEqual("A & B, x < y > z", te.restore(xml, slots))
+
+    def test_text_without_markup_is_unchanged(self):
+        self.assertEqual("Plain text, nothing special.", self.roundtrip("Plain text, nothing special."))
+
+    def test_whitespace_inside_a_translated_tag_moves_outside(self):
+        _, slots = te.protect("Contents *will be* part", "OA")
+
+        self.assertEqual("El contenido *formará* parte", te.restore('El contenido<g id="1"> formará </g>parte', slots))
+
+    def test_empty_element_written_as_pair_is_accepted(self):
+        _, slots = te.protect("see <<bass>>", "OA")
+
+        self.assertEqual("véase <<bass>>", te.restore('véase <x id="1"></x>', slots))
+
+    def test_missing_placeholder_is_an_error(self):
+        _, slots = te.protect("see <<bass>> and <<gof>>", "OA")
+
+        with self.assertRaises(te.MarkupError):
+            te.restore('véase <x id="1"/>', slots)
+
+    def test_doubled_placeholder_is_an_error(self):
+        _, slots = te.protect("see <<bass>>", "OA")
+
+        with self.assertRaises(te.MarkupError):
+            te.restore('véase <x id="1"/> y <x id="1"/>', slots)
+
+    def test_unbalanced_tag_is_an_error(self):
+        _, slots = te.protect("Contents *will be* part", "OA")
+
+        with self.assertRaises(te.MarkupError):
+            te.restore('El contenido <g id="1">formará parte', slots)
+
+    def test_unknown_tag_is_an_error(self):
+        _, slots = te.protect("Plain text", "OA")
+
+        with self.assertRaises(te.MarkupError):
+            te.restore("Texto <b>simple</b>", slots)
+
+
+class TranslateBlockTest(unittest.TestCase):
+
+    def test_lines_without_text_are_copied(self):
+        lines = ["[[LG-01-01]]", "", '[cols="1,2",options="header"]', "|===", "// a comment", "<<<", "===="]
+
+        result, translator = translate(lines)
+
+        self.assertEqual(lines, result)
+        self.assertEqual([], translator.sent)
+
+    def test_heading_keeps_its_level(self):
+        result, _ = translate(["=== What Does this Curriculum Contain"])
+
+        self.assertEqual(["=== ES:What Does this Curriculum Contain"], result)
+
+    def test_list_items_keep_their_markers(self):
+        result, _ = translate(["* first", "** nested", "  ** indented nested", "- dash", ". numbered"])
+
+        self.assertEqual(["* ES:first", "** ES:nested", "  ** ES:indented nested", "- ES:dash", ". ES:numbered"], result)
+
+    def test_table_cells_are_translated_one_by_one(self):
+        result, translator = translate(["| Duration: 120 min. | Exercises: none", "| ID"])
+
+        self.assertEqual(["| ES:Duration: 120 min. | ES:Exercises: none", "| ES:ID"], result)
+        self.assertEqual(["Duration: 120 min.", "Exercises: none", "ID"], translator.sent)
+
+    def test_learning_goal_heading_is_assembled_from_its_parts(self):
+        result, translator = translate(
+            ["==== LG 03-05 [previously LG 1-6]: Correlation between Feedback Loops and Risks (R1, R2)"],
+            known={'previously <x id="1"/>': 'antes <x id="1"/>'})
+
+        self.assertEqual(
+            ["==== OA 03-05 [antes OA 1-6]: Correlación entre los bucles de retroalimentación y los riesgos (R1, R2)"],
+            result)
+        self.assertEqual(['previously <x id="1"/>'], translator.sent)
+
+    def test_learning_goal_heading_without_bracket(self):
+        result, _ = translate(["==== LG 01-01: Understand Definitions of Software Architecture (R1)"])
+
+        self.assertEqual(["==== OA 01-01: ES:Understand Definitions of Software Architecture (R1)"], result)
+
+    def test_text_that_is_exactly_a_vocabulary_entry_is_not_sent(self):
+        result, translator = translate(["=== Relevant Terms"])
+
+        self.assertEqual(["=== Términos fundamentales"], result)
+        self.assertEqual([], translator.sent)
+
+    def test_vocabulary_entry_inside_a_longer_text_is_left_to_the_translator(self):
+        result, translator = translate(["The relevant terms follow."])
+
+        self.assertEqual(["ES:The relevant terms follow."], result)
+
+    def test_sentence_continued_on_the_next_line_is_one_unit_on_one_line(self):
+        result, translator = translate([
+            "* Interfacing patterns like Adapter,",
+            "  and Proxy.",
+            "  Architects should know that these patterns can be used",
+            "  independently of a particular framework.",
+        ])
+
+        self.assertEqual(["Interfacing patterns like Adapter, and Proxy.",
+                          "Architects should know that these patterns can be used independently of a particular framework."],
+                         translator.sent)
+        self.assertEqual(["* ES:Interfacing patterns like Adapter, and Proxy.",
+                          "  ES:Architects should know that these patterns can be used independently of a particular framework."],
+                         result)
+
+    def test_lines_that_end_a_sentence_or_an_item_stay_separate(self):
+        result, _ = translate(["First sentence.  ", "Second sentence.", "architecture domains;", "structure"])
+
+        self.assertEqual(["ES:First sentence.", "ES:Second sentence.", "ES:architecture domains;", "ES:structure"], result)
+
+    def test_list_item_after_an_open_line_starts_a_new_unit(self):
+        result, _ = translate(["They", "* are able to explain"])
+
+        self.assertEqual(["ES:They", "* ES:are able to explain"], result)
+
+    def test_the_english_block_is_passed_as_context(self):
+        lines = ["==== LG 01-01: Understand Definitions (R1)", "", "Software architects know definitions."]
+
+        _, translator = translate(lines)
+
+        self.assertEqual("\n".join(lines), translator.calls[0]["context"])
+
+    def test_block_without_text_does_not_call_the_translator(self):
+        _, translator = translate(["[[LG-01-01]]", ""])
+
+        self.assertEqual([], translator.calls)
+
+    def test_broken_markup_in_the_answer_is_an_error(self):
+        with self.assertRaises(te.MarkupError):
+            translate(["see <<bass>> for details"], known={'see <x id="1"/> for details': "véase los detalles"})
+
+    def test_wrong_number_of_answers_is_an_error(self):
+        class Short:
+            def translate(self, texts, context):
+                return texts[:-1]
+
+        with self.assertRaises(te.TranslationError):
+            te.translate_block(["One.", "Two."], VOCAB, Short())
+
+
+class CountTest(unittest.TestCase):
+
+    def test_characters_to_send_exclude_copied_lines_and_vocabulary_matches(self):
+        lines = ["[[LG-01-01]]", "=== Relevant Terms", "", "Plain text."]
+
+        self.assertEqual(len("Plain text."), te.characters_to_send(lines, VOCAB))
+
+
+if __name__ == "__main__":
+    unittest.main()

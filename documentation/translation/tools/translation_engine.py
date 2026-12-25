@@ -1,0 +1,408 @@
+"""Translate an English AsciiDoc block line by line, with its markup protected.
+
+Used by translate-curriculum.py. See documentation/translation/translation-concept.adoc,
+section "Translating with DeepL".
+
+The translator (DeepL) only sees text. Before sending, inline markup is converted to XML:
+
+  {glossary_url}building-block[building blocks]   ->  <g id="1">building blocks</g>
+  *will be*, _scope_                              ->  <g id="2">will be</g>   (text stays translatable)
+  <<bass>>, https://ireb.org, {attribute}, (R1)   ->  <x id="3"/>             (cannot be changed)
+  LG 03-05                                        ->  <x id="4"/>             (restored as "OA 03-05")
+
+After translation the tags are converted back. A missing, doubled or unknown tag is an error.
+"""
+import html
+import re
+from dataclasses import dataclass, field
+from xml.sax.saxutils import escape
+
+import translation_lib as tl
+
+
+class TranslationError(Exception):
+    pass
+
+
+class MarkupError(TranslationError):
+    pass
+
+
+# --------------------------------------------------------------------------
+# inline markup <-> XML
+
+RELEVANCE = r"\(R\d(?:\s*[,-]\s*R\d)*\)"
+
+INLINE = re.compile(r"""
+    (?P<link>(?P<link_open>(?:\{[\w-]+\}[\w./\#%-]*|(?:link:)?https?://[^\s\[\]<>]+)\[)(?P<link_text>[^\]]*)\])
+  | (?P<xref><<[^<>]+>>)
+  | (?P<url>https?://[^\s\[\]<>]*[^\s\[\]<>.,;:!?)])
+  | (?P<attribute>\{[\w-]+\})
+  | (?P<lg>\bLG[ ](?P<lg_number>\d+-\d+)\b)
+  | (?P<relevance>""" + RELEVANCE + r""")
+  | (?P<code>`[^`\s][^`]*`)
+  | (?P<strong>(?<![\w*])\*(?P<strong_text>[^\s*](?:[^*]*[^\s*])?)\*(?![\w*]))
+  | (?P<emphasis>(?<![\w_])_(?P<emphasis_text>[^\s_](?:[^_]*[^\s_])?)_(?![\w_]))
+""", re.X)
+
+TOKEN = re.compile(r'<x id="(\d+)"\s*/>|<x id="(\d+)">\s*</x>|<g id="(\d+)">|(</g>)')
+
+
+def protect(text, lg_abbreviation):
+    """Return (xml, slots). slots[n-1] belongs to the tag with id n."""
+    slots = []
+
+    def placeholder(literal):
+        slots.append({"literal": literal})
+        return f'<x id="{len(slots)}"/>'
+
+    def wrapped(opening, inner, closing):
+        slots.append({"open": opening, "close": closing})
+        return f'<g id="{len(slots)}">{convert(inner)}</g>'
+
+    def convert(part):
+        out, pos = [], 0
+        for m in INLINE.finditer(part):
+            out.append(escape(part[pos:m.start()]))
+            pos = m.end()
+            if m.group("link") is not None:
+                if m.group("link_text").strip():
+                    out.append(wrapped(m.group("link_open"), m.group("link_text"), "]"))
+                else:
+                    out.append(placeholder(m.group("link")))
+            elif m.group("lg") is not None:
+                out.append(placeholder(f"{lg_abbreviation} {m.group('lg_number')}"))
+            elif m.group("strong") is not None:
+                out.append(wrapped("*", m.group("strong_text"), "*"))
+            elif m.group("emphasis") is not None:
+                out.append(wrapped("_", m.group("emphasis_text"), "_"))
+            else:
+                out.append(placeholder(m.group(0)))
+        out.append(escape(part[pos:]))
+        return "".join(out)
+
+    return convert(text), slots
+
+
+def restore(xml, slots):
+    """Convert translated XML back to AsciiDoc. Every tag must occur exactly once."""
+    # blanks directly inside a wrapping tag belong outside of it: "*text*", not "* text *"
+    xml = re.sub(r'(<g id="\d+">)(\s+)', r"\2\1", xml)
+    xml = re.sub(r"(\s+)(</g>)", r"\2\1", xml)
+
+    out, open_tags, seen, pos = [], [], [], 0
+
+    def text(part):
+        if "<" in part or ">" in part:
+            raise MarkupError(f"unexpected tag in translation: {xml!r}")
+        return html.unescape(part)
+
+    for m in TOKEN.finditer(xml):
+        out.append(text(xml[pos:m.start()]))
+        pos = m.end()
+        if m.group(4):
+            if not open_tags:
+                raise MarkupError(f"closing tag without opening tag: {xml!r}")
+            out.append(slots[open_tags.pop() - 1]["close"])
+            continue
+        number = int(m.group(1) or m.group(2) or m.group(3))
+        if not 1 <= number <= len(slots):
+            raise MarkupError(f"unknown tag id {number}: {xml!r}")
+        slot = slots[number - 1]
+        seen.append(number)
+        if m.group(3):
+            if "open" not in slot:
+                raise MarkupError(f"tag {number} changed its kind: {xml!r}")
+            open_tags.append(number)
+            out.append(slot["open"])
+        else:
+            if "literal" not in slot:
+                raise MarkupError(f"tag {number} changed its kind: {xml!r}")
+            out.append(slot["literal"])
+    out.append(text(xml[pos:]))
+
+    if open_tags:
+        raise MarkupError(f"tag not closed: {xml!r}")
+    if sorted(seen) != list(range(1, len(slots) + 1)):
+        raise MarkupError(f"expected each of {len(slots)} tags once, found {sorted(seen)}: {xml!r}")
+    return "".join(out)
+
+
+# --------------------------------------------------------------------------
+# lines -> units
+
+COPIED = re.compile(r"^\s*(//.*|\[.*\]|\|={3,}|={4,}|-{4,}|\.{4,}|_{4,}|\*{4,}|\+{4,}|--|<<<|\+)?\s*$")
+HEADING = re.compile(r"^(={1,6})\s+(.*\S)\s*$")
+LIST_ITEM = re.compile(r"^(\s*(?:\*+|-|\.+)\s+)(.*\S)\s*$")
+LG_HEADING = re.compile(r"^LG\s+(\d+-\d+)\s*(?:\[([^\]]*)\])?\s*:\s*(.*?)\s*(" + RELEVANCE + r")?$")
+SENTENCE_END = re.compile(r"[.;:!?)]$")
+
+
+@dataclass
+class Unit:
+    """A piece of text that is translated as a whole."""
+    text: str
+    result: str = None
+
+
+@dataclass
+class Line:
+    parts: list = field(default_factory=list)   # str (copied) or Unit
+
+    def render(self):
+        return "".join(p.result if isinstance(p, Unit) else p for p in self.parts).rstrip()
+
+
+def parse(lines, lg_abbreviation):
+    """Split the lines of a block into output lines and translation units."""
+    result, units, open_unit = [], [], None
+
+    def unit(text):
+        units.append(Unit(text.strip()))
+        return units[-1]
+
+    for raw in lines:
+        line = raw.rstrip()
+        if COPIED.match(line):
+            result.append(Line([line]))
+            open_unit = None
+            continue
+
+        heading = HEADING.match(line)
+        if heading:
+            marker, text = heading.groups()
+            lg = LG_HEADING.match(text)
+            if lg:
+                number, bracket, title, relevance = lg.groups()
+                parts = [f"{marker} {lg_abbreviation} {number}"]
+                if bracket is not None:
+                    parts += [" [", unit(bracket), "]"]
+                parts += [": ", unit(title)]
+                if relevance:
+                    parts.append(f" {relevance}")
+            else:
+                parts = [f"{marker} ", unit(text)]
+            result.append(Line(parts))
+            open_unit = None
+            continue
+
+        if line.lstrip().startswith("|"):
+            first, *cells = line.split("|")
+            parts = [first]
+            for cell in cells:
+                stripped = cell.strip()
+                if stripped:
+                    lead = cell[:len(cell) - len(cell.lstrip())]
+                    trail = cell[len(cell.rstrip()):]
+                    parts += ["|" + lead, unit(stripped), trail]
+                else:
+                    parts.append("|" + cell)
+            result.append(Line(parts))
+            open_unit = None
+            continue
+
+        item = LIST_ITEM.match(line)
+        if item:
+            new = unit(item.group(2))
+            result.append(Line([item.group(1), new]))
+        elif open_unit is not None:
+            # the sentence of the previous line continues: one unit, one output line
+            open_unit.text += " " + line.strip()
+            new = open_unit
+        else:
+            new = unit(line)
+            result.append(Line([line[:len(line) - len(line.lstrip())], new]))
+        open_unit = None if SENTENCE_END.search(new.text) else new
+    return result, units
+
+
+def from_vocabulary(text, lookup):
+    """The vocabulary's translation if text is exactly an entry, else None."""
+    target = lookup.get(text.casefold())
+    if target is None:
+        return None
+    if text[:1].isupper() and target[:1].islower():
+        target = target[:1].upper() + target[1:]
+    return target
+
+
+def _prepare(lines, vocabulary):
+    abbreviation = vocabulary.get("LG", "LG")
+    lookup = {en.casefold(): target for en, target in vocabulary.items()}
+    parsed, units = parse(lines, abbreviation)
+    for unit in units:
+        unit.result = from_vocabulary(unit.text, lookup)
+    return parsed, [u for u in units if u.result is None], abbreviation
+
+
+def characters_to_send(lines, vocabulary):
+    """Number of characters of a block that would be sent to the translator."""
+    _, to_send, _ = _prepare(lines, vocabulary)
+    return sum(len(u.text) for u in to_send)
+
+
+def translate_block(lines, vocabulary, translator):
+    """Translate the content lines of an English block.
+
+    vocabulary: dict EN term -> term of the target language. Text that is exactly an entry
+                is taken from it; the entry "LG" gives the abbreviation for learning goals.
+    translator: object with translate(texts, context) -> translated texts, same order.
+    """
+    parsed, to_send, abbreviation = _prepare(lines, vocabulary)
+    if to_send:
+        protected = [protect(u.text, abbreviation) for u in to_send]
+        answers = translator.translate([xml for xml, _ in protected], "\n".join(lines))
+        if len(answers) != len(to_send):
+            raise TranslationError(f"sent {len(to_send)} texts, got {len(answers)} back")
+        for unit, (_, slots), answer in zip(to_send, protected, answers):
+            unit.result = restore(answer, slots).strip()
+    return [line.render() for line in parsed]
+
+
+# --------------------------------------------------------------------------
+# the docs-ai tree: which blocks are translated, and how they are written
+
+PROPOSAL_TITLE = "AI proposal for the changed English text."
+PROPOSAL_NOTE = [
+    PROPOSAL_TITLE + " Merge what applies into the text above.",
+    "Then replace the marker above by the one below, enter your review and delete this comment.",
+]
+COMMENT_BLOCK = "////"
+
+
+@dataclass
+class Language:
+    code: str                  # language tag in docs-ai, e.g. ES
+    vocabulary: dict           # all terms EN -> target: exact matches, abbreviation of "LG"
+    glossary: dict             # the terms DeepL enforces: basis of the term check
+    fingerprint: str           # identifies the vocabulary, written into the markers
+    translator: object = None  # translate(texts, context); not needed for a dry run
+
+    def __post_init__(self):
+        self.terms = tl.TermCheck(self.glossary)
+
+
+@dataclass
+class RunReport:
+    translated: list = field(default_factory=list)   # (file, language)
+    proposed: list = field(default_factory=list)     # reviewed blocks that got an AI proposal
+    remarked: list = field(default_factory=list)     # only the vocabulary fingerprint of the marker changed
+    failed: list = field(default_factory=list)       # (file, language, error)
+    characters: int = 0                              # characters of the texts to send
+    stopped: str = None                              # why the run ended early (API failure)
+
+
+def plan(state, reviewed, marker_vocab, vocab, deviates):
+    """What to do with a translation block: translate, propose, update-marker or keep.
+
+    deviates: function, called only if needed: does the block disagree with the vocabulary?
+    """
+    if state == "missing":
+        return "translate"
+    if tl.is_reviewed(reviewed):
+        return "propose" if state == "stale-reviewed" else "keep"
+    if state == "stale":
+        return "translate"
+    if state == "current" and marker_vocab != vocab:
+        return "translate" if deviates() else "update-marker"
+    return "keep"
+
+
+def put_translation(lines, en_index, lang, content):
+    """Return lines with the block of lang below the given EN block set to content."""
+    groups, _ = tl.find_groups(lines)
+    group = groups[en_index]
+    new = [f"// tag::{lang}[]"] + content + [f"// end::{lang}[]"]
+    existing = group.translations.get(lang)
+    if existing:
+        return lines[:existing.start] + new + lines[existing.end + 1:]
+    after = max([group.en.end] + [b.end for code, b in group.translations.items() if code < lang])
+    return lines[:after + 1] + [""] + new + lines[after + 1:]
+
+
+def split_proposal(block_lines):
+    """Return (lines without the AI proposal, en-hash of the proposal or None)."""
+    for i in range(len(block_lines) - 1):
+        if block_lines[i].strip() == COMMENT_BLOCK and block_lines[i + 1].startswith(PROPOSAL_TITLE):
+            end = next((j for j in range(i + 1, len(block_lines)) if block_lines[j].strip() == COMMENT_BLOCK),
+                       len(block_lines) - 1)
+            markers = [m for m in map(tl.parse_marker, block_lines[i:end]) if m]
+            rest = block_lines[:i] + block_lines[end + 1:]
+            while rest and not rest[-1].strip():
+                rest.pop()
+            return rest, (markers[0].get("en-hash") if markers else None)
+    return block_lines, None
+
+
+def _translate_group(lines, index, language, rel, report, dry_run):
+    """Bring the block of one language below one EN block up to date. Returns the new lines."""
+    group = tl.find_groups(lines)[0][index]
+    block = group.translations.get(language.code)
+    state, en_hash, _ = tl.block_state(group.en, block)
+    marker = block.marker if block else {}
+    action = plan(state, marker.get("reviewed"), marker.get("vocab"), language.fingerprint,
+                  lambda: bool(language.terms.deviations(group.en.text, block.text)))
+    where = (rel, language.code)
+    if action == "keep":
+        return lines
+    if action == "update-marker":
+        at = next(i for i, line in enumerate(block.lines) if tl.parse_marker(line))
+        content = list(block.lines)
+        content[at] = tl.format_marker(en_hash, language.fingerprint, marker.get("reviewed", "no"),
+                                       marker.get("translation", "ai"))
+        report.remarked.append(where)
+        return put_translation(lines, index, language.code, content)
+
+    reviewed_text, proposal_hash = split_proposal(block.lines) if action == "propose" else (None, None)
+    if proposal_hash == en_hash:
+        return lines                          # this English text already has its proposal
+    done = report.translated if action == "translate" else report.proposed
+    report.characters += characters_to_send(group.en.lines, language.vocabulary)
+    if dry_run:
+        done.append(where)
+        return lines
+    try:
+        translated = translate_block(group.en.lines, language.vocabulary, language.translator)
+    except TranslationError as error:         # unusable answer for this block: skip it
+        report.failed.append((rel, language.code, str(error)))
+        return lines
+    except Exception as error:                # the API itself failed: no point in going on
+        report.stopped = str(error)
+        return lines
+    new_marker = tl.format_marker(en_hash, language.fingerprint)
+    if action == "translate":
+        content = [new_marker] + translated
+    else:
+        content = reviewed_text + ["", COMMENT_BLOCK] + PROPOSAL_NOTE + [new_marker] + translated + [COMMENT_BLOCK]
+    done.append(where)
+    return put_translation(lines, index, language.code, content)
+
+
+def translate_tree(ai_dir, languages, dry_run=False, only=None, limit=None):
+    """Translate what is missing or outdated in docs-ai/. Reviewed blocks are never changed:
+    they get an AI proposal as a comment. Returns a RunReport.
+
+    A block whose translation is unusable (broken markup) is reported and skipped.
+    Any other failure of the translator (network, quota) ends the run; what was
+    translated until then is written.
+    """
+    report = RunReport()
+
+    def finished():
+        return report.stopped or (limit is not None and len(report.translated) + len(report.proposed) >= limit)
+
+    for rel in tl.translated_files(ai_dir):
+        if finished():
+            break
+        if only and not any(part in rel for part in only):
+            continue
+        path = ai_dir / rel
+        original = path.read_text(encoding="utf-8").splitlines()
+        lines = list(original)
+        for index in range(len(tl.find_groups(lines)[0])):
+            for language in languages:
+                if not finished():
+                    lines = _translate_group(lines, index, language, rel, report, dry_run)
+        if lines != original and not dry_run:
+            path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return report
