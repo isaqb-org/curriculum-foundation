@@ -1,0 +1,29 @@
+// Synced from docs/04-documentation/LG-04-02.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-04-02]]
+==== LG 04-02 [previously LG 3-2]: Describe and Communicate Software Architectures (R1-R3)
+
+Software architects use documentation to support the design, implementation and further development (also called _maintenance_ or _evolution_) of systems (R2)
+
+Software architects are able to (R1):
+
+* document and communicate architectures for corresponding stakeholder concerns, thereby addressing different target groups, e.g. management, development teams, QA, other software architects, and possibly additional stakeholders
+* consolidate and harmonise the style and content of contributions from different groups of authors
+* develop and implement measures to support the consistency of written and verbal communication, and balance one against the other appropriately
+
+Software architects know (R1):
+
+* the benefits of template-based documentation
+* that various properties of documentation depend on specific properties of the system, its requirements, risks, development process, organization or other factors.
+
+For example, software architects can adjust the following documentation characteristics according to the situation (R3):
+
+* the amount and level of detail of documentation needed
+* the documentation format
+* the accessibility of the documentation
+* formality of documentation (e.g. diagrams compliant to a meta model or simple drawings)
+* formal reviews and sign-off processes for documentation
+
+
+// end::EN[]

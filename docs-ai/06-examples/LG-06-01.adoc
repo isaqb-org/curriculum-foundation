@@ -1,0 +1,11 @@
+// Synced from docs/06-examples/LG-06-01.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-06-01]]
+==== LG 06-01 [previous LG 5-1]: Know the Relation between Requirements, Constraints, and Solutions (R3)
+Software architects are expected to recognize and comprehend the correlation between requirements and constraints, and the chosen solutions using at least one example.
+
+// end::EN[]
+
+===== {references}
+<<arc42>>, <<starkeetalarc42>>, <<hruschkaetalarc42>>, <<zoerner>>, <<aosa>>

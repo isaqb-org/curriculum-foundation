@@ -1,0 +1,12 @@
+// Synced from docs/00-preamble/06-original-doc.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+=== Current Version and Public Repository
+
+You find the most current version of this document on the official https://public.isaqb.org/curriculum-foundation/[download page] on https://isaqb-org.github.io/.
+
+The document is maintained in a https://github.com/isaqb-org/curriculum-foundation[public repository] at https://github.com/isaqb-org/curriculum-foundation, all changes and modifications are public. 
+
+Please report any issues in our https://github.com/isaqb-org/curriculum-foundation/issues[public issue tracker] on https://github.com/isaqb-org/curriculum-foundation/issues.
+
+// end::EN[]

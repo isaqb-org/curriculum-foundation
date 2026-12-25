@@ -1,0 +1,42 @@
+// Synced from docs/02-requirements/LG-02-01.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-02-01]]
+==== LG 02-01: Understand Stakeholder Concerns (R1,R3)
+
+Architects can identify stakeholders and their concerns, as well as their impact on the software architecture or the design and development process. (R1)
+
+Examples of stakeholders and concerns (R3):
+
+|===
+|Stakeholder |Stakeholder Concern
+
+| product management and product owners
+| e.g., required time for the implementation of the requirements
+
+| developers
+| e.g., components and interfaces to be implemented, protocols, technical requirements and constraints
+
+| requirement engineers, product owners, business analysts
+| e.g., fulfillment of the requirements
+
+| project managers
+| e.g., required time and budget for the implementation, associated risks of the chosen architectural approach
+
+| quality assurance and testers
+| e.g., isolated testing of components
+
+| operations
+| e.g., infrastructure requirements related to operating the system
+
+|===
+
+Software architects can identify potential conflicts between short-term and long-term goals (e.g., business and project goals vs.
+architecture and maintainability goals).
+They understand that they need to involve the relevant stakeholders in order to resolve these conflicts. (R1)
+
+Architects understand that not all stakeholder concerns can or will be translated into requirements, but still need to be considered. (R3)
+
+Architects can use stakeholder concerns to discover missing or conflicting requirements and/or validate requirements and constraints on the architecture, e.g., in stakeholder interviews. (R3)
+
+// end::EN[]

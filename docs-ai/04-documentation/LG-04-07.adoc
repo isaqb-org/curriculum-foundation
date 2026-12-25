@@ -1,0 +1,10 @@
+// Synced from docs/04-documentation/LG-04-07.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-04-07]]
+==== LG 04-07 [previously LG 3-06]: Document and Communicate Cross-Cutting Concerns (R2)
+
+Software architects are able to adequately document and communicate typical cross-cutting concerns and the corresponding solution concepts (cross-cutting concepts), e.g., persistence, workflow management, UI, deployment/integration, logging.
+
+See also <<LG-03-10>>
+// end::EN[]

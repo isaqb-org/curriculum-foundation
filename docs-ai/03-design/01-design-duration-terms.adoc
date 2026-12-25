@@ -1,0 +1,34 @@
+// Synced from docs/03-design/01-design-duration-terms.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+== Design and Development of Software Architectures
+
+|===
+| Duration: 270 min. | Excercises: 90 min.
+|===
+
+=== Purpose
+This section aims to enable participants to take architectural decisions in a way that fulfills stakeholder requirements while respecting the given constraints of the system context.
+They will learn to develop architectural designs, make informed decisions on system decomposition and shape dependencies between building blocks.
+To this end, they learn to apply basic approaches and heuristics in architecture development.
+They recognize the importance of design principles and solution patterns and are able to apply them.
+In addition, this section addresses the management of cross-cutting concerns, the principles of software deployment and the challenges of distributed systems.
+
+=== Relevant Terms
+Design; design approach; {glossary_url}architectural-decision[architecture decision]; views; 
+{glossary_url}interface[interfaces];  
+technical concepts and
+{glossary_url}cross-cutting-concern[cross-cutting concerns];
+architectural patterns;
+design patterns;
+pattern languages; 
+design principles; 
+dependencies; 
+coupling; 
+cohesion; 
+top-down and bottom-up approaches; 
+model-based design; 
+iterative design; 
+domain-driven design
+
+// end::EN[]

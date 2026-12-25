@@ -1,0 +1,22 @@
+// Synced from docs/03-design/LG-03-12.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-03-12]]
+==== LG 03-12 [previously LG 1-11]: Know the Challenges of Distributed Systems (R3)
+
+Software architects are able to:
+
+* identify distribution in a given software architecture
+* analyze consistency criteria for a given business problem
+* explain causality of events in a distributed system
+
+Software architects know:
+
+* communication may fail in a distributed system
+* limitations regarding consistency in real-world databases
+* what the "split-brain" problem is and why it is difficult
+* that it is impossible to determine the temporal order of events in a distributed system
+// end::EN[]
+
+===== {references}
+<<distributedsystems>>, <<buschmannb>>, <<fordhardparts>>, <<miller-distributed>>

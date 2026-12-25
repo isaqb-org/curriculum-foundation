@@ -1,0 +1,28 @@
+// Synced from docs/03-design/LG-03-06.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-03-06]]
+==== LG 03-06 [previously LG 2-7]: Manage Dependencies between Building Blocks (R1)
+
+Software architects understand dependencies and coupling between building blocks and can use them in a targeted manner. They:
+
+* know and understand different types of dependencies of building blocks (e.g. coupling via use/delegation, messaging/events, composition, creation, inheritance, temporal coupling, coupling via data, data types or hardware)
+* understand how dependencies increase coupling
+* can differentiate between at least the following categories of coupling:
+** static and dynamic coupling 
+** efferent and afferent coupling 
+* know that forgoing static dependencies in favor of dynamic dependencies does not necessarily reduce the underlying coupling
+* can identify coupling and assess its consequences
+* can make justified decisions whether a dependency is appropriate or should be removed in view of the requirements and constraints
+* know and can apply possibilities to reduce or eliminate coupling, for example:
+** patterns
+// (refer to <<LG-2-5, LG 2-5>>)
+** fundamental design principles
+// (refer to <<LG-2-6, LG 2-6>>)
+** externalization of dependencies, i.e. defining concrete dependencies at installation- or runtime, for example by using
+{glossary_url}dependency-injection[Dependency Injection] (R3) (see also <<LG-03-08>>).
+
+// end::EN[]
+
+===== {references}
+<<fordhardparts>>

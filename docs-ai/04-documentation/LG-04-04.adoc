@@ -1,0 +1,15 @@
+// Synced from docs/04-documentation/LG-04-04.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-04-04]]
+==== LG 04-04 [new]: Learning Goal not Found (R3)
+
+Software architects are able to gracefully deal with unexpected situations.
+
+Note: The title of this learning goal has been chosen intentionally and is not a technical error.
+
+// end::EN[]
+
+
+===== {references}
+<<ietf-http>>

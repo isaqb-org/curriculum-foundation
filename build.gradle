@@ -1,7 +1,46 @@
 ext {
     curriculumFileName = "curriculum-foundation"
     validity = project.file("./document.validity").text.trim()
-    languages = ["DE", "EN"]
+    // DE and EN are built from docs/. All other languages are AI-supported translations,
+    // built from docs-ai/ (see documentation/translation/translation-concept.adoc). Select them with:
+    //   ./gradle-tools/gradlew buildDocs -PcurriculumLanguages=DE,EN,ES,PT
+    languages = (project.findProperty("curriculumLanguages") ?: "DE,EN").split(",").collect { it.trim().toUpperCase() }.findAll { it }
+    aiLanguages = languages - ["DE", "EN"]
 }
 
 defaultTasks 'buildDocs'
+
+if (aiLanguages) {
+    def aiDocs = file("docs-ai")
+
+    // The build never changes docs-ai/. It only warns when the translations are behind docs/.
+    tasks.register("checkAiTranslations") {
+        description = "Warns if docs-ai/ is not in sync with docs/ or translations are missing or stale"
+        doLast {
+            def command = ["python3", "documentation/translation/tools/check-translations.py",
+                           "--languages", aiLanguages.join(","), "--strict"]
+            try {
+                def process = command.execute(null, rootDir)
+                def out = new StringBuilder(), err = new StringBuilder()
+                process.waitForProcessOutput(out, err)
+                if (process.exitValue() != 0) {
+                    logger.warn("WARNING: the AI-supported translations in docs-ai/ are not up to date:\n${out}${err}")
+                }
+            } catch (IOException e) {
+                logger.warn("WARNING: could not check the AI-supported translations in docs-ai/ (python3 not found).")
+            }
+        }
+    }
+
+    project(":gradle-tools").afterEvaluate { tools ->
+        aiLanguages.each { lang ->
+            ["pdf${lang}", "html${lang}"].each { taskName ->
+                tools.tasks.named(taskName) {
+                    sourceDir = aiDocs
+                    baseDir = aiDocs
+                    dependsOn rootProject.tasks.named("checkAiTranslations")
+                }
+            }
+        }
+    }
+}

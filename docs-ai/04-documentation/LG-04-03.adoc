@@ -1,0 +1,26 @@
+// Synced from docs/04-documentation/LG-04-03.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-04-03]]
+==== LG 04-03 [previously LG 3-3]: Explain and Apply Notations/Models to Describe Software Architecture (R2-R3)
+
+Software architects know at least the following UML diagrams to describe architectural views:
+
+* class, package, component (all R2) and composite-structure diagrams (R3)
+* deployment diagrams (R2)
+* sequence and activity diagrams (R2)
+* state machine diagrams (R3)
+
+Software architects know alternative notations to UML diagrams, for example: (R3)
+
+* Archimate
+* SysML
+* C4, see <<brownc4>>
+* Entity-relationship diagrams, see <<erd>>
+* for runtime views for example flow charts, numbered lists or business-process-modeling-notation (BPMN).
+
+// end::EN[]
+
+
+===== {references}
+<<uml>>, <<archimate>>, <<sysml>>, <<brownc4>>, <<erd>>

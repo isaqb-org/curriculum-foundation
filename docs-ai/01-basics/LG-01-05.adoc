@@ -1,0 +1,20 @@
+// Synced from docs/01-basics/LG-01-05.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-01-05]]
+==== LG 01-05 [previously LG 1-9]: Distinction between Software Architecture and other Architectural Domains (R3)
+
+The focus of the iSAQB CPSA Foundation Level is on structures and concepts of individual software systems.
+
+In addition, software architects are familiar with other architectural domains, for example:
+
+* enterprise IT architecture: Structure of application landscapes
+* business and process architecture: Structure of, among other things, business processes
+* information architecture: cross-system structure and use of information and data
+* infrastructure or technology architecture: Structure of the technical infrastructure, hardware,
+  networks, etc.
+* hardware or processor architecture (for hardware-related systems)
+* system architecture (can have various semantics, depending on the definition of "system")
+
+These architectural domains are not the content focus of CPSA-F.
+// end::EN[]

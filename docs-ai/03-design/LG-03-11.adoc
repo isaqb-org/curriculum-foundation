@@ -1,0 +1,22 @@
+// Synced from docs/03-design/LG-03-11.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+
+[[LG-03-11]]
+==== LG 03-11 [previously LG 2-10]: Know Fundamental Principles of Software Deployment (R3)
+
+Software architects:
+
+* know that software deployment is the process of making new or updated software available to its users
+* are able to name and explain fundamental concepts of software deployment:
+** automated deployments
+** repeatable builds
+** consistent environments (e.g. use immutable and disposable infrastructure)
+** put everything under version-control
+** releases are easy-to-undo
+
+
+// end::EN[]
+
+===== {references}
+<<humble>>

@@ -1,0 +1,14 @@
+// Synced from docs/05-evaluation/LG-05-01.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-05-01]]
+==== LG 05-01: Know Reasons for Architecture Analysis (R1)
+
+Software architects understand that there are different possible reasons for performing architecture analysis, for example:
+
+* identify risks and possible improvements in the architecture design (before, during, or after implementation)
+* determine if the architecture design fulfills, or will fulfill, the requirements
+* assess conformance of the implementation to the architecture decisions and design
+* verify that architecturally relevant stakeholder concerns are addressed
+
+// end::EN[]

@@ -1,0 +1,13 @@
+// Synced from docs/06-examples/LG-06-02.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-06-02]]
+==== LG 06-02  [previous LG 5-2]: Understand the technical implementation of a solution (R3)
+
+Software architects understand the technical realization (implementation, technical concepts, products used, architectural decisions, solution strategies) of at least one solution.
+
+// end::EN[]
+
+
+===== {references}
+<<arc42>>, <<starkeetalarc42>>, <<hruschkaetalarc42>>, <<zoerner>>, <<aosa>>

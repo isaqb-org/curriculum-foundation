@@ -1,0 +1,20 @@
+// Synced from docs/02-requirements/01-requirements-duration-terms.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+== Requirements and Constraints
+
+|===
+| Duration: 90 min. | Exercises: 90 min.
+|===
+
+=== Purpose
+This section deepens participants' understanding of stakeholder concerns, requirements, and qualities of software architecture.
+Participants learn to identify the influence of stakeholders on architectural decisions and to assess conflicts and synergies in the context of development projects.
+By exploring diverse requirements and constraints, they gain insight into effectively addressing stakeholders' needs and project constraints.
+Additionally, they recognize the significance of software system qualities as drivers for architectural design. 
+They can formulate such requirements using scenarios.
+
+=== Relevant Terms
+Quality; quality characteristics (also called quality attributes); DIN/ISO 25010; Q42; quality scenarios; tradeoffs and interactions between quality characteristics; requirements; constraints; stakeholder concerns
+
+// end::EN[]

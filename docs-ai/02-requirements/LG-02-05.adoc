@@ -1,0 +1,11 @@
+// Synced from docs/02-requirements/LG-02-05.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-02-05]]
+==== LG 02-05 [previously LG 1-8]: Prefer Explicit Statements over Implicit Assumptions (R1)
+
+Software architects:
+
+* can make assumptions explicit and thus avoid implicit assumptions
+* know that implicit assumptions can lead to misunderstandings between stakeholders
+// end::EN[]

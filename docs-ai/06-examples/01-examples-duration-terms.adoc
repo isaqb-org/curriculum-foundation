@@ -1,0 +1,11 @@
+// Synced from docs/06-examples/01-examples-duration-terms.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+== Examples of Software Architectures
+|===
+| Duration: 90 min. | Exercises: none
+|===
+
+This section is not relevant for the exam.
+
+// end::EN[]

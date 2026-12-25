@@ -1,0 +1,36 @@
+// Synced from docs/05-evaluation/LG-05-02.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-05-02]]
+==== LG 05-02 [previously LG 4-3 and 4-4]: Analyze the Qualities of a Software System (R1, R3)
+
+Software architects
+
+* understand that, for any given quality, different analysis methods might be available for a particular software system, such as
+** analysis of the results of acceptance testing (R1)
+** quantitative measurement of run-time behaviour (R1)
+** qualitative evaluation via interviews, surveys, penetration tests etc. (R1)
+** scenario-based analysis (R1)
+** architecture metrics for coupling such as the degree of inbound and outbound dependencies (R1)
+** cost-benefit analysis (R3)
+** Architecture Trade-Off Analysis Method <<bass>> (R3)
+
+* know sources of information for a quality analysis:
+** requirements documentation (R1)
+** architecture documentation (R1)
+** architecture and design models (R1)
+** source code (R1)
+** source-code-related metrics such as lines of code, (cyclomatic) complexity (R1)
+** test cases and test results (R1)
+** errors and their locations in the source code, especially error clusters (R1)
+** other documentation of the system, such as operational or test documentation (R1)
+** run-time event logs and metrics (R1)
+** revision history, such as the rate of change per component (R3)
+
+See also <<LG-02-03>>, <<LG-02-04>>.
+
+// end::EN[]
+
+
+===== {references}
+<<bass>>, <<starkelorz>>, <<clementseval>>, <<iso25019>>, <<lilienthal-en>>

@@ -1,0 +1,21 @@
+// Synced from docs/03-design/LG-03-10.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-03-10]]
+==== LG 03-10 [previously LG 2-4]: Identify, Design and Implement Cross-Cutting Concerns (R1)
+
+Software architects are able to:
+
+* explain the significance of {glossary_url}cross-cutting-concern[cross-cutting concerns]
+* identify cross-cutting concerns
+* design cross-cutting concepts, for example persistence, communication, GUI, error handling, concurrency, energy efficiency
+* identify and assess potential interdependencies.
+
+Software architects know that such cross-cutting concepts may be re-used across systems.
+
+See also <<LG-04-07>>.
+
+// end::EN[]
+
+===== {references}
+<<starke>>, <<starkelorz>>

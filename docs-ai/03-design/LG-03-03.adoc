@@ -1,0 +1,15 @@
+// Synced from docs/03-design/LG-03-03.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-03-03]]
+==== LG 03-03 [previously LG 2-1]: Select and Use Approaches and Heuristics for Architecture Development (R1,R3)
+Software architects are able to name, explain, and use fundamental approaches of architecture development, for example:
+
+* top-down and bottom-up approaches to design, see <<gharbietal>>, <<starke>> (R1)
+* view-based architecture development, see <<rozanskiwoods>>, <<kruchten95>> (R1)
+* domain-driven design, see <<evans>> (R3)
+* evolutionary architecture, see <<ford>> (R3)
+* global analysis, see <<hofmeister>> (R3) 
+* model-based design (R3)
+
+// end::EN[]

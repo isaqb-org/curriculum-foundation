@@ -1,0 +1,16 @@
+// Synced from docs/01-basics/LG-01-02.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-01-02]]
+==== LG 01-02: Understand and Explain the Goals and Benefits of Software Architecture (R1)
+
+Software architects can justify the following essential goals and benefits of software architecture:
+
+* support the design, implementation, maintenance, and operation of systems
+* achieve functional requirements or ensure that they can be met
+* achieve requirements such as reliability, maintainability, changeability, security, energy efficiency etc.
+* ensure that the system's structures and concepts are understood by all relevant {glossary_url}stakeholder[stakeholders]
+* systematically reduce complexity
+* specify architecturally relevant guidelines for implementation and operation
+ 
+// end::EN[]

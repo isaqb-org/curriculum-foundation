@@ -1,0 +1,28 @@
+// Configuration of the AI-supported translations (ES, PT).
+// Concept: documentation/translation/translation-concept.adoc
+//
+// The shared settings come from docs/config/setup.adoc.
+// This file only adds what the AI-supported translations need on top.
+include::../../docs/config/setup.adoc[]
+
+// Per language:
+// :curriculum-header-title:  page header of the PDF, names the translation as AI-supported
+// :toc-title:                title of the table of contents
+// :translation-base:         the EN version the translation was made from
+// :translation-sources:      the human translations the reference vocabulary is derived from
+ifeval::["{language}" == "ES"]
+:curriculum-header-title: Programa de estudio iSAQB de Foundation Level · traducción asistida por IA
+:toc-title: Contenido
+:translation-base: 2025.1-rev2
+:translation-sources: 2021.1-ES, 2025.1-rev2-ES
+endif::[]
+
+ifeval::["{language}" == "PT"]
+:curriculum-header-title: Syllabus iSAQB para Foundation Level · tradução assistida por IA
+:toc-title: Sumário
+:translation-base: 2025.1-rev2
+:translation-sources: 2021.1-PT
+endif::[]
+
+// The license and copyright text is not translated: the English text is shown.
+:license_configuration: tags=!*;EN

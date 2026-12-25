@@ -1,0 +1,17 @@
+// Synced from docs/01-basics/LG-01-01.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-01-01]]
+==== LG 01-01: Understand Definitions of Software Architecture (R1)
+
+Software architects know and understand the commonalities of many definitions of software architecture:
+
+* {glossary_url}building-block[components/building blocks] with interfaces and relationships
+* building blocks as a general term, components as a special form thereof
+* structures, {glossary_url}cross-cutting-concern[cross-cutting concerns], principles
+* architecture decisions and their consequences on the entire systems and its lifecycle
+
+// end::EN[]
+
+===== {references}
+<<iso42010>>, <<bass>>, <<kruchten>>, <<starkelorz>>

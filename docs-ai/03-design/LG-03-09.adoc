@@ -1,0 +1,28 @@
+// Synced from docs/03-design/LG-03-09.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-03-09]]
+
+==== LG 03-09 [previously LG 2-5]: Describe, Explain, and Appropriately Apply Important Design Patterns (R3)
+
+Software can describe several of the following design patterns, explain their relevance for the architecture and specific systems and give examples. 
+
+* {glossary_url}combinator[Combinator]
+* Interfacing patterns like {glossary_url}adapter[Adapter], {glossary_url}facade[Facade],
+  and {glossary_url}proxy[Proxy].
+  Architects should know that these patterns can be used
+  independently of a particular programming language or framework.
+* {glossary_url}interpreter[Interpreter]
+* {glossary_url}observer[Observer]
+* {glossary_url}template-method[Template Method] and {glossary_url}strategy[Strategy]
+* {glossary_url}visitor[Visitor]
+
+Software architects know essential sources for design patterns, such as
+<<gof,GOF>> and <<buschmanna,POSA>>.
+
+
+
+// end::EN[]
+
+===== {references}
+<<gof>>, <<buschmanna>>

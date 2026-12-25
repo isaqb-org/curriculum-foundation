@@ -1,0 +1,13 @@
+// Synced from docs/03-design/LG-03-05.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-03-05]]
+==== LG 03-05 [previously LG 1-6]: Correlation between Feedback Loops and Risks (R1, R2)
+
+Software architects understand the necessity of iterations, especially when decisions are made in the face of uncertainties. They
+
+* are able to explain the influence of iterative approaches on architectural decisions (with regard to risks and predictability). (R1)
+* can work and make decisions iteratively. (R1)
+* understand the necessity for feedback on architecture decisions. (R1)
+* can systematically obtain feedback from other stakeholders. (R2)
+// end::EN[]

@@ -1,0 +1,18 @@
+// Synced from docs/05-evaluation/01-evaluation-duration-terms.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+== Analysis and Assessment of Software Architectures
+
+|===
+| Duration: 60 min. | Exercises: 30 min.
+|===
+
+=== Purpose
+The purpose of this section is to equip software architects with the skills and knowledge needed to effectively perform architecture analysis.
+They learn to identify risks, evaluate conformance to architectural decisions, and assess the overall quality of a system based on its design and implementation.
+By understanding various analysis methods, such as acceptance testing, architecture metrics, scenario-based analysis, and cost-benefit analysis, architects can ensure that a software architecture meets stakeholder requirements and is aligned with the intended design.
+
+=== Relevant Terms
+
+Architecture analysis; Risk identification; Quality analysis methods; Scenarios; Scenario-based analysis; Metrics; Tool-supported analysis
+// end::EN[]

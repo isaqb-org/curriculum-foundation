@@ -1,0 +1,48 @@
+// Synced from docs/02-requirements/LG-02-02.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-02-02]]
+==== LG 02-02 [previously LG 2-3]: Clarify and Consider Requirements and Constraints (R1-R3)
+
+Software architects understand that both requirements and constraints can have an impact on the architecture and the architecture work (R2).
+They are able to clarify requirements and constraints and take them into account in the architectural design and development process.
+They understand that their decisions may introduce new requirements or necessitate changes to existing requirements.
+
+
+They should recognize and account for the impact of:
+
+* product-related requirements such as (R1)
+** functional requirements
+** {glossary_url}quality-requirement[quality requirements]
+
+* technological constraints such as 
+** existing or planned hardware and software infrastructure (R1)
+** technological constraints on data structures and interfaces (R2)
+** reference architectures, libraries, components, and frameworks (R1)
+** programming languages (R2)
+
+* organizational constraints such as
+** organizational structure of development teams and of the customer (R1), in particular Conway's law (R2).
+** company and team cultures (R3)
+** partnerships and cooperation agreements (R2)
+** standards, guidelines, and process models (e.g. approval and release processes) (R2)
+** available resources like budget, time, and staff (R1)
+** availability, skill set, and commitment of staff (R1)
+
+* regulatory constraints such as (R2)
+** local and international legal constraints
+** contract and liability issues
+** data protection and privacy laws
+** compliance issues or obligations to provide burden of proof
+
+* trends such as (R3)
+** market trends
+** technology trends (e.g. cloud, microservices, container, generative AI or LLMs)
+** methodology trends (e.g. Agile)
+
+Software architects are able to describe how those factors can influence architecture decisions and can elaborate on the consequences of changing influencing factors by providing examples for some of them (R2).
+
+// end::EN[]
+
+===== {references}
+<<IREBFoundation>>, <<bass>>, <<gharbietal>>, <<starke>>, <<richardsfundamentals>>, <<pohl>>

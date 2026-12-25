@@ -1,0 +1,14 @@
+// Synced from docs/03-design/LG-03-01.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-03-01]]
+==== LG 03-01 [previously LG 2-8, new content]: Fulfilling Requirements through Architecture (R1)
+
+Software architects:
+
+* understand that architectural activities should be driven by the need to achieve or improve specific qualities
+* can propose an architecture design suitable for fulfilling requirements
+* can assess which qualities they improve through specific architectural activities or decisions
+* can identify and communicate possible trade-offs between designs and their associated risks
+
+// end::EN[]

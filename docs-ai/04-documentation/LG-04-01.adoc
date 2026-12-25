@@ -1,0 +1,17 @@
+// Synced from docs/04-documentation/LG-04-01.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-04-01]]
+==== LG 04-01 [previously LG 3-1]: Explain and Consider the Requirements of Technical Documentation (R1)
+Software architects know the essential requirements for technical documentation and can consider and fulfil them when documenting systems:
+
+* understandability, correctness, efficiency, appropriateness, maintainability
+* form, content, and level of detail tailored to the target group of the documentation
+
+They know that only the target audiences can assess the understandability of technical documentation.
+
+// end::EN[]
+
+
+===== {references}
+<<starkelorz>>, <<zoerner>>, <<clementsdoc>>

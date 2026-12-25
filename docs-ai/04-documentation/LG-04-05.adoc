@@ -1,0 +1,20 @@
+// Synced from docs/04-documentation/LG-04-05.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-04-05]]
+==== LG 04-05 [previously LG 3-4]: Explain and Use Architectural Views (R1)
+Software architects are able to use the following architectural views:
+
+* context view
+  ** contains the external interfaces of systems 
+  ** when appropriate differentiated according to business and technical context
+
+* building block or component view (composition of software building blocks)
+* runtime view (dynamic view, interaction between software building blocks at runtime, state machines)
+* deployment view (hardware and technical infrastructure as well as the mapping of software building blocks onto the infrastructure)
+
+Additional views might be used as needed to address further stakeholder concerns and requirements, such as functional safety, information view,  operational view or user-interface view (R3).
+// end::EN[]
+
+===== {references}
+<<kruchten95>>, <<rozanskiwoods>>, <<starkelorz>>, <<arc42>>, <<brownc4>>

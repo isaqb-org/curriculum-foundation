@@ -1,0 +1,17 @@
+// Section titles of the AI-supported translations.
+// A language with a block in this file is a language of docs-ai/:
+// the translation tools read their list of languages from here.
+
+// tag::ES[]
+:learning_goals: Objetivos de aprendizaje
+:introduction: Introducción
+:references: Referencias
+:ai-notice-title: Acerca de esta traducción
+// end::ES[]
+
+// tag::PT[]
+:learning_goals: Objetivos de aprendizagem
+:introduction: Introdução
+:references: Referências
+:ai-notice-title: Sobre esta tradução
+// end::PT[]

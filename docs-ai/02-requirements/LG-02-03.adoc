@@ -1,0 +1,30 @@
+// Synced from docs/02-requirements/LG-02-03.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-02-03]]
+==== LG 02-03 [previously LG 4-1]: Understand and Explain Qualities of a Software System (R1)
+
+Software architects know that the term "quality" is used differently in different contexts:
+
+* referring to "excellence" in the context of quality management, and
+* referring to a "specific property (of a software system)" in others.
+
+This learning goal refers to the latter.
+
+Software architects can explain that:
+
+* several taxonomies categorizing qualities of software systems exist
+* some categorizations distinguish between functionality and quality, e.g. IREB <<IREBFoundation>>
+* software architecture can impact a software system's qualities,
+* impacting one quality can impact others, necessitating trade-offs, such as:
+** configurability versus reliability
+** memory requirements versus performance efficiency
+** security versus usability
+** runtime flexibility versus maintainability.
+
+They understand that a single requirement might pertain to several qualities.
+// end::EN[]
+
+===== {references}
+
+<<IREBFoundation>>, <<iso25010>>, <<bass>>, <<q42>>

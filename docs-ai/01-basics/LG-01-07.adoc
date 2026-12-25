@@ -1,0 +1,22 @@
+// Synced from docs/01-basics/LG-01-07.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-01-07]]
+==== LG 01-07: Importance of Data and Data Models (R2)
+
+Software architects understand the importance of data and data models (independently of the physical representation) for the architecture.  
+They
+
+* can identify data models that have significant impact on the  architecture. 
+* can design such data models systematically. 
+* understand the difference between {glossary_url}product[products] and {glossary_url}sum[sums] in data modelling.
+
+Software architects
+
+* understand the importance of decoupling data models from their representation in databases, files, and transmission protocols.
+* can explain the impact of data on architecture decisions regarding e.g. storage, security, scalability, reliability, performance etc.
+
+// end::EN[]
+
+===== {references}
+<<felleisenetal>>, <<sperberklaeren>>, <<sperberwehr>>, <<kleppmann>>, <<fordhardparts>>

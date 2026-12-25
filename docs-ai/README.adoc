@@ -1,0 +1,66 @@
+= AI-Supported Translations of the CPSA-F Curriculum
+:icons: font
+
+This folder contains the AI-supported translations of the Foundation Level curriculum, currently Spanish (ES) and Brazilian Portuguese (PT).
+German and English are the official versions. They are maintained in link:../docs/[`docs/`] by the iSAQB Foundation Level Working Group.
+
+The translations were created with DeepL and a reference vocabulary derived from earlier human translations.
+The full concept is in link:../documentation/translation/translation-concept.adoc[`documentation/translation/translation-concept.adoc`].
+
+== What is in a file
+
+Every file mirrors a file of `docs/`. It contains a copy of the English text and, directly below it, the translations:
+
+[source,asciidoc]
+----
+// tag::EN[]
+==== LG 01-01: Understand Definitions of Software Architecture (R1)
+...
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 3f9a1c2e | vocab: 5d2e9f10 | reviewed: no
+==== OA 01-01: ...
+// end::ES[]
+----
+
+The first line of a translation is its marker. `reviewed: no` means that no native speaker has checked this block yet.
+
+== How to review a translation
+
+You need a GitHub account. The web editor of GitHub is enough.
+
+. Open a file, for example `01-basics/LG-01-01.adoc`, and compare the block of your language with the English block above it.
+. Correct the translation where needed.
+. In the marker, replace `reviewed: no` by `reviewed: <your GitHub handle>, <date>`, for example `reviewed: ana-garcia, 2027-02-01`. Do this also when nothing had to be corrected. Leave the other fields of the marker as they are.
+. Open a pull request. It may cover one learning goal or many.
+
+From then on, no tool changes your block.
+
+Please note:
+
+* *Do not edit the English block.* It is a copy and is overwritten from `docs/`. Report errors in the English text in the https://github.com/isaqb-org/curriculum-foundation/issues[issue tracker].
+* *If you replace a term,* change it in the vocabulary as well: `documentation/translation/vocabulary/en-<language>.csv`. Set `status` to `reviewed` and put the earlier term, your handle and the date into `note`. Otherwise other blocks keep the earlier term.
+* *If a block ends with a comment "AI proposal for the changed English text",* the English text changed after the review. Merge what applies into the text above the comment, replace the marker of the block by the marker inside the comment, enter your review and delete the comment.
+* Anchors such as `[[LG-01-01]]`, cross-references such as `<<bass>>` and link targets such as `{glossary_url}building-block[...]` must stay unchanged. Only the text in the square brackets of a link is translated.
+
+== Files that are not translations
+
+[cols="2,5",options="header"]
+|===
+| File | Content
+
+| `curriculum-foundation.adoc` | main document of the translations
+| `config/` | titles, page header and section titles per language
+| `00-preamble/00-ai-translation-notice.adoc` | notice page "About this translation"
+| `learning-objectives.adoc` | list of learning goals, generated
+|===
+
+== For maintainers
+
+[source,bash]
+----
+python3 documentation/translation/tools/sync-ai-sources.py          # after every change of the EN text in docs/
+python3 documentation/translation/tools/check-translations.py --list    # state of the translations
+./gradle-tools/gradlew buildDocs -PcurriculumLanguages=DE,EN,ES,PT   # build including the translations
+----

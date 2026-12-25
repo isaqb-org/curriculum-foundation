@@ -1,0 +1,24 @@
+// Synced from docs/01-basics/LG-01-04.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-01-04]]
+==== LG 01-04: Understand the Tasks and Responsibilities of Software Architects (R1)
+
+Software architects are responsible for meeting requirements and creating the architecture design of a solution.
+Depending on the actual approach or process model used, they must align this responsibility with the overall project responsibility of project management or other roles.
+
+Tasks and responsibilities of software architects:
+
+* clarify and scrutinize the requirements and constraints. 
+Coordinate and agree on any necessary refinements with the corresponding stakeholders.  
+* decide how to decompose the system into building blocks, while determining dependencies and interfaces between the building blocks
+* decide on cross-cutting concerns (for instance persistence, communication, GUI)
+* communicate and document software architecture based on views, architectural patterns, cross-cutting concerns, and technical concerns
+* accompany the realization and implementation of the architecture; integrate feedback from relevant stakeholders into the architecture if necessary; review and ensure the consistency of source code and software architecture
+* analyze and evaluate software architecture, especially with respect to risks that involve meeting the requirements.
+//Refer to <<LG-4-3>> and <<LG-4-4>>,
+* identify, highlight, and justify the consequences of architectural decisions to other stakeholders
+
+They should independently recognize the necessity of iterations in all tasks and point out possibilities for appropriate and relevant feedback.
+
+// end::EN[]

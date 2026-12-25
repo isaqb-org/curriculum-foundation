@@ -1,0 +1,19 @@
+// Synced from docs/00-preamble/00-introduction.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+== {introduction}
+
+include::01-what-to-expect.adoc[{include_configuration}]
+
+<<<
+include::02-out-of-scope.adoc[{include_configuration}]
+
+<<<
+include::03-prerequisites.adoc[{include_configuration}]
+
+<<<
+include::04-structure-timing-didactics.adoc[{include_configuration}]
+
+<<<
+include::05-exam-relevance-levels.adoc[{include_configuration}]
+
+include::06-original-doc.adoc[{include_configuration}]

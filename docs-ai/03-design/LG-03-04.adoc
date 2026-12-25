@@ -1,0 +1,59 @@
+// Synced from docs/03-design/LG-03-04.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+
+[[LG-03-04]]
+==== LG 03-04 [previously LG 2-6]: Explain and Use Design Principles (R1-R3)
+
+Software architects are able to explain what design principles are.
+They can outline their general objectives and their application with regard to software architecture. (R2)
+
+Software architects are able to:
+
+* explain the design principles listed below and can illustrate them with examples
+* explain how those principles are to be applied
+* explain how requirements determine which principles should be applied
+* explain the impact of design principles on the implementation
+* analyze source code and architecture designs to evaluate whether these design principles have been applied or should be applied
+
+**Abstraction** (R2)
+
+* in the sense of a means for deriving useful generalizations
+* as a design technique, where building blocks are dependent on the abstractions rather than depending on implementations
+* interfaces as abstractions
+
+**Modularization** (R1)
+
+* {glossary_url}information-hiding[information hiding] and {glossary_url}encapsulation[encapsulation]
+* {glossary_url}separation-of-concern[separation of concerns] - SoC
+* loose, but functionally sufficient, coupling (R1) of building blocks, see <<LG-03-06>>
+* high {glossary_url}cohesion[cohesion]
+* {glossary_url}open-close-principle[Open/closed principle]
+* {glossary_url}dependency-inversion[Dependency inversion principle] by means of interfaces or similar abstractions
+
+**Conceptual integrity** (R2-R3)
+
+* meaning uniformity (homogeneity, consistency) of solutions for similar problems (R2)
+* as a means to achieve the principle of least surprise (aka  _principle of least astonishment_, POLA) (R3)
+* Liskov's substitution principle as a way to achieve consistency, conceptual integrity and robustness (in the sense of type safety) (R3).
+
+**Complexity reduction** (R3)
+
+* as the driving factor behind KISS, YAGNI, and CUPID <<north-cupid>>
+* DRY (Don't Repeat Yourself) as one option to avoid repetitions
+
+**Expect errors** (R2-R3)
+
+* as a means to design for robust and resilient systems (R3)
+* as a generalization of the robustness principle (_Postel's law_) (R2)
+
+**SOLID Principles** (R3)
+
+Software architects know the benefits and limitations of the SOLID principles:
+Single Responsibility Principle, Open/Closed Principle, Liskov Substitution Principle, Interface Segregation Principle, Dependency Inversion Principle 
+
+
+// end::EN[]
+
+===== {references}
+<<liskov>>, <<solid>>

@@ -1,0 +1,20 @@
+// Synced from docs/04-documentation/LG-04-09.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-04-09]]
+==== LG 04-09 [previously LG 3-9]: Know Additional Resources and Tools for Documentation (R3)
+
+Software architects know:
+
+* basics of several published frameworks for the description of software architectures, for example:
+** ISO/IEC/IEEE 42010, 
+** arc42,
+** C4, see <<brownc4>>
+* ideas and examples of checklists for the creation, documentation, and review of software architectures
+* possible tools for creating and maintaining architectural documentation
+
+// end::EN[]
+
+
+===== {references}
+<<iso42010>>, <<arc42>>, <<brownc4>>
