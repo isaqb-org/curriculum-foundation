@@ -12,6 +12,7 @@ The translator (DeepL) only sees text. Before sending, inline markup is converte
 
 After translation the tags are converted back. A missing, doubled or unknown tag is an error.
 """
+import difflib
 import html
 import re
 from dataclasses import dataclass, field
@@ -31,7 +32,7 @@ class MarkupError(TranslationError):
 # --------------------------------------------------------------------------
 # inline markup <-> XML
 
-RELEVANCE = r"\(R\d(?:\s*[,-]\s*R\d)*\)"
+RELEVANCE = tl.RELEVANCE
 
 INLINE = re.compile(r"""
     (?P<link>(?P<link_open>(?:\{[\w-]+\}[\w./\#%-]*|(?:link:)?https?://[^\s\[\]<>]+)\[)(?P<link_text>[^\]]*)\])
@@ -134,7 +135,7 @@ def restore(xml, slots):
 COPIED = re.compile(r"^\s*(//.*|\[.*\]|\|={3,}|={4,}|-{4,}|\.{4,}|_{4,}|\*{4,}|\+{4,}|--|<<<|\+)?\s*$")
 HEADING = re.compile(r"^(={1,6})\s+(.*\S)\s*$")
 LIST_ITEM = re.compile(r"^(\s*(?:\*+|-|\.+)\s+)(.*\S)\s*$")
-LG_HEADING = re.compile(r"^LG\s+(\d+-\d+)\s*(?:\[([^\]]*)\])?\s*:\s*(.*?)\s*(" + RELEVANCE + r")?$")
+LG_HEADING = tl.LG_TITLE
 SENTENCE_END = re.compile(r"[.;:!?)]$")
 
 
@@ -406,3 +407,38 @@ def translate_tree(ai_dir, languages, dry_run=False, only=None, limit=None):
         if lines != original and not dry_run:
             path.write_text("\n".join(lines) + "\n", encoding="utf-8")
     return report
+
+
+# --------------------------------------------------------------------------
+# back-translation: translate the translation back and compare it with the English source
+
+class _Unchanged:
+    def translate(self, texts, context):
+        return texts
+
+
+def translation_text(block):
+    """The lines of a translation block without its marker and without an AI proposal."""
+    lines, _ = split_proposal(block.lines)
+    return [line for line in lines if not tl.parse_marker(line)]
+
+
+def similarity(a, b):
+    """Share of words two texts have in common, in order: 1.0 = same words. Markup, case and
+    punctuation do not count."""
+    def words(text):
+        return re.findall(r"[^\W_]+", tl._fold(tl.plain_text(text)))
+    return difflib.SequenceMatcher(None, words(a), words(b), autojunk=False).ratio()
+
+
+def compare_with_back_translation(en_lines, translated_lines, back_translator):
+    """Translate a translation back into English and compare it line by line with the source.
+
+    Returns one row per line with text: similarity, en, back, translation.
+    """
+    english = translate_block(en_lines, {}, _Unchanged())      # same line structure as a translation
+    back = translate_block(translated_lines, {}, back_translator)
+    if len(english) != len(back):
+        raise TranslationError(f"the translation has {len(back)} lines, the English block {len(english)}")
+    return [{"similarity": similarity(en, again), "en": en, "back": again, "translation": translated.rstrip()}
+            for en, again, translated in zip(english, back, translated_lines) if not COPIED.match(en)]

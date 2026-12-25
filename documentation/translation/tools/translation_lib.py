@@ -38,6 +38,7 @@ AI_OWN_FILES = (
 # code (pt): according to the DeepL v3 documentation a base-code dictionary applies to all
 # variants, which avoids the documented uncertainty about variant-specific glossaries.
 DEEPL_TARGET = {"ES": "ES", "PT": "PT-BR", "IT": "IT", "ZH": "ZH-HANS"}
+DEEPL_SOURCE = {"ES": "ES", "PT": "PT", "IT": "IT", "ZH": "ZH"}   # for the back-translation
 GLOSSARY_TARGET = {"es": "es", "pt": "pt", "it": "it", "zh": "zh"}
 GLOSSARY_NAME = "iSAQB CPSA Foundation"
 
@@ -223,6 +224,70 @@ class TermCheck:
 
 def term_deviations(en_text, target_text, entries):
     return TermCheck(entries).deviations(en_text, target_text)
+
+
+# --------------------------------------------------------------------------
+# term coverage: which terms of the English text have no vocabulary entry?
+
+RELEVANCE = r"\(R\d(?:\s*[,-]\s*R\d)*\)"
+# text of a learning goal heading: number, [note in brackets], title, relevance
+LG_TITLE = re.compile(r"^LG\s+(\d+-\d+)\s*(?:\[([^\]]*)\])?\s*:\s*(.*?)\s*(" + RELEVANCE + r")?$")
+_HEADING = re.compile(r"^=+\s+(.*\S)\s*$")
+_GLOSSARY_LINK = re.compile(r"\{glossary_url\}[\w./#%-]*\[([^\]]+)\]")
+
+
+def english_terms(en_lines):
+    """The terms of an English block that should have a vocabulary entry, in order:
+    section and learning goal titles, texts of glossary links, the items under "Relevant Terms"."""
+    terms, relevant = [], None        # relevant: text of the "Relevant Terms" paragraph being read
+
+    def end_of_relevant_terms():
+        nonlocal relevant
+        if relevant is not None:
+            items = (_GLOSSARY_LINK.sub(r"\1", item).strip() for item in " ".join(relevant).split(";"))
+            terms.extend(item for item in items if item)
+        relevant = None
+
+    for line in en_lines:
+        heading = _HEADING.match(line)
+        if heading:
+            end_of_relevant_terms()
+            lg = LG_TITLE.match(heading.group(1))
+            terms.append(lg.group(3) if lg else heading.group(1))
+            if heading.group(1).casefold() == "relevant terms":
+                relevant = []
+        elif not line.strip():
+            end_of_relevant_terms()
+        elif relevant is not None:
+            relevant.append(line.strip())
+        else:
+            terms += [m.group(1).strip() for m in _GLOSSARY_LINK.finditer(line)]
+    end_of_relevant_terms()
+    return terms
+
+
+def _base_forms(term):
+    folded = _fold(term)
+    yield folded
+    if folded.endswith("ies"):
+        yield folded[:-3] + "y"
+    if folded.endswith("es"):
+        yield folded[:-2]
+    if folded.endswith("s"):
+        yield folded[:-1]
+
+
+def missing_terms(terms, lookup):
+    """The terms without vocabulary entry, each once. Case and plural do not matter."""
+    known = {_fold(en) for en in lookup}
+    missing, seen = [], set()
+    for term in terms:
+        if _fold(term) in seen:
+            continue
+        seen.add(_fold(term))
+        if not any(form in known for form in _base_forms(term)):
+            missing.append(term)
+    return missing
 
 
 # --------------------------------------------------------------------------
