@@ -21,3 +21,6 @@ gradle/
 gradlew*
 CLAUDE.md
 .claude/settings.local.json
+
+# DeepL API key, see documentation/translation/translation-concept.adoc
+.env

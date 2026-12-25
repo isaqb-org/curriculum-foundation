@@ -1,0 +1,22 @@
+= Archived Human Translations
+
+These PDFs are the human translations of the CPSA-F curriculum that serve as sources for the reference vocabularies in `../vocabulary/`.
+They are kept read-only, as evidence for every vocabulary entry with status `human`.
+See link:../translation-concept.adoc[translation concept], section "Human Translations Used as Sources".
+
+[cols="2,3,1,2,3",options="header"]
+|===
+| File | Version string (from the document) | Pages | Corresponding EN/DE tag | Origin
+
+| `2021.1-ES.pdf` | 2021.1-ES-20210209 | 29 | `2021.1-rev0` | `docs-ext/`, isaqb.org
+| `2021.1-IT.pdf` | 2021.1-IT-20210209 | 29 | `2021.1-rev0` | `docs-ext/`, isaqb.org
+| `2021.1-PT.pdf` | 2021.1-PT-20210209 | 29 | `2021.1-rev0` | `docs-ext/`, isaqb.org; Brazilian Portuguese
+| `2023.1-rev3-CN.pdf` | 2023.1-rev3-CN-20230928 | 28 | `2023.1-rev3` | isaqb.org; simplified Chinese
+| `2025.1-rev2-ES.pdf` | 2025.1-rev2-ES-20250827 | 34 | `2025.1-rev2` | isaqb.org (only copy outside the website)
+| `2025.1-rev2-IT.pdf` | 2025.1-rev2-IT-20250427 | 37 | `2025.1-rev2` | isaqb.org (only copy outside the website)
+|===
+
+English and German are not archived here: they come from the matching git tag.
+
+Archived in December 2026, before the isaqb.org website removes its copies of translated curricula (January 2027).
+Do not modify these files. A newer human translation is added as a new file.
