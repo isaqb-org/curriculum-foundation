@@ -1,0 +1,830 @@
+en,es,status,source,note
+abstraction,abstracción,human,2021.1-ES; 2025.1-ES,
+abstraction layer,capa de abstracción,human,2021.1-ES,
+acceptance testing,pruebas de aceptación,human,2025.1-ES,
+accessibility,accesibilidad,human,2021.1-ES; 2025.1-ES,
+activity,actividad,human,2021.1-ES; 2025.1-ES,
+activity diagram,diagrama de actividad,human,2021.1-ES; 2025.1-ES,
+adaptability,adaptabilidad,human,2021.1-ES; 2025.1-ES,
+adapter,adaptador,human,2021.1-ES; 2025.1-ES,
+adjust,ajustar,human,2021.1-ES; 2025.1-ES,
+administrator,administrador,human,2021.1-ES; 2025.1-ES,
+Advanced Level,Advanced Level,human,2021.1-ES; 2025.1-ES,kept in English by translators
+Advanced Level module,módulo de Advanced Level,ai-proposed,,new in 2027.1
+advantages and disadvantages of patterns,ventajas y desventajas de los patrones,ai-proposed,,new in 2027.1
+afferent coupling,acoplamiento aferente,human,2025.1-ES,
+Agile,Agile,human,2025.1-ES,kept in English by translators; 2021.1-ES used: ágil
+AI,IA,human,2025.1-ES,acronym localized by translators (IA generativa)
+AI agent,agente de IA,ai-proposed,,new in 2027.1
+AI-assisted architecture,arquitectura asistida por IA,ai-proposed,,new in 2027.1
+AI-based system,sistema basado en IA,ai-proposed,,new in 2027.1
+AI-generated artifact,artefacto generado por IA,ai-proposed,,new in 2027.1
+AI-generated output,resultado generado por IA,ai-proposed,,new in 2027.1
+algorithm,algoritmo,human,2021.1-ES; 2025.1-ES,
+analysis,análisis,human,2021.1-ES; 2025.1-ES,
+analysis and assessment,análisis y evaluación,ai-proposed,,2025.1-ES duration table kept Arquitectura de software y calidad
+analysis and assessment of software architectures,análisis y evaluación de arquitecturas de software,ai-proposed,,2025.1-ES kept the outdated 2021.1 title Arquitectura de software y calidad; wording follows Analizar y evaluar las arquitecturas de software (2025.1-ES intro)
+analysis method,método de análisis,human,2025.1-ES,
+analyze,analizar,human,2021.1-ES; 2025.1-ES,
+analyze the qualities of a software system,analizar las cualidades de un sistema de software,human,2025.1-ES,LG 05-02
+application domain,ámbito de aplicación,human,2025.1-ES,2021.1-ES used: dominio de aplicación
+application landscape,panorama de aplicación,human,2021.1-ES; 2025.1-ES,
+apply,aplicar,human,2021.1-ES; 2025.1-ES,
+appropriateness,adecuación,human,2021.1-ES; 2025.1-ES,
+approval process,proceso de aprobación,human,2021.1-ES; 2025.1-ES,
+architect,arquitecto,human,2021.1-ES; 2025.1-ES,
+architectural decision,decisión arquitectónica,human,2021.1-ES; 2025.1-ES,also decisión de arquitectura
+architectural design,diseño arquitectónico,human,2025.1-ES,
+architectural documentation,documentación arquitectónica,human,2021.1-ES; 2025.1-ES,
+architectural domain,dominio arquitectónico,human,2021.1-ES; 2025.1-ES,
+architectural pattern,patrón arquitectónico,human,2021.1-ES; 2025.1-ES,
+architectural tactic,táctica de arquitectura,human,2021.1-ES,
+architectural view,vista arquitectónica,human,2021.1-ES; 2025.1-ES,
+architecturally relevant,relevante desde el punto de vista arquitectónico,human,2025.1-ES,
+architecture,arquitectura,human,2021.1-ES; 2025.1-ES,
+architecture analysis,análisis de la arquitectura,human,2025.1-ES,inconsistent in 2025.1-ES: also análisis de arquitectura and análisis arquitectónico
+architecture assessment,evaluación de arquitectura,human,2025.1-ES,
+architecture board,comité de arquitectura,human,2021.1-ES; 2025.1-ES,
+architecture decision,decisión de arquitectura,human,2021.1-ES; 2025.1-ES,also decisión arquitectónica; some places (LG 03-02) use decisión de diseño
+Architecture Decision Record,Registro de Decisiones de Arquitectura,human,2021.1-ES; 2025.1-ES,acronym ADR kept
+architecture design,diseño de la arquitectura,human,2021.1-ES; 2025.1-ES,
+architecture development,desarrollo de la arquitectura,human,2021.1-ES; 2025.1-ES,
+architecture documentation,documentación de arquitectura,human,2025.1-ES,2021.1-ES used: documentación de la arquitectura
+architecture domain,dominio de arquitectura,human,2021.1-ES; 2025.1-ES,also dominio arquitectónico (LG 01-05)
+architecture metric,métrica de arquitectura,human,2025.1-ES,
+architecture pattern,patrón de arquitectura,human,2021.1-ES; 2025.1-ES,
+architecture review,revisión de arquitectura,human,2025.1-ES,
+Architecture Trade-Off Analysis Method,Método de análisis de compensaciones de arquitectura,human,2025.1-ES,acronym ATAM
+architecture view,vista de arquitectura,human,2021.1-ES; 2025.1-ES,
+architecture work,trabajo de arquitectura,human,2025.1-ES,
+artifact,artefacto,human,2021.1-ES; 2025.1-ES,
+artificial intelligence,inteligencia artificial,ai-proposed,,new in 2027.1
+assess,evaluar,human,2021.1-ES; 2025.1-ES,also valorar
+assessment,evaluación,human,2021.1-ES; 2025.1-ES,
+assumption,suposición,human,2021.1-ES; 2025.1-ES,2021.1-ES also supuesto
+asynchronous,asincrónico,human,2025.1-ES,
+authentication mechanism,mecanismo de autenticación,ai-proposed,,new in 2027.1
+automated deployment,despliegue automatizado,human,2025.1-ES,2025.1-ES text has the agreement slip despliegue automatizadas
+automated test,prueba automatizada,ai-proposed,,new in 2027.1
+availability,disponibilidad,human,2021.1-ES; 2025.1-ES,
+basic concepts of software architecture,conceptos básicos de la arquitectura de software,human,2021.1-ES; 2025.1-ES,
+batch,por lotes,human,2021.1-ES; 2025.1-ES,
+batch system,sistema por lotes,human,2021.1-ES,
+be able to,ser capaz de,human,2021.1-ES; 2025.1-ES,also tener la capacidad para / estar capacitado para
+be familiar with,estar familiarizado con,human,2021.1-ES; 2025.1-ES,
+being able to,ser capaz de,human,2021.1-ES; 2025.1-ES,R1 category
+benefit,beneficio,human,2021.1-ES; 2025.1-ES,also ventaja
+binary,binario,human,2025.1-ES,
+black box,caja negra,human,2021.1-ES; 2025.1-ES,
+blackboard,pizarra,human,2021.1-ES; 2025.1-ES,
+bottom-up,ascendente,human,2021.1-ES; 2025.1-ES,
+bottom-up approach,enfoque ascendente,human,2021.1-ES; 2025.1-ES,
+broadcast,difusión,human,2025.1-ES,
+broker,intermediario,human,2021.1-ES; 2025.1-ES,
+budget,presupuesto,human,2021.1-ES; 2025.1-ES,
+buffer time,tiempo de reserva,ai-proposed,,new in 2027.1
+building block,bloque estructural,human,2021.1-ES; 2025.1-ES,2021.1-ES also bloque constructivo (LG 2-7 title); 2025.1-ES once componentes básicos (chapter 3 purpose)
+building-block view,vista de bloque estructural,human,2021.1-ES; 2025.1-ES,inconsistent in 2025.1-ES: also vista de bloques estructurales (LG 03-02)
+burden of proof,carga de la prueba,human,2025.1-ES,
+business analyst,analista de negocio,human,2021.1-ES; 2025.1-ES,LG 02-01 table renders business analysts as analistas de sistemas
+business and process architecture,arquitectura de negocio y de procesos,human,2021.1-ES; 2025.1-ES,
+business component,componente de negocio,ai-proposed,,new in 2027.1
+business context,contexto empresarial,human,2025.1-ES,2021.1-ES used: contexto de negocio
+business domain,dominio de negocio,ai-proposed,,new in 2027.1
+business event,evento de negocio,ai-proposed,,new in 2027.1
+business goal,objetivo empresarial,human,2025.1-ES,
+business intelligence,inteligencia de negocio,human,2021.1-ES,
+business model,modelo de negocio,human,2021.1-ES,
+business object,objeto de negocio,ai-proposed,,new in 2027.1
+business objective,objetivo de negocio,ai-proposed,,new in 2027.1
+business owner,propietario de negocio,human,2021.1-ES; 2025.1-ES,
+business perspective,perspectiva de negocio,ai-proposed,,new in 2027.1
+business problem,problema empresarial,human,2025.1-ES,2021.1-ES used: problema de negocio
+business process,proceso de negocio,human,2021.1-ES; 2025.1-ES,inconsistent in 2025.1-ES: also proceso empresarial (LG 01-03)
+business process modeling notation,Business Process Model & Notation,human,2021.1-ES; 2025.1-ES,kept in English by translators (official name of BPMN)
+business requirement,requisito de negocio,ai-proposed,,new in 2027.1
+business role,rol de negocio,ai-proposed,,new in 2027.1
+business rule,regla de negocio,ai-proposed,,new in 2027.1
+business-critical,crítico para el negocio,human,2021.1-ES; 2025.1-ES,
+call-by-reference,llamada por referencia,human,2021.1-ES; 2025.1-ES,
+call-by-value,llamada por valor,human,2021.1-ES; 2025.1-ES,
+capability,capacidad,ai-proposed,,new in 2027.1
+categorization,clasificación,human,2025.1-ES,
+category of patterns,categoría de patrones,human,2021.1-ES; 2025.1-ES,
+causality,causalidad,human,2021.1-ES; 2025.1-ES,
+certificate,certificado,human,2021.1-ES; 2025.1-ES,
+certification,certificación,human,2021.1-ES; 2025.1-ES,
+certification examination,examen de certificación,human,2021.1-ES; 2025.1-ES,
+Certified Professional for Software Architecture,Certified Professional for Software Architecture,human,2021.1-ES; 2025.1-ES,kept in English by translators; 2021.1-ES once used Profesional Certificado del iSAQB en Arquitectura de Software
+changeability,capacidad para ser modificado,human,2021.1-ES; 2025.1-ES,
+channel,canal,human,2021.1-ES; 2025.1-ES,
+chapter,capítulo,human,2021.1-ES; 2025.1-ES,
+checklist,lista de control,human,2021.1-ES; 2025.1-ES,
+clarify,aclarar,human,2021.1-ES; 2025.1-ES,
+clarify and consider requirements and constraints,aclarar y considerar requisitos y restricciones,human,2025.1-ES,LG 02-02
+class diagram,diagrama de clase,human,2021.1-ES; 2025.1-ES,
+clean architecture,arquitectura limpia,human,2025.1-ES,
+client-server system,sistema cliente-servidor,human,2021.1-ES; 2025.1-ES,
+closure of operations,cierre de operaciones,human,2021.1-ES,
+cloud,nube,human,2025.1-ES,
+code review,revisión de código,human,2025.1-ES,
+coding agent,agente de programación,ai-proposed,,new in 2027.1
+cohesion,cohesión,human,2021.1-ES; 2025.1-ES,
+combinator,combinador,human,2021.1-ES; 2025.1-ES,
+Command-Query-Responsibility-Segregation,Segregación de responsabilidades de Consultas y Comandos,human,2021.1-ES; 2025.1-ES,2025.1-ES gives the English expansion plus this gloss; 2021.1-ES used acronym SRCC
+commitment,compromiso,human,2021.1-ES; 2025.1-ES,
+commonality,similitud,human,2021.1-ES; 2025.1-ES,also punto en común
+communicate,comunicar,human,2021.1-ES; 2025.1-ES,
+communication,comunicación,human,2021.1-ES; 2025.1-ES,
+company culture,cultura de la empresa,human,2021.1-ES; 2025.1-ES,
+complexity,complejidad,human,2021.1-ES; 2025.1-ES,
+complexity reduction,reducción de la complejidad,human,2025.1-ES,
+compliance,cumplimiento,human,2021.1-ES; 2025.1-ES,
+component,componente,human,2021.1-ES; 2025.1-ES,
+component diagram,diagrama de componentes,human,2021.1-ES; 2025.1-ES,also diagrama de componente (LG 04-03)
+component view,vista de componente,human,2021.1-ES; 2025.1-ES,elliptical in Vista de bloque estructural o componente
+composite-structure diagram,diagrama de composición-estructura,human,2021.1-ES; 2025.1-ES,
+composition,composición,human,2021.1-ES; 2025.1-ES,
+concept,concepto,human,2021.1-ES; 2025.1-ES,
+conceptual decision,decisión conceptual,human,2025.1-ES,
+conceptual integrity,integridad conceptual,human,2021.1-ES; 2025.1-ES,
+concern,preocupación,human,2025.1-ES,stakeholder concern; 2021.1-ES used: interés or asunto de interés; 2025.1-ES chapter 1 terms still uses intereses
+concurrency,concurrencia,human,2021.1-ES; 2025.1-ES,
+configurability,configurabilidad,human,2021.1-ES; 2025.1-ES,
+conflict,conflicto,human,2021.1-ES; 2025.1-ES,
+conformance,conformidad,human,2025.1-ES,
+consequence,consecuencia,human,2021.1-ES; 2025.1-ES,
+consider,considerar,human,2021.1-ES; 2025.1-ES,also tener en cuenta
+consistency,consistencia,human,2021.1-ES; 2025.1-ES,inconsistent in 2025.1-ES: also coherencia
+consistency criteria,criterios de coherencia,human,2025.1-ES,2021.1-ES used: criterios de consistencia
+consistent environment,entorno consistente,human,2025.1-ES,
+consolidate,consolidar,human,2021.1-ES; 2025.1-ES,
+constraint,restricción,human,2021.1-ES; 2025.1-ES,inconsistent in 2025.1-ES: also limitación
+container,contenedor,human,2025.1-ES,
+contents may be part of the examination,el contenido puede ser parte del examen,human,2021.1-ES; 2025.1-ES,
+contents will be part of the examination,el contenido será parte del examen,human,2021.1-ES; 2025.1-ES,
+contents will not be part of examination,el contenido no será parte del examen,human,2021.1-ES; 2025.1-ES,
+context,contexto,human,2021.1-ES; 2025.1-ES,
+context view,vista de contexto,human,2021.1-ES; 2025.1-ES,
+continuous integration,integración continua,ai-proposed,,new in 2027.1
+Conway's law,ley de Conway,human,2025.1-ES,
+cooperation agreement,acuerdo de cooperación,human,2021.1-ES; 2025.1-ES,
+copyright,derechos de autor,human,2021.1-ES; 2025.1-ES,also derecho de autor
+correctness,corrección,human,2021.1-ES; 2025.1-ES,
+correlation between feedback loops and risks,correlación entre los bucles de retroalimentación y los riesgos,human,2025.1-ES,LG 03-05
+cost-benefit analysis,análisis de coste-beneficio,human,2025.1-ES,
+coupling,acoplamiento,human,2021.1-ES; 2025.1-ES,
+course,curso,human,2021.1-ES; 2025.1-ES,
+course outline,esquema del curso,human,2021.1-ES; 2025.1-ES,
+creation,creación,human,2021.1-ES; 2025.1-ES,
+cross-cutting concept,concepto transversal,human,2021.1-ES; 2025.1-ES,
+cross-cutting concern,cuestión transversal,human,2025.1-ES,inconsistent in 2025.1-ES: often concepto transversal (inherited from 2021.1 cross-cutting concept); DE distinguishes Querschnittsthema vs Querschnittskonzept
+current version and public repository,versión actual y repositorio público,human,2021.1-ES; 2025.1-ES,
+curriculum,programa de estudio,human,2021.1-ES; 2025.1-ES,also plan de estudios
+customer,cliente,human,2021.1-ES; 2025.1-ES,
+cyclomatic complexity,complejidad ciclomática,human,2021.1-ES; 2025.1-ES,
+data,datos,human,2021.1-ES; 2025.1-ES,
+data center,centro de datos,human,2021.1-ES; 2025.1-ES,
+data flow,flujo de datos,human,2021.1-ES,also listed for 2027.1 business perspective
+data model,modelo de datos,human,2025.1-ES,
+data modelling,modelado de datos,human,2025.1-ES,
+data protection,protección de datos,human,2021.1-ES; 2025.1-ES,
+data structure,estructura de datos,human,2021.1-ES; 2025.1-ES,
+data type,tipo de datos,human,2021.1-ES; 2025.1-ES,
+data warehouse,almacén de datos,human,2021.1-ES,
+database,base de datos,human,2021.1-ES; 2025.1-ES,
+decide,decidir,human,2021.1-ES; 2025.1-ES,
+deciding on the use of AI in architecture work,decidir sobre el uso de la IA en el trabajo de arquitectura,ai-proposed,,new in 2027.1 (LG 05-01)
+decision support system,sistema de soporte a decisiones,human,2021.1-ES,
+declarative programming,programación declarativa,human,2021.1-ES; 2025.1-ES,
+decompose,descomponer,human,2021.1-ES; 2025.1-ES,
+decomposition,descomposición,human,2021.1-ES; 2025.1-ES,
+decoupling,desacoplamiento,human,2021.1-ES,2025.1-ES uses the verb desacoplar
+define,definir,human,2021.1-ES; 2025.1-ES,
+definition,definición,human,2021.1-ES; 2025.1-ES,
+degradation of critical skills,degradación de competencias críticas,ai-proposed,,new in 2027.1
+degree of formality,grado de formalidad,ai-proposed,,new in 2027.1
+delegation,delegación,human,2021.1-ES; 2025.1-ES,
+dependency,dependencia,human,2021.1-ES; 2025.1-ES,
+dependency injection,inyección de dependencia,human,2021.1-ES; 2025.1-ES,capitalized Inyección de Dependencia in the ES texts
+dependency inversion principle,principio de inversión de dependencias,human,2025.1-ES,2021.1-ES used: principio de inversión de la dependencia
+deployment,despliegue,human,2021.1-ES; 2025.1-ES,inconsistent in 2025.1-ES: software deployment rendered as implementación de software (LG 03-11 and chapter 3 purpose)
+deployment artifact,artefacto de despliegue,human,2021.1-ES; 2025.1-ES,
+deployment diagram,diagrama de despliegue,human,2021.1-ES; 2025.1-ES,
+deployment view,vista de despliegue,human,2021.1-ES; 2025.1-ES,
+describe,describir,human,2021.1-ES; 2025.1-ES,
+describe and communicate software architectures,describir y comunicar arquitecturas de software,human,2021.1-ES; 2025.1-ES,LG 04-02
+"describe, explain and apply important architectural patterns","describir, explicar y aplicar patrones arquitectónicos importantes",human,2025.1-ES,LG 03-08; wording from the cross-reference in OA 03-06; the LG heading itself kept the 2021.1 title patrones de solución relevantes
+"describe, explain and apply important patterns","describir, explicar y aplicar patrones importantes",ai-proposed,,new in 2027.1 (LG 03-08)
+"describe, explain, and appropriately apply important design patterns","describir, explicar y aplicar adecuadamente patrones de diseño importantes",human,2025.1-ES,LG 03-09
+description,descripción,human,2021.1-ES; 2025.1-ES,
+design,diseño,human,2021.1-ES; 2025.1-ES,noun; verb see to design (diseñar)
+design and define interfaces,diseñar y definir interfaces,human,2021.1-ES; 2025.1-ES,LG 03-07
+design and development,diseño y desarrollo,human,2021.1-ES; 2025.1-ES,
+design and development of software architectures,diseño y desarrollo de arquitecturas de software,human,2021.1-ES; 2025.1-ES,
+design approach,enfoque de diseño,human,2021.1-ES; 2025.1-ES,
+design construct,construcción del diseño,human,2021.1-ES; 2025.1-ES,
+design decision,decisión de diseño,human,2021.1-ES; 2025.1-ES,
+design model,modelo de diseño,human,2021.1-ES; 2025.1-ES,
+design pattern,patrón de diseño,human,2025.1-ES,
+design principle,principio de diseño,human,2021.1-ES; 2025.1-ES,
+design software architectures,diseñar arquitecturas de software,human,2021.1-ES; 2025.1-ES,LG 03-02
+design technique,técnica de diseño,ai-proposed,,2025.1-ES kept construcción del diseño from 2021.1 (design construct)
+desired behavior,comportamiento deseado,ai-proposed,,new in 2027.1
+determine,determinar,human,2021.1-ES; 2025.1-ES,
+developer,desarrollador,human,2021.1-ES; 2025.1-ES,
+development,desarrollo,human,2021.1-ES; 2025.1-ES,
+development process,proceso de desarrollo,human,2021.1-ES; 2025.1-ES,
+development project,proyecto de desarrollo,human,2021.1-ES; 2025.1-ES,
+development team,equipo de desarrollo,human,2021.1-ES; 2025.1-ES,
+diagram,diagrama,human,2021.1-ES; 2025.1-ES,
+differentiate,diferenciar,human,2021.1-ES; 2025.1-ES,
+disclosure,divulgación,ai-proposed,,new in 2027.1
+discuss,debatir,human,2021.1-ES; 2025.1-ES,
+disposable infrastructure,infraestructura desechable,human,2025.1-ES,
+distinction between software architecture and other architectural domains,distinguir entre arquitectura de software y otros dominios arquitectónicos,human,2025.1-ES,LG 01-05
+distinguish,distinguir,human,2021.1-ES; 2025.1-ES,
+distributed application,aplicación distribuida,human,2021.1-ES; 2025.1-ES,
+distributed system,sistema distribuido,human,2021.1-ES; 2025.1-ES,
+distribution,distribución,human,2021.1-ES; 2025.1-ES,
+document and communicate cross-cutting concerns,documentar y comunicar conceptos transversales,human,2021.1-ES; 2025.1-ES,LG 04-07; cross-reference in OA 03-10 uses cuestiones transversales
+document interfaces,documentar interfaces,ai-proposed,,LG 04-06; 2025.1-ES kept the 2021.1 title Describir interfaces (cross-reference uses Documentando Interfaces)
+documentation,documentación,human,2021.1-ES; 2025.1-ES,
+documentation format,formato de la documentación,human,2021.1-ES; 2025.1-ES,
+domain,dominio,human,2021.1-ES; 2025.1-ES,also ámbito
+domain object,objeto de dominio,human,2021.1-ES,
+domain-driven design,diseño guiado por el dominio,human,2021.1-ES; 2025.1-ES,inconsistent in 2025.1-ES: also diseño basado en dominios (chapter 3 terms)
+domain-related,relacionado con el dominio,human,2021.1-ES; 2025.1-ES,
+domain-specific language,lenguaje específico de dominio,human,2021.1-ES,
+Don't Repeat Yourself,Don't Repeat Yourself,human,2025.1-ES,kept in English by translators with gloss no te repitas
+download page,página de descargas,human,2021.1-ES; 2025.1-ES,
+driver,impulsor,human,2025.1-ES,
+duration,duración,human,2021.1-ES; 2025.1-ES,
+dynamic coupling,acoplamiento dinámico,human,2025.1-ES,
+dynamic dependency,dependencia dinámica,human,2025.1-ES,
+dynamic typing,tipos dinámicos,human,2021.1-ES; 2025.1-ES,literally dynamic types
+dynamic view,vista dinámica,human,2021.1-ES; 2025.1-ES,
+easy to extend,fácil de ampliar,human,2021.1-ES; 2025.1-ES,
+easy to learn,fácil de aprender,human,2021.1-ES; 2025.1-ES,
+easy to use,fácil de utilizar,human,2021.1-ES; 2025.1-ES,
+edge case,caso límite,ai-proposed,,new in 2027.1
+education and certification program,programa de estudio y certificación,human,2021.1-ES; 2025.1-ES,
+efferent coupling,acoplamiento eferente,human,2025.1-ES,
+efficiency,eficiencia,human,2021.1-ES; 2025.1-ES,
+embedded system,sistema embebido,human,2021.1-ES; 2025.1-ES,
+encapsulation,encapsulado,human,2021.1-ES; 2025.1-ES,
+energy efficiency,eficiencia energética,ai-proposed,,omitted by 2025.1-ES translators in LG 01-02 and LG 03-10
+enterprise architect,arquitecto corporativo,human,2021.1-ES; 2025.1-ES,
+enterprise IT architecture,arquitectura TIC corporativa,human,2021.1-ES; 2025.1-ES,
+entity-relationship diagram,diagrama de entidad-relación,human,2025.1-ES,
+error cluster,grupo de errores,human,2025.1-ES,2021.1-ES used: agrupación de defectos
+error handling,tratamiento de errores,human,2021.1-ES; 2025.1-ES,
+escalation path,ruta de escalado,ai-proposed,,new in 2027.1
+essentials,fundamentos,ai-proposed,,new in 2027.1 (i18n label basics)
+ethical externality,externalidad ética,ai-proposed,,new in 2027.1
+evaluate,evaluar,human,2021.1-ES; 2025.1-ES,
+evaluate conformance to architectural decisions,evaluar la conformidad con las decisiones arquitectónicas,human,2025.1-ES,LG 05-03
+evaluation,evaluación,human,2021.1-ES; 2025.1-ES,2021.1-ES also valoración
+event,evento,human,2021.1-ES; 2025.1-ES,
+event flow,flujo de eventos,ai-proposed,,new in 2027.1
+event log,registro de eventos,human,2025.1-ES,
+event sourcing,aprovisionamiento de eventos,human,2021.1-ES; 2025.1-ES,2025.1-ES adds (Event sourcing) in parentheses
+evolution,evolución,human,2021.1-ES; 2025.1-ES,
+evolutionary architecture,arquitectura evolutiva,human,2021.1-ES; 2025.1-ES,
+exam,examen,human,2021.1-ES; 2025.1-ES,
+examination,examen,human,2021.1-ES; 2025.1-ES,
+example,ejemplo,human,2021.1-ES; 2025.1-ES,
+examples,ejemplos,human,2021.1-ES; 2025.1-ES,chapter title short form
+examples of software architectures,ejemplos de arquitecturas de software,human,2021.1-ES; 2025.1-ES,
+excellence,excelencia,human,2025.1-ES,
+exception handling,tratamiento de excepciones,human,2021.1-ES; 2025.1-ES,
+exercise,ejercicio,human,2021.1-ES; 2025.1-ES,
+exercises,ejercicios,human,2021.1-ES; 2025.1-ES,in duration tables: Tiempo propuesto para ejercicios; Exercises: none rendered as Ejercicios: ninguno (2025.1-ES) or sin tiempo (2021.1-ES)
+expect errors,esperar errores,human,2021.1-ES; 2025.1-ES,
+explain,explicar,human,2021.1-ES; 2025.1-ES,
+explain and apply notations/models to describe software architecture,explicar y aplicar notaciones/modelos para describir una arquitectura de software,human,2021.1-ES; 2025.1-ES,LG 04-03
+explain and consider the requirements of technical documentation,explicar y considerar los requisitos de la documentación técnica,ai-proposed,,LG 04-01; 2025.1-ES kept the 2021.1 title Explicar y considerar la calidad de la documentación técnica
+explain and document architectural decisions,explicar y documentar las decisiones arquitectónicas,human,2021.1-ES; 2025.1-ES,LG 04-08
+explain and use architectural views,explicar y utilizar vistas arquitectónicas,human,2021.1-ES; 2025.1-ES,LG 04-05
+explain and use design principles,explicar y aplicar los principios de diseño,human,2021.1-ES; 2025.1-ES,LG 03-04; use rendered as aplicar
+explicit statement,declaración explícita,human,2025.1-ES,2021.1-ES used: afirmación explícita
+extensibility,extensibilidad,human,2021.1-ES,
+external actor,actor externo,ai-proposed,,new in 2027.1
+external interface,interfaz externa,human,2021.1-ES; 2025.1-ES,
+externality,externalidad,ai-proposed,,new in 2027.1
+externalization of dependencies,externalización de dependencias,human,2021.1-ES; 2025.1-ES,
+facade,fachada,human,2021.1-ES; 2025.1-ES,
+feedback,retroalimentación,human,2021.1-ES; 2025.1-ES,
+feedback loop,bucle de retroalimentación,human,2025.1-ES,
+file,archivo,human,2025.1-ES,
+filter,filtro,human,2021.1-ES; 2025.1-ES,
+flow chart,diagrama de flujo,human,2021.1-ES; 2025.1-ES,
+forbidden action,acción prohibida,ai-proposed,,new in 2027.1
+formal education,formación académica,human,2021.1-ES; 2025.1-ES,
+formal method,método formal,ai-proposed,,new in 2027.1
+formal review,revisión formal,human,2021.1-ES; 2025.1-ES,
+formality,formalidad,human,2021.1-ES; 2025.1-ES,
+formulate,formular,human,2021.1-ES; 2025.1-ES,
+formulate requirements on qualities,formular requisitos sobre cualidades,human,2025.1-ES,LG 02-04
+Foundation Level,Foundation Level,human,2021.1-ES; 2025.1-ES,kept in English by translators
+framework,marco de trabajo,human,2021.1-ES; 2025.1-ES,also just marco (LG 02-02)
+fulfil,cumplir,human,2021.1-ES; 2025.1-ES,
+fulfilling requirements through architecture,cumplimiento de los requisitos mediante la arquitectura,human,2025.1-ES,LG 03-01
+function call,llamada de función,human,2025.1-ES,
+functional architecture,arquitectura funcional,human,2021.1-ES,
+functional programming,programación funcional,human,2021.1-ES; 2025.1-ES,
+functional requirement,requisito funcional,human,2021.1-ES; 2025.1-ES,
+functional safety,seguridad funcional,human,2025.1-ES,
+functionality,funcionalidad,human,2021.1-ES; 2025.1-ES,
+functionally complete,funcionalmente completo,human,2021.1-ES; 2025.1-ES,
+further development,desarrollo posterior,human,2025.1-ES,2021.1-ES used: desarrollo ulterior
+general term,término general,human,2021.1-ES; 2025.1-ES,
+generalization,generalización,human,2021.1-ES; 2025.1-ES,
+generative AI,IA generativa,human,2025.1-ES,
+generic data type,tipo genérico de datos,human,2021.1-ES; 2025.1-ES,
+global analysis,análisis global,human,2021.1-ES; 2025.1-ES,
+global state,estado global,human,2021.1-ES; 2025.1-ES,
+global variable,variable global,human,2021.1-ES; 2025.1-ES,
+Goodhart's law,ley de Goodhart,human,2025.1-ES,
+group of authors,grupo de autores,human,2021.1-ES; 2025.1-ES,
+GUI,interfaz gráfica de usuario,human,2021.1-ES; 2025.1-ES,
+guideline,directriz,human,2021.1-ES; 2025.1-ES,
+hard to misuse,difícil de utilizar de forma incorrecta,human,2021.1-ES; 2025.1-ES,
+hardware,hardware,human,2021.1-ES; 2025.1-ES,kept in English by translators
+hardware architecture,arquitectura del hardware,human,2021.1-ES; 2025.1-ES,
+hardware developer,desarrollador de hardware,human,2021.1-ES; 2025.1-ES,
+hardware-related system,sistema relacionado con el hardware,human,2021.1-ES; 2025.1-ES,
+harmonise,armonizar,human,2021.1-ES; 2025.1-ES,
+heuristic,heurística,human,2021.1-ES; 2025.1-ES,
+hexagonal architecture,arquitectura hexagonal,human,2021.1-ES; 2025.1-ES,
+high cohesion,alta cohesión,human,2021.1-ES; 2025.1-ES,
+higher programming language,lenguaje de programación de alto nivel,human,2021.1-ES; 2025.1-ES,
+homogeneity,homogeneidad,human,2021.1-ES; 2025.1-ES,
+human-readable,legible por humanos,human,2025.1-ES,
+identify,identificar,human,2021.1-ES; 2025.1-ES,
+"identify, design and implement cross-cutting concerns","identificar, diseñar e implementar conceptos transversales",human,2025.1-ES,LG 03-10; concern rendered as concepto
+illustrate,ilustrar,human,2021.1-ES; 2025.1-ES,
+immutable infrastructure,infraestructura inmutable,human,2025.1-ES,
+imperative programming,programación imperativa,human,2021.1-ES; 2025.1-ES,
+implement,implementar,human,2021.1-ES; 2025.1-ES,
+implementation,implementación,human,2021.1-ES; 2025.1-ES,
+implementation approach,enfoque de implementación,human,2025.1-ES,
+implementation technology,tecnología de implementación,human,2021.1-ES; 2025.1-ES,
+implicit assumption,suposición implícita,human,2021.1-ES; 2025.1-ES,2021.1-ES mostly used: supuesto implícito
+importance of data and data models,importancia de los datos y los modelos de datos,human,2025.1-ES,LG 01-07
+important notice,aviso importante,human,2021.1-ES; 2025.1-ES,
+improvement,mejora,human,2025.1-ES,
+inbound dependency,dependencia entrante,human,2025.1-ES,2021.1-ES used: dependencia de entrada
+incoming dependency,dependencia entrante,human,2025.1-ES,new in 2027.1 wording (LG 03-06); 2025.1-ES rendering of inbound dependencies
+influencing factor,factor de influencia,human,2021.1-ES; 2025.1-ES,also factor influyente (LG 02-02)
+information architecture,arquitectura de la información,human,2021.1-ES; 2025.1-ES,
+information hiding,ocultación de información,human,2021.1-ES; 2025.1-ES,
+information ownership,propiedad de la información,ai-proposed,,new in 2027.1
+information system,sistema de información,human,2021.1-ES; 2025.1-ES,
+information view,vista de información,human,2025.1-ES,
+infrastructure,infraestructura,human,2021.1-ES; 2025.1-ES,
+infrastructure architecture,arquitectura de infraestructura,ai-proposed,,2025.1-ES renders infrastructure or technology architecture as Infraestructura o arquitectura tecnológica
+infrastructure requirement,requisito de infraestructura,human,2025.1-ES,
+inheritance,herencia,human,2021.1-ES; 2025.1-ES,
+integration,integración,human,2021.1-ES; 2025.1-ES,
+integration pattern,patrón de integración,human,2021.1-ES; 2025.1-ES,
+intellectual property,propiedad intelectual,ai-proposed,,new in 2027.1 (IP/legal risks)
+interaction,interacción,human,2021.1-ES; 2025.1-ES,
+interdependency,interdependencia,human,2021.1-ES; 2025.1-ES,
+interface,interfaz,human,2021.1-ES; 2025.1-ES,plural interfaces
+interface segregation principle,principio de segregación de interfaces,human,2021.1-ES; 2025.1-ES,
+interface table,tabla de interfaces,ai-proposed,,new in 2027.1
+interfacing pattern,patrón de interfaz,human,2021.1-ES; 2025.1-ES,
+internal interface,interfaz interna,human,2021.1-ES; 2025.1-ES,
+interpreter,intérprete,human,2021.1-ES; 2025.1-ES,
+interview,entrevista,human,2025.1-ES,
+introduction,introducción,human,2021.1-ES; 2025.1-ES,
+invalidation,invalidación,human,2025.1-ES,
+isolated testing,pruebas aisladas,human,2025.1-ES,
+issue tracker,gestor de incidencias,human,2021.1-ES; 2025.1-ES,
+IT operator,operador TIC,human,2021.1-ES; 2025.1-ES,
+IT system,sistema de TI,human,2025.1-ES,also sistema TI (chapter 1 terms; 2021.1-ES)
+iteration,iteración,human,2021.1-ES; 2025.1-ES,
+iterative approach,enfoque iterativo,human,2021.1-ES; 2025.1-ES,
+iterative design,diseño iterativo,human,2021.1-ES; 2025.1-ES,
+iterative/incremental design,diseño iterativo e incremental,human,2021.1-ES,
+justify,justificar,human,2021.1-ES; 2025.1-ES,
+know,conocer,human,2021.1-ES; 2025.1-ES,also saber (Los arquitectos de software saben ...)
+know additional resources and tools for documentation,conocer recursos y herramientas adicionales para la documentación,human,2021.1-ES; 2025.1-ES,LG 04-09
+know fundamental principles of software deployment,conocer los principios fundamentales del despliegue de software,ai-proposed,,LG 03-11; 2025.1-ES used implementación de software (ambiguous with implementation)
+know long-term impact of software architecture,conocer el impacto a largo plazo de la arquitectura de software,human,2025.1-ES,LG 01-03
+know reasons for architecture analysis,conocer las razones para realizar un análisis de la arquitectura,human,2025.1-ES,LG 05-01
+know the challenges of distributed systems,conocer los retos de los sistemas distribuidos,human,2025.1-ES,LG 03-12; 2021.1-ES used: desafíos de los sistemas distribuidos
+"know the relation between requirements, constraints, and solutions","conocer la relación entre las necesidades, restricciones y soluciones",human,2021.1-ES; 2025.1-ES,LG 06-01; requirements rendered as necesidades here
+knowing,conocimiento,human,2021.1-ES; 2025.1-ES,R3 category
+knowledge,conocimiento,human,2021.1-ES; 2025.1-ES,
+labor-market pressure,presión sobre el mercado laboral,ai-proposed,,new in 2027.1
+layer,capa,human,2021.1-ES; 2025.1-ES,
+layers,capas,human,2021.1-ES; 2025.1-ES,pattern name
+learning goal,objetivo de aprendizaje,human,2021.1-ES; 2025.1-ES,section heading Learning Goals rendered as Objetivos de aprendizaje (ch. 1-3) or just Objetivos (ch. 4-6)
+learning goal not found,objetivo de aprendizaje no encontrado,human,2025.1-ES,LG 04-04
+learning goals and relevance for the examination,objetivos de aprendizaje y su relevancia con respecto al examen,human,2021.1-ES; 2025.1-ES,
+learning process,proceso de aprendizaje,ai-proposed,,new in 2027.1
+learning-goal category,categoría del objetivo de aprendizaje,human,2021.1-ES; 2025.1-ES,
+legal constraint,restricción legal,human,2021.1-ES; 2025.1-ES,
+legal notice,información legal,human,2021.1-ES,heading of the 2021.1 copyright page
+legal risk,riesgo legal,ai-proposed,,new in 2027.1
+legend,leyenda,ai-proposed,,new in 2027.1
+level of abstraction,nivel de abstracción,ai-proposed,,new in 2027.1
+level of detail,nivel de detalle,human,2021.1-ES; 2025.1-ES,
+LG,OA,human,2021.1-ES; 2025.1-ES,abbreviation of objetivo de aprendizaje; 2025.1-ES once left LG 1-11 untranslated
+liability,responsabilidad,human,2021.1-ES; 2025.1-ES,
+library,librería,human,2021.1-ES; 2025.1-ES,inconsistent in 2025.1-ES: also biblioteca (LG 02-02)
+license,licencia,human,2021.1-ES; 2025.1-ES,
+license agreement,acuerdo de licencia,human,2021.1-ES; 2025.1-ES,
+license and copyright,licencia y derechos de autor,ai-proposed,,new in 2027.1 (copyright page title); 2021.1-ES used Información legal for Legal Notice
+license model,modelo de licencia,human,2021.1-ES,
+lifecycle,ciclo de vida,human,2021.1-ES; 2025.1-ES,
+limitation,limitación,human,2021.1-ES; 2025.1-ES,
+lines of code,líneas de código,human,2021.1-ES; 2025.1-ES,
+Liskov substitution principle,principio de sustitución de Liskov,human,2021.1-ES; 2025.1-ES,
+list of learning goals,relación de objetivos de aprendizaje,human,2021.1-ES; 2025.1-ES,
+local,local,human,2025.1-ES,
+logging,registro,human,2021.1-ES; 2025.1-ES,
+long-term evolution,evolución a largo plazo,human,2025.1-ES,
+long-term goal,objetivo a largo plazo,human,2021.1-ES; 2025.1-ES,
+loose coupling,acoplamiento débil,human,2021.1-ES; 2025.1-ES,
+machine-readable,legible por máquina,human,2025.1-ES,
+maintainability,mantenibilidad,human,2021.1-ES; 2025.1-ES,inconsistent in 2025.1-ES: also facilidad de mantenimiento (LG 02-03)
+maintenance,mantenimiento,human,2021.1-ES; 2025.1-ES,
+manage,gestionar,human,2021.1-ES; 2025.1-ES,
+manage dependencies between building blocks,gestionar las dependencias entre bloques estructurales,human,2025.1-ES,LG 03-06; 2021.1-ES used: bloques constructivos
+management,gestión,human,2021.1-ES; 2025.1-ES,as target group of documentation rendered as dirección
+mapping,mapeo,human,2021.1-ES; 2025.1-ES,also verb mapear
+market trend,tendencia del mercado,human,2021.1-ES; 2025.1-ES,
+meaning,significado,human,2021.1-ES; 2025.1-ES,
+measurement,medición,human,2021.1-ES; 2025.1-ES,
+memory requirement,requisito de memoria,human,2021.1-ES; 2025.1-ES,
+message exchange,intercambio de mensajes,human,2025.1-ES,
+message format,formato de mensaje,ai-proposed,,new in 2027.1
+messaging,mensajería,human,2021.1-ES; 2025.1-ES,
+messaging pattern,patrón de mensajería,human,2021.1-ES; 2025.1-ES,
+meta model,metamodelo,human,2021.1-ES; 2025.1-ES,
+meta structure,meta estructura,human,2021.1-ES; 2025.1-ES,
+method,método,human,2021.1-ES; 2025.1-ES,
+method of analysis,método de análisis,human,2025.1-ES,
+methodology trend,tendencia metodológica,human,2021.1-ES; 2025.1-ES,
+metric,métrica,human,2021.1-ES; 2025.1-ES,
+microservice,microservicio,human,2021.1-ES; 2025.1-ES,
+microservices,microservicios,human,2021.1-ES; 2025.1-ES,pattern name
+misunderstanding,malentendido,human,2021.1-ES; 2025.1-ES,
+mobile system,sistema móvil,human,2021.1-ES,
+model,modelo,human,2021.1-ES; 2025.1-ES,
+model bias,sesgo del modelo,ai-proposed,,new in 2027.1
+model provider,proveedor de modelos,ai-proposed,,new in 2027.1
+Model View Controller,Modelo-Vista-Controlador,human,2021.1-ES; 2025.1-ES,
+Model View Update,Modelo-Vista-Actualización,human,2021.1-ES; 2025.1-ES,
+Model View ViewModel,Modelo-Vista-VistaModelo,human,2025.1-ES,
+model-based design,diseño basado en modelos,human,2021.1-ES; 2025.1-ES,LG 03-03 renders it as arquitectura guiada por modelos
+modelling,modelado,human,2021.1-ES; 2025.1-ES,
+modelling notation,notación de modelado,human,2021.1-ES; 2025.1-ES,
+modifiability,capacidad para ser modificado,human,2021.1-ES,
+modularization,modularización,human,2021.1-ES; 2025.1-ES,
+multicast,multidifusión,human,2025.1-ES,
+multipoint,multipunto,human,2025.1-ES,
+namespace,espacio de nombres,human,2021.1-ES; 2025.1-ES,
+net teaching time,tiempo neto de enseñanza,ai-proposed,,new in 2027.1
+new content,nuevo contenido,human,2025.1-ES,
+node,nodo,human,2021.1-ES; 2025.1-ES,
+non-standard element,elemento no estándar,ai-proposed,,new in 2027.1
+notation,notación,human,2021.1-ES; 2025.1-ES,
+note,nota,human,2025.1-ES,
+numbered list,lista numerada,human,2021.1-ES; 2025.1-ES,
+object-oriented programming,programación orientada a objetos,human,2021.1-ES; 2025.1-ES,
+observer,observador,human,2021.1-ES; 2025.1-ES,
+onion architecture,arquitectura de cebolla,human,2021.1-ES; 2025.1-ES,
+open source,código abierto,ai-proposed,,new in 2027.1
+open-source ecosystem,ecosistema de código abierto,ai-proposed,,new in 2027.1
+open/closed principle,principio abierto/cerrado,human,2025.1-ES,2021.1-ES used: principio de apertura/cierre
+operation,operación,human,2021.1-ES; 2025.1-ES,also funcionamiento (del sistema)
+operational documentation,documentación operativa,human,2021.1-ES; 2025.1-ES,
+operational process,proceso operativo,human,2021.1-ES; 2025.1-ES,
+operational view,vista operativa,human,2025.1-ES,
+operations,operaciones,human,2021.1-ES; 2025.1-ES,stakeholder group
+organizational constraint,limitación organizativa,human,2025.1-ES,constraint otherwise mostly restricción
+organizational structure,estructura organizativa,human,2021.1-ES; 2025.1-ES,
+organizational unit,unidad organizativa,human,2021.1-ES; 2025.1-ES,
+OSI 7-layer model,modelo OSI de 7 capas,human,2025.1-ES,
+out of scope,fuera de alcance,human,2021.1-ES; 2025.1-ES,
+outbound dependency,dependencia saliente,human,2025.1-ES,2021.1-ES used: dependencia de salida
+outgoing dependency,dependencia saliente,human,2025.1-ES,new in 2027.1 wording (LG 03-06); 2025.1-ES rendering of outbound dependencies
+package,paquete,human,2021.1-ES; 2025.1-ES,
+package diagram,diagrama de paquetes,human,2021.1-ES; 2025.1-ES,also diagrama de paquete (LG 04-03)
+parameter passing,paso de parámetros,human,2021.1-ES; 2025.1-ES,
+participant,participante,human,2021.1-ES; 2025.1-ES,
+partner organization,organización asociada,ai-proposed,,new in 2027.1
+partnership,asociación,human,2025.1-ES,2021.1-ES used: alianza
+pattern,patrón,human,2021.1-ES; 2025.1-ES,
+pattern language,lenguaje de patrones,human,2025.1-ES,2021.1-ES used: lenguaje de patrón
+penetration test,prueba de penetración,human,2025.1-ES,
+performance,rendimiento,human,2021.1-ES; 2025.1-ES,2021.1-ES used: desempeño (performance efficiency)
+performance efficiency,eficiencia de rendimiento,human,2025.1-ES,2021.1-ES used: eficiencia de desempeño
+persistence,persistencia,human,2021.1-ES; 2025.1-ES,
+persona,persona,ai-proposed,,new in 2027.1; UX term usually kept as persona
+physical representation,representación física,human,2025.1-ES,
+pipe,tubería,human,2021.1-ES; 2025.1-ES,
+pipes and filters,tuberías y filtros,human,2021.1-ES; 2025.1-ES,
+plugin,complemento,human,2021.1-ES; 2025.1-ES,2025.1-ES adds (Plugin) in parentheses
+point-to-point,punto a punto,human,2025.1-ES,
+policy,política,ai-proposed,,new in 2027.1
+political destabilization,desestabilización política,ai-proposed,,new in 2027.1
+ports and adapters,puertos y adaptadores,human,2021.1-ES; 2025.1-ES,
+Postel's law,ley de Postel,human,2021.1-ES; 2025.1-ES,written ley de postel in the ES texts
+practical experience,experiencia práctica,human,2021.1-ES; 2025.1-ES,
+predictability,previsibilidad,human,2021.1-ES; 2025.1-ES,
+prefer,preferir,human,2025.1-ES,
+prefer explicit statements over implicit assumptions,preferir las declaraciones explícitas a las suposiciones implícitas,human,2025.1-ES,LG 02-05
+prerequisite,prerrequisito,human,2021.1-ES; 2025.1-ES,
+Presentation Abstraction Control,Presentación-Abstracción-Control,human,2021.1-ES; 2025.1-ES,
+previously,antes,human,2025.1-ES,in LG titles [antes OA x-y]; cross-references also use anteriormente
+principle,principio,human,2021.1-ES; 2025.1-ES,
+principle of least astonishment,principio del menor asombro,human,2025.1-ES,
+principle of least surprise,principio de menor sorpresa,human,2021.1-ES; 2025.1-ES,
+privacy,privacidad,human,2021.1-ES; 2025.1-ES,
+procedure-oriented,orientado a procedimientos,human,2025.1-ES,
+process model,modelo de proceso,human,2021.1-ES; 2025.1-ES,also modelo de procesos
+process step,paso del proceso,ai-proposed,,new in 2027.1
+processor architecture,arquitectura del procesador,human,2021.1-ES; 2025.1-ES,
+product,producto,human,2021.1-ES; 2025.1-ES,in data modelling: products and sums
+product management,gestión de producto,human,2021.1-ES; 2025.1-ES,
+product owner,propietario de producto,human,2021.1-ES; 2025.1-ES,inconsistent in 2025.1-ES: also dueño del producto (LG 02-01)
+product-related requirement,requisito relacionado con el producto,human,2025.1-ES,
+production environment,entorno de producción,human,2021.1-ES; 2025.1-ES,
+programming,programación,human,2021.1-ES; 2025.1-ES,
+programming language,lenguaje de programación,human,2021.1-ES; 2025.1-ES,
+project goal,objetivo del proyecto,human,2021.1-ES; 2025.1-ES,
+project management,gestión de proyectos,human,2021.1-ES; 2025.1-ES,also gestión del proyecto
+project manager,jefe de proyecto,human,2021.1-ES; 2025.1-ES,
+prompt,prompt,ai-proposed,,new in 2027.1; usually kept in English in Spanish IT usage
+prompt injection,inyección de prompts,ai-proposed,,new in 2027.1; prompt usually kept in English in Spanish IT usage
+property,propiedad,human,2021.1-ES; 2025.1-ES,
+propose,proponer,human,2025.1-ES,
+protocol,protocolo,human,2025.1-ES,
+proxy,proxy,human,2025.1-ES,kept in English by translators; 2021.1-ES used: representante
+public infrastructure,infraestructura pública,ai-proposed,,new in 2027.1
+public repository,repositorio público,human,2021.1-ES; 2025.1-ES,
+purpose,propósito,human,2025.1-ES,inconsistent in 2025.1-ES: chapter 5 uses objetivo
+QA,control de calidad,human,2021.1-ES; 2025.1-ES,
+qualitative analysis,análisis cualitativo,human,2021.1-ES,
+qualitative evaluation,evaluación cualitativa,human,2025.1-ES,2021.1-ES used: valoración cualitativa (terms)
+qualities,cualidades,human,2025.1-ES,property sense (qualities of a system); 2021.1-ES used características de calidad
+qualities of a software system,cualidades de un sistema de software,human,2025.1-ES,
+quality,calidad,human,2021.1-ES; 2025.1-ES,for the property sense (qualities of a system) 2025.1-ES uses cualidad
+quality analysis,análisis de calidad,human,2025.1-ES,
+quality analysis method,método de análisis de la calidad,human,2025.1-ES,
+quality assurance,aseguramiento de la calidad,human,2021.1-ES; 2025.1-ES,as documentation target group QA rendered as control de calidad
+quality attribute,atributo de calidad,human,2021.1-ES; 2025.1-ES,
+quality characteristic,característica de calidad,human,2021.1-ES; 2025.1-ES,
+quality goal,objetivo de calidad,human,2021.1-ES,
+quality management,gestión de la calidad,human,2025.1-ES,
+quality model,modelo de calidad,human,2021.1-ES,
+quality requirement,requisito de calidad,human,2021.1-ES; 2025.1-ES,
+quality scenario,escenario de calidad,human,2021.1-ES; 2025.1-ES,
+quality tree,árbol de calidad,human,2021.1-ES,
+quantitative evaluation,evaluación cuantitativa,human,2021.1-ES,2021.1-ES terms also valoración cuantitativa
+quantitative measurement,medición cuantitativa,human,2025.1-ES,
+rate of change,tasa de cambio,human,2025.1-ES,
+real-time system,sistema en tiempo real,human,2021.1-ES; 2025.1-ES,
+realization,realización,human,2021.1-ES; 2025.1-ES,
+recognize,reconocer,human,2021.1-ES; 2025.1-ES,
+"recognize the risks, ethical and societal externalities of AI",reconocer los riesgos y las externalidades éticas y sociales de la IA,ai-proposed,,new in 2027.1 (LG 05-03)
+recommended duration,duración recomendada,human,2021.1-ES; 2025.1-ES,
+reference architecture,arquitectura de referencia,human,2021.1-ES; 2025.1-ES,
+references,referencias,human,2021.1-ES; 2025.1-ES,
+refinement,refinamiento,human,2021.1-ES; 2025.1-ES,
+registered association,asociación registrada,human,2021.1-ES; 2025.1-ES,
+regulatory body,organismo regulador,ai-proposed,,new in 2027.1
+regulatory constraint,restricción normativa,human,2025.1-ES,2021.1-ES used: factor normativo
+relate,relacionar,human,2021.1-ES; 2025.1-ES,
+relate the role of software architects to other stakeholders,relacionar el papel de los arquitectos de software con otros implicados,human,2021.1-ES; 2025.1-ES,LG 01-06; uses implicados for stakeholders
+relationship,relación,human,2021.1-ES; 2025.1-ES,
+release,versión,human,2025.1-ES,LG 03-11 (releases are easy to undo)
+release process,proceso de lanzamiento,human,2025.1-ES,2021.1-ES used: proceso de entrega
+relevance,relevancia,human,2021.1-ES; 2025.1-ES,
+relevance for examination,relevancia para el examen,human,2021.1-ES; 2025.1-ES,
+relevant terms,términos fundamentales,human,2021.1-ES; 2025.1-ES,
+reliability,fiabilidad,human,2021.1-ES; 2025.1-ES,
+remote,remoto,human,2025.1-ES,
+remote procedure call,llamada a procedimiento remoto,human,2021.1-ES; 2025.1-ES,
+repeatable build,compilación repetible,human,2025.1-ES,
+request/response,solicitud/respuesta,human,2025.1-ES,
+requirement,requisito,human,2021.1-ES; 2025.1-ES,
+requirements analyst,analista de requisitos,human,2021.1-ES; 2025.1-ES,
+requirements and constraints,requisitos y restricciones,human,2025.1-ES,
+requirements documentation,documentación de requisitos,human,2021.1-ES; 2025.1-ES,
+requirements engineer,ingeniero de requisitos,human,2021.1-ES; 2025.1-ES,
+requirements engineering,ingeniería de requisitos,human,2021.1-ES; 2025.1-ES,
+requirements manager,gestor de requisitos,human,2021.1-ES; 2025.1-ES,
+resilient,resiliente,human,2021.1-ES; 2025.1-ES,
+resource,recurso,human,2021.1-ES; 2025.1-ES,
+resource-oriented,orientado a recursos,human,2021.1-ES; 2025.1-ES,
+response,respuesta,human,2025.1-ES,
+responsibility,responsabilidad,human,2021.1-ES; 2025.1-ES,
+reuse,reutilización,human,2021.1-ES,2025.1-ES uses the verb reutilizar
+review,revisión,human,2021.1-ES; 2025.1-ES,
+revision history,historial de revisiones,human,2025.1-ES,
+risk,riesgo,human,2021.1-ES; 2025.1-ES,
+risk identification,identificación de riesgos,human,2025.1-ES,
+robust,robusto,human,2021.1-ES; 2025.1-ES,
+robustness,solidez,human,2025.1-ES,LG 03-04 (Liskov); robustness principle uses robustez
+robustness principle,principio de robustez,human,2021.1-ES; 2025.1-ES,
+role,rol,human,2021.1-ES; 2025.1-ES,also papel or función
+run-time behaviour,comportamiento en tiempo de ejecución,human,2025.1-ES,
+runtime,tiempo de ejecución,human,2021.1-ES; 2025.1-ES,
+runtime flexibility,flexibilidad de tiempo de ejecución,human,2025.1-ES,2021.1-ES used: flexibilidad en tiempo de ejecución
+runtime performance,rendimiento en tiempo de ejecución,human,2021.1-ES,
+runtime view,vista en tiempo de ejecución,human,2021.1-ES; 2025.1-ES,inconsistent in 2025.1-ES: also vista de tiempo de ejecución (LG 03-02)
+safety-critical,crítico para la seguridad,human,2021.1-ES; 2025.1-ES,
+scalability,escalabilidad,human,2025.1-ES,
+scenario,escenario,human,2021.1-ES; 2025.1-ES,
+scenario-based analysis,análisis basado en escenarios,human,2025.1-ES,
+scope,alcance,human,2021.1-ES; 2025.1-ES,
+scrutinize,examinar,human,2021.1-ES; 2025.1-ES,
+section,sección,human,2021.1-ES; 2025.1-ES,
+security,seguridad,human,2021.1-ES; 2025.1-ES,Spanish seguridad covers both security and safety
+security risk,riesgo de seguridad,ai-proposed,,new in 2027.1
+see,véase,human,2021.1-ES; 2025.1-ES,also ver
+see also,véase también,human,2025.1-ES,inconsistent in 2025.1-ES: also Vea también and the misspelling Veáse tambien
+select,seleccionar,human,2021.1-ES; 2025.1-ES,
+select and use approaches and heuristics for architecture development,seleccionar y utilizar enfoques y heurísticas para el desarrollo de la arquitectura,human,2021.1-ES; 2025.1-ES,LG 03-03
+separation of concerns,separación de asuntos de interés,human,2021.1-ES; 2025.1-ES,acronym SoC kept; 2021.1-ES also used SdAI
+sequence diagram,diagrama de secuencia,human,2021.1-ES; 2025.1-ES,
+service,servicio,human,2021.1-ES; 2025.1-ES,
+service dependency,dependencia de servicio,ai-proposed,,new in 2027.1
+service interface,interfaz de servicio,human,2025.1-ES,remote service interfaces: interfaces de servicios remotos
+Service-Level Agreement,acuerdo de nivel de servicio,ai-proposed,,new in 2027.1; acronym SLA kept
+service-oriented,orientado a servicios,human,2021.1-ES; 2025.1-ES,
+service-oriented architecture,arquitectura orientada a servicios,human,2021.1-ES; 2025.1-ES,
+shared memory,memoria compartida,human,2025.1-ES,
+short-term goal,objetivo a corto plazo,human,2021.1-ES; 2025.1-ES,
+sign-off process,proceso de aprobación,human,2021.1-ES; 2025.1-ES,
+simplicity,simplicidad,human,2021.1-ES,
+single responsibility principle,principio de responsabilidad única,human,2021.1-ES; 2025.1-ES,
+skill,competencia,human,2021.1-ES; 2025.1-ES,also aptitud or habilidad
+skill set,conjunto de habilidades,human,2025.1-ES,2021.1-ES used: competencia
+small- and medium-sized system,sistema de tamaño pequeño y mediano,human,2021.1-ES; 2025.1-ES,
+societal externality,externalidad social,ai-proposed,,new in 2027.1
+software,software,human,2021.1-ES; 2025.1-ES,kept in English by translators
+software architect,arquitecto de software,human,2021.1-ES; 2025.1-ES,
+software architecture,arquitectura de software,human,2021.1-ES; 2025.1-ES,
+software architecture and quality,arquitectura de software y calidad,human,2021.1-ES; 2025.1-ES,2021.1 chapter title
+software deployment,despliegue de software,ai-proposed,,2025.1-ES used implementación de software (ambiguous with implementation); despliegue follows deployment view/artifact in 2025.1-ES
+software development,desarrollo de software,human,2021.1-ES; 2025.1-ES,
+software system,sistema de software,human,2021.1-ES; 2025.1-ES,
+software testing,prueba de software,human,2021.1-ES; 2025.1-ES,
+software tool,herramienta de software,human,2021.1-ES; 2025.1-ES,
+SOLID principles,principios SOLID,human,2021.1-ES; 2025.1-ES,
+solution,solución,human,2021.1-ES; 2025.1-ES,
+solution pattern,patrón de solución,human,2021.1-ES; 2025.1-ES,
+solution strategy,estrategia de solución,human,2021.1-ES; 2025.1-ES,
+source code,código fuente,human,2021.1-ES; 2025.1-ES,
+specification,especificación,human,2021.1-ES; 2025.1-ES,2027.1 uses it for explicit specifications (LG 02-05)
+specification and communication,especificación y comunicación,human,2021.1-ES; 2025.1-ES,
+specification and communication of software architectures,especificación y comunicación de arquitecturas de software,human,2021.1-ES; 2025.1-ES,
+specify,especificar,human,2021.1-ES; 2025.1-ES,
+split-brain problem,problema del cerebro dividido,human,2021.1-ES; 2025.1-ES,
+staff,personal,human,2021.1-ES; 2025.1-ES,
+stakeholder,parte interesada,human,2025.1-ES,2021.1-ES used: implicado; inconsistent in 2025.1-ES: also implicado and interesado
+stakeholder concern,preocupación de las partes interesadas,human,2025.1-ES,table header: preocupación del interesado
+stakeholder interview,entrevista con las partes interesadas,human,2025.1-ES,
+stakeholder-oriented,orientado a los implicados,human,2021.1-ES; 2025.1-ES,
+standard,norma,human,2021.1-ES; 2025.1-ES,
+state machine,máquina de estado,human,2021.1-ES; 2025.1-ES,
+state machine diagram,diagrama de estado,human,2021.1-ES; 2025.1-ES,
+state of the art,estado del arte,human,2021.1-ES; 2025.1-ES,
+stateful,con estado,human,2025.1-ES,
+stateless,sin estado,human,2025.1-ES,
+statement of purpose,declaración de propósito,ai-proposed,,new in 2027.1
+static analysis,análisis estático,ai-proposed,,new in 2027.1
+static coupling,acoplamiento estático,human,2025.1-ES,
+static dependency,dependencia estática,human,2025.1-ES,
+static typing,tipos estáticos,human,2021.1-ES; 2025.1-ES,literally static types
+stepwise refinement,refinamiento gradual,human,2021.1-ES; 2025.1-ES,text reads refinamiento de forma gradual
+stimulus,estímulo,human,2025.1-ES,
+storage,almacenamiento,human,2025.1-ES,
+strategy,estrategia,human,2021.1-ES; 2025.1-ES,
+streaming,streaming,human,2025.1-ES,kept in English by translators
+structural decision,decisión estructural,human,2025.1-ES,
+structure,estructura,human,2021.1-ES; 2025.1-ES,
+"structure, duration and teaching methods","estructura, duración y métodos de enseñanza",human,2021.1-ES; 2025.1-ES,
+study time,tiempo lectivo,human,2021.1-ES; 2025.1-ES,
+sub-element,subelemento,human,2021.1-ES; 2025.1-ES,
+subject-matter expert,experto en la materia,human,2021.1-ES; 2025.1-ES,
+sum,suma,human,2025.1-ES,in data modelling: products and sums
+survey,encuesta,human,2025.1-ES,
+synchronous,sincrónico,human,2025.1-ES,
+synergy,sinergia,human,2025.1-ES,
+system,sistema,human,2021.1-ES; 2025.1-ES,
+system analysis,análisis de sistemas,human,2021.1-ES; 2025.1-ES,
+system analyst,analista de sistemas,human,2021.1-ES; 2025.1-ES,
+system architect,arquitecto de sistemas,ai-proposed,,omitted in 2025.1-ES (LG 01-06)
+system architecture,arquitectura de sistemas,ai-proposed,,bullet on system architecture omitted in 2025.1-ES (LG 01-05)
+system context,contexto del sistema,human,2021.1-ES; 2025.1-ES,
+system decomposition,descomposición del sistema,human,2021.1-ES; 2025.1-ES,
+system design,diseño del sistema,human,2021.1-ES; 2025.1-ES,
+system environment,entorno del sistema,human,2021.1-ES; 2025.1-ES,
+system vision,visión de sistema,human,2021.1-ES; 2025.1-ES,
+systemic risk,riesgo sistémico,ai-proposed,,new in 2027.1
+table of contents,contenido,human,2021.1-ES; 2025.1-ES,
+tabular representation,representación tabular,ai-proposed,,new in 2027.1
+target audience,audiencia objetivo,human,2021.1-ES; 2025.1-ES,
+target group,grupo objetivo,human,2021.1-ES; 2025.1-ES,
+task,tarea,human,2021.1-ES; 2025.1-ES,
+taxonomy,taxonomía,human,2025.1-ES,
+teaching method,método de enseñanza,human,2021.1-ES; 2025.1-ES,
+team culture,cultura del equipo,human,2021.1-ES; 2025.1-ES,
+technical architecture,arquitectura técnica,human,2021.1-ES,
+technical concept,concepto técnico,human,2021.1-ES; 2025.1-ES,
+technical context,contexto técnico,human,2021.1-ES; 2025.1-ES,
+technical documentation,documentación técnica,human,2021.1-ES; 2025.1-ES,
+technical domain,ámbito técnico,human,2025.1-ES,2021.1-ES used: dominio técnico
+technical error,error técnico,human,2025.1-ES,
+technical implementation,implementación técnica,human,2021.1-ES; 2025.1-ES,
+technical infrastructure,infraestructura técnica,human,2021.1-ES; 2025.1-ES,
+technical realization,realización técnica,human,2021.1-ES; 2025.1-ES,
+technical requirement,requisito técnico,human,2025.1-ES,
+technique,técnica,human,2021.1-ES; 2025.1-ES,
+technological constraint,limitación tecnológica,human,2025.1-ES,2021.1-ES used: restricción tecnológica
+technology architecture,arquitectura tecnológica,human,2021.1-ES; 2025.1-ES,
+technology stack,pila tecnológica,ai-proposed,,new in 2027.1
+technology trend,tendencia tecnológica,human,2021.1-ES; 2025.1-ES,
+template,plantilla,human,2021.1-ES; 2025.1-ES,
+template method,método de plantilla,human,2025.1-ES,2021.1-ES used: plantilla (Template)
+template-based documentation,documentación basada en plantillas,human,2021.1-ES; 2025.1-ES,
+temporal coupling,acoplamiento temporal,human,2021.1-ES; 2025.1-ES,
+temporal order,orden temporal,human,2021.1-ES; 2025.1-ES,
+terms and concepts,términos y conceptos,human,2021.1-ES; 2025.1-ES,
+test case,caso de prueba,human,2021.1-ES; 2025.1-ES,
+test documentation,documentación de pruebas,human,2025.1-ES,2021.1-ES used: documentación de prueba
+test result,resultado de prueba,human,2021.1-ES; 2025.1-ES,
+tester,probador,human,2021.1-ES; 2025.1-ES,
+textual,textual,human,2025.1-ES,
+textual representation,representación textual,ai-proposed,,new in 2027.1
+third-party model provider,proveedor externo de modelos,ai-proposed,,new in 2027.1
+this section is not relevant for the exam,esta sección no es relevante para el examen,human,2021.1-ES; 2025.1-ES,
+to design,diseñar,human,2021.1-ES; 2025.1-ES,verb; noun see design (diseño)
+to document,documentar,human,2021.1-ES; 2025.1-ES,verb; infinitive form avoids clash with the noun document
+to name,nombrar,human,2025.1-ES,verb; also mencionar; infinitive form avoids clash with the noun name
+to outline,exponer,human,2021.1-ES; 2025.1-ES,verb; infinitive form avoids clash with course outline
+to use,utilizar,human,2021.1-ES; 2025.1-ES,verb; also aplicar; infinitive form avoids clash with the noun use (uso)
+tool,herramienta,human,2021.1-ES; 2025.1-ES,
+tool-supported analysis,análisis asistido por herramientas,human,2025.1-ES,
+top-down,descendente,human,2021.1-ES; 2025.1-ES,
+top-down approach,enfoque descendente,human,2021.1-ES; 2025.1-ES,
+total,total,human,2021.1-ES; 2025.1-ES,
+trade-off,compensación,human,2025.1-ES,2021.1-ES used: compromiso; inconsistent in 2025.1-ES: also compromiso (LG 03-02) and concesión (LG 02-03)
+trainer,formador,human,2021.1-ES; 2025.1-ES,
+training,formación,human,2021.1-ES; 2025.1-ES,also capacitación (once)
+training course,curso de formación,human,2021.1-ES; 2025.1-ES,
+training provider,proveedor de formación,human,2021.1-ES; 2025.1-ES,
+transaction boundary,límite de transacción,ai-proposed,,new in 2027.1
+transmission protocol,protocolo de transmisión,human,2025.1-ES,
+transport channel,canal de transporte,human,2025.1-ES,
+trend,tendencia,human,2021.1-ES; 2025.1-ES,
+type safety,seguridad de tipos,human,2025.1-ES,
+type system,sistema de tipos,human,2021.1-ES; 2025.1-ES,
+UI,interfaz de usuario,human,2021.1-ES; 2025.1-ES,
+UML diagram,diagrama UML,human,2021.1-ES; 2025.1-ES,
+uncertainty,incertidumbre,human,2021.1-ES; 2025.1-ES,
+understand,comprender,human,2021.1-ES; 2025.1-ES,also entender
+understand and explain qualities of a software system,comprender y explicar las cualidades de un sistema de software,human,2025.1-ES,LG 02-03
+understand and explain the goals and benefits of software architecture,comprender y explicar los objetivos y beneficios de la arquitectura de software,human,2021.1-ES; 2025.1-ES,LG 01-02
+understand definitions of software architecture,entender las definiciones de la arquitectura de software,human,2025.1-ES,LG 01-01
+understand stakeholder concerns,comprender las preocupaciones de las partes interesadas,human,2025.1-ES,LG 02-01
+understand the tasks and responsibilities of software architects,comprender las tareas y responsabilidades de los arquitectos de software,human,2021.1-ES; 2025.1-ES,LG 01-04
+understand the technical implementation of a solution,comprender la implementación técnica de una solución,ai-proposed,,LG 06-02; 2025.1-ES kept the 2021.1 title Conocer los fundamentos de la implementación técnica de una solución
+understandability,capacidad de ser comprendido,human,2021.1-ES; 2025.1-ES,
+understanding,comprensión,human,2021.1-ES; 2025.1-ES,R2 category
+unexpected situation,situación inesperada,human,2025.1-ES,
+uniformity,uniformidad,human,2021.1-ES; 2025.1-ES,
+unit testing,pruebas unitarias,ai-proposed,,prerequisite bullet on testing approaches is missing in 2025.1-ES
+usability,usabilidad,human,2021.1-ES; 2025.1-ES,
+usage authorization,autorización de uso,human,2021.1-ES; 2025.1-ES,
+usage license,licencia de uso,human,2021.1-ES; 2025.1-ES,
+use and risks of artificial intelligence,uso y riesgos de la inteligencia artificial,ai-proposed,,new in 2027.1
+use of AI,uso de la IA,ai-proposed,,new in 2027.1
+use of business perspective,uso de la perspectiva de negocio,ai-proposed,,new in 2027.1 (LG 03-10)
+user interface,interfaz de usuario,human,2021.1-ES; 2025.1-ES,
+user-interface view,vista de la interfaz de usuario,human,2025.1-ES,
+verbal communication,comunicación verbal,human,2021.1-ES; 2025.1-ES,
+verification,verificación,ai-proposed,,new in 2027.1
+verification approach,enfoque de verificación,ai-proposed,,new in 2027.1
+verification of AI-generated artifacts,verificación de artefactos generados por IA,ai-proposed,,new in 2027.1 (LG 05-02)
+verify,verificar,human,2025.1-ES,
+version control,control de versiones,human,2025.1-ES,
+view,vista,human,2021.1-ES; 2025.1-ES,
+view-based architecture development,desarrollo de arquitectura basada en vistas,human,2021.1-ES; 2025.1-ES,
+visitor,visitante,human,2021.1-ES; 2025.1-ES,
+web application,aplicación web,human,2021.1-ES; 2025.1-ES,
+web service,servicio web,human,2021.1-ES; 2025.1-ES,
+what does a foundation level training convey,¿qué aporta una formación de Foundation Level?,human,2025.1-ES,2021.1-ES used: ¿Qué aporta una Formación a Foundation Level?
+what does this curriculum contain,¿qué contiene este plan de estudios?,human,2025.1-ES,
+white box,caja blanca,human,2021.1-ES; 2025.1-ES,
+workflow management,gestión del flujo de trabajo,human,2021.1-ES; 2025.1-ES,
+working copy,copia de trabajo,human,2021.1-ES; 2025.1-ES,
+written communication,comunicación escrita,human,2021.1-ES; 2025.1-ES,

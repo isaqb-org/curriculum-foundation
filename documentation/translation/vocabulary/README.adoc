@@ -1,0 +1,50 @@
+= Reference Vocabularies
+
+Reference vocabularies for the AI-supported translation of the CPSA-F curriculum, one file per target language, with English as key.
+See link:../translation-concept.adoc[translation concept], section "Reference Vocabulary".
+
+Check the files with `python3 ../tools/check-vocabulary.py`.
+
+== Files
+
+[cols="2,1,3,2,2",options="header"]
+|===
+| File | Target | Human sources | Terms | Extracted
+
+| `en-es.csv` | `es` | 2025.1-rev2-ES (primary), 2021.1-ES | 829 (734 human, 95 ai-proposed) | 2026-12-25
+| `en-pt.csv` | `pt-BR` | 2021.1-PT | 825 (605 human, 220 ai-proposed) | 2026-12-25
+| `keep-as-is.csv` | all | – | 61 names and acronyms kept in English | 2026-12-25
+|===
+
+The human translations are archived in link:../sources/README.adoc[`../sources/`]. EN and DE come from the git tags `2021.1-rev0` and `2025.1-rev2`.
+Terms that only occur in the 2027.1 draft are included as `ai-proposed` with the note "new in 2027.1".
+
+== How the vocabularies were built
+
+* EN and the human translation were paired learning goal by learning goal (EN "LG xx-yy", ES/PT "OA xx-yy").
+* Every `human` entry was checked against the source text. Misses were checked by hand; they are phrases split across table columns or shared-word constructions.
+* Where 2021 and 2025 differ (ES), 2025 wins; the 2021 term is in `note`.
+* Where a human translation is inconsistent, the most frequent form was chosen; the others are in `note`.
+* German was consulted where the English meaning was ambiguous, e.g. to keep _cross-cutting concern_ (Querschnittsthema) and _cross-cutting concept_ (Querschnittskonzept) apart.
+
+== Provisional rule: clear mistranslations are corrected
+
+Where a human translation is clearly wrong, its term is *not* copied. The entry contains the corrected term with status `ai-proposed`, and `note` records the human wording.
+Examples from 2021.1-PT: _evolutionary architecture_ ("arquitetura orientada a modelos"), _table of contents_ ("Índice remissivo"), _business owner_ ("empresário"), _sign-off process_ ("cancelamento de assinatura").
+Examples from 2025.1-ES: titles carried over unchanged from 2021.1 (chapter 5, LG 04-01, 04-06, 06-02), text missing in the translation (_energy efficiency_ in LG 01-02 and 03-10).
+
+This rule is pending confirmation by the FLWG (issue #876). Reverting to "human term always wins" means swapping `es`/`pt` with the term in `note` for the affected `ai-proposed` entries.
+
+== Notes for the DeepL export
+
+* Very short or ambiguous entries are kept for human reviewers but should *not* be uploaded to DeepL, because DeepL ignores context and part of speech. Examples: `IT` → `TI` (would match the pronoun "it"), `design` → `projeto`, single verbs like `use`, `know`, `apply`. The export script filters them.
+* In `en-es.csv`, verbs that are also nouns are entered as infinitives (`to document`, `to design`) for the same reason.
+* Different EN terms may share one target term (e.g. _assess_ / _evaluate_ → _avaliar_). DeepL allows that; reviewers should be aware of it.
+
+== Known weaknesses of the human sources
+
+2021.1-PT::
+Spanish and Italian leftovers ("Los siguientes temas y conceptos no forman parte del CPSA-F"), some European Portuguese forms (libertação, factores), _stakeholder_ kept in English 12 times and translated 6 times, _design_ mostly "projeto" (collides with _project_).
+
+2025.1-ES::
+_stakeholder_ as "partes interesadas" (23×) and "implicados" (12×); _cross-cutting concern_ and _cross-cutting concept_ both mostly "conceptos transversales"; _deployment_ partly "implementación" (collides with _implementation_); several learning goal titles still from 2021.1.

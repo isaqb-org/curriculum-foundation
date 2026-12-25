@@ -1,0 +1,826 @@
+en,pt,status,source,note
+abstraction,abstração,human,2021.1-PT,
+abstraction layer,camada de abstração,human,2021.1-PT,
+acceptance testing,teste de aceitação,ai-proposed,,new in 2025.1
+accessibility,acessibilidade,human,2021.1-PT,
+achieve,atingir,human,2021.1-PT,also alcançar
+activity,atividade,human,2021.1-PT,
+activity diagram,diagrama de atividade,human,2021.1-PT,
+adaptability,adaptabilidade,human,2021.1-PT,
+adapter,adaptador,human,2021.1-PT,
+address space,espaço de endereçamento,human,2021.1-PT,
+administrator,administrador,human,2021.1-PT,
+Advanced Level,Advanced Level,ai-proposed,,new in 2027.1 (kept in English like Foundation Level)
+Advanced Level module,módulo Advanced Level,ai-proposed,,new in 2027.1
+advantages and disadvantages,vantagens e desvantagens,ai-proposed,,new in 2027.1
+afferent coupling,acoplamento aferente,ai-proposed,,new in 2025.1
+agile,ágil,human,2021.1-PT,
+AI,IA,ai-proposed,,new in 2027.1
+AI agent,agente de IA,ai-proposed,,new in 2027.1
+AI-assisted architecture,arquitetura assistida por IA,ai-proposed,,new in 2027.1
+AI-based system,sistema baseado em IA,ai-proposed,,new in 2027.1
+AI-generated artifact,artefato gerado por IA,ai-proposed,,new in 2027.1
+AI-generated output,saída gerada por IA,ai-proposed,,new in 2027.1
+algorithm,algoritmo,human,2021.1-PT,
+alignment with target groups,alinhamento com públicos-alvo,ai-proposed,,new in 2025.1
+analysis,análise,human,2021.1-PT,
+analysis and assessment,análise e avaliação,ai-proposed,,new in 2025.1 (short chapter title)
+analysis and assessment of software architectures,análise e avaliação de arquiteturas de software,ai-proposed,,new in 2025.1 (chapter title)
+analysis method,método de análise,ai-proposed,,new in 2025.1
+analyze,analisar,human,2021.1-PT,
+append-only store,armazenamento append-only,ai-proposed,,2021.1-PT: loja apenas de anexos (mistranslation)
+application,aplicação,human,2021.1-PT,also aplicativo (web applications -> aplicativos da web)
+application landscape,panorama de aplicações,ai-proposed,,2021.1-PT garbled: aplicativos landscape
+apply,aplicar,human,2021.1-PT,
+approach,abordagem,human,2021.1-PT,
+appropriateness,adequação,human,2021.1-PT,
+approval process,processo de aprovação,human,2021.1-PT,
+Archimate,ArchiMate,ai-proposed,,2021.1-PT wrote Arquimate; product name must stay
+architect,arquiteto,human,2021.1-PT,
+architectural activity,atividade de arquitetura,ai-proposed,,new in 2025.1
+architectural context,contexto arquitetural,human,2021.1-PT,
+architectural decision,decisão de arquitetura,human,2021.1-PT,inconsistent in 2021.1-PT: also decisão arquitetural
+architectural domain,domínio de arquitetura,human,2021.1-PT,
+architectural pattern,padrão de arquitetura,human,2021.1-PT,inconsistent in 2021.1-PT: also padrão arquitetural and padrão arquitetônico
+architectural tactic,tática de projeto arquitetural,human,2021.1-PT,tática arquitetural would be shorter
+architectural view,visão arquitetural,human,2021.1-PT,inconsistent in 2021.1-PT: also visão de arquitetura
+architecture,arquitetura,human,2021.1-PT,
+architecture analysis,análise de arquitetura,ai-proposed,,new in 2025.1
+architecture assessment,avaliação de arquitetura,ai-proposed,,new in 2025.1
+architecture board,conselho de arquitetura,human,2021.1-PT,
+architecture decision,decisão de arquitetura,human,2021.1-PT,inconsistent in 2021.1-PT: also decisão arquitetural
+Architecture Decision Record,Architecture Decision Record,human,2021.1-PT,kept in English by translators (Architecture-Decision-Records)
+architecture design,projeto de arquitetura,human,2021.1-PT,
+architecture development,desenvolvimento de arquiteturas,human,2021.1-PT,
+architecture documentation,documentação de arquitetura,human,2021.1-PT,
+architecture domain,domínio de arquitetura,human,2021.1-PT,
+architecture metric,métrica de arquitetura,ai-proposed,,new in 2025.1
+architecture model,modelo de arquitetura,human,2021.1-PT,
+architecture pattern,padrão de arquitetura,human,2021.1-PT,
+Architecture Trade-Off Analysis Method,Architecture Trade-Off Analysis Method,ai-proposed,,new in 2025.1 (method name; ATAM kept)
+architecture view,visão de arquitetura,human,2021.1-PT,
+architecture work,trabalho de arquitetura,ai-proposed,,new in 2025.1
+artifact,artefato,human,2021.1-PT,
+artificial intelligence,inteligência artificial,ai-proposed,,new in 2027.1
+aspect,aspecto,human,2021.1-PT,
+assess,avaliar,human,2021.1-PT,
+assessment,avaliação,human,2021.1-PT,
+assumption,suposição,human,2021.1-PT,
+asynchronous,assíncrono,ai-proposed,,new in 2025.1
+authentication mechanism,mecanismo de autenticação,ai-proposed,,new in 2027.1
+automated deployment,implantação automatizada,ai-proposed,,new in 2025.1
+automated test,teste automatizado,ai-proposed,,new in 2027.1
+availability,disponibilidade,human,2021.1-PT,quality attribute and staff availability
+basic concepts of software architecture,conceitos básicos de arquitetura de software,human,2021.1-PT,chapter 1 title
+batch,lote,human,2021.1-PT,2025.1 interface characteristic Batch
+batch process,processo em lote,human,2021.1-PT,
+be able to,ser capaz de,human,2021.1-PT,
+being able to,ser capaz de,human,2021.1-PT,R1 category
+benefit,benefício,human,2021.1-PT,
+benefits of software architecture,benefícios da arquitetura de software,ai-proposed,,new in 2025.1 (relevant term)
+binary,binário,ai-proposed,,new in 2025.1
+black box,caixa-preta,human,2021.1-PT,2021.1-PT adds (Blackbox)
+blackboard,quadro negro,human,2021.1-PT,pattern name
+blockchain,blockchain,human,2021.1-PT,kept in English by translators (Blockchain)
+bottom-up,bottom-up,human,2021.1-PT,kept in English by translators
+bottom-up approach,abordagem bottom-up,human,2021.1-PT,
+broadcast,broadcast,ai-proposed,,new in 2025.1; kept in English
+broker,corretor,human,2021.1-PT,pattern name; Broker is often kept in English in pt-BR
+budget,orçamento,human,2021.1-PT,
+buffer time,tempo de reserva,ai-proposed,,new in 2027.1
+building block,bloco de construção,human,2021.1-PT,sometimes followed by (building blocks) in 2021.1-PT
+building block view,visão de blocos de construção,human,2021.1-PT,2025.1 spelling
+building-block structure,estrutura dos blocos de construção,human,2021.1-PT,
+building-block view,visão de blocos de construção,human,2021.1-PT,
+burden of proof,ônus da prova,human,2021.1-PT,
+business analyst,analista de negócios,human,2021.1-PT,
+business and process architecture,arquitetura de negócios ou processos,human,2021.1-PT,
+business component,componente de negócio,ai-proposed,,new in 2027.1
+business context,contexto comercial,human,2021.1-PT,contexto de negócio also common
+business domain,domínio de negócio,ai-proposed,,new in 2027.1
+business event,evento de negócio,ai-proposed,,new in 2027.1
+business intelligence,inteligência de negócios,human,2021.1-PT,
+business model,modelo de negócio,human,2021.1-PT,
+business object,objeto de negócio,ai-proposed,,new in 2027.1
+business objective,objetivo de negócio,ai-proposed,,new in 2027.1
+business owner,responsável pelo negócio,ai-proposed,,2021.1-PT: empresário (means entrepreneur); DE Fachbereich
+business perspective,perspectiva de negócio,ai-proposed,,new in 2027.1
+business problem,problema empresarial,human,2021.1-PT,
+business process,processo de negócio,human,2021.1-PT,
+business requirement,requisito de negócio,ai-proposed,,new in 2027.1
+business role,papel de negócio,ai-proposed,,new in 2027.1
+business rule,regra de negócio,ai-proposed,,new in 2027.1
+business term,termo de negócio,ai-proposed,,new in 2027.1
+business-critical,crítico do ponto de vista de negócios,human,2021.1-PT,
+business-process-modeling-notation,notação de modelagem de processos de negócios,human,2021.1-PT,BPMN
+caching,armazenamento em cache,human,2021.1-PT,
+call by reference,chamada por referência,human,2021.1-PT,
+call by value,chamada por valor,human,2021.1-PT,
+capability,capacidade,ai-proposed,,new in 2027.1
+causality,causalidade,human,2021.1-PT,
+certificate,certificação,human,2021.1-PT,rendered as certificação in 2021.1-PT
+certification,certificação,human,2021.1-PT,
+certification examination,exame de certificação,human,2021.1-PT,
+certification program,programa de certificação,human,2021.1-PT,
+changeability,modificabilidade,human,2021.1-PT,
+channel,canal,human,2021.1-PT,
+chapter,capítulo,human,2021.1-PT,
+checklist,lista de verificação,human,2021.1-PT,2021.1-PT adds (checklists)
+clarify,esclarecer,human,2021.1-PT,
+class diagram,diagrama de classe,human,2021.1-PT,
+clean architecture,clean architecture,ai-proposed,,new in 2025.1; kept in English like Onion/Hexagonal Architecture
+client-server system,sistema cliente/servidor,human,2021.1-PT,
+closure of operations,encerramento de operações,human,2021.1-PT,literal rendering
+cloud,nuvem,ai-proposed,,new in 2025.1 (technology trend)
+code review,revisão de código,ai-proposed,,new in 2025.1
+coding agent,agente de codificação,ai-proposed,,new in 2027.1
+cohesion,coesão,human,2021.1-PT,
+combinator,combinador,human,2021.1-PT,
+Command-Query-Responsibility-Segregation,Command-Query-Responsibility-Segregation,human,2021.1-PT,kept in English by translators
+commitment,empenho,human,2021.1-PT,
+commonality,ponto em comum,ai-proposed,,new in 2025.1 (2021 used similarities -> similaridades)
+communicate,comunicar,human,2021.1-PT,
+communication,comunicação,human,2021.1-PT,
+company culture,cultura da empresa,human,2021.1-PT,
+complexity,complexidade,human,2021.1-PT,
+complexity reduction,redução da complexidade,ai-proposed,,new in 2025.1 (2021.1-PT: reduzir a complexidade)
+compliance,conformidade,human,2021.1-PT,
+component,componente,human,2021.1-PT,
+component diagram,diagrama de componentes,human,2021.1-PT,
+component view,visão de componentes,human,2021.1-PT,
+composite-structure diagram,diagrama de estrutura composta,human,2021.1-PT,
+composition,composição,human,2021.1-PT,
+comprehend,compreender,human,2021.1-PT,
+concept,conceito,human,2021.1-PT,
+conceptual integrity,integridade conceitual,human,2021.1-PT,
+concern,preocupação,human,2021.1-PT,stakeholder concerns -> preocupações; separation of concerns -> separação de preocupações
+concurrency,simultaneidade,human,2021.1-PT,concorrência also common in pt-BR
+configurability,configurabilidade,human,2021.1-PT,
+conformance,conformidade,ai-proposed,,new in 2025.1 (same pt as compliance)
+consequence,consequência,human,2021.1-PT,
+consider,considerar,human,2021.1-PT,
+consistency,consistência,human,2021.1-PT,
+consistency criteria,critérios de consistência,human,2021.1-PT,
+consistent environment,ambiente consistente,ai-proposed,,new in 2025.1
+constraint,restrição,human,2021.1-PT,
+consumer,consumidor,human,2021.1-PT,
+container,contêiner,ai-proposed,,new in 2025.1
+content,conteúdo,human,2021.1-PT,table header
+contents may be part of the examination,os conteúdos podem ser examinados,human,2021.1-PT,R2 exam relevance
+contents will be part of the examination,os conteúdos serão examinados,human,2021.1-PT,R1 exam relevance
+contents will not be part of examination,os conteúdos não serão examinados,human,2021.1-PT,R3 exam relevance
+context,contexto,human,2021.1-PT,
+context diagram,diagrama de contexto,human,2021.1-PT,
+context view,visão de contexto,human,2021.1-PT,
+continuous integration,integração contínua,ai-proposed,,new in 2027.1
+contract issue,questão contratual,human,2021.1-PT,
+Conway's law,lei de Conway,ai-proposed,,new in 2025.1
+cooperation agreement,acordo de cooperação,human,2021.1-PT,
+copyright,direitos autorais,human,2021.1-PT,
+correctness,corretude,human,2021.1-PT,
+cost-benefit analysis,análise de custo-benefício,ai-proposed,,new in 2025.1
+coupling,acoplamento,human,2021.1-PT,
+course,curso,human,2021.1-PT,
+course outline,estrutura detalhada do curso,human,2021.1-PT,
+creation,criação,human,2021.1-PT,
+cross-cutting concept,conceito transversal,human,2021.1-PT,sometimes followed by (cross-cutting) in 2021.1-PT
+cross-cutting concern,preocupação transversal,ai-proposed,,new in 2025.1; consistent with concern -> preocupação; alternative interesse transversal
+current version,versão atual,human,2021.1-PT,
+current version and public repository,versão atual e repositório público,human,2021.1-PT,section heading
+curriculum,programa,human,2021.1-PT,title page keeps Syllabus; currículo not used
+customer,cliente,human,2021.1-PT,
+cyclomatic complexity,complexidade ciclomática,human,2021.1-PT,2021.1-PT: complexidade (ciclomática)
+data,dados,human,2021.1-PT,
+data center,data center,human,2021.1-PT,kept in English by translators
+data flow,fluxo de dados,human,2021.1-PT,
+data model,modelo de dados,ai-proposed,,new in 2025.1
+data modelling,modelagem de dados,ai-proposed,,new in 2025.1
+data protection,proteção de dados,human,2021.1-PT,
+data structure,estrutura de dados,human,2021.1-PT,
+data type,tipo de dados,human,2021.1-PT,
+data warehouse,data warehouse,human,2021.1-PT,kept in English by translators (Data Warehouse)
+database,base de dados,human,2021.1-PT,banco de dados more common in pt-BR
+decide,decidir,human,2021.1-PT,
+decision support,suporte a decisões,human,2021.1-PT,
+decision-making,tomada de decisão,human,2021.1-PT,
+declaration,declaração,human,2021.1-PT,
+declarative programming,programação declarativa,human,2021.1-PT,
+decomposition,decomposição,human,2021.1-PT,
+decouple,desacoplar,human,2021.1-PT,also dissociar
+deepen,aprofundar,human,2021.1-PT,
+define,definir,human,2021.1-PT,
+definition,definição,human,2021.1-PT,
+degradation of critical skills,degradação de habilidades críticas,ai-proposed,,new in 2027.1
+delegate,delegar,ai-proposed,,new in 2027.1
+delegation,delegação,human,2021.1-PT,
+dependency,dependência,human,2021.1-PT,
+dependency injection,injeção de dependência,human,2021.1-PT,
+dependency inversion principle,princípio de inversão de dependência,human,2021.1-PT,also Princípio da Dependência-Inversão in OA 2-5
+depict,descrever,human,2021.1-PT,LG 3-5
+deployment,implantação,human,2021.1-PT,inconsistent in 2021.1-PT: also distribuição
+deployment artifact,artefato de implantação,human,2021.1-PT,
+deployment diagram,diagrama de implantação,human,2021.1-PT,
+deployment view,visão de implantação,human,2021.1-PT,inconsistent in 2021.1-PT: also visão de distribuição
+deployment/integration,distribuição/integração,human,2021.1-PT,
+describe,descrever,human,2021.1-PT,
+description,descrição,human,2021.1-PT,
+design,projeto,human,2021.1-PT,noun; inconsistent in 2021.1-PT: also design/concepção/desenho; verb: projetar; collides with project -> projeto
+design and development,projeto e desenvolvimento,human,2021.1-PT,short chapter title in duration table
+design and development of software architectures,projeto e desenvolvimento de arquiteturas de software,human,2021.1-PT,chapter title
+design approach,abordagem de projeto,human,2021.1-PT,2021.1-PT: abordagens do projeto
+design construct,construção de desenho,human,2021.1-PT,awkward rendering
+design decision,decisão de projeto,human,2021.1-PT,
+design model,modelo de design,human,2021.1-PT,design kept in English here
+design pattern,padrão de projeto,ai-proposed,,new in 2025.1 (established pt-BR term for GoF patterns)
+design principle,princípio de projeto,human,2021.1-PT,inconsistent in 2021.1-PT: also princípio de concepção
+design technique,técnica de projeto,ai-proposed,,new in 2025.1
+determine,determinar,human,2021.1-PT,
+developer,desenvolvedor,human,2021.1-PT,
+development approach,abordagem de desenvolvimento,human,2021.1-PT,
+development process,processo de desenvolvimento,human,2021.1-PT,
+development team,equipe de desenvolvimento,human,2021.1-PT,
+diagram,diagrama,human,2021.1-PT,
+dictionary,dicionário,human,2021.1-PT,
+differentiate,diferenciar,human,2021.1-PT,
+disclosure,divulgação,ai-proposed,,new in 2027.1
+discuss,discutir,human,2021.1-PT,
+disposable infrastructure,infraestrutura descartável,ai-proposed,,new in 2025.1
+distinction between interface and implementation,distinção entre interface e implementação,ai-proposed,,new in 2025.1
+distinguish,distinguir,human,2021.1-PT,
+distributed application,aplicação distribuída,human,2021.1-PT,
+distributed system,sistema distribuído,human,2021.1-PT,
+distribution,distribuição,human,2021.1-PT,
+document,documentar,human,2021.1-PT,verb; noun: documento
+documentation,documentação,human,2021.1-PT,
+documentation format,formato de documentação,human,2021.1-PT,
+domain,domínio,human,2021.1-PT,
+domain logic,lógica do domínio,human,2021.1-PT,
+domain object,objeto de domínio,human,2021.1-PT,
+domain-driven design,projeto orientado a domínio,human,2021.1-PT,inconsistent in 2021.1-PT: also projeto orientado por domínio
+domain-related,relacionado a domínios,human,2021.1-PT,
+driving factor,fator de condução,human,2021.1-PT,awkward; fator determinante would read better
+duration,duração,human,2021.1-PT,Duration: 120 min. -> Duração: 120 min.
+dynamic coupling,acoplamento dinâmico,ai-proposed,,new in 2025.1
+dynamic dependency,dependência dinâmica,ai-proposed,,new in 2025.1
+dynamic typing,tipagem dinâmica,human,2021.1-PT,
+dynamic view,visão dinâmica,human,2021.1-PT,
+easy to extend,fácil de estender,human,2021.1-PT,
+easy to learn,fácil de aprender,human,2021.1-PT,
+easy to use,fácil de usar,human,2021.1-PT,
+edge case,caso limite,ai-proposed,,new in 2027.1
+education and certification program,programa de treinamento e certificação,human,2021.1-PT,
+efferent coupling,acoplamento eferente,ai-proposed,,new in 2025.1
+efficiency,eficiência,human,2021.1-PT,
+embedded system,sistema embarcado,human,2021.1-PT,
+encapsulation,encapsulamento,human,2021.1-PT,
+energy efficiency,eficiência energética,ai-proposed,,new in 2025.1
+enterprise architect,arquiteto corporativo,human,2021.1-PT,
+enterprise IT architecture,arquitetura de TI corporativa,human,2021.1-PT,
+entity,entidade,ai-proposed,,new in 2025.1
+entity-relationship diagram,diagrama entidade-relacionamento,ai-proposed,,new in 2025.1
+environment,ambiente,human,2021.1-PT,
+error,erro,human,2021.1-PT,
+error cluster,agrupamento de erros,human,2021.1-PT,
+error handling,tratamento de erros,human,2021.1-PT,
+escalation path,caminho de escalonamento,ai-proposed,,new in 2027.1
+essentials,fundamentos,ai-proposed,,new in 2027.1 (i18n label :basics:)
+ethical,ético,ai-proposed,,new in 2027.1
+evaluate,avaliar,human,2021.1-PT,
+evaluation,avaliação,human,2021.1-PT,
+event,evento,human,2021.1-PT,
+event flow,fluxo de eventos,ai-proposed,,new in 2027.1
+event log,log de eventos,ai-proposed,,new in 2025.1
+event sourcing,event sourcing,ai-proposed,,2021.1-PT: fonte de eventos (literal and misleading); usually kept in English
+evolution,evolução,human,2021.1-PT,
+evolutionary architecture,arquitetura evolutiva,ai-proposed,,2021.1-PT mistranslated as arquitetura orientada a modelos
+exam,exame,human,2021.1-PT,
+examination,exame,human,2021.1-PT,
+example,exemplo,human,2021.1-PT,
+examples,exemplos,human,2021.1-PT,chapter title in duration table
+examples of software architectures,exemplos de arquiteturas de software,human,2021.1-PT,chapter title
+excellence,excelência,ai-proposed,,new in 2025.1
+exception,exceção,human,2021.1-PT,
+exception handling,tratamento de exceções,human,2021.1-PT,
+exercise,exercício,human,2021.1-PT,
+exercises,tempo de exercícios,human,2021.1-PT,label in chapter header (Exercises: 60 min. -> Tempo de exercícios: 60 min.)
+expect errors,esperar erros,ai-proposed,,2021.1-PT: Erros de expectativa (mistranslation)
+explain,explicar,human,2021.1-PT,
+explicit statement,declaração explícita,human,2021.1-PT,
+extensibility,expansibilidade,human,2021.1-PT,extensibilidade more common in pt-BR
+external actor,ator externo,ai-proposed,,new in 2027.1
+external interface,interface externa,human,2021.1-PT,
+externality,externalidade,ai-proposed,,new in 2027.1
+externalization of dependencies,externalização de dependências,human,2021.1-PT,
+facade,fachada,human,2021.1-PT,inconsistent in 2021.1-PT: also Facade
+factor,fator,human,2021.1-PT,one occurrence of pt-PT factor
+feedback,feedback,human,2021.1-PT,kept in English by translators
+feedback loop,ciclo de feedback,ai-proposed,,new in 2025.1
+filter,filtro,human,2021.1-PT,
+flow chart,fluxograma,human,2021.1-PT,
+forbidden action,ação proibida,ai-proposed,,new in 2027.1
+formal education,formação educacional,human,2021.1-PT,
+formal method,método formal,ai-proposed,,new in 2027.1
+formal review,revisão formal,human,2021.1-PT,
+formality,formalidade,human,2021.1-PT,
+formerly,anteriormente,human,2021.1-PT,
+formulate,formular,human,2021.1-PT,
+framework,framework,human,2021.1-PT,kept in English by translators; once rendered estruturas in OA 2-3
+fulfil,cumprir,human,2021.1-PT,fulfil requirements of documentation; meet requirements -> atender
+fulfilling requirements through architecture,atendimento de requisitos por meio da arquitetura,ai-proposed,,new in 2025.1 (LG 03-01 title)
+function call,chamada de função,ai-proposed,,new in 2025.1
+functional architecture,arquitetura funcional,human,2021.1-PT,
+functional programming,programação funcional,human,2021.1-PT,
+functional requirement,requisito funcional,human,2021.1-PT,
+functional safety,segurança funcional,ai-proposed,,new in 2025.1
+functionality,funcionalidade,human,2021.1-PT,
+functionally complete,funcionalmente completo,human,2021.1-PT,
+further development,desenvolvimento,human,2021.1-PT,also called maintenance or evolution
+further reading,leitura complementar,human,2021.1-PT,
+generalization,generalização,human,2021.1-PT,
+generative AI,IA generativa,ai-proposed,,new in 2025.1
+generic data type,tipo de dados genérico,human,2021.1-PT,
+German law,lei alemã,human,2021.1-PT,
+global analysis,análise global,human,2021.1-PT,
+global state,estado global,ai-proposed,,2021.1-PT: status global
+global variable,variável global,human,2021.1-PT,
+goal,objetivo,human,2021.1-PT,
+Goodhart's law,lei de Goodhart,ai-proposed,,new in 2025.1
+group of authors,grupo de autores,human,2021.1-PT,
+guideline,diretriz,human,2021.1-PT,
+hard to misuse,difícil de usar indevidamente,human,2021.1-PT,
+hardware abstraction layer,camada de abstração de hardware,human,2021.1-PT,
+hardware architecture,arquitetura de hardware,human,2021.1-PT,
+hardware developer,desenvolvedor de hardware,ai-proposed,,2021.1-PT: desenvolvimento de hardware (mistranslation)
+hardware-related system,sistema relacionado a hardware,human,2021.1-PT,
+hardware/software codesign,codesign de hardware/software,ai-proposed,,2021.1-PT: projeto de código de hardware/software (mistranslation)
+hash table,tabela hash,human,2021.1-PT,
+heuristic,heurística,human,2021.1-PT,
+hexagonal architecture,hexagonal architecture,human,2021.1-PT,kept in English by translators (Hexagonal-Architecture)
+high cohesion,alta coesão,human,2021.1-PT,
+higher programming language,linguagem de programação de alto nível,ai-proposed,,2021.1-PT garbled: alto nível de linguagem de programação
+homogeneity,homogeneidade,human,2021.1-PT,
+human-readable,legível por humanos,ai-proposed,,new in 2025.1
+identify,identificar,human,2021.1-PT,name (verb in LG 2-1) -> nomear
+illustrate,ilustrar,human,2021.1-PT,
+immutable infrastructure,infraestrutura imutável,ai-proposed,,new in 2025.1
+imperative programming,programação imperativa,human,2021.1-PT,
+implement,implementar,human,2021.1-PT,
+implementation,implementação,human,2021.1-PT,
+implicit assumption,suposição implícita,human,2021.1-PT,
+importance of data and data models,importância dos dados e dos modelos de dados,ai-proposed,,new in 2025.1 (LG 01-07 title)
+important notice,nota importante,human,2021.1-PT,
+improvement,melhoria,ai-proposed,,new in 2025.1
+inbound dependency,dependência de entrada,human,2021.1-PT,
+incoming dependency,dependência de entrada,ai-proposed,,new in 2027.1 (same as inbound dependency)
+incremental design,projeto incremental,human,2021.1-PT,
+influencing factor,fator de influência,human,2021.1-PT,inconsistent in 2021.1-PT: also fator influenciador
+information architecture,arquitetura de informação,human,2021.1-PT,
+information hiding,ocultação de informação,human,2021.1-PT,
+information ownership,propriedade da informação,ai-proposed,,new in 2027.1
+information system,sistema de informação,human,2021.1-PT,
+information technology,Tecnologia da Informação,human,2021.1-PT,
+information view,visão de informação,ai-proposed,,new in 2025.1
+infrastructure,infraestrutura,human,2021.1-PT,
+infrastructure architecture,arquitetura de infraestrutura,human,2021.1-PT,
+inheritance,herança,human,2021.1-PT,
+installation time,tempo de instalação,human,2021.1-PT,
+integration,integração,human,2021.1-PT,
+integration and messaging patterns,integração e padrões de mensagens,human,2021.1-PT,
+integrity,integridade,human,2021.1-PT,
+interaction,interação,human,2021.1-PT,
+interdependency,interdependência,human,2021.1-PT,
+interface,interface,human,2021.1-PT,
+interface segregation principle,princípio de segregação da interface,human,2021.1-PT,
+interface table,tabela de interfaces,ai-proposed,,new in 2027.1
+interfacing pattern,padrão de interface,human,2021.1-PT,
+internal interface,interface interna,human,2021.1-PT,
+interpreter,intérprete,human,2021.1-PT,
+interview,entrevista,ai-proposed,,new in 2025.1
+introduction,introdução,human,2021.1-PT,
+invalidation,invalidação,ai-proposed,,new in 2025.1
+IP risk,risco de propriedade intelectual,ai-proposed,,new in 2027.1
+issue,questão,human,2021.1-PT,also for contract/compliance issues; GitHub issues: see issue tracker
+issue tracker,rastreador de issues,ai-proposed,,2021.1-PT: rastreador de edições públicas (mistranslation)
+IT,TI,human,2021.1-PT,Tecnologia da Informação
+IT operator,operador de TI,human,2021.1-PT,
+IT system,sistema de TI,human,2021.1-PT,
+iteration,iteração,human,2021.1-PT,
+iterative approach,procedimento iterativo,human,2021.1-PT,
+iterative design,projeto iterativo,human,2021.1-PT,
+justify,justificar,human,2021.1-PT,
+know,conhecer,human,2021.1-PT,inconsistent in 2021.1-PT: also saber (R3 Knowing)
+knowing,saber,human,2021.1-PT,R3 category
+labor-market pressure,pressão sobre o mercado de trabalho,ai-proposed,,new in 2027.1
+layer,camada,human,2021.1-PT,pattern name Layers -> Camadas
+learning goal,objetivo de aprendizagem,human,2021.1-PT,
+learning goal not found,objetivo de aprendizagem não encontrado,ai-proposed,,new in 2025.1 (title of LG 04-04; intentional joke)
+learning goals and relevance for the examination,objetivos de aprendizagem e relevância para o exame,human,2021.1-PT,section heading
+learning-goal category,categoria do objetivo de aprendizagem,human,2021.1-PT,table header
+legal constraint,restrição legal,human,2021.1-PT,
+legal entity,pessoa jurídica,human,2021.1-PT,
+legal notice,aviso legal,human,2021.1-PT,
+legal risk,risco jurídico,ai-proposed,,new in 2027.1
+legend,legenda,ai-proposed,,new in 2027.1
+level of abstraction,nível de abstração,ai-proposed,,new in 2027.1
+level of detail,nível de detalhe,human,2021.1-PT,
+LG,OA,human,2021.1-PT,abbreviation of objetivo de aprendizagem (OA 1-1)
+liability,responsabilidade,human,2021.1-PT,collides with responsibility -> responsabilidade
+library,biblioteca,human,2021.1-PT,
+license,licença,human,2021.1-PT,
+license agreement,contrato de licença,human,2021.1-PT,
+license and copyright,licença e direitos autorais,ai-proposed,,new in 2027.1 (copyright section title)
+licensing model,modelo de licenciamento,human,2021.1-PT,
+life cycle,ciclo de vida,human,2021.1-PT,
+lifecycle,ciclo de vida,human,2021.1-PT,
+lines of code,linhas de código,human,2021.1-PT,
+Liskov substitution principle,princípio de substituição Liskov,human,2021.1-PT,princípio de substituição de Liskov is more idiomatic
+list,lista,human,2021.1-PT,
+list of learning goals,índice dos objetivos de aprendizagem,human,2021.1-PT,
+local,local,ai-proposed,,new in 2025.1
+logging,logging,human,2021.1-PT,kept in English by translators
+long-term goal,objetivo de longo prazo,human,2021.1-PT,
+long-term impact,impacto de longo prazo,ai-proposed,,new in 2025.1
+loose coupling,acoplamento fraco,ai-proposed,,2021.1-PT garbled: acoplamento ... de blocos de construção soltos
+machine-readable,legível por máquina,ai-proposed,,new in 2025.1
+maintainability,mantenabilidade,human,2021.1-PT,manutenibilidade more common in pt-BR
+maintenance,manutenção,human,2021.1-PT,
+make decisions,tomar decisões,human,2021.1-PT,
+manage,gerenciar,human,2021.1-PT,
+mandated design decision,decisão obrigatória do projeto,human,2021.1-PT,
+map,mapa,human,2021.1-PT,
+mapping,mapeamento,human,2021.1-PT,
+market trend,tendência de mercado,human,2021.1-PT,
+master,dominar,ai-proposed,,new in 2025.1
+meaning,significado,human,2021.1-PT,table header
+measurement,medição,human,2021.1-PT,
+meet requirements,atender os requisitos,human,2021.1-PT,2021.1-PT: possam ser atendidos
+memory requirements,requisitos de memória,human,2021.1-PT,
+message exchange,troca de mensagens,ai-proposed,,new in 2025.1
+message format,formato de mensagem,ai-proposed,,new in 2027.1
+messaging,mensagens,human,2021.1-PT,coupling via messaging/events -> mensagens/eventos
+meta model,meta modelo,human,2021.1-PT,metamodelo is standard pt-BR spelling
+meta structure,meta-estrutura,human,2021.1-PT,
+method of analysis,método de análise,ai-proposed,,new in 2025.1
+methodical approach,procedimento metodológico,human,2021.1-PT,
+methodology trend,tendência metodológica,human,2021.1-PT,
+metric,métrica,human,2021.1-PT,
+microservice,microsserviço,human,2021.1-PT,pattern name Microservices -> Microsserviços
+misunderstanding,mal-entendido,human,2021.1-PT,
+mobile system,sistema móvel,human,2021.1-PT,
+model,modelo,human,2021.1-PT,
+model bias,viés de modelo,ai-proposed,,new in 2027.1
+model provider,provedor de modelos,ai-proposed,,new in 2027.1
+model-based design,projeto baseado em modelos,human,2021.1-PT,
+model-driven architecture,arquitetura orientada a modelo,human,2021.1-PT,
+modelling,modelagem,human,2021.1-PT,
+modelling notation,notação de modelagem,human,2021.1-PT,
+modifiability,modificabilidade,human,2021.1-PT,
+modularization,modularização,human,2021.1-PT,
+multicast,multicast,ai-proposed,,new in 2025.1; kept in English
+multipoint,multiponto,ai-proposed,,new in 2025.1
+namespace,namespace,human,2021.1-PT,kept in English by translators
+net teaching time,tempo líquido de ensino,ai-proposed,,new in 2027.1
+network layer,camada de rede,human,2021.1-PT,
+new content,novo conteúdo,ai-proposed,,new in 2025.1 (LG title marker)
+node,nó,human,2021.1-PT,
+none,nenhum,human,2021.1-PT,Exercises: none -> Tempo de exercícios: Nenhum.
+notation,notação,human,2021.1-PT,
+numbered list,lista numerada,human,2021.1-PT,
+object-oriented,orientado a objetos,human,2021.1-PT,
+object-oriented programming,programação orientada a objetos,human,2021.1-PT,
+observer,observador,human,2021.1-PT,
+official download page,página oficial de download,human,2021.1-PT,
+onion architecture,onion architecture,human,2021.1-PT,kept in English by translators (Onion-Architecture)
+open source,código aberto,ai-proposed,,new in 2027.1
+open-source ecosystem,ecossistema de código aberto,ai-proposed,,new in 2027.1
+open/closed principle,princípio aberto/fechado,human,2021.1-PT,
+operation,operação,human,2021.1-PT,
+operational documentation,documentação operacional,human,2021.1-PT,
+operational process,processo operacional,human,2021.1-PT,
+operational view,visão operacional,ai-proposed,,new in 2025.1
+operations,operações,ai-proposed,,new in 2025.1 (stakeholder group); dropped in 2021.1-PT intro
+organizational constraint,restrição organizacional,ai-proposed,,new in 2025.1
+organizational factor,fator organizacional,human,2021.1-PT,
+organizational structure,estrutura organizacional,human,2021.1-PT,
+organizational unit,unidade organizacional,ai-proposed,,dropped in 2021.1-PT LG 1-5
+OSI 7-layer model,modelo OSI de 7 camadas,ai-proposed,,new in 2025.1
+out of scope,escopo negativo,human,2021.1-PT,section heading
+outbound dependency,dependência de saída,human,2021.1-PT,
+outgoing dependency,dependência de saída,ai-proposed,,new in 2027.1 (same as outbound dependency)
+outline,delinear,human,2021.1-PT,
+package,pacote,human,2021.1-PT,
+package diagram,diagrama de pacote,human,2021.1-PT,
+parameter passing,passagem de parâmetros,human,2021.1-PT,
+participant,participante,human,2021.1-PT,
+partner organization,organização parceira,ai-proposed,,new in 2027.1
+partnership,parceria,human,2021.1-PT,
+pattern,padrão,human,2021.1-PT,
+pattern language,linguagem de padrões,ai-proposed,,2021.1-PT: padrões de linguagem (mistranslation)
+penetration test,teste de penetração,ai-proposed,,new in 2025.1
+performance,desempenho,human,2021.1-PT,
+performance efficiency,eficiência de desempenho,human,2021.1-PT,
+persistence,persistência,human,2021.1-PT,
+persona,persona,ai-proposed,,new in 2027.1
+perspective,perspectiva,human,2021.1-PT,from the perspective of users -> do ponto de vista do usuário
+pipe,pipe,human,2021.1-PT,kept in English by translators
+pipes and filters,tubos-e-filtro,human,2021.1-PT,2021.1-PT wrote Tubos-e-Filtro with Filtro and Pipes; pipes e filtros might read better
+plugin,plug-in,human,2021.1-PT,2021.1-PT: Plug-In
+point-to-point,ponto a ponto,ai-proposed,,new in 2025.1
+policy,política,ai-proposed,,new in 2027.1
+political destabilization,desestabilização política,ai-proposed,,new in 2027.1
+ports and adapters,portas e adaptadores,human,2021.1-PT,2021.1-PT: Portas&Adaptadores
+Postel's law,lei de Postel,human,2021.1-PT,2021.1-PT: lei Postel
+practical experience,experiência prática,human,2021.1-PT,
+practice time,tempo de exercícios,ai-proposed,,same label as Exercises in 2021.1-PT
+predictability,previsibilidade,human,2021.1-PT,
+prefer,preferir,ai-proposed,,new in 2025.1 (LG 02-05 title)
+prerequisite,pré-requisito,human,2021.1-PT,
+prerequisites,pré-requisitos,human,2021.1-PT,section heading
+previously,anteriormente,ai-proposed,,new in 2025.1 ([previously LG 2-3] -> [anteriormente OA 2-3]); same as formerly
+principle,princípio,human,2021.1-PT,
+principle of least astonishment,princípio do menor espanto,ai-proposed,,new in 2025.1
+principle of least surprise,princípio da menor surpresa,human,2021.1-PT,
+privacy,privacidade,human,2021.1-PT,
+procedure-oriented,orientado a procedimentos,ai-proposed,,new in 2025.1
+process model,modelo de processo,human,2021.1-PT,
+processing,processamento,human,2021.1-PT,
+processor architecture,arquitetura de processador,human,2021.1-PT,
+product,produto,human,2021.1-PT,2025.1 also product type in data modelling
+product cost,custo do produto,human,2021.1-PT,
+product management,gerenciamento de produtos,human,2021.1-PT,
+product owner,product owner,human,2021.1-PT,kept in English by translators (Product Owner)
+product-related factor,fator relacionado com o produto,human,2021.1-PT,
+product-related requirement,requisito relacionado com o produto,ai-proposed,,new in 2025.1
+production environment,ambiente de produção,human,2021.1-PT,
+programming language,linguagem de programação,human,2021.1-PT,
+project,projeto,human,2021.1-PT,collides with design -> projeto
+project goal,objetivo do projeto,human,2021.1-PT,
+project management,gerenciamento de projetos,human,2021.1-PT,
+project manager,gerente de projeto,human,2021.1-PT,
+prompt injection,injeção de prompt,ai-proposed,,new in 2027.1
+provider,fornecedor,human,2021.1-PT,in patterns; training provider -> provedor de treinamentos
+proxy,proxy,human,2021.1-PT,kept in English by translators
+public repository,repositório público,human,2021.1-PT,
+published framework,framework publicado,human,2021.1-PT,
+purpose,propósito,ai-proposed,,new in 2025.1 (chapter section heading)
+Q42,Q42,ai-proposed,,new in 2025.1 (quality model name; kept)
+QA,QA,human,2021.1-PT,kept
+qualitative analysis,análise qualitativa,human,2021.1-PT,
+qualitative architecture assessment,avaliação qualitativa da arquitetura,human,2021.1-PT,
+qualitative evaluation,avaliação qualitativa,human,2021.1-PT,
+quality,qualidade,human,2021.1-PT,plural qualities (2025.1) -> qualidades as in 2021.1-PT LG 2-5
+quality analysis,análise de qualidade,ai-proposed,,new in 2025.1
+quality analysis method,método de análise de qualidade,ai-proposed,,new in 2025.1
+quality assurance,garantia de qualidade,human,2021.1-PT,
+quality attribute,atributo de qualidade,human,2021.1-PT,
+quality characteristic,característica de qualidade,human,2021.1-PT,
+quality goal,objetivo de qualidade,human,2021.1-PT,
+quality management,gerenciamento da qualidade,ai-proposed,,new in 2025.1 (gerenciamento as in 2021.1-PT)
+quality model,modelo de qualidade,human,2021.1-PT,
+quality requirement,requisito de qualidade,human,2021.1-PT,
+quality scenario,cenário de qualidade,human,2021.1-PT,
+quality tree,árvore de qualidade,human,2021.1-PT,
+quantitative analysis,análise quantitativa,human,2021.1-PT,
+quantitative assessment,avaliação quantitativa,human,2021.1-PT,
+quantitative evaluation,avaliação quantitativa,human,2021.1-PT,
+quantitative measurement,medição quantitativa,ai-proposed,,new in 2025.1
+rate of change,taxa de mudança,ai-proposed,,new in 2025.1
+rationale,lógica,human,2021.1-PT,LG 5-2 title; justificativa would be more precise
+real world,mundo real,human,2021.1-PT,
+real-time system,sistema em tempo real,human,2021.1-PT,
+realization,realização,human,2021.1-PT,
+recognize,reconhecer,human,2021.1-PT,
+recommended duration,duração recomendada,human,2021.1-PT,table header Recommended Duration (min)
+reference,referência,human,2021.1-PT,
+reference architecture,arquitetura de referência,human,2021.1-PT,
+references,referências,human,2021.1-PT,
+refine,refinar,human,2021.1-PT,
+refinement,refinamento,human,2021.1-PT,
+registered association,associação registrada,human,2021.1-PT,explains e. V.
+regulatory body,órgão regulador,ai-proposed,,new in 2027.1
+regulatory constraint,restrição regulatória,ai-proposed,,new in 2025.1
+regulatory factor,fator regulatório,human,2021.1-PT,
+relate,relacionar,human,2021.1-PT,
+relationship,relação,human,2021.1-PT,
+release,release,ai-proposed,,new in 2025.1 (releases are easy to undo); kept in English
+release process,processo de liberação,ai-proposed,,2021.1-PT: processo de libertação (pt-PT form)
+relevance,relevância,human,2021.1-PT,
+relevance for examination,relevância para o exame,human,2021.1-PT,table header
+relevant terms,conceitos essenciais,human,2021.1-PT,chapter section heading
+reliability,confiabilidade,human,2021.1-PT,
+remote,remoto,ai-proposed,,new in 2025.1
+remote procedure call,chamada de procedimento remoto,human,2021.1-PT,
+repeatable build,build reproduzível,ai-proposed,,new in 2025.1
+represent,representar,human,2021.1-PT,
+representation,representação,human,2021.1-PT,
+request,pedido,human,2021.1-PT,
+request/response,requisição/resposta,ai-proposed,,new in 2025.1
+requirement,requisito,human,2021.1-PT,
+requirements analyst,analista de requisitos,human,2021.1-PT,
+requirements and constraints,requisitos e restrições,human,2021.1-PT,chapter 2 title in 2025.1; phrase used in 2021.1-PT OA 1-4
+requirements documentation,documentação de requisitos,human,2021.1-PT,
+requirements engineer,engenheiro de requisitos,human,2021.1-PT,
+requirements engineering,engenharia de requisitos,human,2021.1-PT,
+requirements manager,gerente de requisitos,human,2021.1-PT,
+resilient,resiliente,human,2021.1-PT,
+resource,recurso,human,2021.1-PT,
+resource-oriented,orientado a recursos,human,2021.1-PT,
+resource-oriented approach,abordagem orientada a recursos,human,2021.1-PT,
+response,resposta,ai-proposed,,new in 2025.1 (quality scenario part)
+responsibility,responsabilidade,human,2021.1-PT,
+reuse,reutilização,human,2021.1-PT,
+review,revisão,human,2021.1-PT,
+revision history,histórico de revisões,ai-proposed,,new in 2025.1
+risk,risco,human,2021.1-PT,
+risk identification,identificação de riscos,ai-proposed,,new in 2025.1
+robust,robusto,human,2021.1-PT,
+robustness principle,princípio da robustez,human,2021.1-PT,
+role,papel,human,2021.1-PT,
+run-time,tempo de execução,human,2021.1-PT,
+run-time behaviour,comportamento em tempo de execução,ai-proposed,,new in 2025.1
+run-time view,visão de tempo de execução,human,2021.1-PT,
+runtime,tempo de execução,human,2021.1-PT,
+runtime flexibility,flexibilidade de tempo de execução,human,2021.1-PT,
+runtime performance,desempenho,human,2021.1-PT,
+runtime view,visão de tempo de execução,human,2021.1-PT,
+safety,segurança,human,2021.1-PT,same word as security in 2021.1-PT; see functional safety
+safety-critical,crítico do ponto de vista de segurança,human,2021.1-PT,
+scalability,escalabilidade,ai-proposed,,new in 2025.1
+scenario,cenário,human,2021.1-PT,
+scenario-based analysis,análise baseada em cenários,ai-proposed,,new in 2025.1
+scope,escopo,human,2021.1-PT,
+scrutinize,questionar,human,2021.1-PT,
+section,seção,human,2021.1-PT,
+security,segurança,human,2021.1-PT,also used for safety in 2021.1-PT
+security risk,risco de segurança,ai-proposed,,new in 2027.1
+select,selecionar,human,2021.1-PT,
+semantic interpretation,interpretação semântica,human,2021.1-PT,
+separate,separar,human,2021.1-PT,
+separation of concerns,separação de preocupações,human,2021.1-PT,
+sequence diagram,diagrama de sequência,human,2021.1-PT,
+service,serviço,human,2021.1-PT,
+service dependency,dependência de serviço,ai-proposed,,new in 2027.1
+service interface,interface de serviço,ai-proposed,,new in 2025.1
+service-level agreement,acordo de nível de serviço,ai-proposed,,new in 2027.1 (SLA kept)
+service-oriented approach,abordagem orientada a serviços,human,2021.1-PT,
+service-oriented architecture,arquitetura orientada a serviços,human,2021.1-PT,
+shared memory,memória compartilhada,ai-proposed,,new in 2025.1
+short-term goal,objetivo de curto prazo,human,2021.1-PT,
+sign-off process,processo de aprovação formal,ai-proposed,,2021.1-PT: processo de cancelamento de assinatura (mistranslation)
+similarity,similaridade,human,2021.1-PT,
+simplicity,simplicidade,human,2021.1-PT,
+single responsibility principle,princípio da responsabilidade única,human,2021.1-PT,
+skill,habilidade,human,2021.1-PT,
+skill set,conjunto de competências,human,2021.1-PT,
+SLA,SLA,ai-proposed,,new in 2027.1 (kept)
+SoC,SoC,human,2021.1-PT,kept
+societal externality,externalidade social,ai-proposed,,new in 2027.1
+software,software,human,2021.1-PT,
+software architect,arquiteto de software,human,2021.1-PT,
+software architecture,arquitetura de software,human,2021.1-PT,
+software architecture and quality,arquitetura de software e qualidade,human,2021.1-PT,2021.1 chapter 4 title
+software deployment,implantação de software,ai-proposed,,new in 2025.1
+software system,sistema de software,human,2021.1-PT,
+software testing,testes de software,human,2021.1-PT,
+software tool,ferramenta de software,human,2021.1-PT,
+SOLID principles,princípios SOLID,human,2021.1-PT,
+solution,solução,human,2021.1-PT,
+solution concept,conceito de solução,ai-proposed,,new in 2025.1
+solution option,possível solução,human,2021.1-PT,
+solution pattern,padrão de solução,ai-proposed,,2021.1-PT LG 2-5 title rendered as padrões de arquitetura
+solution strategy,estratégia de solução,human,2021.1-PT,
+source code,código-fonte,human,2021.1-PT,inconsistent in 2021.1-PT: also código fonte
+specification,especificação,human,2021.1-PT,
+specification and communication,especificação e comunicação,human,2021.1-PT,short chapter title
+specification and communication of software architectures,especificação e comunicação de arquiteturas de software,human,2021.1-PT,chapter title
+specification of requirements,especificação de requisitos,ai-proposed,,new in 2027.1
+specify,especificar,human,2021.1-PT,
+split-brain problem,problema do cérebro dividido,human,2021.1-PT,split-brain often kept in English in pt-BR
+staff,pessoal,human,2021.1-PT,
+stakeholder,stakeholder,human,2021.1-PT,kept in English by translators; inconsistent in 2021.1-PT: also partes interessadas (stakeholders)
+stakeholder concern,preocupação das partes interessadas,human,2021.1-PT,
+stakeholder interview,entrevista com stakeholders,ai-proposed,,new in 2025.1
+stakeholder-oriented,orientado a stakeholders,human,2021.1-PT,also orientação a partes interessadas (stakeholders)
+standard,norma,human,2021.1-PT,
+state machine,máquina de estado,human,2021.1-PT,
+state machine diagram,diagrama de máquina de estado,human,2021.1-PT,
+state of the art,estado da arte,human,2021.1-PT,
+stateful,com estado,ai-proposed,,new in 2025.1
+stateless,sem estado,ai-proposed,,new in 2025.1
+statement of purpose,declaração de propósito,ai-proposed,,new in 2027.1
+static analysis,análise estática,ai-proposed,,new in 2027.1
+static coupling,acoplamento estático,ai-proposed,,new in 2025.1
+static dependency,dependência estática,ai-proposed,,new in 2025.1
+static typing,tipagem estática,human,2021.1-PT,
+stepwise refinement,refinamento gradual,human,2021.1-PT,
+stimulus,estímulo,ai-proposed,,new in 2025.1 (quality scenario part)
+storage,armazenamento,ai-proposed,,new in 2025.1
+strategy,estratégia,human,2021.1-PT,pattern name Strategy -> Estratégia
+streaming,streaming,ai-proposed,,new in 2025.1; kept in English
+structure,estrutura,human,2021.1-PT,
+"structure, duration and teaching methods","estrutura, duração, didática",human,2021.1-PT,section heading
+subject-matter expert,especialista no assunto,human,2021.1-PT,
+subsystem,subsistema,human,2021.1-PT,
+sum,soma,ai-proposed,,new in 2025.1 (sum type in data modelling)
+survey,pesquisa,ai-proposed,,new in 2025.1
+switchboard,quadro de distribuição,human,2021.1-PT,
+synchronous,síncrono,ai-proposed,,new in 2025.1
+synergy,sinergia,ai-proposed,,new in 2025.1
+syntax,sintaxe,human,2021.1-PT,
+system,sistema,human,2021.1-PT,
+system analysis,análise de sistemas,human,2021.1-PT,
+system analyst,analista de sistemas,human,2021.1-PT,
+system architect,arquiteto de sistemas,ai-proposed,,new in 2025.1
+system architecture,arquitetura de sistema,ai-proposed,,new in 2025.1
+system context,contexto do sistema,human,2021.1-PT,
+system decomposition,decomposição do sistema,human,2021.1-PT,
+system design,projeto de sistema,human,2021.1-PT,
+system environment,ambiente do sistema,human,2021.1-PT,
+table of contents,sumário,ai-proposed,,2021.1-PT used Índice remissivo which means alphabetical index
+tabular representation,representação tabular,ai-proposed,,new in 2027.1
+target audience,público-alvo,human,2021.1-PT,
+target group,público-alvo,human,2021.1-PT,
+task,tarefa,human,2021.1-PT,
+taxonomy,taxonomia,ai-proposed,,new in 2025.1
+teaching methods,didática,human,2021.1-PT,
+team,equipe,human,2021.1-PT,
+team culture,cultura da equipe,human,2021.1-PT,
+technical architecture,arquitetura técnica,human,2021.1-PT,
+technical concept,conceito técnico,human,2021.1-PT,
+technical context,contexto técnico,human,2021.1-PT,
+technical documentation,documentação técnica,human,2021.1-PT,
+technical implementation,implementação técnica,human,2021.1-PT,
+technical infrastructure,infraestrutura técnica,human,2021.1-PT,
+technical realization,realização técnica,human,2021.1-PT,
+technological constraint,restrição tecnológica,human,2021.1-PT,
+technological factor,fator tecnológico,human,2021.1-PT,
+technology,tecnologia,human,2021.1-PT,
+technology architecture,arquitetura de tecnologia,human,2021.1-PT,
+technology stack,pilha de tecnologias,ai-proposed,,new in 2027.1
+technology trend,tendência tecnológica,human,2021.1-PT,
+template,modelo,human,2021.1-PT,documentation templates; meta-estruturas e modelos
+template and strategy,modelo e estratégia,human,2021.1-PT,2025.1 uses Template Method and Strategy
+Template Method,Template Method,ai-proposed,,new in 2025.1 (GoF pattern name; usually kept in English in pt-BR)
+template-based documentation,documentação baseada em modelos,human,2021.1-PT,
+temporal coupling,acoplamento temporal,human,2021.1-PT,
+temporal decoupling,desacoplamento temporal,human,2021.1-PT,
+temporal order,ordem temporal,human,2021.1-PT,
+terms and concepts,conceitos essenciais,human,2021.1-PT,referenced section name in exam relevance text
+terms and principles,termos e princípios,ai-proposed,,heading variant not used in 2021.1
+test,teste,human,2021.1-PT,
+test case,caso de teste,human,2021.1-PT,
+test documentation,documentação de teste,human,2021.1-PT,
+test result,resultado de teste,human,2021.1-PT,
+tester,testador,human,2021.1-PT,
+textual,textual,ai-proposed,,new in 2025.1
+third party,terceiro,human,2021.1-PT,
+third-party model provider,provedor de modelos terceiro,ai-proposed,,new in 2027.1
+this section is not relevant for the exam,esta seção não é relevante para o exame,human,2021.1-PT,
+tool,ferramenta,human,2021.1-PT,
+tool-supported analysis,análise apoiada por ferramentas,ai-proposed,,new in 2025.1
+top-down,top-down,human,2021.1-PT,kept in English by translators
+top-down approach,abordagem top-down,human,2021.1-PT,
+total,total,human,2021.1-PT,
+trade-off,trade-off,human,2021.1-PT,kept in English by translators; once compensação
+tradeoff,trade-off,human,2021.1-PT,spelling variant in 2025.1
+trainer,facilitador,human,2021.1-PT,
+training,treinamento,human,2021.1-PT,
+training provider,provedor de treinamentos,human,2021.1-PT,also provedor do treinamento
+transaction boundary,limite de transação,ai-proposed,,new in 2027.1
+transmission protocol,protocolo de transmissão,ai-proposed,,new in 2025.1
+transport channel,canal de transporte,ai-proposed,,new in 2025.1
+tree,árvore,human,2021.1-PT,
+trend,tendência,human,2021.1-PT,
+type safety,segurança de tipos,ai-proposed,,new in 2025.1
+type system,tipagem,human,2021.1-PT,basics of type systems -> fundamentos de tipagem; sistema de tipos is the literal alternative
+UML diagram,diagrama UML,human,2021.1-PT,
+uncertainty,incerteza,human,2021.1-PT,
+understand,entender,human,2021.1-PT,inconsistent in 2021.1-PT: also compreender
+understandability,compreensibilidade,human,2021.1-PT,
+understanding,compreender,human,2021.1-PT,R2 category
+uniformity,uniformidade,human,2021.1-PT,
+unit testing,teste unitário,ai-proposed,,new in 2025.1
+usability,usabilidade,human,2021.1-PT,
+usage authorization,permissão de uso,human,2021.1-PT,
+usage license,licença de uso,human,2021.1-PT,
+use,usar,human,2021.1-PT,Select and use approaches -> selecionar e aplicar; Explain and use views -> explicar e aplicar
+use and risks of artificial intelligence,uso e riscos da inteligência artificial,ai-proposed,,new in 2027.1 (chapter title)
+use of AI,uso de IA,ai-proposed,,new in 2027.1
+user,usuário,human,2021.1-PT,
+user-interface view,visão de interface do usuário,ai-proposed,,new in 2025.1
+variable,variável,human,2021.1-PT,
+verbal communication,comunicação verbal,human,2021.1-PT,
+verification,verificação,ai-proposed,,new in 2027.1
+verification approach,abordagem de verificação,ai-proposed,,new in 2027.1
+verify,verificar,human,2021.1-PT,
+version control,controle de versão,ai-proposed,,new in 2025.1
+view,visão,human,2021.1-PT,also system vision -> visão
+view-based architecture development,desenvolvimento de arquiteturas baseado em visões,human,2021.1-PT,
+visitor,visitante,human,2021.1-PT,
+web application,aplicativo da web,human,2021.1-PT,
+web service,serviço da Web,human,2021.1-PT,
+what does a Foundation Level training convey,qual é o escopo do treinamento Foundation Level,human,2021.1-PT,section heading; free rendering
+what does this curriculum contain,o que este programa contém,ai-proposed,,new in 2025.1 (section heading)
+white box,caixa-branca,human,2021.1-PT,2021.1-PT adds (Whitebox)
+workflow management,controle de fluxo,human,2021.1-PT,DE Ablaufsteuerung
+written communication,comunicação escrita,human,2021.1-PT,
