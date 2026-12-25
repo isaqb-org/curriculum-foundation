@@ -19,3 +19,8 @@ docs/learning-goals.adoc
 curriculum-foundation.code-workspace
 bin
 *.bkp
+CLAUDE.md
+.claude/settings.local.json
+
+# DeepL API key, see documentation/translation/translation-concept.adoc
+.env

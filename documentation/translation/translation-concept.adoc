@@ -1,0 +1,366 @@
+= Concept for AI-Supported Translation of the CPSA-F Curriculum
+:toc: macro
+:toclevels: 2
+:icons: font
+:sectnums:
+
+[.lead]
+How the Foundation Level curriculum is translated into languages other than German and English with the help of AI (DeepL), based on a reference vocabulary derived from earlier human translations.
+
+*Status:* proposed, developed in issue https://github.com/isaqb-org/curriculum-foundation/issues/876[#876] +
+*Responsible:* iSAQB Foundation Level Working Group (FLWG) +
+*Decision record:* link:../decisions/017-ai-supported-translation.md[017 – AI-supported translation]
+
+toc::[]
+
+== Purpose and Scope
+
+The isaqb.org website currently keeps copies of translated curricula: Spanish, Italian and Portuguese from 2021, Chinese from 2023, plus Spanish and Italian from 2025.
+From January 2027 on, the website only links to https://public.isaqb.org/, so these copies disappear.
+For most of these languages there are no active volunteer translators.
+
+Issue #876 asked how to handle these languages and decided for *option 1*: translate the current version automatically with AI, clearly labelled, with the earlier human translations as a terminology reference.
+
+This concept covers:
+
+* the reference vocabulary per language (<<vocabulary>>),
+* where everything is kept in the repository (<<layout>>),
+* how translations are stored in the AsciiDoc source (<<storage>>),
+* how AI-supported translations are marked (<<marking>>),
+* DeepL usage and API key handling (<<deepl>>, <<api-key>>),
+* the work plan (<<work-plan>>).
+
+German and English are *not* AI-translated. They remain maintained by the FLWG.
+
+== Principles
+
+. *English and German are authoritative.* The FLWG ensures that both are consistent and is responsible for that. All other language versions are derived from them.
+. *English is the master for the vocabulary.* Every vocabulary entry is anchored to the English term. When the English wording is ambiguous, or a human translation seems to deviate from it, the German version of the same release settles the meaning.
+. *Human terminology first.* Where a human translation exists, its terms are used. AI proposals fill gaps only and are marked as such.
+. *AI-supported translations are always recognizable*, in the rendered output and in the source.
+. *Human review work is never lost.* Reviewed text is never overwritten automatically.
+. *In case of doubt, a term is included in the vocabulary.* A superfluous entry costs nothing, a missing one leads to inconsistent translations.
+
+[[sources]]
+== Human Translations Used as Sources
+
+[cols="1,2,2,3",options="header"]
+|===
+| Language | Human translation | Corresponding EN/DE source (git tag) | Remark
+
+| ES | 2021.1-ES-20210209 | `2021.1-rev0` | secondary source
+| ES | 2025.1-rev2-ES-20250827 | `2025.1-rev2` | primary source, wins over 2021
+| IT | 2021.1-IT-20210209 | `2021.1-rev0` | secondary source
+| IT | 2025.1-rev2-IT-20250427 | `2025.1-rev2` | primary source, wins over 2021
+| PT | 2021.1-PT-20210209 | `2021.1-rev0` | Brazilian Portuguese (target `pt-BR`)
+| ZH | 2023.1-rev3-CN-20230928 | `2023.1-rev3` | simplified Chinese (target `zh-Hans`)
+|===
+
+The PDFs are archived in `documentation/translation/sources/` (see link:sources/README.adoc[sources/README]).
+English and German are not archived as PDFs: they come from the matching git tag, whose AsciiDoc source is more precise than a PDF and already versioned.
+
+The 2021 translations are dated 2021-02-09, slightly before the tag `2021.1-rev0` (2021-02-26). `2021.1-rev0` is the closest EN/DE reference.
+
+NOTE: Learning goal IDs align one-to-one between an EN release and its translation (e.g. EN "LG 01-01", ES "OA 01-01"). This is what makes the term extraction reliable.
+
+[[vocabulary]]
+== Reference Vocabulary
+
+=== Structure: one file per target language, English as key
+
+[source]
+----
+en-es.csv   en-it.csv   en-pt.csv   en-zh.csv   (+ more languages later)
+keep-as-is.csv   ← terms never translated, valid for all languages
+----
+
+Each file has one row per term:
+
+[cols="2,2,1,2,3",options="header"]
+|===
+| en | es | status | source | note
+
+| building block | bloque estructural | human | 2021.1-ES; 2025.1-ES |
+| quality requirement | requisito de calidad | human | 2021.1-ES; 2025.1-ES |
+| stakeholder | partes interesadas | human | 2025.1-ES |
+|===
+
+[horizontal]
+`en`:: English term, base form, lowercase except names and acronyms. Each `en` value occurs only once per file.
+`<lang>`:: the target-language term, as used by the human translators.
+`status`:: `human` = taken from a human translation; `ai-proposed` = suggested by AI, no human source; `reviewed` = confirmed by a native-speaking reviewer.
+`source`:: the human translation(s) the term was taken from; empty for `ai-proposed`.
+`note`:: alternatives, inconsistencies, older terms, "new in 2025.1" / "new in 2027.1".
+
+`keep-as-is.csv` lists names and acronyms that stay in English in every language, e.g. arc42, C4, ADR, UML, iSAQB, CPSA.
+
+File-level information (sources, target variant, date of extraction) is kept in `vocabulary/README.adoc`, not in the CSV files. CSV has no comment syntax, and GitHub renders plain CSV files as tables only when every row has the same columns.
+
+=== Why one file per language, not one table for all
+
+. *Different sources per language:* PT from 2021, ZH from 2023, ES and IT from 2021 and 2025.
+. *Independent review:* a reviewer for one language changes only their own file, without merge conflicts.
+. *Matches the tooling:* DeepL glossaries are defined per language pair.
+. *Readable diffs:* a table mixing Chinese and Latin scripts in 6+ columns is hard to review.
+
+Trade-offs: the EN terms are repeated in every file. `check-vocabulary.py` reports EN terms missing from any language. If needed, an all-languages overview can be generated from the individual files.
+
+=== Older vs newer human translation
+
+Where an older and a newer human translation differ (ES and IT have both 2021 and 2025), the newer one wins. The older term goes into `note`, so the change of terminology stays visible.
+
+=== What goes into the vocabulary
+
+* technical terms of the curriculum: concepts, principles, patterns, styles, quality attributes, documentation terms, roles, activities;
+* iSAQB glossary terms that occur in the curriculum;
+* document-structure vocabulary: title, chapter and section headings, "Learning Goals", the LG abbreviation, "Duration", "Practice time", "References", relevance levels;
+* didactic verbs of learning-goal statements (know, understand, explain, apply, ...);
+* terms the human translators deliberately kept in English;
+* terms new in 2025.1 or 2027.1, as `ai-proposed`.
+
+=== DeepL compatibility
+
+DeepL glossaries accept only two-column entries (source term, target term), as TSV or as CSV with optional language-code columns. Extra columns like `status` or `note` are not supported.
+So the vocabulary files are the source of truth for people, and `export-deepl-glossary.py` generates the DeepL glossary from them:
+
+* it refuses duplicate EN terms, empty fields, leading or trailing whitespace and phrases longer than 1024 UTF-8 bytes, as DeepL requires;
+* `keep-as-is.csv` terms are exported as identical pairs (`arc42` → `arc42`) for every language;
+* if a term really needs different translations in different contexts, only the main translation goes to DeepL; alternatives stay in `note` for human reviewers;
+* it uses the DeepL v3 glossary API: one glossary "iSAQB CPSA Foundation" with one dictionary per language pair.
+
+[[layout]]
+== Repository Layout
+
+[source]
+----
+documentation/
+├── decisions/
+│   └── 017-ai-supported-translation.md     ← decision record, points to this concept
+└── translation/
+    ├── translation-concept.adoc             ← this document
+    ├── vocabulary/
+    │   ├── README.adoc                      ← sources, target variants, extraction date
+    │   ├── en-es.csv
+    │   ├── en-it.csv
+    │   ├── en-pt.csv                        ← target pt-BR
+    │   ├── en-zh.csv                        ← target zh-Hans
+    │   └── keep-as-is.csv
+    ├── sources/                             ← archived human translations, read-only
+    │   ├── README.adoc
+    │   └── *.pdf
+    └── tools/
+        ├── check-vocabulary.py              ← missing terms, duplicates, DeepL rules
+        ├── export-deepl-glossary.py         ← vocabulary/*.csv → DeepL v3 glossary
+        └── check-translations.py            ← fingerprints, stale blocks, review progress
+----
+
+`documentation/` already holds material _about_ the curriculum (decisions, tools, release process). `docs/` stays the curriculum source; the build does not need the vocabulary.
+
+[[storage]]
+== Storing Translations in the AsciiDoc Source
+
+=== Language tags, consistent with DE and EN
+
+Translations are stored like DE and EN today, as language tags in the existing AsciiDoc files:
+
+[source,asciidoc]
+----
+// tag::DE[]
+=== LZ 01-01: ...
+// end::DE[]
+
+// tag::EN[]
+=== LG 01-01: ...
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 3f9a1c2e | vocab: 2027-01 | reviewed: no
+=== OA 01-01: ...
+// end::ES[]
+----
+
+* The build already handles this: `include_configuration` (`tags=\**;{language};!*`) works for any language code, so adding the language to `LANGUAGES` in `build.config` is enough.
+* Per language, `docs/config/i18n-definitions.adoc` gets its tag block (section titles, quotes), and `docs/config/setup.adoc` and `docs/curriculum-foundation.adoc` get title and page header (<<marking>>).
+* The iSAQB glossary exists only in DE and EN. Other languages link to the English glossary.
+
+Alternatives considered:
+
+* _Translate fresh at each release without committing the result:_ rejected, because human corrections would be lost at every run, review status could not be recorded and DeepL output may differ between runs.
+* _A separate copy of `docs/` per language:_ rejected, because it duplicates the structure and needs a second include mechanism without benefit.
+
+=== Fingerprint marker
+
+[source]
+----
+// translation: ai | en-hash: 3f9a1c2e | vocab: 2027-01 | reviewed: no
+----
+
+[cols="1,4",options="header"]
+|===
+| Field | Meaning
+
+| `translation` | `ai` = produced by DeepL with the reference vocabulary
+| `en-hash` | first 8 hex characters of the SHA-256 of the corresponding EN block, after normalizing whitespace and line endings
+| `vocab` | version of the reference vocabulary used
+| `reviewed` | `no`, or `<github-handle>, <date>` after review by a native speaker
+|===
+
+The marker is an AsciiDoc comment and never appears in the rendered output.
+
+=== When the English text changes
+
+`check-translations.py` recomputes the hash of every EN block and compares it with the markers:
+
+[cols="1,2,4",options="header"]
+|===
+| EN changed? | Status of the translation | Action
+
+| no | any | nothing to do
+| yes | `reviewed: no` | translate again automatically, update `en-hash`
+| yes | `reviewed: <handle>` | *not* overwritten: an AI proposal is added for the reviewer, the block is flagged as stale
+| – | translation block missing | translate, add marker
+|===
+
+The script also reports the progress per language (blocks total, reviewed, stale) and can run in CI on every pull request.
+
+Optionally, DE blocks carry the same `en-hash` (without `translation: ai`). The script then also reports DE blocks whose EN counterpart changed since the last alignment, a cheap safety net for the DE/EN consistency the FLWG is responsible for.
+
+[[marking]]
+== Marking AI-Supported Translations
+
+=== Rendered output
+
+[cols="2,3,3",options="header"]
+|===
+| Where | What | Why
+
+| Title page | subtitle line, e.g. "Traducción asistida por IA" | visible before anyone reads further
+| Page header (every PDF page) | e.g. "iSAQB Curriculum ... · traducción asistida por IA" | visible on printed pages and excerpts
+| Notice page, directly after the license page | `[IMPORTANT]` box with the text below | the full explanation
+|===
+
+Text of the notice, in the target language *and* in English:
+
+[quote]
+____
+*About this translation* +
+This translation was created with the support of AI (DeepL), based on the official English version {version} and a reference vocabulary derived from earlier human translations of this curriculum ({sources}). +
+It may contain inaccuracies or translation errors. *In case of doubt, the official English and German versions are authoritative.* The iSAQB Foundation Level Working Group ensures that both are consistent: https://public.isaqb.org/curriculum-foundation/ +
+Please report errors or improvements in our public issue tracker: https://github.com/isaqb-org/curriculum-foundation/issues
+____
+
+The English version of the notice lets readers, trainers and iSAQB verify the status without knowing the language.
+
+=== Implementation in the build
+
+* One attribute per language in `docs/config/i18n-definitions.adoc`, e.g. `:ai-translation: true`, plus the text of the notice in that language.
+* Title (`docs/curriculum-foundation.adoc`), page header (`:curriculum-header-title:` in `docs/config/setup.adoc`) and notice page are rendered only when `ai-translation` is set. DE and EN are not affected.
+* Later: a version suffix such as `2027.1-ES-AI-...`, which needs a change in the builder image.
+
+Once a language is fully reviewed (<<storage>>), the label "AI-supported" may be removed from title page and header. The notice page then says "AI-supported, reviewed by ...".
+
+[[deepl]]
+== DeepL Usage
+
+=== Size estimate
+
+* EN-tagged text of the curriculum: about 45,000 characters (about 6,000 words).
+* Complete document including front matter and references: about 70,000 characters.
+* DeepL bills each target language separately: one full run into four languages is about 280,000 characters; with a back-translation check about 560,000.
+* Proof of concept (ES + PT with back-translation): about 280,000 characters.
+
+=== DeepL API Free vs API Pro
+
+[cols="1,3,3",options="header"]
+|===
+| | API Free | API Pro
+
+| Volume | 500,000 characters/month | no cap, usage-based
+| Cost | none | monthly base fee plus a price per million characters; a full run costs well below 20 EUR (check current prices)
+| Data handling | texts may be stored and used by DeepL | texts are not stored
+| Keys | one key | several keys, can be revoked individually; cost control limit
+| Admin | personal account is sufficient | someone at iSAQB owns subscription and billing
+|===
+
+NOTE: The consumer "DeepL Pro" subscription for the web app does *not* include API access. If iSAQB subscribes, it must be *DeepL API Pro*.
+
+*Recommendation:* start the proof of concept on API Free. Decide on API Pro after the proof of concept, based on actual usage. API Pro becomes reasonable when several languages are translated with every release.
+
+=== Open questions, to be answered in the proof of concept
+
+* Are glossaries applied when the text contains markup (AsciiDoc, protected by `tag_handling`)?
+* Can a glossary target `pt-BR` specifically? The DeepL documentation is contradictory on variant-specific glossaries.
+* Are glossaries available on the API Free plan, and with which limits?
+
+[[api-key]]
+== DeepL API Key Handling
+
+The API key gives access to a paid (or quota-limited) account. It must never appear in the repository, in logs or in issue comments.
+
+=== Account ownership
+
+* The DeepL API account belongs to iSAQB, registered with an iSAQB functional mail address, not with a private one.
+* At least two FLWG members have admin access, so the account survives changes in the working group.
+
+=== Local use
+
+* The tools read the key *only* from the environment variable `DEEPL_AUTH_KEY`. They do not accept it as a command-line argument (it would end up in the shell history) and never print it.
+* Recommended: keep the key in a password manager or the OS keychain and export it per session, for example:
++
+[source,bash]
+----
+# 1Password CLI
+export DEEPL_AUTH_KEY="$(op read 'op://iSAQB/DeepL API/credential')"
+# macOS keychain
+export DEEPL_AUTH_KEY="$(security find-generic-password -w -s deepl-api-isaqb)"
+----
+* If a `.env` file is used, it lives outside the repository or is listed in `.gitignore`.
+* Free keys end with `:fx`. The tools choose the endpoint (`api-free.deepl.com` or `api.deepl.com`) from the key.
+
+=== Use in CI (optional, later)
+
+* The key is stored as a GitHub Actions secret `DEEPL_AUTH_KEY` in a protected environment `translation` that requires approval by an FLWG maintainer.
+* Translation workflows run only on manual trigger (`workflow_dispatch`), never automatically on pull requests. GitHub does not pass secrets to workflows triggered from forks anyway.
+* With API Pro: one key for CI and separate keys per person, each revocable on its own, plus a monthly cost-control limit in the DeepL account.
+
+=== Rotation and incidents
+
+* Rotate the key when a person with access leaves the FLWG, and at least once a year.
+* If a key was exposed (committed, pasted, logged): revoke it in the DeepL account immediately, create a new one, then clean up. Removing it from git history alone is not enough.
+
+[[work-plan]]
+== Work Plan
+
+There are no native-speaking reviewers yet. All AI translations therefore stay marked "AI-supported, not reviewed" until reviewers are found. To compensate, the proof of concept compares the AI output systematically with the existing human translations.
+
+*Proof of concept first:* Spanish and Portuguese as a revision of release 2025.1, on a branch from tag `2025.1-rev2`. The 2027.1 release follows the same process on `main`.
+
+[cols="1,6,2,1",options="header"]
+|===
+| # | Step | Where | DeepL
+
+| 1 | Write this concept and decision record 017, archive the human translations in `sources/` | `main` | no
+| 2 | Create the 2025.1 branch from `2025.1-rev2`, carrying the concept | branch | no
+| 3 | Build the vocabularies `en-es.csv` and `en-pt.csv` (pt-BR) from 2021.1-ES, 2025.1-ES and 2021.1-PT, plus `keep-as-is.csv` | branch | no
+| 4 | Tools: `check-vocabulary.py`, `export-deepl-glossary.py`, `check-translations.py` | branch, later `main` | no
+| 5 | Build setup for ES and PT: language attributes, title, page header, notice page | branch | no
+| 6 | Set up the DeepL account and API key (<<api-key>>), create the glossary | – | yes
+| 7 | Translate ES and PT block by block; insert `tag::ES[]` / `tag::PT[]` blocks with fingerprint markers | branch | yes
+| 8 | Quality check without reviewers: ES against the human 2025.1-ES, LG by LG; PT against 2021.1-PT where content is unchanged; back-translation into EN. Fix the vocabulary, translate again where needed | branch | yes
+| 9 | Release ES and PT as a 2025.1 revision, marked as AI-supported | branch | no
+| 10 | Decide DeepL Free vs API Pro, based on actual usage in steps 7–8 | – | –
+| 11 | Repeat for 2027.1 on `main`; extend to IT (2021.1-IT, 2025.1-IT) and ZH (2023.1-CN) | `main` | yes
+| 12 | Cleanup: remove outdated 2021 PDFs from `docs-ext/` and `index.adoc`, fix the broken 2023.1 download links | `main` | no
+|===
+
+== Known Issues Found While Preparing This Concept
+
+* The ES, IT and PT PDFs attached to the releases `2023.1-rev3` and `2025.1-rev2` are actually the 2021.1 translations, copied from `docs-ext/`. Readers cannot tell that from the release page.
+* The 2023.1 download links in `docs/index.adoc` return 404 because of a file name mismatch (`foundation-curriculum-xx.pdf` vs `curriculum-foundation-xx.pdf`).
+
+== References
+
+* Issue https://github.com/isaqb-org/curriculum-foundation/issues/876[#876]: how to handle (outdated) translations of the curriculum
+* DeepL: https://developers.deepl.com/docs/customize/managing-glossaries[Managing glossaries] (entry formats, limits and restrictions)
+* DeepL: https://developers.deepl.com/api-reference/multilingual-glossaries[Multilingual glossaries API (v3)]
+* DeepL: https://developers.deepl.com/docs/customize/customizations-for-variants[Customizations for language variants]
