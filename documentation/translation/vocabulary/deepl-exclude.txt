@@ -1,0 +1,88 @@
+# EN terms of the vocabularies that are NOT uploaded to the DeepL glossary.
+# They stay in en-<lang>.csv as a reference for human reviewers.
+#
+# Reason: DeepL applies glossary entries without regard to context or part of
+# speech. Very short, generic or ambiguous entries would distort the output.
+# One term per line, '#' starts a comment.
+
+# ambiguous acronym: would match the English pronoun "it"
+IT
+
+# ambiguous: noun and verb, or several meanings (PT: design and project both "projeto")
+design
+document
+issue
+list
+map
+master
+model
+note
+project
+release
+review
+test
+use
+
+# didactic verbs of learning-goal statements: translation depends on the sentence
+achieve
+adjust
+analyze
+apply
+assess
+clarify
+communicate
+comprehend
+consider
+consolidate
+decide
+decompose
+decouple
+deepen
+define
+delegate
+depict
+describe
+determine
+differentiate
+discuss
+distinguish
+evaluate
+explain
+formulate
+fulfil
+harmonise
+identify
+illustrate
+implement
+justify
+know
+knowing
+manage
+outline
+prefer
+propose
+recognize
+refine
+relate
+represent
+scrutinize
+see
+select
+separate
+specify
+understand
+verify
+
+# generic words
+content
+course
+essentials
+formerly
+goal
+local
+none
+previously
+purpose
+remote
+sum
+total
