@@ -12,4 +12,13 @@ on:
 
 jobs:
   call_workflow_build:
-    uses: isaqb-org/github-workflows/.github/workflows/build_main.yml@main
+    # Same settings as the shared build_main.yml, plus deploy-keep-files: without it,
+    # publishing a release deletes everything else on the website, e.g. /release-candidate/.
+    uses: isaqb-org/github-workflows/.github/workflows/build.yml@main
+    with:
+      create-release: true
+      release-is-prerelease: false
+      release-name-prefix: 'Release'
+      deploy: true
+      deploy-keep-files: true
+    secrets: inherit
