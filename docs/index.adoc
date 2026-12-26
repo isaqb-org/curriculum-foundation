@@ -6,11 +6,16 @@ include::config/setup.adoc[]
 
 The international Software Architecture Qualification Board (link:https://isaqb.org[iSAQB]) defines curricula on several levels for software architects. You can find download links in the following sections.
 
-The **Foundation Level** curriculum is currently maintained and published in both English (EN) and German (DE). Maintainers from the Foundation-Level-Working-Group and voluntary reviewers collaborate on https://github.com/isaqb-org[GitHub] to improve the curriculum.
+The **Foundation Level** curriculum is maintained in English (EN) and German (DE). Maintainers from the Foundation-Level-Working-Group and voluntary reviewers collaborate on https://github.com/isaqb-org[GitHub] to improve the curriculum.
 
 == Available Versions
 === Version 2025.1 (released March 27, 2025 | valid from April 1st, 2025)
 
+==== Maintained by the Foundation Level Working Group
+
+These two versions are authoritative.
+
+[cols="2,1,1",options="header"]
 |===
 | Version | HTML | PDF
 
@@ -22,41 +27,33 @@ The **Foundation Level** curriculum is currently maintained and published in bot
 | link:{curriculumFileName}-en.html[HTML]
 | link:{curriculumFileName}-en.pdf[PDF]
 
+|===
+
+==== Translations
+
+In case of doubt, the German and English versions take precedence. See link:translations.html[On Our Translations].
+
+[cols="3,3,3,1,2",options="header"]
+|===
+| Language | Based on version | Translated by | PDF | Vocabulary
+
 | Spanish
-| not available
+| 2025.1
+| human translators
 | link:{curriculumFileName}-es.pdf[PDF]
+| link:vocabulary-es.html[English-Spanish]
 
 | Italian
-| not available
+| 2025.1
+| human translators
 | link:{curriculumFileName}-it.pdf[PDF]
+| not yet available
 
-| Portuguese
-| not available
+| Portuguese (Brazil)
+| 2021.1 (outdated)
+| human translators
 | link:{curriculumFileName}-pt.pdf[PDF]
-
-|===
-
-
-=== Version 2023.1 (released March 1st, 2023)
-**ATTENTION: This version of the curriculum is only valid up to and including March 31st, 2025.**
-
-|===
-| Version | PDF
-
-| German
-| https://github.com/isaqb-org/curriculum-foundation/releases/download/2023.1-rev3/curriculum-foundation-de.pdf[Download]
-
-| English
-| https://github.com/isaqb-org/curriculum-foundation/releases/download/2023.1-rev3/foundation-curriculum-en.pdf[Download]
-
-| Spanish
-| https://github.com/isaqb-org/curriculum-foundation/releases/download/2023.1-rev3/foundation-curriculum-es.pdf[Download]
-
-| Italian
-| https://github.com/isaqb-org/curriculum-foundation/releases/download/2023.1-rev3/foundation-curriculum-it.pdf[Download]
-
-| Portuguese
-| https://github.com/isaqb-org/curriculum-foundation/releases/download/2023.1-rev3/foundation-curriculum-pt.pdf[Download]
+| link:vocabulary-pt.html[English-Portuguese]
 
 |===
 
