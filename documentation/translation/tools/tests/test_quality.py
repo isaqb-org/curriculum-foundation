@@ -120,6 +120,91 @@ class BackTranslationTest(unittest.TestCase):
             te.compare_with_back_translation(self.EN, self.ES[:-1], back)
 
 
+HUMAN_TEXT = "\n".join([
+    "Programa de estudio",                                   # page header
+    "",
+    "     •    OA 01-01: Entender las definiciones (R1)",     # list of learning goals: no goal starts here
+    "© iSAQB e.V.            2025.1-rev2-ES            7",   # page footer
+    "\fPrograma de estudio",
+    "",
+    "Objetivos de aprendizaje",
+    "",
+    "OA 01-01: Entender las definiciones (R1)",
+    "",
+    "Los arquitectos conocen definiciones:",
+    "",
+    "     •    Bloques estructurales con",
+    "© iSAQB e.V.            2025.1-rev2-ES            8",
+    "\fPrograma de estudio",
+    "          interfaces.",
+    "",
+    "Referencias",
+    "",
+    "[Bass+2021]",
+    "",
+    "OA 01-02 [antes OA 1-9]: Explicar los beneficios (R1)",
+    "",
+    "Texto del segundo objetivo.",
+    "",
+    "     2. Requisitos y restricciones",
+    "",
+    "Duración: 180 min.",
+])
+
+
+class HumanGoalsTest(unittest.TestCase):
+
+    def test_text_of_a_pdf_is_split_into_learning_goals_without_page_furniture_and_references(self):
+        goals = te.human_goals(HUMAN_TEXT, "OA", "Referencias")
+
+        self.assertEqual({
+            (1, 1): "OA 01-01: Entender las definiciones (R1) Los arquitectos conocen definiciones: "
+                    "Bloques estructurales con interfaces.",
+            (1, 2): "OA 01-02 [antes OA 1-9]: Explicar los beneficios (R1) Texto del segundo objetivo.",
+        }, goals)
+
+    def test_goals_of_another_abbreviation_are_not_found(self):
+        self.assertEqual({}, te.human_goals(HUMAN_TEXT, "LZ", "Referenzen"))
+
+
+class MatchGoalsTest(unittest.TestCase):
+    AI = [
+        {"label": "LG 01-01", "number": (1, 1), "bracket": None, "file": "a.adoc", "text": "uno"},
+        {"label": "LG 03-05", "number": (3, 5), "bracket": "previously LG 1-6", "file": "b.adoc", "text": "dos"},
+        {"label": "LG 04-04", "number": (4, 4), "bracket": "new", "file": "c.adoc", "text": "tres"},
+        {"label": "LG 05-02", "number": (5, 2), "bracket": "previously LG 4-3 and 4-4", "file": "d.adoc", "text": "cuatro"},
+    ]
+    HUMAN = {(1, 1): "uno", (1, 6): "dos muy antiguo", (3, 5): "otro", (4, 3): "a", (4, 4): "b", (9, 9): "sobra"}
+
+    def test_same_numbering_pairs_goals_by_their_number(self):
+        rows, unmatched = te.match_goals(self.AI, self.HUMAN, earlier_numbering=False)
+
+        self.assertEqual({"LG 01-01": "uno", "LG 03-05": "otro", "LG 04-04": "b", "LG 05-02": None},
+                         {row["label"]: row["human"] for row in rows})
+        self.assertEqual([(1, 6), (4, 3), (9, 9)], unmatched)
+
+    def test_earlier_numbering_pairs_goals_by_the_number_they_had_before(self):
+        rows, unmatched = te.match_goals(self.AI, self.HUMAN, earlier_numbering=True)
+
+        self.assertEqual({"LG 01-01": "uno", "LG 03-05": "dos muy antiguo", "LG 04-04": None, "LG 05-02": "a b"},
+                         {row["label"]: row["human"] for row in rows})
+        self.assertEqual([(3, 5), (9, 9)], unmatched)
+
+    def test_goal_without_note_is_not_paired_with_a_number_that_another_goal_had_before(self):
+        moved_in = {"label": "LG 01-06", "number": (1, 6), "bracket": None, "file": "e.adoc", "text": "cinco"}
+
+        rows, unmatched = te.match_goals(self.AI + [moved_in], self.HUMAN, earlier_numbering=True)
+
+        self.assertIsNone({row["label"]: row["human"] for row in rows}["LG 01-06"])
+        self.assertEqual("dos muy antiguo", {row["label"]: row["human"] for row in rows}["LG 03-05"])
+
+    def test_rows_carry_the_similarity_and_come_most_different_first(self):
+        rows, _ = te.match_goals(self.AI, self.HUMAN, earlier_numbering=True)
+
+        self.assertEqual(["LG 04-04", "LG 05-02", "LG 03-05", "LG 01-01"], [row["label"] for row in rows])
+        self.assertEqual([None, 0.0, 0.5, 1.0], [row["similarity"] for row in rows])
+
+
 SOURCE = "\n".join([
     "// tag::EN[]", "[[LG-01-01]]", "==== LG 01-01: Understand (R1)", "", "A building block and interfaces.",
     "// end::EN[]", "",
@@ -220,6 +305,32 @@ class QualityCliTest(unittest.TestCase):
         self.assertIn("interfaces", result.stdout)
         self.assertNotIn("building blocks", result.stdout)
         self.assertIn("Understand", result.stdout)
+
+    def compare_with(self, human_text, name="2025.1-rev2-ES.txt"):
+        human = self.root / name
+        human.write_text(human_text, encoding="utf-8")
+        result = self.run_tool("compare-with-human.py", "--language", "ES", "--human", str(human),
+                               "--report", str(self.root / "report"))
+        report = self.root / "report" / "human-comparison-es.txt"
+        return result, report.read_text(encoding="utf-8") if report.exists() else ""
+
+    def test_comparison_with_a_human_translation_shows_both_texts_per_learning_goal(self):
+        result, report = self.compare_with("OA 01-01: Comprender (R1)\n\nUn bloque estructural e interfaces.\n\n"
+                                           "OA 01-02: Otro objetivo (R1)\n\nTexto.\n")
+
+        self.assertEqual(0, result.returncode, result.stdout + result.stderr)
+        self.assertIn("LG 01-01", report)
+        self.assertIn("docs-ai/01-basics/LG-01-01.adoc", report)
+        self.assertIn("OA 01-01: Comprender (R1) Un componente básico e interfaces.", report)
+        self.assertIn("OA 01-01: Comprender (R1) Un bloque estructural e interfaces.", report)
+        self.assertIn("ES: 1 learning goals compared", result.stdout)
+        self.assertIn("1 of the human translation without counterpart", result.stdout)
+
+    def test_comparison_fails_when_the_human_translation_has_no_learning_goals(self):
+        result, _ = self.compare_with("Nothing that looks like a learning goal.\n")
+
+        self.assertNotEqual(0, result.returncode)
+        self.assertIn("no learning goals", result.stdout)
 
     def test_back_translation_writes_a_report_sorted_by_similarity(self):
         server = ThreadingHTTPServer(("127.0.0.1", 0), FakeDeepL)

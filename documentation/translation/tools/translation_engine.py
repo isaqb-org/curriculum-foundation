@@ -15,6 +15,7 @@ After translation the tags are converted back. A missing, doubled or unknown tag
 import difflib
 import html
 import re
+from collections import Counter
 from dataclasses import dataclass, field
 from xml.sax.saxutils import escape
 
@@ -455,3 +456,92 @@ def compare_with_back_translation(en_lines, translated_lines, back_translator):
         raise TranslationError(f"the translation has {len(back)} lines, the English block {len(english)}")
     return [{"similarity": similarity(en, again), "en": en, "back": again, "translation": translated.rstrip()}
             for en, again, translated in zip(english, back, translated_lines) if not COPIED.match(en)]
+
+
+# --------------------------------------------------------------------------
+# comparison with a human translation, learning goal by learning goal
+
+def human_goals(text, abbreviation, references_title=None):
+    """The learning goals of a human translation, from the text of its PDF (pdftotext -layout):
+    {(chapter, number): text in one line}.
+
+    A goal starts at a line "<abbreviation> 01-01: ..." and ends before its references, the
+    next goal or the next chapter. Page headers and footers are left out.
+    """
+    lines = []
+    pages = [page.split("\n") for page in text.split("\f")]
+    header, pages_with_header = Counter(next((l.strip() for l in page if l.strip()), "")
+                                        for page in pages).most_common(1)[0]
+    for page in pages:
+        filled = [i for i, line in enumerate(page) if line.strip()]
+        furniture = set()
+        if filled and pages_with_header > 1 and page[filled[0]].strip() == header:
+            furniture.add(filled[0])
+        if filled and page[filled[-1]].lstrip().startswith("©"):
+            furniture.add(filled[-1])
+        lines += [line for i, line in enumerate(page) if i not in furniture]
+
+    start = re.compile(rf"^\s*{re.escape(abbreviation)}\s+(\d+)-(\d+)\s*(?:[\[(][^\])]*[\])])?\s*:")
+    chapter = re.compile(r"^\s*(\d+)\.\s+\S")
+    goals, key = {}, None
+    for line in lines:
+        heading = start.match(line)
+        if heading:
+            key = (int(heading.group(1)), int(heading.group(2)))
+            key = None if key in goals else key        # a goal is taken where it occurs first
+            if key:
+                goals[key] = [line.strip()]
+        elif key:
+            next_chapter = chapter.match(line)
+            if line.strip() == references_title or (next_chapter and int(next_chapter.group(1)) == key[0] + 1):
+                key = None
+            elif line.strip():
+                goals[key].append(re.sub(r"^[•◦▪■○]\s*", "", line.strip()))
+    return {key: " ".join(" ".join(parts).split()) for key, parts in goals.items()}
+
+
+def ai_goals(ai_dir, lang):
+    """The translated learning goals of docs-ai/: label and number of the goal, the bracket of
+    its English heading ("previously LG 1-6"), its file, and the translation in one line."""
+    goals = []
+    for rel in tl.translated_files(ai_dir):
+        groups, _ = tl.find_groups((ai_dir / rel).read_text(encoding="utf-8").splitlines())
+        for group in groups:
+            headings = (HEADING.match(line) for line in group.en.lines)
+            goal = next((m for m in (LG_HEADING.match(h.group(2)) for h in headings if h) if m), None)
+            block = group.translations.get(lang)
+            if goal is None or block is None:
+                continue
+            lines = [line for line in tl.translation_text(block) if not COPIED.match(line)]
+            text = " ".join(tl.plain_text(re.sub(r"^\s*(?:=+|\*+|-|\.+)\s+", "", line)) for line in lines)
+            goals.append({"label": f"LG {goal.group(1)}", "number": tuple(int(n) for n in goal.group(1).split("-")),
+                          "bracket": goal.group(2), "file": rel, "text": " ".join(text.split())})
+    return goals
+
+
+def match_goals(ai, human, earlier_numbering):
+    """Pair the translated learning goals with those of a human translation.
+
+    earlier_numbering: the human translation is older than the renumbering of the goals. A goal
+    is then looked up by the numbers its English heading names in brackets ("previously LG 1-6").
+    A goal marked as new has no counterpart. A goal without bracket is paired with the goal of
+    the same number, unless that number belonged to a goal that moved elsewhere.
+    Returns (rows, numbers of the human goals without counterpart). The rows are the goals with
+    the human text and the similarity (None without counterpart), the most different first.
+    """
+    def earlier(goal):
+        return [(int(a), int(b)) for a, b in re.findall(r"(\d+)-(\d+)", goal["bracket"] or "")]
+
+    moved = {number for goal in ai for number in earlier(goal)} if earlier_numbering else set()
+    rows, used = [], set()
+    for goal in ai:
+        numbers = [goal["number"]]
+        if earlier_numbering:
+            numbers = earlier(goal) if goal["bracket"] else [n for n in numbers if n not in moved]
+        found = [number for number in numbers if number in human]
+        used.update(found)
+        text = " ".join(human[number] for number in found) if found else None
+        rows.append({**goal, "human": text, "human_numbers": found,
+                     "similarity": similarity(goal["text"], text) if found else None})
+    rows.sort(key=lambda row: (row["similarity"] is not None, row["similarity"] or 0))
+    return rows, sorted(number for number in human if number not in used)

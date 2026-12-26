@@ -221,7 +221,11 @@ documentation/
         ├── translate-curriculum.py          ← DeepL: translates missing and stale blocks
         ├── check-translations.py            ← fingerprints, stale blocks, review progress
         ├── check-terms.py                   ← terms without entry, translations that deviate
-        ├── translation_lib.py               ← shared code
+        ├── back-translate.py                ← DeepL: translation back into English, compared with the source
+        ├── compare-with-human.py            ← AI translation next to a human translation, goal by goal
+        ├── translation_lib.py               ← shared code: blocks, markers, sync, vocabulary
+        ├── translation_engine.py            ← shared code: markup protection, translation of the tree
+        ├── deepl_client.py                  ← shared code: the DeepL API calls
         └── tests/                           ← python3 -m unittest discover -s .../tools/tests
 ----
 
@@ -502,6 +506,15 @@ The unit of translation is one line of the source, or one table cell. A sentence
 |===
 
 For the proof of concept, the AI translation is additionally compared with the human translations, learning goal by learning goal (<<work-plan>>, step 8).
+`compare-with-human.py` reads the archived PDF of a human translation and writes a report with both texts of every learning goal, the most different first. It sends nothing.
+
+[source,bash]
+----
+python3 documentation/translation/tools/compare-with-human.py --language ES --human documentation/translation/sources/2025.1-rev2-ES.pdf
+python3 documentation/translation/tools/compare-with-human.py --language PT --human documentation/translation/sources/2021.1-PT.pdf
+----
+
+The 2021 translations number the learning goals as before the restructuring. A goal is then paired by the number its English heading names ("previously LG 1-6"). A goal that is new, or whose earlier number is not named, has no counterpart. The report lists these goals and the goals of the human translation that were not paired.
 
 [[deepl-features]]
 === Further DeepL features
@@ -688,7 +701,7 @@ There are no native-speaking reviewers yet. All AI translations therefore stay m
 | 5 | `docs-ai/` tree and build setup for ES and PT: title, page header, notice page, section titles | branch | no
 | 6 | Set up the DeepL account and API key (<<api-key>>), create the glossary | – | yes
 | 7 | Translate ES and PT block by block into `docs-ai/`, with fingerprint markers (<<deepl-run>>) | branch | yes
-| 8 | Quality check without reviewers: `check-terms.py`; ES against the human 2025.1-ES, LG by LG; PT against 2021.1-PT where content is unchanged; back-translation into EN. Fix the vocabulary, translate again where needed | branch | yes
+| 8 | Quality check without reviewers: `check-terms.py`; ES against the human 2025.1-ES, LG by LG, and PT against 2021.1-PT where content is unchanged (`compare-with-human.py`); back-translation into EN (`back-translate.py`). Fix the vocabulary, translate again where needed | branch | yes
 | 9 | Release ES and PT as a 2025.1 revision, marked as AI-supported | branch | no
 | 10 | Decide DeepL Free vs API Pro, based on actual usage in steps 7–8 | – | –
 | 11 | Repeat for 2027.1 on `main`; extend to IT (2021.1-IT, 2025.1-IT) and ZH (2023.1-CN) | `main` | yes
