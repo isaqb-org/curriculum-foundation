@@ -321,7 +321,7 @@ class Block:
 
 
 def parse_marker(line):
-    """Parse '// translation: ai | en-hash: 3f9a1c2e | vocab: 2027-01 | reviewed: no'."""
+    """Parse '// translation: ai | en-hash: 3f9a1c2e | vocab: 5d2e9f10 | reviewed: no'."""
     m = MARKER.match(line)
     if not m:
         return None

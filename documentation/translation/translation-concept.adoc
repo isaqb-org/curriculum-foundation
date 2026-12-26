@@ -1,38 +1,58 @@
 = Concept for AI-Supported Translation of the CPSA-F Curriculum
 :toc: macro
-:toclevels: 2
+:toclevels: 1
 :icons: font
 :sectnums:
 
 [.lead]
 How the Foundation Level curriculum is translated into languages other than German and English with the help of AI (DeepL), based on a reference vocabulary derived from earlier human translations.
 
-*Status:* proposed, developed in issue https://github.com/isaqb-org/curriculum-foundation/issues/876[#876] +
+*Status:* proposed, developed in issue https://github.com/isaqb-org/curriculum-foundation/issues/876[#876]. The vocabularies and the tools for Spanish and Portuguese exist, nothing is translated yet (<<work-plan>>) +
 *Responsible:* iSAQB Foundation Level Working Group (FLWG) +
 *Decision record:* link:../decisions/017-ai-supported-translation.md[017 – AI-supported translation]
 
 toc::[]
 
-== Purpose and Scope
+== In Short
+
+We translate the curriculum with DeepL into the languages we have no volunteer translators for, and we label the result as AI-supported.
+English and German remain the only authoritative versions.
+
+* *Terminology comes from our own human translations.* Each language gets a vocabulary (English term and its translation) taken from the earlier translations, and DeepL has to use it. So "building block" stays "bloque estructural", as the Spanish translators chose (<<vocabulary>>).
+* *Translations live in a folder of their own, `docs-ai/`.* `docs/` keeps German and English only, and nothing changes in how the FLWG works on them (<<storage>>).
+* *Every translation says what it is:* on the title page, in the header of every page and on a notice page, in its own language and in English (<<marking>>).
+* *Changes stay small.* Each translated block records which English text it was made from. When the English text changes, only that block is translated again (<<marker>>).
+* *Native speakers can correct* a block or a term with a pull request and sign it off. Signed-off text is never overwritten (<<review>>).
+* *The volume is small:* about 40,000 characters per language, while the free DeepL API plan allows 500,000 a month (<<size>>).
+
+Still missing: native-speaking reviewers, a DeepL API account that belongs to iSAQB, and the build setup for 2027.1 (<<work-plan>>).
+
+=== Where to read what
+
+[cols="2,3",options="header"]
+|===
+| You want to ... | Read
+
+| know why it is done this way | <<principles>>, <<alternatives>>
+| review a translation or correct a term | <<review>>. The same instructions are in `docs-ai/README.adoc`
+| change the English text of the curriculum | <<sync>> and <<en-changes>>
+| add or correct a vocabulary entry | <<vocabulary-upkeep>>
+| run a translation | <<deepl-run>> and <<api-key>>
+| read a marker line | <<marker>>
+| know what is done and what comes next | <<work-plan>>
+|===
+
+== Background and Scope
 
 The isaqb.org website currently keeps copies of translated curricula: Spanish, Italian and Portuguese from 2021, Chinese from 2023, plus Spanish and Italian from 2025.
 From January 2027 on, the website only links to https://public.isaqb.org/, so these copies disappear.
 For most of these languages there are no active volunteer translators.
 
-Issue #876 asked how to handle these languages and decided for *option 1*: translate the current version automatically with AI, clearly labelled, with the earlier human translations as a terminology reference.
-
-This concept covers:
-
-* the reference vocabulary per language and how it is kept up to date (<<vocabulary>>),
-* where everything is kept in the repository (<<layout>>),
-* how translations are stored, separate from the German and English source (<<storage>>),
-* how AI-supported translations are marked (<<marking>>),
-* how the DeepL API is used (<<deepl>>) and how its key is handled (<<api-key>>),
-* how people review and correct translations and vocabularies (<<review>>),
-* the work plan (<<work-plan>>).
+Issue #876 asked how to handle these languages. The working group favoured *option 1*: translate the current version automatically with AI, clearly labelled, with the earlier human translations as a terminology reference.
 
 German and English are *not* AI-translated. They remain maintained by the FLWG.
 
+[[principles]]
 == Principles
 
 . *English and German are authoritative.* The FLWG ensures that both are consistent and is responsible for that. All other language versions are derived from them.
@@ -41,8 +61,8 @@ German and English are *not* AI-translated. They remain maintained by the FLWG.
 . *AI-supported translations are always recognizable*, in the rendered output and in the source.
 . *Human review work is never lost.* Reviewed text is never overwritten automatically.
 . *In case of doubt, a term is included in the vocabulary.* A superfluous entry costs nothing, a missing one leads to inconsistent translations.
-. *Clear errors in human translations are corrected.* "Human terminology first" keeps established terms, not mistranslations. The corrected term gets status `ai-proposed`; the human wording stays visible in `note` (decided in #876).
-. *`docs/` contains only what the FLWG maintains: German and English.* AI-supported translations live in a tree of their own, `docs-ai/` (decided in #876, see <<storage>>).
+. *Clear errors in human translations are corrected.* "Human terminology first" keeps established terms, not mistranslations. The corrected term gets status `ai-proposed`; the human wording stays visible in `note`.
+. *`docs/` contains only what the FLWG maintains: German and English.* AI-supported translations live in a tree of their own, `docs-ai/` (<<storage>>).
 . *A reviewer's word outranks every other source.* In the vocabulary and in the translations, text confirmed by a native-speaking reviewer wins over earlier human translations and over AI output (<<review>>).
 
 [[sources]]
@@ -60,7 +80,8 @@ German and English are *not* AI-translated. They remain maintained by the FLWG.
 | ZH | 2023.1-rev3-CN-20230928 | `2023.1-rev3` | simplified Chinese (target `zh-Hans`)
 |===
 
-The PDFs are archived in `documentation/translation/sources/` (see link:sources/README.adoc[sources/README]).
+The PDFs are archived in `documentation/translation/sources/` (see link:sources/README.adoc[sources/README]), about 3.5 MB in total.
+They are kept in the repository for two reasons: they are the evidence behind every vocabulary entry with status `human`, and the website removes its copies in January 2027. The 2025.1 translations into Spanish and Italian existed only there.
 English and German are not archived as PDFs: they come from the matching git tag, whose AsciiDoc source is more precise than a PDF and already versioned.
 
 The 2021 translations are dated 2021-02-09, slightly before the tag `2021.1-rev0` (2021-02-26). `2021.1-rev0` is the closest EN/DE reference.
@@ -229,7 +250,7 @@ documentation/
         └── tests/                           ← python3 -m unittest discover -s .../tools/tests
 ----
 
-`documentation/` already holds material _about_ the curriculum (decisions, tools, release process). `docs/` stays the curriculum source maintained by people; the build of DE and EN needs neither the vocabulary nor `docs-ai/`.
+`documentation/` already holds material _about_ the curriculum (decisions, tools, release process). Concept, vocabulary and tools are in one folder, so contributors find them together. `docs/` stays the curriculum source maintained by people; the build of DE and EN needs neither the vocabulary nor `docs-ai/`.
 The tools need Python 3.9 or later and no further packages.
 
 [[storage]]
@@ -335,6 +356,7 @@ The marker is the first line of a translation block. It is an AsciiDoc comment a
 
 The tools decide by the marker whether they may replace a block. So a marker that deviates from this format, for example `Reviewed:` instead of `reviewed:` or a missing field, is not interpreted. Its block has the state `invalid-marker`: it is reported and stays unchanged until a person corrects the marker. A translation block without any marker is left alone as well.
 
+[[en-changes]]
 === When the English text changes
 
 After a change in `docs/`, `sync-ai-sources.py` updates the English copy. `check-translations.py` then compares the hash of every English block with the markers:
@@ -361,9 +383,10 @@ python3 documentation/translation/tools/check-translations.py --strict          
 
 Optionally, DE blocks in `docs/` carry the same `en-hash` (as `// en-hash: 3f9a1c2e`, without `translation: ai`). `check-translations.py --languages DE` then reports DE blocks whose English counterpart changed since the last alignment, a cheap safety net for the DE/EN consistency the FLWG is responsible for.
 
+[[alternatives]]
 === Alternatives considered
 
-* _Language tags in the existing files of `docs/`, next to DE and EN:_ this was the first decision (#876, part 4). It was replaced by `docs-ai/` for the reasons above. Marker, language tags and include mechanism are unchanged; only the place differs.
+* _Language tags in the existing files of `docs/`, next to DE and EN:_ this was the first decision. It was replaced by `docs-ai/` for the reasons above. Marker, language tags and include mechanism are unchanged; only the place differs.
 * _One tree per language (`docs-es/`, `docs-pt/`):_ rejected, because the English copy and the configuration would be repeated per language.
 * _Translate fresh at each release without committing the result:_ rejected, because human corrections would be lost at every run, review status could not be recorded and DeepL output may differ between runs.
 
@@ -540,14 +563,14 @@ The 2021 translations number the learning goals as before the restructuring. A g
 | not used: translations are needed as AsciiDoc source, block by block, with markers
 |===
 
+[[size]]
 === Size estimate
 
-* EN-tagged text of the curriculum: about 45,000 characters (about 6,000 words).
-* Complete document including front matter and references: about 70,000 characters.
-* DeepL bills each target language separately: one full run into four languages is about 280,000 characters; with a back-translation check about 560,000.
-* Proof of concept (ES + PT with back-translation): about 280,000 characters.
-
-These figures were estimated before the tools existed, from the complete document. The translation tool sends less: `translate-curriculum.py --dry-run` counts about 40,000 characters per language for the 50 English blocks of 2025.1, because license, references and everything taken from the vocabulary are not sent. ES and PT with back-translation are about 160,000 characters.
+* The English text of the curriculum has about 45,000 characters (about 6,000 words), the complete document including front matter and references about 70,000.
+* The translation tool sends less: `translate-curriculum.py --dry-run` counts about 40,000 characters per language for the 50 English blocks of 2025.1. License, references and everything taken from the vocabulary are not sent.
+* DeepL bills each target language separately. A full run into four languages is about 160,000 characters, with a back-translation check about 320,000.
+* Proof of concept (ES and PT with back-translation): about 160,000 characters.
+* After a change of the English text, a run sends the changed blocks only.
 
 [[free-or-pro]]
 === DeepL API Free vs API Pro
@@ -688,7 +711,9 @@ export DEEPL_AUTH_KEY="$(security find-generic-password -w -s deepl-api-isaqb)"
 
 There are no native-speaking reviewers yet. All AI translations therefore stay marked "AI-supported, not reviewed" until reviewers are found. To compensate, the proof of concept compares the AI output systematically with the existing human translations.
 
-*Proof of concept first:* Spanish and Portuguese as a revision of release 2025.1, on a branch from tag `2025.1-rev2`. The 2027.1 release follows the same process on `main`.
+*Proof of concept first:* Spanish and Portuguese as a revision of release 2025.1, on the branch `2025.1-rev3-translations`, created from tag `2025.1-rev2`. The 2027.1 release follows the same process on `main`.
+
+*Status in December 2026:* steps 1 to 5 are done. Step 6 comes next; it needs a DeepL API key.
 
 [cols="1,6,2,1",options="header"]
 |===
@@ -697,14 +722,14 @@ There are no native-speaking reviewers yet. All AI translations therefore stay m
 | 1 | Write this concept and decision record 017, archive the human translations in `sources/` | `main` | no
 | 2 | Create the 2025.1 branch from `2025.1-rev2`, carrying the concept | branch | no
 | 3 | Build the vocabularies `en-es.csv` and `en-pt.csv` (pt-BR) from 2021.1-ES, 2025.1-ES and 2021.1-PT, plus `keep-as-is.csv` | branch | no
-| 4 | Tools: `check-vocabulary.py`, `export-deepl-glossary.py`, `sync-ai-sources.py`, `check-translations.py`, `translate-curriculum.py`, `check-terms.py`, `back-translate.py` | branch, later `main` | no
+| 4 | Tools: `check-vocabulary.py`, `export-deepl-glossary.py`, `sync-ai-sources.py`, `check-translations.py`, `translate-curriculum.py`, `check-terms.py`, `back-translate.py`, `compare-with-human.py` | branch, later `main` | no
 | 5 | `docs-ai/` tree and build setup for ES and PT: title, page header, notice page, section titles | branch | no
 | 6 | Set up the DeepL account and API key (<<api-key>>), create the glossary | – | yes
 | 7 | Translate ES and PT block by block into `docs-ai/`, with fingerprint markers (<<deepl-run>>) | branch | yes
 | 8 | Quality check without reviewers: `check-terms.py`; ES against the human 2025.1-ES, LG by LG, and PT against 2021.1-PT where content is unchanged (`compare-with-human.py`); back-translation into EN (`back-translate.py`). Fix the vocabulary, translate again where needed | branch | yes
 | 9 | Release ES and PT as a 2025.1 revision, marked as AI-supported | branch | no
 | 10 | Decide DeepL Free vs API Pro, based on actual usage in steps 7–8 | – | –
-| 11 | Repeat for 2027.1 on `main`; extend to IT (2021.1-IT, 2025.1-IT) and ZH (2023.1-CN) | `main` | yes
+| 11 | Repeat for 2027.1 on `main`; extend to IT (2021.1-IT, 2025.1-IT) and ZH (2023.1-CN). `main` no longer builds with Gradle: its build needs the switch of the source directory to `docs-ai/` for these languages (<<marking>>) | `main` | yes
 | 12 | Cleanup: remove outdated 2021 PDFs from `docs-ext/` and `index.adoc`, fix the broken 2023.1 download links | `main` | no
 | 13 | Run the tests of the tools, `check-vocabulary.py` and `check-translations.py --strict` in CI for pull requests that touch `docs-ai/` or `documentation/translation/` | `main` | no
 | 14 | Find native-speaking reviewers (<<review>>) | – | no

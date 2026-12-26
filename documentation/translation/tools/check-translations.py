@@ -4,7 +4,7 @@
 In docs-ai/, each EN block is followed by its translations (ES, PT, ...).
 Each translated block starts with a marker:
 
-  // translation: ai | en-hash: 3f9a1c2e | vocab: 2027-01 | reviewed: no
+  // translation: ai | en-hash: 3f9a1c2e | vocab: 5d2e9f10 | reviewed: no
 
 en-hash is the first 8 hex characters of the SHA-256 of the normalized EN block.
 Block states:

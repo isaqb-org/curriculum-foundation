@@ -33,7 +33,7 @@ Where a human translation is clearly wrong, its term is *not* copied. The entry 
 Examples from 2021.1-PT: _evolutionary architecture_ ("arquitetura orientada a modelos"), _table of contents_ ("Índice remissivo"), _business owner_ ("empresário"), _sign-off process_ ("cancelamento de assinatura").
 Examples from 2025.1-ES: titles carried over unchanged from 2021.1 (chapter 5, LG 04-01, 04-06, 06-02), text missing in the translation (_energy efficiency_ in LG 01-02 and 03-10).
 
-Decided in issue #876. Inconsistent but correct human terms are not errors: the most frequent form is used, the others go into `note`.
+Inconsistent but correct human terms are not errors: the most frequent form is used, the others go into `note`.
 
 == Changing a vocabulary
 
