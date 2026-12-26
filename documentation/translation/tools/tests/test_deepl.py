@@ -134,6 +134,14 @@ class ErrorTest(unittest.TestCase):
         self.assertIn("456", str(caught.exception))
         self.assertIn("Quota exceeded", str(caught.exception))
 
+    def test_exhausted_quota_for_a_new_glossary_is_not_called_a_character_limit(self):
+        c, _, _ = client((200, {"glossaries": []}), (456, {"message": "Quota exceeded"}))
+
+        with self.assertRaises(dc.DeepLError) as caught:
+            c.upload_glossary("second glossary", [{"source_lang": "en", "target_lang": "es",
+                                                   "entries": "a\tb", "entries_format": "tsv"}])
+        self.assertIn("number of glossaries", str(caught.exception))
+
     def test_error_message_never_contains_the_key(self):
         c, _, _ = client((403, {"message": f"Invalid key {KEY}"}))
 

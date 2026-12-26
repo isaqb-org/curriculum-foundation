@@ -17,6 +17,8 @@ Options:
   --dry-run           send nothing, change nothing: list the blocks and count the characters
   --only PART ...     only files whose path contains one of the parts, e.g. --only 01-basics
   --limit N           stop after N blocks, for a first trial
+  --again             also translate the current blocks again, e.g. after a change of the tools.
+                      Reviewed blocks are never changed. Combine it with --only.
   --glossary-name NAME, --docs DIR, --docs-ai DIR, --vocabulary DIR
 """
 import argparse
@@ -66,6 +68,7 @@ def main():
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--only", nargs="*")
     parser.add_argument("--limit", type=int)
+    parser.add_argument("--again", action="store_true")
     parser.add_argument("--glossary-name", default=tl.GLOSSARY_NAME)
     parser.add_argument("--docs", default=str(tl.DOCS_DIR))
     parser.add_argument("--docs-ai", default=str(tl.AI_DOCS_DIR))
@@ -124,7 +127,7 @@ def main():
                                      fingerprint, translator))
         print(f"{lang}: vocabulary {fingerprint}, {len(entries_by_lang[lang])} glossary entries")
 
-    report = te.translate_tree(ai_dir, languages, dry_run=args.dry_run, only=args.only, limit=args.limit)
+    report = te.translate_tree(ai_dir, languages, dry_run=args.dry_run, only=args.only, limit=args.limit, again=args.again)
 
     would = "would be " if args.dry_run else ""
     for rel, lang in report.translated:

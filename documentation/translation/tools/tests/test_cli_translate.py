@@ -151,6 +151,15 @@ class TranslateCliTest(unittest.TestCase):
         self.assertEqual(sent, len(self.translate_requests()))
         self.assertIn("0 translated", result.stdout)
 
+    def test_option_again_sends_current_blocks_once_more(self):
+        self.run_tool("translate-curriculum.py")
+        sent = len(self.translate_requests())
+
+        result = self.run_tool("translate-curriculum.py", "--again")
+
+        self.assertGreater(len(self.translate_requests()), sent)
+        self.assertIn("1 translated", result.stdout)
+
     def test_dry_run_needs_no_key_sends_nothing_and_changes_nothing(self):
         before = self.translation()
 

@@ -119,6 +119,14 @@ class BackTranslationTest(unittest.TestCase):
         with self.assertRaises(te.TranslationError):
             te.compare_with_back_translation(self.EN, self.ES[:-1], back)
 
+    def test_translated_line_without_final_punctuation_is_still_one_line(self):
+        en = ["Software architects know:", "They act."]
+        es = ["Los arquitectos de software saben que", "Actúan."]
+
+        rows = te.compare_with_back_translation(en, es, self.Back({}))
+
+        self.assertEqual(2, len(rows))
+
 
 HUMAN_TEXT = "\n".join([
     "Programa de estudio",                                   # page header

@@ -31,6 +31,10 @@ class TermDeviationsTest(unittest.TestCase):
     def test_plural_forms_are_tolerated_on_both_sides(self):
         self.assertEqual([], self.deviations("Building blocks and qualities", "Bloques estructurales y calidades"))
 
+    def test_portuguese_plural_of_a_short_word_ending_in_ao_is_tolerated(self):
+        self.assertEqual([], tl.term_deviations("in the following sections", "nas seções a seguir", {"section": "seção"}))
+        self.assertEqual([], tl.term_deviations("based on views", "com base em visões", {"view": "visão"}))
+
     def test_term_is_found_regardless_of_case_and_accents(self):
         self.assertEqual([], self.deviations("Architecture Decisions", "DECISIONES DE ARQUITECTURA"))
 

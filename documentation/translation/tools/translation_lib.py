@@ -182,7 +182,7 @@ def _fold(text):
 
 def _stem(word):
     """Crude stem that tolerates plural and gender endings."""
-    if len(word) > 5:
+    if len(word) > 5 or (len(word) == 5 and word.endswith("ao")):    # PT: seção -> seções, visão -> visões
         return word[:-2]
     return word[:-1] if len(word) > 3 else word
 

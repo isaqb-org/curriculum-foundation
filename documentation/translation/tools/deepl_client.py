@@ -27,7 +27,8 @@ BATCH = 50                    # texts per translation request
 HINTS = {
     403: "the key was not accepted",
     413: "request too large",
-    456: "quota exceeded: the character limit of the account is used up",
+    456: "quota exceeded: the character limit of the account is used up, or the number of glossaries "
+         "the plan allows (API Free: one)",
 }
 
 

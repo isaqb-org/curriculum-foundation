@@ -128,6 +128,35 @@ class ProtectTest(unittest.TestCase):
         with self.assertRaises(te.MarkupError):
             te.restore("Texto <b>simple</b>", slots)
 
+    def test_blank_before_a_placeholder_is_put_back_when_the_translator_drops_it(self):
+        _, slots = te.protect("for documenting decisions (R2).", "OA")
+
+        self.assertEqual("para documentar las decisiones (R2).",
+                         te.restore('para documentar las decisiones<x id="1"/>.', slots))
+
+    def test_blank_after_a_placeholder_is_put_back_when_the_translator_drops_it(self):
+        _, slots = te.protect("coupling (R1) of building blocks", "OA")
+
+        self.assertEqual("acoplamiento (R1) de los bloques",
+                         te.restore('acoplamiento <x id="1"/>de los bloques', slots))
+
+    def test_blank_before_a_url_is_put_back(self):
+        _, slots = te.protect("by ISTQB e.V., https://istqb.org, International Board", "OA")
+
+        self.assertEqual("de ISTQB e.V. https://istqb.org, International Board",
+                         te.restore('de ISTQB e.V.<x id="1"/>, International Board', slots))
+
+    def test_no_blank_is_added_behind_an_opening_bracket_or_where_the_source_had_none(self):
+        _, slots = te.protect("see <<bass>> or (<<gof>>)", "OA")
+
+        self.assertEqual("(<<bass>>) o (<<gof>>)", te.restore('(<x id="1"/>) o (<x id="2"/>)', slots))
+
+    def test_no_blank_is_added_between_an_opening_mark_and_a_placeholder(self):
+        _, slots = te.protect("Contents *see <<bass>> now* part", "OA")
+
+        self.assertEqual("Contenido *<<bass>> véase ahora* parte",
+                         te.restore('Contenido <g id="1"><x id="2"/> véase ahora</g> parte', slots))
+
 
 class UnconstrainedMarkupTest(unittest.TestCase):
 
@@ -259,6 +288,50 @@ class TranslateBlockTest(unittest.TestCase):
     def test_answer_with_a_line_break_is_an_error(self):
         with self.assertRaises(te.TranslationError):
             translate(["Some text."], known={"Some text.": "Texto.\n// end::ES[]"})
+
+    def test_line_ending_with_an_abbreviation_is_continued_on_the_next_line(self):
+        result, translator = translate(["Conflicts between goals (e.g., business goals vs.", "architecture goals)."])
+
+        self.assertEqual(["Conflicts between goals (e.g., business goals vs. architecture goals)."], translator.sent)
+        self.assertEqual(1, len(result))
+
+    def test_text_without_letters_is_copied_not_sent(self):
+        result, translator = translate(["| Total | 1080"])
+
+        self.assertEqual(["Total"], translator.sent)
+        self.assertEqual(["| ES:Total | 1080"], result)
+
+    def test_first_letter_follows_the_english_text_that_starts_in_lower_case(self):
+        result, _ = translate(["* clarify requirements. Coordinate them."],
+                              known={"clarify requirements. Coordinate them.": "Aclarar los requisitos. Coordinarlos."})
+
+        self.assertEqual(["* aclarar los requisitos. Coordinarlos."], result)
+
+    def test_first_letter_stays_for_english_in_upper_case_and_for_an_acronym(self):
+        result, _ = translate(["Architects decide.", "* connections with tcp"],
+                              known={"Architects decide.": "Los arquitectos deciden.",
+                                     "connections with tcp": "TCP para las conexiones"})
+
+        self.assertEqual(["Los arquitectos deciden.", "* TCP para las conexiones"], result)
+
+    def test_first_letter_inside_a_link_follows_the_english_text(self):
+        result, _ = translate(["{glossary_url}component[components];"],
+                              known={'<g id="1">components</g>;': '<g id="1">Componentes</g>;'})
+
+        self.assertEqual(["{glossary_url}component[componentes];"], result)
+
+    def test_note_of_a_learning_goal_heading_takes_its_word_from_the_vocabulary(self):
+        result, translator = translate(["==== LG 03-06 [previously LG 2-7]: Manage Dependencies (R1)"],
+                                       vocab=dict(VOCAB, previously="antes"))
+
+        self.assertEqual(["==== OA 03-06 [antes OA 2-7]: ES:Manage Dependencies (R1)"], result)
+        self.assertEqual(['Manage Dependencies'], translator.sent)
+
+    def test_longer_note_of_a_learning_goal_heading_is_left_to_the_translator(self):
+        _, translator = translate(["==== LG 03-01 [previously LG 2-8, new content]: Meeting Requirements (R1)"],
+                                  vocab=dict(VOCAB, previously="antes"))
+
+        self.assertEqual(2, len(translator.sent))
 
 
 class CountTest(unittest.TestCase):

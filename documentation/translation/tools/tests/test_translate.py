@@ -64,6 +64,15 @@ class PlanTest(unittest.TestCase):
     def test_block_without_marker_is_left_alone(self):
         self.assertEqual("keep", self.plan("no-marker", reviewed=None, marker_vocab=None))
 
+    def test_current_block_is_translated_again_on_request(self):
+        self.assertEqual("translate", te.plan("current", "no", "v1", "v1", lambda: False, again=True))
+
+    def test_reviewed_block_is_kept_also_on_request(self):
+        self.assertEqual("keep", te.plan("current", "ana, 2027-01-10", "v1", "v1", lambda: False, again=True))
+
+    def test_block_without_marker_is_kept_also_on_request(self):
+        self.assertEqual("keep", te.plan("no-marker", None, None, "v1", lambda: False, again=True))
+
 
 class TranslateTreeTest(unittest.TestCase):
 
@@ -251,6 +260,16 @@ class TranslateTreeTest(unittest.TestCase):
         self.assertEqual([(FILE, "ES")], report.translated)
         self.assertEqual("quota exceeded", report.stopped)
         self.assertNotIn("Third file.", self.es.translator.sent)
+
+    def test_current_block_is_sent_again_on_request(self):
+        self.write(ai_file())
+        self.run_tree()
+        self.translator.sent = []
+
+        report = self.run_tree(again=True)
+
+        self.assertEqual([(FILE, "ES")], report.translated)
+        self.assertTrue(self.translator.sent)
 
     def test_only_selected_files_are_translated(self):
         self.write(ai_file())
