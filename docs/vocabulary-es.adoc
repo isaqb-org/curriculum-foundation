@@ -1,0 +1,22 @@
+include::config/setup.adoc[]
+
+= image:isaqb-logo.jpg[width=150]Vocabulary English-Spanish
+- Certified Professional for Software Architecture (CPSA), Foundation Level -
+:!toc:
+
+link:index.html[Back to the curriculum overview]
+
+This vocabulary is an aid for translating the curriculum. It is not part of the curriculum. See link:translations.html[On Our Translations].
+
+link:vocabulary-en-es.csv[Download as CSV]
+
+Status of a term:
+
+human:: taken from an earlier human translation
+AI-proposed:: suggested by AI, not yet confirmed by a native speaker
+reviewed:: confirmed or corrected by a native speaker
+
+[cols="3,3,1",options="header",format=csv]
+|===
+include::vocabulary-en-es.csv[]
+|===

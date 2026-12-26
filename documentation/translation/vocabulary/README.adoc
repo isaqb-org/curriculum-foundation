@@ -38,6 +38,7 @@ Inconsistent but correct human terms are not errors: the most frequent form is u
 == Changing a vocabulary
 
 * Every change must pass `python3 ../tools/check-vocabulary.py`.
+* After every change, run `python3 ../tools/export-website-vocabulary.py` and commit the result. It updates the vocabularies on the website (`docs/vocabulary-en-*.csv`: term, translation and status, without sources and notes).
 * A term confirmed or corrected by a native speaker gets status `reviewed`; the earlier term, the reviewer's GitHub handle and the date go into `note`. `reviewed` outranks `human`, and `human` outranks `ai-proposed`.
 * New English terms get an entry with status `ai-proposed` and the note "new in <release>".
 * Entries are not deleted when a term disappears from the English text.

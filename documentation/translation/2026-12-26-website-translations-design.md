@@ -1,6 +1,6 @@
 # Design: Translations on the Curriculum Website
 
-Status: proposed. Branch: `website-translations-page`, based on `2025.1-rev3-translations`.
+Status: approved, implementation plan in issue #877. Branch: `website-translations-page`, based on `2025.1-rev3-translations`.
 
 ## Intent
 
@@ -76,7 +76,7 @@ Below the text: links to the vocabularies and to the full translation concept.
 - Three columns: English, translation, status (human, AI-proposed, reviewed), plus a CSV download with the same columns.
 - A short introduction says that the vocabulary is a translation aid, not part of the curriculum.
 - The `note` and `source` columns are not published.
-- A script generates the pages and CSVs from `documentation/translation/vocabulary/en-*.csv`. The results are committed. A test fails if they are out of date.
+- A script generates the CSVs from `documentation/translation/vocabulary/en-*.csv`, and the pages include them as tables. The CSVs are committed. A test fails if they are out of date.
 
 ### Build and release
 

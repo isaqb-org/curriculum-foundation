@@ -19,10 +19,10 @@ AI_DOCS_DIR = REPO_ROOT / "docs-ai"  # copy of the EN text plus the AI-supported
 
 MAIN_DOCUMENT = "curriculum-foundation.adoc"
 
-# Files of docs/ that are not mirrored to docs-ai/: configuration, generated files, index pages.
+# Files of docs/ that are not mirrored to docs-ai/: configuration, generated files, website pages.
 # docs-ai/ has its own main document and configuration.
-EXCLUDED_DOCS = (MAIN_DOCUMENT, "index.adoc", "index_rc.adoc")
-EXCLUDED_PREFIXES = ("config/", "learning-objectives")
+EXCLUDED_DOCS = (MAIN_DOCUMENT, "index.adoc", "index_rc.adoc", "translations.adoc")
+EXCLUDED_PREFIXES = ("config/", "learning-objectives", "vocabulary-")
 
 # Files of docs-ai/ that have no counterpart in docs/. The sync never touches them.
 AI_OWN_FILES = (
