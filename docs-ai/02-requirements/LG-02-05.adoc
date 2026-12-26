@@ -9,3 +9,25 @@ Software architects:
 * can make assumptions explicit and thus avoid implicit assumptions
 * know that implicit assumptions can lead to misunderstandings between stakeholders
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 933f9250 | vocab: ed3444fd | reviewed: no
+[[LG-02-05]]
+==== OA 02-05 [antes OA 1-8]: Preferir las declaraciones explícitas a las suposiciones implícitas (R1)
+
+Los arquitectos de software:
+
+* pueden hacer explícitas las suposiciones y, de este modo, evitar las suposiciones implícitas
+* saben que las suposiciones implícitas pueden dar lugar a malentendidos entre las partes interesadas
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 933f9250 | vocab: a874a25a | reviewed: no
+[[LG-02-05]]
+==== OA 02-05 [anteriormente OA 1-8]: Preferir declarações explícitas em vez de suposições implícitas (R1)
+
+Arquitetos de software:
+
+* podem tornar as suposições explícitas e, assim, evitar suposições implícitas
+* sabem que suposições implícitas podem levar a mal-entendidos entre as partes interessadas
+// end::PT[]

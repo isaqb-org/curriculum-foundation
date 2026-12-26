@@ -13,6 +13,34 @@ Software architects know about Architecture-Decision-Records (ADR, see <<nygard>
 
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: c320c583 | vocab: ed3444fd | reviewed: no
+[[LG-04-08]]
+==== OA 04-08 [antes OA 3-8]: Explicar y documentar las decisiones arquitectónicas (R1-R2)
+
+Los arquitectos de software son capaces de:
+
+* tomar, justificar, comunicar y documentar de forma sistemática las decisiones arquitectónicas
+* identificar, comunicar y documentar las interdependencias entre las decisiones de arquitectura
+
+Los arquitectos de software conocen los Registros de Decisiones de Arquitectura (ADR, véase <<nygard>>) y pueden aplicarlos para documentar las decisiones (R2).
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: c320c583 | vocab: a874a25a | reviewed: no
+[[LG-04-08]]
+==== OA 04-08 [anteriormente OA 3-8]: Explicar e documentar decisões de arquitetura (R1-R2)
+
+Os arquitetos de software são capazes de:
+
+* tomar, justificar, comunicar e documentar sistematicamente decisões de arquitetura
+* identificar, comunicar e documentar interdependências entre decisões de arquitetura
+
+Os arquitetos de software conhecem os Architecture Decision Records (ADR, consulte <<nygard>>) e podem aplicá-los para documentar decisões de arquitetura (R2).
+
+// end::PT[]
+
 
 ===== {references}
 <<nygard>>

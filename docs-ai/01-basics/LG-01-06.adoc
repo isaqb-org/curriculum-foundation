@@ -16,3 +16,39 @@ They should adapt their contribution to system development depending on the spec
 * enterprise architects and architecture board members
 
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 584116b6 | vocab: ed3444fd | reviewed: no
+[[LG-01-06]]
+==== OA 01-06: Relacionar el papel de los arquitectos de software con otros implicados (R1)
+Los arquitectos de software son capaces de explicar su rol.
+Deben adaptar su contribución al desarrollo del sistema en función del contexto específico y en relación con otras partes interesadas y unidades organizativas, en particular con:
+
+* gestión de producto y propietarios de producto
+* jefes de proyectos
+* ingenieros de requisitos (analistas de requisitos o de negocio, gestores de requisitos, analistas de sistemas, propietarios de negocio, expertos en la materia, etc.)
+* desarrolladores
+* personal de aseguramiento de la calidad y probadores
+* operadores y administradores TIC (se aplica principalmente a entornos de producción o centros de datos para sistemas de información),
+* desarrolladores de hardware y arquitectos de sistemas (se aplica principalmente a sistemas embebidos y relacionados con el hardware)
+* arquitectos corporativos y miembros del comité de arquitectura
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 584116b6 | vocab: a874a25a | reviewed: no
+[[LG-01-06]]
+==== OA 01-06: Relacionar o papel dos arquitetos de software com outras partes interessadas (R1)
+Os arquitetos de software são capazes de explicar seu papel.
+Eles devem adaptar sua contribuição ao desenvolvimento do sistema dependendo do contexto específico e em relação a outras partes interessadas e unidades organizacionais, em particular a:
+
+* gerenciamento de produtos e product owners
+* gerentes de projeto
+* engenheiros de requisitos (analistas de requisitos ou de negócios, gerentes de requisitos, analistas de sistemas, responsáveis pelo negócio, especialistas no assunto, etc.)
+* desenvolvedores
+* garantia de qualidade e testadores
+* Operadores e administradores de TI (aplica-se principalmente a ambientes de produção ou data centers para sistemas de informação),
+* desenvolvedores de hardware e arquitetos de sistemas (aplica-se principalmente a sistemas embarcados e relacionados a hardware)
+* arquitetos corporativos e membros do conselho de arquitetura
+
+// end::PT[]

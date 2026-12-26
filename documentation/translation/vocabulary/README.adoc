@@ -48,6 +48,9 @@ Inconsistent but correct human terms are not errors: the most frequent form is u
 
 * Very short or ambiguous entries are kept for human reviewers but should *not* be uploaded to DeepL, because DeepL ignores context and part of speech. Examples: `IT` → `TI` (would match the pronoun "it"), `design` → `projeto`, single verbs like `use`, `know`, `apply`. They are listed in `deepl-exclude.txt`; the export script skips them.
 * In `en-es.csv`, verbs that are also nouns are entered as infinitives (`to document`, `to design`) for the same reason.
+* A verb needs an uploaded entry of its own when its noun is in the glossary. Otherwise DeepL bends the verb to the noun: _evaluate_ became "realizar la evaluación de". This is why `analyze`, `assess`, `communicate` and `evaluate` are not in `deepl-exclude.txt`.
+* A plural gets an entry of its own where DeepL forms or applies it wrongly: `interfaces` in `en-es.csv` (DeepL wrote "interfazes"), `architectural views` and `stakeholders` in `en-pt.csv`.
+* A term kept in English, with the same text in both columns, is not applied reliably. `en-pt.csv` therefore has "parte interessada" for _stakeholder_, which 2021.1-PT used as well.
 * Different EN terms may share one target term (e.g. _assess_ / _evaluate_ → _avaliar_). DeepL allows that; reviewers should be aware of it.
 
 == Known weaknesses of the human sources

@@ -13,3 +13,33 @@ Software architects are able to name, explain, and use fundamental approaches of
 * model-based design (R3)
 
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 33cde403 | vocab: ed3444fd | reviewed: no
+[[LG-03-03]]
+==== OA 03-03 [antes OA 2-1]: Seleccionar y utilizar enfoques y heurísticas para el desarrollo de la arquitectura (R1,R3)
+Los arquitectos de software son capaces de nombrar, explicar y utilizar enfoques fundamentales del desarrollo de la arquitectura, por ejemplo:
+
+* enfoques descendentes y ascendentes para diseñar, véase <<gharbietal>>, <<starke>> (R1)
+* desarrollo de arquitectura basada en vistas, véase <<rozanskiwoods>>, <<kruchten95>> (R1)
+* diseño guiado por el dominio, véase <<evans>> (R3)
+* arquitectura evolutiva, véase <<ford>> (R3)
+* análisis global, véase <<hofmeister>> (R3)
+* diseño basado en modelos (R3)
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 33cde403 | vocab: a874a25a | reviewed: no
+[[LG-03-03]]
+==== OA 03-03 [anteriormente OA 2-1]: Selecionar e utilizar abordagens e heurísticas para o desenvolvimento de arquiteturas (R1,R3)
+Os arquitetos de software são capazes de nomear, explicar e utilizar abordagens fundamentais do desenvolvimento de arquiteturas, por exemplo:
+
+* abordagens top-down e bottom-up para o projeto, consulte <<gharbietal>>, <<starke>> (R1)
+* desenvolvimento de arquiteturas baseado em visões, consulte <<rozanskiwoods>>, <<kruchten95>> (R1)
+* projeto orientado a domínio, consulte <<evans>> (R3)
+* arquitetura evolutiva, consulte <<ford>> (R3)
+* análise global, consulte <<hofmeister>> (R3)
+* projeto baseado em modelos (R3)
+
+// end::PT[]

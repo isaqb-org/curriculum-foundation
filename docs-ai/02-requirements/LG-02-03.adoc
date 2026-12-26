@@ -25,6 +25,58 @@ Software architects can explain that:
 They understand that a single requirement might pertain to several qualities.
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: d464f0ce | vocab: ed3444fd | reviewed: no
+[[LG-02-03]]
+==== OA 02-03 [antes OA 4-1]: Comprender y explicar las cualidades de un sistema de software (R1)
+
+Los arquitectos de software saben que el término «calidad» se utiliza de forma diferente según el contexto:
+
+* refiriéndose a la «excelencia» en el contexto de la gestión de la calidad, y
+* refiriéndose a una «propiedad específica (de un sistema de software)» en otros casos.
+
+Este objetivo de aprendizaje se refiere a este último aspecto.
+
+Los arquitectos de software pueden explicar que:
+
+* existen varias taxonomías que realizan la clasificación de las cualidades de los sistemas de software
+* algunas clasificaciones distinguen entre funcionalidad y calidad, p. ej., IREB <<IREBFoundation>>
+* la arquitectura de software puede influir en las cualidades de un sistema de software,
+* afectar a una calidad puede repercutir en otras, lo que obliga a realizar compensaciones, como por ejemplo:
+** configurabilidad frente a fiabilidad
+** requisitos de memoria frente a eficiencia de rendimiento
+** seguridad frente a usabilidad
+** flexibilidad de tiempo de ejecución frente a mantenibilidad.
+
+Entienden que un único requisito puede estar relacionado con varias cualidades.
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: d464f0ce | vocab: a874a25a | reviewed: no
+[[LG-02-03]]
+==== OA 02-03 [anteriormente OA 4-1]: Compreender e explicar as qualidades de um sistema de software (R1)
+
+Os arquitetos de software sabem que o termo “qualidade” é usado de maneiras diferentes em contextos distintos:
+
+* referindo-se à “excelência” no contexto do gerenciamento da qualidade, e
+* referindo-se a uma “propriedade específica (de um sistema de software)” em outros.
+
+Este objetivo de aprendizagem refere-se a este último.
+
+Os arquitetos de software podem explicar que:
+
+* existem várias taxonomias que categorizam as qualidades dos sistemas de software
+* algumas categorizações distinguem entre funcionalidade e qualidade, por exemplo, a IREB <<IREBFoundation>>
+* a arquitetura de software pode afetar as qualidades de um sistema de software,
+* a alteração de uma qualidade pode afetar outras, exigindo trade-offs, tais como:
+** configurabilidade versus confiabilidade
+** requisitos de memória versus eficiência de desempenho
+** segurança versus usabilidade
+** flexibilidade de tempo de execução versus mantenabilidade.
+
+Eles compreendem que um único requisito pode estar relacionado a várias qualidades.
+// end::PT[]
+
 ===== {references}
 
 <<IREBFoundation>>, <<iso25010>>, <<bass>>, <<q42>>

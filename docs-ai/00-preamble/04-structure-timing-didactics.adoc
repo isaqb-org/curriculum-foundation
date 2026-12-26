@@ -30,3 +30,67 @@ The types (domains and technologies) of examples and exercises can be determined
 
 |===
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: d880e299 | vocab: ed3444fd | reviewed: no
+=== Estructura, duración y métodos de enseñanza
+
+Los tiempos lectivos indicados en las siguientes secciones del programa de estudio son meramente orientativos.
+La duración de un curso de formación debe ser de al menos tres días, aunque también puede ser más larga.
+Los proveedores pueden variar en cuanto a la duración, los métodos de enseñanza, el tipo y la estructura de los ejercicios, así como en el esquema del curso.
+Los tipos (dominios y tecnologías) de los ejemplos y ejercicios pueden ser determinados de forma individual por los proveedores de formación.
+
+
+[cols="<,>", options="header,footer"]
+|===
+
+| Contenido | Duración recomendada (min)
+
+| 1. Conceptos básicos de la arquitectura de software | 120
+
+| 2. Requisitos y restricciones | 180
+
+| 3. Diseño y desarrollo | 360
+
+| 4. Especificación y comunicación | 240
+
+| 5. Análisis y evaluación | 90
+
+| 6. Ejemplos | 90
+
+| Total | 1080
+
+|===
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: d880e299 | vocab: a874a25a | reviewed: no
+=== Estrutura, duração, didática
+
+Os tempos de estudo indicados nas seções a seguir do programa são apenas recomendações.
+A duração de um curso de treinamento deve ser de pelo menos três dias, mas pode muito bem ser maior.
+Os fornecedores podem variar em sua abordagem quanto à duração, à didática, ao tipo e à estrutura dos exercícios, bem como à estrutura detalhada do curso.
+Os tipos (domínios e tecnologias) dos exemplos e exercícios podem ser determinados individualmente pelos provedores de treinamentos.
+
+
+[cols="<,>", options="header,footer"]
+|===
+
+| Conteúdo | Duração recomendada (min)
+
+| 1. Conceitos básicos de arquitetura de software | 120
+
+| 2. Requisitos e restrições | 180
+
+| 3. Projeto e desenvolvimento | 360
+
+| 4. Especificação e Comunicação | 240
+
+| 5. Análise e Avaliação | 90
+
+| 6. Exemplos | 90
+
+| Total | 1080
+
+|===
+// end::PT[]

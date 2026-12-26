@@ -19,3 +19,43 @@ The following topics or concepts are not part of CPSA-F:
 The aim of the training is to provide the basics for acquiring the advanced knowledge and skills required for the respective application.
 
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 11a40a6b | vocab: ed3444fd | reviewed: no
+=== Fuera de alcance
+Este programa de estudio refleja los contenidos que los miembros de iSAQB consideran actualmente necesarios y útiles para alcanzar los objetivos de aprendizaje de CPSA-F. No se trata de una descripción exhaustiva de todo el dominio de la «arquitectura de software».
+
+Los siguientes temas o conceptos no forman parte del CPSA-F:
+
+* tecnologías de implementación específicas, marcos de trabajo o librerías
+* programación o lenguajes de programación
+* modelos de proceso específicos
+* fundamentos de las notaciones de modelado (como UML) o fundamentos del modelado en sí mismo
+* análisis de sistemas e ingeniería de requisitos (consulte el programa de estudio y certificación de IREB e. V. https://ireb.org, International Requirements Engineering Board)
+* prueba de software (consulte el programa de estudio y certificación de ISTQB e.V. https://istqb.org, International Software Testing Qualification Board)
+* gestión de proyectos o de producto
+* introducción a herramientas de software específicas.
+
+El objetivo de la formación es proporcionar los fundamentos necesarios para adquirir el conocimiento y las competencias avanzadas requeridos para la aplicación correspondiente.
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 11a40a6b | vocab: a874a25a | reviewed: no
+=== Escopo negativo
+Este programa reflete os conteúdos atualmente considerados pelos membros do iSAQB como necessários e úteis para alcançar os objetivos de aprendizagem do CPSA-F. Não se trata de uma descrição abrangente de todo o domínio da “arquitetura de software”.
+
+Os seguintes tópicos ou conceitos não fazem parte do CPSA-F:
+
+* tecnologias de implementação específicas, frameworks ou bibliotecas
+* programação ou linguagens de programação
+* modelos de processo específicos
+* fundamentos de notações de modelagem (como UML) ou fundamentos da própria modelagem
+* análise de sistemas e engenharia de requisitos (consulte o programa de treinamento e certificação da IREB e. V. https://ireb.org, International Requirements Engineering Board)
+* testes de software (consulte o programa de treinamento e certificação da ISTQB e.V. https://istqb.org, International Software Testing Qualification Board)
+* gerenciamento de projetos ou produtos
+* introdução a ferramentas específicas de software.
+
+O objetivo do treinamento é fornecer os fundamentos para a aquisição dos conhecimentos e habilidades avançadas requeridos para a respectiva aplicação.
+
+// end::PT[]

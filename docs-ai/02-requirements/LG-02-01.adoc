@@ -40,3 +40,85 @@ Architects understand that not all stakeholder concerns can or will be translate
 Architects can use stakeholder concerns to discover missing or conflicting requirements and/or validate requirements and constraints on the architecture, e.g., in stakeholder interviews. (R3)
 
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: d9bf59e0 | vocab: ed3444fd | reviewed: no
+[[LG-02-01]]
+==== OA 02-01: Comprender las preocupaciones de las partes interesadas (R1,R3)
+
+Los arquitectos pueden identificar a las partes interesadas y sus preocupaciones, así como su impacto en la arquitectura de software o en el proceso de diseño y desarrollo. (R1)
+
+Ejemplos de partes interesadas y sus preocupaciones (R3):
+
+|===
+|Parte interesada |Preocupación de las partes interesadas
+
+| gestión de producto y propietarios de producto
+| p. ej., el tiempo necesario para la implementación de los requisitos
+
+| desarrolladores
+| p. ej., componentes e interfaces que deben implementarse, protocolos, requisitos técnicos y restricciones
+
+| ingenieros de requisitos, propietarios de producto, analistas de negocio
+| p. ej., el cumplimiento de los requisitos
+
+| jefes de proyecto
+| p. ej., el tiempo y el presupuesto necesarios para la implementación, los riesgos asociados al enfoque de arquitectura elegido
+
+| aseguramiento de la calidad y probadores
+| p. ej., pruebas aisladas de componentes
+
+| operaciones
+| p. ej., requisitos de infraestructura relacionados con la operación del sistema
+
+|===
+
+Los arquitectos de software pueden identificar posibles conflictos entre los objetivos a corto plazo y los objetivos a largo plazo (por ejemplo, los objetivos empresariales y del proyecto frente a los objetivos de arquitectura y mantenibilidad).
+Entienden que deben involucrar a las partes interesadas relevantes para resolver estos conflictos. (R1)
+
+Los arquitectos comprenden que no todas las preocupaciones de las partes interesadas pueden traducirse en requisitos, ni se traducirán en ellos, pero que, aun así, deben tenerse en cuenta. (R3)
+
+Los arquitectos pueden utilizar las preocupaciones de las partes interesadas para detectar requisitos que faltan o que son contradictorios y/o para validar los requisitos y las restricciones de la arquitectura, por ejemplo, en entrevistas con las partes interesadas. (R3)
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: d9bf59e0 | vocab: a874a25a | reviewed: no
+[[LG-02-01]]
+==== OA 02-01: Compreender as Preocupações das Partes Interessadas (R1,R3)
+
+Os arquitetos podem identificar as partes interessadas e suas preocupações, bem como seu impacto na arquitetura de software ou no processo de projeto e desenvolvimento. (R1)
+
+Exemplos de partes interessadas e preocupações (R3):
+
+|===
+|Parte interessada |Preocupação das partes interessadas
+
+| gerenciamento de produtos e product owners
+| por exemplo, o tempo necessário para a implementação dos requisitos
+
+| desenvolvedores
+| por exemplo, componentes e interfaces a serem implementados, protocolos, requisitos técnicos e restrições
+
+| engenheiros de requisitos, product owners, analistas de negócios
+| por exemplo, o cumprimento dos requisitos
+
+| gerentes de projeto
+| por exemplo, tempo e orçamento necessários para a implementação, riscos associados à abordagem de arquitetura escolhida
+
+| garantia de qualidade e testadores
+| por exemplo, testes isolados de componentes
+
+| operações
+| por exemplo, requisitos de infraestrutura relacionados à operação do sistema
+
+|===
+
+Os arquitetos de software podem identificar possíveis conflitos entre objetivos de curto prazo e objetivos de longo prazo (por exemplo, objetivos de negócios e do projeto versus objetivos de arquitetura e de mantenabilidade).
+Eles compreendem que precisam envolver as partes interessadas relevantes para resolver esses conflitos. (R1)
+
+Os arquitetos compreendem que nem todas as preocupações das partes interessadas podem ou serão traduzidas em requisitos, mas ainda assim precisam ser consideradas. (R3)
+
+Os arquitetos podem usar as preocupações das partes interessadas para identificar requisitos ausentes ou conflitantes e/ou validar requisitos e restrições da arquitetura, por exemplo, em entrevistas com partes interessadas. (R3)
+
+// end::PT[]

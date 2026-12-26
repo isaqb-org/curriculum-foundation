@@ -38,5 +38,75 @@ They know:
 * additional sources of patterns that relate to their specific technical or application domain.
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: d1504848 | vocab: ed3444fd | reviewed: no
+[[LG-03-08]]
+
+==== OA 03-08 [antes OA 2-5]: Describir, explicar y aplicar patrones arquitectónicos importantes (R1, R3)
+
+Los arquitectos de software pueden explicar y proporcionar ejemplos de los siguientes patrones arquitectónicos (R1):
+
+* {glossary_url}layers[Capas]
+* {glossary_url}pipes-and-filters[Tuberías y filtros]
+* {glossary_url}microservices[Microservicios]
+
+Los arquitectos de software pueden explicar varios de los siguientes patrones arquitectónicos, explicar su relevancia para sistemas concretos y proporcionar ejemplos. (R3)
+
+* {glossary_url}blackboard[Pizarra]
+* {glossary_url}broker[Intermediario]
+* {glossary_url}cqrs[CQRS (Segregación de responsabilidades de Consultas y Comandos)]
+* {glossary_url}event-sourcing[Aprovisionamiento de eventos]
+* {glossary_url}dependency-injection[Inyección de dependencia] (véase también <<LG-03-06>>)
+* Patrones de integración y mensajería (p. ej., de <<hohpe>>)
+* {glossary_url}remote-procedure-call[Llamada a procedimiento remoto]
+* {glossary_url}model-view-controller[MVC] (Modelo-Vista-Controlador), {glossary_url}model-view-viewmodel[MVVM] (Modelo-Vista-VistaModelo), {glossary_url}model-view-update[MVU] (Modelo-Vista-Actualización), {glossary_url}presentation-abstraction-control[PAC] (Presentación-Abstracción-Control)
+* {glossary_url}plugin[Complemento]
+* {glossary_url}ports-and-adapters[Puertos y adaptadores] (sinónimos: arquitectura de cebolla, arquitectura hexagonal, arquitectura limpia)
+* {glossary_url}service-oriented-architecture[SOA] (Arquitectura orientada a servicios)
+
+Los arquitectos de software conocen las fuentes esenciales de patrones arquitectónicos, como POSA (p. ej., <<buschmanna>>) y PoEAA (<<fowler>>) (para sistemas de información). (R3)
+
+Saben:
+
+* que los patrones son una forma de alcanzar determinadas cualidades para problemas y requisitos concretos dentro de contextos determinados.
+* que existen diferentes categorías de patrones.
+* fuentes adicionales de patrones relacionadas con su ámbito técnico o de aplicación específico.
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: d1504848 | vocab: a874a25a | reviewed: no
+[[LG-03-08]]
+
+==== OA 03-08 [anteriormente OA 2-5]: Descrever, explicar e aplicar padrões de arquitetura importantes (R1, R3)
+
+Os arquitetos de software são capazes de explicar e fornecer exemplos dos seguintes padrões de arquitetura (R1):
+
+* {glossary_url}layers[Camadas]
+* {glossary_url}pipes-and-filters[Tubos-e-filtro]
+* {glossary_url}microservices[Microsserviços]
+
+Os arquitetos de software são capazes de explicar vários dos seguintes padrões de arquitetura, explicar sua relevância para sistemas concretos e fornecer exemplos. (R3)
+
+* {glossary_url}blackboard[Quadro negro]
+* {glossary_url}broker[Corretor]
+* {glossary_url}cqrs[CQRS (Command-Query-Responsibility-Segregation)]
+* {glossary_url}event-sourcing[Event sourcing]
+* {glossary_url}dependency-injection[Injeção de Dependência] (veja também <<LG-03-06>>)
+* Padrões de integração e padrões de mensagens (por exemplo, de <<hohpe>>)
+* {glossary_url}remote-procedure-call[Chamada de procedimento remoto]
+* {glossary_url}model-view-controller[MVC] (Modelo-Visão-Controlador), {glossary_url}model-view-viewmodel[MVVM] (Modelo-Visão-ViewModel), {glossary_url}model-view-update[MVU] (Modelo-Visão-Atualização), {glossary_url}presentation-abstraction-control[PAC] (Apresentação-Abstração-Controle)
+* {glossary_url}plugin[Plug-in]
+* {glossary_url}ports-and-adapters[Portas e Adaptadores] (sinônimos: onion architecture, hexagonal architecture, clean architecture)
+* {glossary_url}service-oriented-architecture[SOA] (Arquitetura Orientada a Serviços)
+
+Os arquitetos de software conhecem fontes essenciais de padrões de arquitetura, como POSA (por exemplo, <<buschmanna>>) e PoEAA (<<fowler>>) (para sistemas de informação). (R3)
+
+Eles sabem:
+
+* que os padrões são uma forma de alcançar determinadas qualidades para problemas e requisitos específicos dentro de contextos determinados.
+* que existem diferentes categorias de padrões.
+* fontes adicionais de padrões relacionadas ao seu domínio técnico ou de aplicação específico.
+// end::PT[]
+
 ===== {references}
 <<buschmanna>>, <<buschmannb>>, <<eilebrecht>>, <<fowler>>, <<gof>>, <<hohpe>>, <<pethuru>>

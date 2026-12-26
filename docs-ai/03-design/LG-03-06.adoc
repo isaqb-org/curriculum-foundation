@@ -24,5 +24,53 @@ Software architects understand dependencies and coupling between building blocks
 
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: 21ae60eb | vocab: ed3444fd | reviewed: no
+[[LG-03-06]]
+==== OA 03-06 [antes OA 2-7]: Gestionar las dependencias entre bloques estructurales (R1)
+
+Los arquitectos de software comprenden las dependencias y el acoplamiento entre los bloques estructurales y saben utilizarlos de forma específica. Ellos:
+
+* conocer y comprender los diferentes tipos de dependencias de los bloques estructurales (p. ej., acoplamiento mediante uso/delegación, mensajería/eventos, composición, creación, herencia, acoplamiento temporal, acoplamiento mediante datos, tipos de datos o hardware)
+* comprender cómo las dependencias aumentan el acoplamiento
+* se pueden distinguir, al menos, las siguientes categorías de acoplamiento:
+** acoplamiento estático y dinámico
+** acoplamiento eferente y aferente
+* hay que tener en cuenta que renunciar a las dependencias estáticas en favor de las dinámicas no reduce necesariamente el acoplamiento subyacente
+* es capaz de identificar el acoplamiento y evaluar sus consecuencias
+* puede tomar decisiones fundamentadas sobre si una dependencia es adecuada o debe eliminarse, teniendo en cuenta los requisitos y las restricciones
+* conoce y sabe aplicar las posibilidades para reducir o eliminar el acoplamiento, por ejemplo:
+** patrones
+// (refer to <<LG-2-5, LG 2-5>>)
+** principios fundamentales de diseño
+// (refer to <<LG-2-6, LG 2-6>>)
+** externalización de dependencias, es decir, definir dependencias concretas en el momento de la instalación o en tiempo de ejecución, por ejemplo, utilizando {glossary_url}dependency-injection[la inyección de dependencia] (R3) (véase también <<LG-03-08>>).
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 21ae60eb | vocab: a874a25a | reviewed: no
+[[LG-03-06]]
+==== OA 03-06 [anteriormente OA 2-7]: Gerenciar dependências entre blocos de construção (R1)
+
+Os arquitetos de software compreendem as dependências e o acoplamento entre os blocos de construção e sabem utilizá-los de maneira direcionada. Eles:
+
+* conhecer e compreender os diferentes tipos de dependências dos blocos de construção (por exemplo, acoplamento por meio de uso/delegação, mensagens/eventos, composição, criação, herança, acoplamento temporal, acoplamento por meio de dados, tipos de dados ou hardware)
+* compreender como as dependências aumentam o acoplamento
+* é possível diferenciar, no mínimo, as seguintes categorias de acoplamento:
+** acoplamento estático e dinâmico
+** acoplamento eferente e aferente
+* saiba que abrir mão de dependências estáticas em favor de dependências dinâmicas não reduz necessariamente o acoplamento subjacente
+* é capaz de identificar o acoplamento e avaliar suas consequências
+* pode tomar decisões fundamentadas sobre se uma dependência é adequada ou deve ser removida, levando em conta os requisitos e as restrições
+* conhece e sabe aplicar possibilidades para reduzir ou eliminar o acoplamento, por exemplo:
+** padrões
+// (refer to <<LG-2-5, LG 2-5>>)
+** princípios fundamentais de projeto
+// (refer to <<LG-2-6, LG 2-6>>)
+** externalização de dependências, ou seja, a definição de dependências concretas no momento da instalação ou em tempo de execução, por exemplo, utilizando {glossary_url}dependency-injection[a injeção de dependências]  (R3) (consulte também <<LG-03-08>>).
+
+// end::PT[]
+
 ===== {references}
 <<fordhardparts>>

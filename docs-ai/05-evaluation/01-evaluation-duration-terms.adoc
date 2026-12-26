@@ -16,3 +16,39 @@ By understanding various analysis methods, such as acceptance testing, architect
 
 Architecture analysis; Risk identification; Quality analysis methods; Scenarios; Scenario-based analysis; Metrics; Tool-supported analysis
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 4d93aac3 | vocab: ed3444fd | reviewed: no
+== Análisis y evaluación de arquitecturas de software
+
+|===
+| Duración: 60 min. | Ejercicios: 30 min.
+|===
+
+=== Propósito
+El objetivo de esta sección es dotar a los arquitectos de software de las competencias y el conocimiento necesarios para realizar de forma eficaz el análisis de la arquitectura.
+Aprenden a identificar riesgos, evaluar la conformidad con las decisiones arquitectónicas y evaluar la calidad general de un sistema basándose en su diseño e implementación.
+Al comprender diversos métodos de análisis, como las pruebas de aceptación, las métricas de arquitectura, el análisis basado en escenarios y el análisis de coste-beneficio, los arquitectos pueden garantizar que una arquitectura de software cumpla los requisitos de las partes interesadas y se ajuste al diseño previsto.
+
+=== Términos fundamentales
+
+Análisis de la arquitectura; Identificación de riesgos; Métodos de análisis de la calidad; Escenarios; Análisis basado en escenarios; Métricas; Análisis asistido por herramientas
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 4d93aac3 | vocab: a874a25a | reviewed: no
+== Análise e avaliação de arquiteturas de software
+
+|===
+| Duração: 60 min. | Tempo de exercícios: 30 min.
+|===
+
+=== Propósito
+O objetivo desta seção é dotar os arquitetos de software das habilidades e dos conhecimentos necessários para realizar a análise de arquitetura de maneira eficaz.
+Eles aprendem a identificar riscos, avaliar a conformidade com as decisões de arquitetura e avaliar a qualidade geral de um sistema com base em seu projeto e implementação.
+Ao compreender vários métodos de análise, como testes de aceitação, métricas de arquitetura, análise baseada em cenários e análise de custo-benefício, os arquitetos podem garantir que uma arquitetura de software atenda aos requisitos das partes interessadas e esteja alinhada com o projeto pretendido.
+
+=== Conceitos essenciais
+
+Análise de arquitetura; Identificação de riscos; Métodos de análise de qualidade; Cenários; Análise baseada em cenários; Métricas; Análise apoiada por ferramentas
+// end::PT[]

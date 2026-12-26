@@ -32,3 +32,69 @@ iterative design;
 domain-driven design
 
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 2ddb697b | vocab: ed3444fd | reviewed: no
+== Diseño y desarrollo de arquitecturas de software
+
+|===
+| Duración: 270 min. | Ejercicios: 90 min.
+|===
+
+=== Propósito
+El objetivo de esta sección es capacitar a los participantes para que tomen decisiones arquitectónicas de manera que se satisfagan los requisitos de las partes interesadas, respetando al mismo tiempo las restricciones dadas por el contexto del sistema.
+Aprenderán a desarrollar diseños arquitectónicos, a tomar decisiones fundamentadas sobre la descomposición del sistema y a definir las dependencias entre los bloques estructurales.
+Con este fin, aprenden a aplicar enfoques básicos y heurísticas en el desarrollo de la arquitectura.
+Reconocen la importancia de los principios de diseño y los patrones de solución, y son capaces de aplicarlos.
+Además, esta sección aborda la gestión de las cuestiones transversales, los principios del despliegue de software y los retos de los sistemas distribuidos.
+
+=== Términos fundamentales
+Diseño; enfoque de diseño; {glossary_url}architectural-decision[decisión de arquitectura]; vistas;
+{glossary_url}interface[interfaces];
+conceptos técnicos y {glossary_url}cross-cutting-concern[cuestiones transversales];
+patrones arquitectónicos;
+patrones de diseño;
+lenguajes de patrones;
+principios de diseño;
+dependencias;
+acoplamiento;
+cohesión;
+enfoques descendentes y ascendentes;
+diseño basado en modelos;
+diseño iterativo;
+diseño guiado por el dominio
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 2ddb697b | vocab: a874a25a | reviewed: no
+== Projeto e desenvolvimento de arquiteturas de software
+
+|===
+| Duração: 270 min. | Exercícios: 90 min.
+|===
+
+=== Propósito
+Esta seção tem como objetivo capacitar os participantes a tomar decisões de arquitetura de forma a atender aos requisitos das partes interessadas, respeitando as restrições estabelecidas pelo contexto do sistema.
+Eles aprenderão a desenvolver projetos de arquitetura, tomar decisões fundamentadas sobre a decomposição do sistema e definir as dependências entre os blocos de construção.
+Para isso, eles aprendem a aplicar abordagens básicas e heurísticas no desenvolvimento de arquiteturas.
+Eles reconhecem a importância dos princípios de projeto e dos padrões de solução e são capazes de aplicá-los.
+Além disso, esta seção aborda o gerenciamento de preocupações transversais, os princípios da implantação de software e os desafios dos sistemas distribuídos.
+
+=== Conceitos essenciais
+Projeto; abordagem de projeto; {glossary_url}architectural-decision[decisão de arquitetura]; visões;
+{glossary_url}interface[interfaces];
+conceitos técnicos e {glossary_url}cross-cutting-concern[preocupações transversais];
+padrões de arquitetura;
+padrões de projeto;
+linguagens de padrões;
+princípios de projeto;
+dependências;
+acoplamento;
+coesão;
+abordagens top-down e bottom-up;
+projeto baseado em modelos;
+projeto iterativo;
+projeto orientado a domínio
+
+// end::PT[]

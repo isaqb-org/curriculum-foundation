@@ -8,6 +8,24 @@ Software architects understand the technical realization (implementation, techni
 
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: d8d7e659 | vocab: ed3444fd | reviewed: no
+[[LG-06-02]]
+==== OA 06-02 [anterior OA 5-2]: Comprender la implementación técnica de una solución (R3)
+
+Los arquitectos de software comprenden la realización técnica (implementación, conceptos técnicos, productos utilizados, decisiones arquitectónicas, estrategias de solución) de al menos una solución.
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: d8d7e659 | vocab: a874a25a | reviewed: no
+[[LG-06-02]]
+==== OA 06-02 [anterior OA 5-2]: Compreender a implementação técnica de uma solução (R3)
+
+Os arquitetos de software compreendem a realização técnica (implementação, conceitos técnicos, produtos utilizados, decisões de arquitetura, estratégias de solução) de pelo menos uma solução.
+
+// end::PT[]
+
 
 ===== {references}
 <<arc42>>, <<starkeetalarc42>>, <<hruschkaetalarc42>>, <<zoerner>>, <<aosa>>

@@ -14,3 +14,35 @@ Software architects can justify the following essential goals and benefits of so
 * specify architecturally relevant guidelines for implementation and operation
  
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 80a97a60 | vocab: ed3444fd | reviewed: no
+[[LG-01-02]]
+==== OA 01-02: Comprender y explicar los objetivos y beneficios de la arquitectura de software (R1)
+
+Los arquitectos de software pueden justificar los siguientes objetivos y beneficios esenciales de la arquitectura de software:
+
+* apoyar el diseño, la implementación, el mantenimiento y la operación de los sistemas
+* cumplir los requisitos funcionales o garantizar que puedan cumplirse
+* cumplir requisitos como la fiabilidad, la mantenibilidad, la capacidad para ser modificado, la seguridad, la eficiencia energética, etc.
+* garantizar que todas {glossary_url}stakeholder[las partes interesadas] relevantes comprendan las estructuras y los conceptos del sistema
+* reducir sistemáticamente la complejidad
+* especificar directrices relevantes desde el punto de vista arquitectónico para la implementación y las operaciones
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 80a97a60 | vocab: a874a25a | reviewed: no
+[[LG-01-02]]
+==== OA 01-02: Compreender e explicar os objetivos e benefícios da arquitetura de software (R1)
+
+Os arquitetos de software podem justificar os seguintes objetivos e benefícios essenciais da arquitetura de software:
+
+* apoiar o projeto, a implementação, a manutenção e a operação de sistemas
+* atender aos requisitos funcionais ou garantir que eles possam ser atendidos
+* atender requisitos como confiabilidade, mantenabilidade, modificabilidade, segurança, eficiência energética etc.
+* garantir que as estruturas e os conceitos do sistema sejam compreendidos por todas {glossary_url}stakeholder[as partes interessadas] relevantes
+* reduzir sistematicamente a complexidade
+* especificar diretrizes arquitetonicamente relevantes para a implementação e operação
+
+// end::PT[]

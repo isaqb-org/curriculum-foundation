@@ -39,3 +39,85 @@ The sections "Terms and Concepts" of each chapter list words that are associated
 Some of them are used in the descriptions of learning goals.
 
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 02cb6499 | vocab: ed3444fd | reviewed: no
+=== Objetivos de aprendizaje y su relevancia con respecto al examen
+La estructura de los capítulos del programa de estudio sigue un conjunto de objetivos de aprendizaje priorizados.
+Para cada objetivo de aprendizaje, se indica claramente su relevancia para el examen de dicho objetivo o de sus subelementos (mediante la clasificación R1, R2, R3; véase la tabla siguiente).
+Cada objetivo de aprendizaje describe los contenidos que se van a impartir, incluidos sus términos y conceptos clave.
+
+En cuanto a la relevancia para el examen, en este programa de estudio se utilizan las siguientes categorías:
+
+
+[cols="1,2,6,2",options="header"]
+|===
+| ID
+| Categoría del objetivo de aprendizaje
+| Significado
+| Relevancia para el examen
+
+| R1
+| Ser capaz de
+| Estos son los contenidos que se espera que los participantes sean capaces de poner en práctica de forma autónoma al finalizar el curso. A lo largo del curso, estos contenidos se tratarán mediante ejercicios y debates.
+| El contenido *será* parte del examen.
+
+| R2
+| Comprensión
+| Estos son los contenidos que se espera que los participantes comprendan en principio.
+Normalmente, no serán el tema principal de los ejercicios de la formación.
+| El contenido *puede ser* parte del examen.
+
+| R3
+| Conocimiento
+| Estos contenidos (términos, conceptos, métodos, prácticas o similares) pueden facilitar la comprensión y motivar el interés por el tema.
+Pueden tratarse en la formación si es necesario.
+| El contenido *no será* parte del examen.
+|===
+
+Si es necesario, los objetivos de aprendizaje incluyen referencias a lecturas complementarias, normas u otras fuentes.
+Las secciones «Términos y conceptos» de cada capítulo recogen términos relacionados con el contenido del capítulo.
+Algunos de ellos se utilizan en las descripciones de los objetivos de aprendizaje.
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 02cb6499 | vocab: a874a25a | reviewed: no
+=== Objetivos de aprendizagem e relevância para o exame
+A estrutura dos capítulos do programa segue um conjunto de objetivos de aprendizagem priorizados.
+Para cada objetivo de aprendizagem, a relevância para o exame desse objetivo ou de seus subelementos é claramente indicada (pela classificação R1, R2, R3; consulte a tabela abaixo).
+Cada objetivo de aprendizagem descreve o conteúdo a ser ensinado, incluindo seus conceitos essenciais.
+
+No que diz respeito à relevância para o exame, as seguintes categorias são utilizadas neste programa:
+
+
+[cols="1,2,6,2",options="header"]
+|===
+| ID
+| Categoria do objetivo de aprendizagem
+| Significado
+| Relevância para o exame
+
+| R1
+| Ser capaz de
+| Esses são os conteúdos que se espera que os participantes sejam capazes de colocarem em prática de forma independente após a conclusão do curso. No âmbito do curso, esses conteúdos serão abordados por meio de exercícios e discussões.
+| Os conteúdos *serão* examinados no exame.
+
+| R2
+| Compreender
+| Esses são os conteúdos que se espera que os participantes compreendam, em princípio.
+Normalmente, elas não serão o foco principal dos exercícios durante o treinamento.
+| Os conteúdos *podem ser* examinados.
+
+| R3
+| Saber
+| Esses conteúdos (termos, conceitos, métodos, práticas ou similares) podem aprimorar a compreensão e estimular o interesse pelo tema.
+Eles podem ser abordados no treinamento, se necessário.
+| Os conteúdos *não* serão examinados.
+|===
+
+Se necessário, os objetivos de aprendizagem incluem referências a leituras complementares, normas ou outras fontes.
+As seções “Conceitos Essenciais” de cada capítulo listam palavras associadas ao conteúdo do capítulo.
+Algumas delas são utilizadas nas descrições dos objetivos de aprendizagem.
+
+// end::PT[]

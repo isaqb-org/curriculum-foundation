@@ -18,3 +18,41 @@ In addition, software architects are familiar with other architectural domains, 
 
 These architectural domains are not the content focus of CPSA-F.
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 29d3fd6a | vocab: ed3444fd | reviewed: no
+[[LG-01-05]]
+==== OA 01-05 [antes OA 1-9]: Distinguir entre arquitectura de software y otros dominios arquitectónicos (R3)
+
+El Foundation Level de CPSA de iSAQB se centra en las estructuras y los conceptos de los sistemas de software individuales.
+
+Además, los arquitectos de software están familiarizados con otros dominios arquitectónicos, por ejemplo:
+
+* arquitectura TIC corporativa: estructura del panorama de aplicaciones
+* arquitectura de negocio y de procesos: estructura de, entre otras cosas, los procesos de negocio
+* arquitectura de la información: estructura y utilización de la información y los datos en todos los sistemas
+* arquitectura de infraestructura o tecnológica: estructura de la infraestructura técnica, el hardware, las redes, etc.
+* arquitectura del hardware o del procesador (para sistemas relacionados con el hardware)
+* arquitectura de sistemas (puede tener diversos significados, dependiendo de la definición de «sistema»)
+
+Estos dominios de arquitectura no constituyen el enfoque temático de CPSA-F.
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 29d3fd6a | vocab: a874a25a | reviewed: no
+[[LG-01-05]]
+==== OA 01-05 [anteriormente OA 1-9]: Distinção entre arquitetura de software e outros domínios de arquitetura (R3)
+
+O foco do Foundation Level do CPSA da iSAQB está nas estruturas e nos conceitos de sistemas de software individuais.
+
+Além disso, os arquitetos de software estão familiarizados com outros domínios de arquitetura, por exemplo:
+
+* arquitetura de TI corporativa: estrutura do panorama de aplicações
+* arquitetura de negócios ou processos: estrutura, entre outras coisas, dos processos de negócio
+* arquitetura de informação: estrutura e uso de informações e dados entre sistemas
+* arquitetura de infraestrutura ou tecnologia: estrutura da infraestrutura técnica, hardware, redes, etc.
+* arquitetura de hardware ou de processador (para sistemas relacionados a hardware)
+* arquitetura de sistema (pode ter vários significados, dependendo da definição de “sistema”)
+
+Esses domínios de arquitetura não constituem o foco de conteúdo do CPSA-F.
+// end::PT[]

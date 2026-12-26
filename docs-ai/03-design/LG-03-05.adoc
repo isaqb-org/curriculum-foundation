@@ -11,3 +11,29 @@ Software architects understand the necessity of iterations, especially when deci
 * understand the necessity for feedback on architecture decisions. (R1)
 * can systematically obtain feedback from other stakeholders. (R2)
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: c0bb111d | vocab: ed3444fd | reviewed: no
+[[LG-03-05]]
+==== OA 03-05 [antes OA 1-6]: Correlación entre los bucles de retroalimentación y los riesgos (R1, R2)
+
+Los arquitectos de software comprenden la necesidad de las iteraciones, especialmente cuando las decisiones se toman ante situaciones de incertidumbre. Son capaces de:
+
+* son capaces de explicar la influencia de los enfoques iterativos en las decisiones arquitectónicas (en lo que respecta a los riesgos y la previsibilidad). (R1)
+* pueden trabajar y tomar decisiones de forma iterativa. (R1)
+* comprenden la necesidad de recibir retroalimentación sobre las decisiones de arquitectura. (R1)
+* pueden recabar sistemáticamente retroalimentación de otras partes interesadas. (R2)
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: c0bb111d | vocab: a874a25a | reviewed: no
+[[LG-03-05]]
+==== OA 03-05 [anteriormente OA 1-6]: Correlação entre ciclos de feedback e riscos (R1, R2)
+
+Os arquitetos de software compreendem a necessidade de iterações, especialmente quando as decisões são tomadas diante de incertezas. Eles
+
+* são capazes de explicar a influência dos procedimentos iterativos nas decisões de arquitetura (no que diz respeito a riscos e previsibilidade). (R1)
+* são capazes de trabalhar e tomar decisões de forma iterativa. (R1)
+* compreendem a necessidade de feedback sobre as decisões de arquitetura. (R1)
+* podem obter feedback de outras partes interessadas de maneira sistemática. (R2)
+// end::PT[]

@@ -31,3 +31,69 @@ requirements;
 influencing factors
 
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 372143a0 | vocab: ed3444fd | reviewed: no
+== Conceptos básicos de la arquitectura de software
+
+|===
+| Duración: 120 min. | Ejercicios: ninguno
+|===
+
+
+=== Propósito
+El objetivo de esta sección es dotar a los participantes en la formación de una comprensión básica de los términos y conceptos clave de la arquitectura de software.
+Se familiarizan con diversas definiciones y sus similitudes, comprenden los objetivos y beneficios esenciales de la arquitectura de software y son capaces de comunicarlos a otras partes interesadas.
+Además, serán capaces de nombrar y explicar las tareas y responsabilidades más importantes de los arquitectos de software.
+Además, la sección analiza el rol de los arquitectos de software en el contexto arquitectónico más amplio y sus interacciones con otras partes interesadas, preparando a los participantes para contribuir de forma eficaz a diversos proyectos de desarrollo de software.
+
+=== Términos fundamentales
+{glossary_url}software-architecture[Arquitectura de software];
+dominios de arquitectura; {glossary_url}structure[estructura];
+{glossary_url}building-block[bloques estructurales];
+{glossary_url}component[componentes];
+{glossary_url}interface[interfaces];
+{glossary_url}relationship[relaciones];
+{glossary_url}cross-cutting-concern[cuestiones transversales];
+beneficios de la arquitectura de software;
+arquitectos de software y sus responsabilidades;
+tareas y competencias necesarias;
+partes interesadas y sus preocupaciones;
+requisitos;
+{glossary_url}constraint[restricciones];
+factores de influencia
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 372143a0 | vocab: a874a25a | reviewed: no
+== Conceitos básicos de arquitetura de software
+
+|===
+| Duração: 120 min. | Exercícios: nenhum
+|===
+
+
+=== Propósito
+O objetivo desta seção é proporcionar aos participantes do treinamento uma compreensão básica dos conceitos essenciais da arquitetura de software.
+Eles se familiarizam com várias definições e seus pontos em comum, compreendem os objetivos e benefícios essenciais da arquitetura de software e são capazes de comunicá-los a outras partes interessadas.
+Além disso, eles serão capazes de citar e explicar as tarefas e responsabilidades mais importantes dos arquitetos de software.
+Além disso, a seção explora o papel dos arquitetos de software no contexto arquitetural mais amplo e suas interações com outras partes interessadas, preparando os participantes para contribuir efetivamente em diversos projetos de desenvolvimento de software.
+
+=== Conceitos essenciais
+{glossary_url}software-architecture[Arquitetura de software];
+domínios de arquitetura; {glossary_url}structure[estrutura];
+{glossary_url}building-block[blocos de construção];
+{glossary_url}component[componentes];
+{glossary_url}interface[interfaces];
+{glossary_url}relationship[relações];
+{glossary_url}cross-cutting-concern[preocupações transversais];
+benefícios da arquitetura de software;
+arquitetos de software e suas responsabilidades;
+tarefas e habilidades necessárias;
+partes interessadas e suas preocupações;
+requisitos;
+{glossary_url}constraint[restrições];
+fator de influência
+
+// end::PT[]

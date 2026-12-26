@@ -21,6 +21,50 @@ Software architects know alternative notations to UML diagrams, for example: (R3
 
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: f4b89e14 | vocab: ed3444fd | reviewed: no
+[[LG-04-03]]
+==== OA 04-03 [antes OA 3-3]: Explicar y aplicar notaciones/modelos para describir una arquitectura de software (R2-R3)
+
+Los arquitectos de software conocen, como mínimo, los siguientes diagramas UML para describir vistas arquitectónicas:
+
+* diagramas de clases, paquetes, componentes (todos R2) y diagramas de composición-estructura (R3)
+* diagramas de despliegue (R2)
+* diagramas de secuencia y de actividad (R2)
+* diagramas de estado (R3)
+
+Los arquitectos de software conocen notaciones alternativas a los diagramas UML, por ejemplo: (R3)
+
+* ArchiMate
+* SysML
+* C4, véase <<brownc4>>
+* Diagramas de entidad-relación, véase <<erd>>
+* para vistas en tiempo de ejecución, por ejemplo, diagramas de flujo, listas numeradas o Business Process Model & Notation (BPMN).
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: f4b89e14 | vocab: a874a25a | reviewed: no
+[[LG-04-03]]
+==== OA 04-03 [anteriormente OA 3-3]: Explicar e aplicar notações/modelos para descrever a arquitetura de software (R2-R3)
+
+Os arquitetos de software conhecem, no mínimo, os seguintes diagramas UML para descrever visões arquiteturais:
+
+* diagramas de classe, pacote, componente (todos R2) e de estrutura composta (R3)
+* diagramas de implantação (R2)
+* diagramas de sequência e de atividade (R2)
+* diagramas de máquinas de estado (R3)
+
+Os arquitetos de software conhecem notações alternativas aos diagramas UML, por exemplo: (R3)
+
+* ArchiMate
+* SysML
+* C4, consulte <<brownc4>>
+* Diagramas de entidade-relacionamento, consulte <<erd>>
+* para visões de tempo de execução, como, por exemplo, fluxogramas, listas numeradas ou a notação de modelagem de processos de negócios (BPMN).
+
+// end::PT[]
+
 
 ===== {references}
 <<uml>>, <<archimate>>, <<sysml>>, <<brownc4>>, <<erd>>

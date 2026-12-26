@@ -15,3 +15,37 @@ Additionally, participants will learn to document key architectural decisions, i
 === Relevant Terms
 (Architectural) Views; structures; (technical) concepts; documentation; communication; description; alignment with target-groups and stakeholder concerns; structures and templates for description and communication; system context; building blocks; building-block view; runtime view; deployment view; node; channel; deployment artifacts; mapping building blocks onto deployment artifacts; mapping deployment artifacts onto nodes; description of interfaces and design decisions; UML; tools for documentation
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 868f7805 | vocab: ed3444fd | reviewed: no
+== Especificación y comunicación de arquitecturas de software
+
+|===
+| Duración: 180 min. | Ejercicios: 60 min.
+|===
+
+=== Propósito
+El objetivo de esta sección es capacitar a los participantes para documentar y comunicar arquitecturas de software de una manera que satisfaga las necesidades de las partes interesadas clave y respalde el proceso de desarrollo.
+El objetivo es comprender los requisitos esenciales de la documentación técnica, utilizando modelos y notaciones adecuados para describir arquitecturas y aplicando vistas arquitectónicas clave.
+Además, los participantes aprenderán a documentar las decisiones arquitectónicas clave, las interfaces y las cuestiones transversales, garantizando una documentación clara, correcta y relevante para las partes interesadas.
+
+=== Términos fundamentales
+Vistas (arquitectónicas); estructuras; conceptos (técnicos); documentación; comunicación; descripción; alineación con los grupos destinatarios y las preocupaciones de las partes interesadas; estructuras y plantillas para la descripción y la comunicación; contexto del sistema; bloques estructurales; vista de bloque estructural; vista de tiempo de ejecución; vista de despliegue; nodo; canal; artefactos de despliegue; mapeo de bloques estructurales a artefactos de despliegue; mapeo de artefactos de despliegue a nodos; descripción de interfaces y decisiones de diseño; UML; herramientas para la documentación
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 868f7805 | vocab: a874a25a | reviewed: no
+== Especificação e comunicação de arquiteturas de software
+
+|===
+| Duração: 180 min. | Exercícios: 60 min.
+|===
+
+=== Propósito
+O objetivo desta seção é capacitar os participantes a documentar e comunicar arquiteturas de software de forma a atender às necessidades das partes interessadas importantes e apoiar o processo de desenvolvimento.
+O foco está na compreensão dos requisitos essenciais para a documentação técnica, utilizando modelos e notações adequadas para descrever arquiteturas e aplicando visões arquiteturais-chave.
+Além disso, os participantes aprenderão a documentar as principais decisões de arquitetura, interfaces e preocupações transversais, garantindo uma documentação clara, correta e de relevância para as partes interessadas.
+
+=== Conceitos essenciais
+Visões arquiteturais; estruturas; conceitos (técnicos); documentação; comunicação; descrição; alinhamento com públicos-alvo e preocupações das partes interessadas; estruturas e modelos para descrição e comunicação; contexto do sistema; blocos de construção; visão de blocos de construção; visão de tempo de execução; visão de implantação; nó; canal; artefatos de implantação; mapeamento de blocos de construção para artefatos de implantação; mapeamento de artefatos de implantação para nós; descrição de interfaces e decisões de projeto; UML; ferramentas para documentação
+// end::PT[]

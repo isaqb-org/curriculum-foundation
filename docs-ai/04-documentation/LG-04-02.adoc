@@ -27,3 +27,61 @@ For example, software architects can adjust the following documentation characte
 
 
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 3d1d61d7 | vocab: ed3444fd | reviewed: no
+[[LG-04-02]]
+==== OA 04-02 [antes OA 3-2]: Describir y comunicar arquitecturas de software (R1-R3)
+
+Los arquitectos de software utilizan la documentación para respaldar el diseño, la implementación y el desarrollo posterior (también denominado _mantenimiento_ o _evolución_) de los sistemas (R2)
+
+Los arquitectos de software son capaces de (R1):
+
+* documentar y comunicar las arquitecturas para dar respuesta a las preocupaciones de las partes interesadas correspondientes, dirigiéndose así a diferentes grupos destinatarios, por ejemplo, la gestión, los equipos de desarrollo, el control de calidad, otros arquitectos de software y, posiblemente, otras partes interesadas
+* consolidar y armonizar el estilo y el contenido de las aportaciones de los distintos grupos de autores
+* desarrollar y aplicar medidas que favorezcan la consistencia entre la comunicación escrita y la verbal, y equilibrar ambas de forma adecuada
+
+Los arquitectos de software saben que (R1):
+
+* los beneficios de la documentación basada en plantillas
+* que diversas propiedades de la documentación dependen de características específicas del sistema, sus requisitos, riesgos, proceso de desarrollo, organización u otros factores.
+
+Por ejemplo, los arquitectos de software pueden adaptar las siguientes características de la documentación en función de la situación (R3):
+
+* la cantidad y el nivel de detalle de la documentación necesaria
+* el formato de la documentación
+* la accesibilidad de la documentación
+* el grado de formalidad de la documentación (p. ej., diagramas conformes a un metamodelo o simples esquemas)
+* los procesos formales de revisión y aprobación de la documentación
+
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 3d1d61d7 | vocab: a874a25a | reviewed: no
+[[LG-04-02]]
+==== OA 04-02 [anteriormente OA 3-2]: Descrever e Comunicar Arquiteturas de Software (R1-R3)
+
+Os arquitetos de software utilizam a documentação para apoiar o projeto, a implementação e o desenvolvimento posterior (também chamado de _manutenção_ ou _evolução_) dos sistemas (R2)
+
+Os arquitetos de software são capazes de (R1):
+
+* documentar e comunicar arquiteturas de acordo com as preocupações das partes interessadas correspondentes, atendendo assim a diferentes públicos-alvo, por exemplo, a gerência, equipes de desenvolvimento, QA, outros arquitetos de software e, possivelmente, outras partes interessadas
+* consolidar e harmonizar o estilo e o conteúdo das contribuições de diferentes grupos de autores
+* desenvolver e implementar medidas para apoiar a consistência da comunicação escrita e verbal e equilibrar uma em relação à outra de maneira adequada
+
+Os arquitetos de software sabem que (R1):
+
+* os benefícios da documentação baseada em modelos
+* que várias propriedades da documentação dependem de propriedades específicas do sistema, de seus requisitos, riscos, processo de desenvolvimento, organização ou outros fatores.
+
+Por exemplo, os arquitetos de software podem ajustar as seguintes características da documentação de acordo com a situação (R3):
+
+* a quantidade e o nível de detalhe da documentação necessária
+* o formato de documentação
+* a acessibilidade da documentação
+* formalidade da documentação (por exemplo, diagramas em conformidade com um meta modelo ou desenhos simples)
+* revisões formais e processos de aprovação formal da documentação
+
+
+// end::PT[]

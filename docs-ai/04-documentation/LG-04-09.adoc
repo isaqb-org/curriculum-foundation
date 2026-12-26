@@ -15,6 +15,38 @@ Software architects know:
 
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: 37c3efc2 | vocab: ed3444fd | reviewed: no
+[[LG-04-09]]
+==== OA 04-09 [antes OA 3-9]: Conocer recursos y herramientas adicionales para la documentación (R3)
+
+Los arquitectos de software conocen:
+
+* los fundamentos de varios marcos de trabajo publicados para la descripción de arquitecturas de software, por ejemplo:
+** ISO/IEC/IEEE 42010,
+** arc42,
+** C4, véase <<brownc4>>
+* ideas y ejemplos de listas de control para la creación, documentación y revisión de arquitecturas de software
+* posibles herramientas para la creación y el mantenimiento de la documentación arquitectónica
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 37c3efc2 | vocab: a874a25a | reviewed: no
+[[LG-04-09]]
+==== OA 04-09 [anteriormente OA 3-9]: Conhecer recursos e ferramentas adicionais para documentação (R3)
+
+Os arquitetos de software conhecem:
+
+* noções básicas de vários frameworks publicados para a descrição de arquiteturas de software, por exemplo:
+** ISO/IEC/IEEE 42010,
+** arc42,
+** C4, consulte <<brownc4>>
+* ideias e exemplos de listas de verificação para a criação, documentação e revisão de arquiteturas de software
+* possíveis ferramentas para a criação e manutenção da documentação de arquitetura
+
+// end::PT[]
+
 
 ===== {references}
 <<iso42010>>, <<arc42>>, <<brownc4>>

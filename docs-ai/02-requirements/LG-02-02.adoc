@@ -44,5 +44,95 @@ Software architects are able to describe how those factors can influence archite
 
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: 6b981acf | vocab: ed3444fd | reviewed: no
+[[LG-02-02]]
+==== OA 02-02 [antes OA 2-3]: Aclarar y considerar requisitos y restricciones (R1-R3)
+
+Los arquitectos de software comprenden que tanto los requisitos como las restricciones pueden tener un impacto en la arquitectura y en el trabajo de arquitectura (R2).
+Son capaces de aclarar los requisitos y las restricciones, y de tenerlos en cuenta en el proceso de diseño arquitectónico y desarrollo.
+La comprensión es que sus decisiones pueden introducir nuevos requisitos o requerir cambios en los requisitos existentes.
+
+
+Deben reconocer y tener en cuenta el impacto de:
+
+* requisitos relacionados con el producto, tales como (R1)
+** requisitos funcionales
+** {glossary_url}quality-requirement[requisitos de calidad]
+
+* limitaciones tecnológicas como
+** infraestructura de hardware y software existente o prevista (R1)
+** limitaciones tecnológicas en las estructuras de datos y las interfaces (R2)
+** arquitecturas de referencia, librerías, componentes y marcos de trabajo (R1)
+** lenguajes de programación (R2)
+
+* limitaciones organizativas tales como
+** estructura organizativa de los equipos de desarrollo y del cliente (R1), en particular la ley de Conway (R2).
+** culturas de la empresa y de la cultura del equipo (R3)
+** asociaciones y acuerdos de cooperación (R2)
+** normas, directrices y modelos de procesos (p. ej., procesos de aprobación y lanzamiento) (R2)
+** recursos disponibles, como el presupuesto, el tiempo y el personal (R1)
+** disponibilidad, conjunto de habilidades y compromiso del personal (R1)
+
+* restricciones normativas tales como (R2)
+** restricciones legales locales e internacionales
+** cuestiones contractuales y de responsabilidad
+** leyes de protección de datos y privacidad
+** cuestiones de cumplimiento normativo u obligaciones de aportar la carga de la prueba
+
+* tendencias como (R3)
+** tendencias del mercado
+** tendencias tecnológicas (p. ej., la nube, los microservicios, los contenedores, la IA generativa o los LLM)
+** tendencias metodológicas (p. ej., Agile)
+
+Los arquitectos de software son capaces de describir cómo esos factores pueden influir en las decisiones de arquitectura y pueden explicar con detalle las consecuencias de modificar los factores de influencia, aportando ejemplos de algunos de ellos (R2).
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 6b981acf | vocab: a874a25a | reviewed: no
+[[LG-02-02]]
+==== OA 02-02 [anteriormente OA 2-3]: Esclarecer e considerar requisitos e restrições (R1-R3)
+
+Os arquitetos de software compreendem que tanto os requisitos quanto as restrições podem ter impacto na arquitetura e no trabalho de arquitetura (R2).
+Eles são capazes de esclarecer requisitos e restrições e levá-los em consideração no projeto de arquitetura e no processo de desenvolvimento.
+Eles compreendem que suas decisões podem introduzir novos requisitos ou exigir alterações nos requisitos existentes.
+
+
+Eles devem reconhecer e levar em conta o impacto de:
+
+* requisitos relacionados com o produto, tais como (R1)
+** requisitos funcionais
+** {glossary_url}quality-requirement[requisitos de qualidade]
+
+* restrições tecnológicas, tais como
+** infraestrutura de hardware e software existente ou planejada (R1)
+** restrições tecnológicas em estruturas de dados e interfaces (R2)
+** arquiteturas de referência, bibliotecas, componentes e frameworks (R1)
+** linguagens de programação (R2)
+
+* restrições organizacionais, tais como
+** estrutura organizacional das equipes de desenvolvimento e do cliente (R1), em particular a lei de Conway (R2).
+** culturas da empresa e da equipe (R3)
+** parcerias e acordos de cooperação (R2)
+** normas, diretrizes e modelos de processo (por exemplo, processos de aprovação e de liberação) (R2)
+** recursos disponíveis, como orçamento, tempo e pessoal (R1)
+** disponibilidade, conjunto de competências e empenho do pessoal (R1)
+
+* restrições regulatórias, tais como (R2)
+** restrições legais locais e internacionais
+** questões contratuais e de responsabilidade
+** leis de proteção de dados e privacidade
+** questões de conformidade ou obrigações de apresentar o ônus da prova
+
+* tendências como (R3)
+** tendências de mercado
+** tendências tecnológicas (por exemplo, nuvem, microsserviços, contêineres, IA generativa ou LLMs)
+** tendências metodológicas (por exemplo, ágil)
+
+Os arquitetos de software são capazes de descrever como esses fatores de influência podem influenciar as decisões de arquitetura e podem explicar as consequências da alteração desses fatores de influência, apresentando exemplos para alguns deles (R2).
+
+// end::PT[]
+
 ===== {references}
 <<IREBFoundation>>, <<bass>>, <<gharbietal>>, <<starke>>, <<richardsfundamentals>>, <<pohl>>

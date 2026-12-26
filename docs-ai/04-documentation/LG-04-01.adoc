@@ -12,6 +12,32 @@ They know that only the target audiences can assess the understandability of tec
 
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: 19ee7f39 | vocab: ed3444fd | reviewed: no
+[[LG-04-01]]
+==== OA 04-01 [antes OA 3-1]: Explicar y considerar los requisitos de la documentación técnica (R1)
+Los arquitectos de software conocen los requisitos esenciales de la documentación técnica y son capaces de tenerlos en cuenta y cumplirlos a la hora de documentar sistemas:
+
+* capacidad de ser comprendido, corrección, eficiencia, adecuación y mantenibilidad
+* forma, contenido y nivel de detalle adaptados al grupo objetivo de la documentación
+
+Saben que solo las audiencias objetivo pueden evaluar la capacidad de la documentación técnica para ser comprendida.
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 19ee7f39 | vocab: a874a25a | reviewed: no
+[[LG-04-01]]
+==== OA 04-01 [anteriormente OA 3-1]: Explicar e considerar os requisitos da documentação técnica (R1)
+Os arquitetos de software conhecem os requisitos essenciais da documentação técnica e são capazes de considerá-los e atendê-los ao documentar sistemas:
+
+* compreensibilidade, corretude, eficiência, adequação, mantenabilidade
+* forma, conteúdo e nível de detalhe adaptados ao público-alvo da documentação
+
+Eles sabem que somente o público-alvo pode avaliar a compreensibilidade da documentação técnica.
+
+// end::PT[]
+
 
 ===== {references}
 <<starkelorz>>, <<zoerner>>, <<clementsdoc>>

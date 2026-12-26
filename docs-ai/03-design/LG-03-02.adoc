@@ -18,5 +18,43 @@ Software architects are able to:
 
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: eba0c5f2 | vocab: ed3444fd | reviewed: no
+[[LG-03-02]]
+==== OA 03-02 [antes OA 2-2]: Diseñar arquitecturas de software (R1)
+
+Los arquitectos de software son capaces de:
+
+* diseñar, comunicar y documentar adecuadamente arquitecturas de software basadas en requisitos funcionales y de calidad conocidos para sistemas de software que no sean críticos ni para la seguridad ni para el negocio
+* tomar decisiones estructurales relativas a la descomposición del sistema y a la estructura de los bloques estructurales, definiendo así las dependencias entre los bloques estructurales (véase <<LG-03-06>>)
+* reconocer y justificar las interdependencias y las compensaciones entre {glossary_url}architectural-decision[las decisiones arquitectónicas];
+* explicar los términos {glossary_url}blackbox[caja negra] y {glossary_url}whitebox[caja blanca] y aplicarlos de forma adecuada
+* aplicar el refinamiento gradual y la especificación de los bloques estructurales
+* diseñar vistas de arquitectura, especialmente la vista de bloque estructural, la vista en tiempo de ejecución y la vista de despliegue (véase <<LG-04-05>>)
+* explicar las consecuencias de las decisiones en el código fuente correspondiente
+* separar los elementos técnicos relacionados con el dominio en las arquitecturas y justificar estas decisiones
+* identificar los riesgos relacionados con las decisiones de arquitectura.
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: eba0c5f2 | vocab: a874a25a | reviewed: no
+[[LG-03-02]]
+==== OA 03-02 [anteriormente OA 2-2]: Projetar arquiteturas de software (R1)
+
+Os arquitetos de software são capazes de:
+
+* projetar, comunicar e documentar adequadamente arquiteturas de software com base em requisitos funcionais e de qualidade conhecidos para sistemas de software que não sejam críticos do ponto de vista de segurança nem do ponto de vista de negócios
+* tomar decisões estruturais relativas à decomposição do sistema e à estrutura dos blocos de construção, definindo assim as dependências entre os blocos de construção (ver <<LG-03-06>>)
+* reconhecer e justificar as interdependências e os trade-offs entre {glossary_url}architectural-decision[as decisões de arquitetura];
+* explicar os termos {glossary_url}blackbox[caixa-preta] e {glossary_url}whitebox[caixa-branca] e aplicá-los de forma adequada
+* aplicar o refinamento gradual e a especificação dos blocos de construção
+* projetar visões arquiteturais, especialmente a visão de blocos de construção, a visão de tempo de execução e a visão de implantação (consulte <<LG-04-05>>)
+* explicar as consequências das decisões no código-fonte correspondente
+* separar os elementos técnicos e os relacionados a domínios das arquiteturas e justificar essas decisões
+* identificar riscos relacionados às decisões de arquitetura.
+
+// end::PT[]
+
 ===== {references}
 <<kruchten95>>, <<rozanskiwoods>>, <<starkelorz>>, <<arc42>>, <<brownc4>>, <<starke>>

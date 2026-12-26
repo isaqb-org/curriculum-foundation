@@ -7,7 +7,7 @@
 [.lead]
 How the Foundation Level curriculum is translated into languages other than German and English with the help of AI (DeepL), based on a reference vocabulary derived from earlier human translations.
 
-*Status:* proposed, developed in issue https://github.com/isaqb-org/curriculum-foundation/issues/876[#876]. The vocabularies and the tools for Spanish and Portuguese exist, nothing is translated yet (<<work-plan>>) +
+*Status:* proposed, developed in issue https://github.com/isaqb-org/curriculum-foundation/issues/876[#876]. Spanish and Portuguese are translated and checked in a proof of concept, not yet released (<<poc-findings>>, <<work-plan>>) +
 *Responsible:* iSAQB Foundation Level Working Group (FLWG) +
 *Decision record:* link:../decisions/017-ai-supported-translation.md[017 – AI-supported translation]
 
@@ -23,7 +23,7 @@ English and German remain the only authoritative versions.
 * *Every translation says what it is:* on the title page, in the header of every page and on a notice page, in its own language and in English (<<marking>>).
 * *Changes stay small.* Each translated block records which English text it was made from. When the English text changes, only that block is translated again (<<marker>>).
 * *Native speakers can correct* a block or a term with a pull request and sign it off. Signed-off text is never overwritten (<<review>>).
-* *The volume is small:* about 40,000 characters per language, while the free DeepL API plan allows 500,000 a month (<<size>>).
+* *The volume is small:* about 40,000 characters per language, while the free DeepL API plan allows at least 500,000 a month (<<size>>).
 
 Still missing: native-speaking reviewers, a DeepL API account that belongs to iSAQB, and the build setup for 2027.1 (<<work-plan>>).
 
@@ -155,6 +155,8 @@ DeepL glossaries accept only two-column entries (source term, target term), as T
 So the vocabulary files are the source of truth for people, and `export-deepl-glossary.py` generates the DeepL glossary from them:
 
 * it skips the terms listed in `vocabulary/deepl-exclude.txt`: very short, generic or ambiguous entries (e.g. `IT`, which would match the pronoun "it", or didactic verbs like _understand_, whose translation depends on the sentence). They stay in the vocabulary for human reviewers;
+* a verb gets an entry of its own when the glossary contains its noun. Without `evaluate`, DeepL bends the verb to `evaluation` and writes "realizar la evaluación de". So `analyze`, `assess`, `communicate` and `evaluate` are uploaded, although they are didactic verbs;
+* a plural gets an entry of its own where DeepL forms it wrongly from the singular (`interfaces`, DeepL wrote "interfazes") or does not apply the singular entry;
 * it refuses duplicate EN terms, empty fields, leading or trailing whitespace and phrases longer than 1024 UTF-8 bytes, as DeepL requires;
 * `keep-as-is.csv` terms are exported as identical pairs (`arc42` → `arc42`) for every language;
 * if a term really needs different translations in different contexts, only the main translation goes to DeepL; alternatives stay in `note` for human reviewers;
@@ -456,6 +458,7 @@ Only steps 3 and 5 send anything to DeepL. They need the key in `DEEPL_AUTH_KEY`
 
 `translate-curriculum.py` refuses to run when `docs-ai/` is not in sync with `docs/`, or when the glossary at DeepL is not the local vocabulary. For that, it reads the entries DeepL holds and compares them with the local vocabulary, entry by entry. So a marker never claims a vocabulary that DeepL did not use, for example when a corrected term was not uploaded.
 With `--only 01-basics` or `--limit 5` a run can be restricted to a few blocks, for a first trial.
+With `--again` the current blocks of the selection are translated once more, for example after a change of the tools: `translate-curriculum.py --again --only LG-03-07`. Reviewed blocks are never changed.
 
 A run is incremental. `translate-curriculum.py` translates a block only if
 
@@ -571,6 +574,7 @@ The 2021 translations number the learning goals as before the restructuring. A g
 * DeepL bills each target language separately. A full run into four languages is about 160,000 characters, with a back-translation check about 320,000.
 * Proof of concept (ES and PT with back-translation): about 160,000 characters.
 * After a change of the English text, a run sends the changed blocks only.
+* After a change of the vocabulary, a run sends the blocks that `check-terms.py` lists for that language, also when the finding is a false alarm.
 
 [[free-or-pro]]
 === DeepL API Free vs API Pro
@@ -579,7 +583,8 @@ The 2021 translations number the learning goals as before the restructuring. A g
 |===
 | | API Free | API Pro
 
-| Volume | 500,000 characters/month | no cap, usage-based
+| Volume | 500,000 characters/month according to the documentation; the account of the proof of concept reports 1,000,000 | no cap, usage-based
+| Glossaries | one glossary, with one dictionary per language pair | several
 | Cost | none | monthly base fee plus a price per million characters; a full run costs well below 20 EUR (check current prices)
 | Data handling | texts may be stored and used by DeepL | texts are not stored
 | Keys | one key | several keys, can be revoked individually; cost control limit
@@ -590,13 +595,78 @@ NOTE: The consumer "DeepL Pro" subscription for the web app does *not* include A
 
 *Recommendation:* start the proof of concept on API Free. Decide on API Pro after the proof of concept, based on actual usage. API Pro becomes reasonable when several languages are translated with every release.
 
-=== Open questions, to be answered in the proof of concept
+[[poc-findings]]
+=== Findings of the proof of concept (December 2026)
 
-* Are glossary entries applied when the term stands inside or next to an XML tag? The DeepL documentation does not say.
-* Can a glossary target `pt-BR` specifically? The DeepL documentation is contradictory on variant-specific glossaries, so the dictionaries use base codes (<<vocabulary>>).
-* Are glossaries available on the API Free plan, and with which limits? Not documented.
-* Does DeepL apply long glossary entries such as learning goal titles, and does it match them regardless of upper and lower case?
-* Does DeepL return glossary entries exactly as they were uploaded? The comparison before a run depends on it, and the documentation does not say whether entries are normalized. If they are, the tool names the differing entries.
+Spanish and Portuguese were translated on the branch `2025.1-rev3-translations` with an API Free key: 50 blocks per language, none failed.
+
+[cols="3,2,3",options="header"]
+|===
+| Check | ES | PT
+
+| Back-translation: average similarity of 570 lines
+| 0.83
+| 0.84
+
+| Comparison with the human translation: average similarity per learning goal
+| 0.80 (2025.1-ES, 38 goals)
+| 0.52 (2021.1-PT, 32 goals; the content changed a lot since 2021)
+
+| `check-terms.py`: blocks with candidates
+| 16 of 50
+| 13 of 50
+|===
+
+The back-translation shows no omitted text. Most candidates of `check-terms.py` are coordinations such as "procesos de negocio y operativos" for _business and operational processes_, where the term is not there word by word.
+
+The questions asked before the run:
+
+* Glossary entries are applied inside and next to XML tags.
+* A dictionary with the base code `pt` is applied to the target `PT-BR`.
+* API Free offers glossaries, but only one: a second glossary is refused (HTTP 456). One glossary with one dictionary per language is enough.
+* DeepL returns the entries exactly as they were uploaded. The comparison passed before every run.
+* Whether DeepL applies long entries such as learning goal titles was not tested: the tool takes whole headings from the vocabulary itself.
+
+What the run showed in addition:
+
+[cols="1,1",options="header"]
+|===
+| Finding | Consequence
+
+| DeepL drops the blank next to an empty placeholder tag: "decisiones(R2)."
+| The tool puts the blanks of the English text back.
+
+| With a noun in the glossary, DeepL bends the verb to it: "realizar la evaluación de" for _evaluate_.
+| Such verbs get an entry of their own and are uploaded (<<vocabulary>>).
+
+| Plurals: "interfazes" from _interfaz_. A singular entry is not applied to every plural.
+| Plural entries where needed.
+
+| A term kept in English is not kept reliably. In Portuguese, _stakeholder_ was translated in 27 of 38 places, and one name came out twice: "Don't Repeat Yourself, «Don't Repeat Yourself»".
+| Portuguese uses "parte interessada". The doubled name is no longer uploaded. To be evaluated: the DeepL option `ignore_tags` for names.
+
+| DeepL reformats numbers: 1080 became 1.080.
+| Text without letters is copied, not sent.
+
+| A line ending with "vs." was taken for the end of a sentence.
+| Such abbreviations do not end a sentence.
+
+| DeepL starts some list items and link texts with a capital letter and others not.
+| The first letter follows the English text.
+
+| The note "previously LG 2-7" of a heading came out in three variants.
+| Its word is taken from the vocabulary.
+
+| The result depends on the context: the same sentence can come out differently in another block.
+| Not every slip can be cured by the vocabulary. One name was corrected by hand, in the Portuguese block of `00-preamble/01-what-to-expect.adoc`.
+
+| An error in the English text is passed on: "Software can describe ..." in LG 03-09 became "the student must be able to ...".
+| Correct the English text. The block is then translated again.
+|===
+
+Left for reviewers: "realizar la documentación de" in Spanish and three similar phrases in Portuguese, and the candidates of `check-terms.py`.
+
+Consumption: a full run of both languages was billed with 74,444 characters, a back-translation of both with about 91,400. The whole proof of concept, with experiments and several rounds of corrections, used 563,000 of the 1,000,000 characters the account offers per month.
 
 [[review]]
 == Human Review
@@ -713,7 +783,7 @@ There are no native-speaking reviewers yet. All AI translations therefore stay m
 
 *Proof of concept first:* Spanish and Portuguese as a revision of release 2025.1, on the branch `2025.1-rev3-translations`, created from tag `2025.1-rev2`. The 2027.1 release follows the same process on `main`.
 
-*Status in December 2026:* steps 1 to 5 are done. Step 6 comes next; it needs a DeepL API key.
+*Status in December 2026:* steps 1 to 8 are done for Spanish and Portuguese (<<poc-findings>>). Step 9, the release, comes next.
 
 [cols="1,6,2,1",options="header"]
 |===

@@ -7,5 +7,21 @@ Software architects are expected to recognize and comprehend the correlation bet
 
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: 2d8925fa | vocab: ed3444fd | reviewed: no
+[[LG-06-01]]
+==== OA 06-01 [anterior OA 5-1]: Conocer la relación entre las necesidades, restricciones y soluciones (R3)
+Se espera que los arquitectos de software reconozcan y comprendan la correlación entre los requisitos y las restricciones, así como las soluciones elegidas, utilizando al menos un ejemplo.
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 2d8925fa | vocab: a874a25a | reviewed: no
+[[LG-06-01]]
+==== OA 06-01 [anterior OA 5-1]: Compreender a relação entre requisitos, restrições e soluções (R3)
+Espera-se que os arquitetos de software reconheçam e compreendam a correlação entre requisitos e restrições, bem como as soluções escolhidas, utilizando pelo menos um exemplo.
+
+// end::PT[]
+
 ===== {references}
 <<arc42>>, <<starkeetalarc42>>, <<hruschkaetalarc42>>, <<zoerner>>, <<aosa>>

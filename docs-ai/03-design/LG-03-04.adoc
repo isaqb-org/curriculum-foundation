@@ -55,5 +55,117 @@ Single Responsibility Principle, Open/Closed Principle, Liskov Substitution Prin
 
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: 36501762 | vocab: ed3444fd | reviewed: no
+
+[[LG-03-04]]
+==== OA 03-04 [antes OA 2-6]: Explicar y aplicar los principios de diseño (R1-R3)
+
+Los arquitectos de software son capaces de explicar en qué consisten los principios de diseño.
+Pueden exponer sus objetivos generales y su aplicación en lo que respecta a la arquitectura de software. (R2)
+
+Los arquitectos de software son capaces de:
+
+* explicar los principios de diseño que se enumeran a continuación y pueden ilustrarlos con ejemplos
+* explica cómo deben aplicarse esos principios
+* explica cómo los requisitos determinan qué principios deben aplicarse
+* explica el impacto de los principios de diseño en la implementación
+* analizan el código fuente y los diseños arquitectónicos para evaluar si se han aplicado o deberían aplicarse estos principios de diseño
+
+**Abstracción** (R2)
+
+* en el significado de un medio para derivar generalizaciones útiles
+* como técnica de diseño, en la que los bloques estructurales dependen de las abstracciones en lugar de depender de las implementaciones
+* las interfaces como abstracciones
+
+**Modularización** (R1)
+
+* {glossary_url}information-hiding[ocultación de información] y {glossary_url}encapsulation[encapsulación]
+* {glossary_url}separation-of-concern[separación de asuntos de interés] - SoC
+* acoplamiento débil, pero con suficiente funcionalidad, de (R1) los bloques estructurales; véase <<LG-03-06>>
+* alta {glossary_url}cohesion[cohesión]
+* {glossary_url}open-close-principle[Principio abierto/cerrado]
+* {glossary_url}dependency-inversion[Principio de inversión de dependencias] mediante interfaces o abstracciones similares
+
+**Integridad conceptual** (R2-R3)
+
+* significado de la uniformidad (homogeneidad, consistencia) de las soluciones para problemas similares (R2)
+* como medio para alcanzar el principio del menor asombro (también conocido como  _principio del menor asombro_, POLA) (R3)
+* El principio de sustitución de Liskov como forma de lograr consistencia, integridad conceptual y solidez (en el sentido de seguridad de tipos) (R3).
+
+**Reducción de la complejidad** (R3)
+
+* como factor impulsor de KISS, YAGNI y CUPID <<north-cupid>>
+* DRY (Don't Repeat Yourself, «No te repitas») como una opción para evitar repeticiones
+
+**Se deben esperar errores** (R2-R3)
+
+* como medio para diseñar sistemas robustos y resilientes (R3)
+* como una generalización del principio de robustez (_ley de Postel_) (R2)
+
+**Principios SOLID** (R3)
+
+Los arquitectos de software conocen los beneficios y las limitaciones de los principios SOLID:
+Principio de responsabilidad única, principio abierto/cerrado, principio de sustitución de Liskov, principio de segregación de interfaces, principio de inversión de dependencias
+
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 36501762 | vocab: a874a25a | reviewed: no
+
+[[LG-03-04]]
+==== OA 03-04 [anteriormente OA 2-6]: Explicar e utilizar princípios de projeto (R1-R3)
+
+Os arquitetos de software são capazes de explicar o que são princípios de projeto.
+Eles podem descrever seus objetivos gerais e sua aplicação no que diz respeito à arquitetura de software. (R2)
+
+Os arquitetos de software são capazes de:
+
+* explicar os princípios de projeto listados abaixo e ilustrá-los com exemplos
+* explique como esses princípios devem ser aplicados
+* explique como os requisitos determinam quais princípios devem ser aplicados
+* explique o impacto dos princípios de projeto na implementação
+* analisar o código-fonte e os projetos de arquitetura para avaliar se esses princípios de projeto foram aplicados ou se deveriam ser aplicados
+
+**Abstração** (R2)
+
+* no significado de um meio para derivar generalizações úteis
+* como uma técnica de projeto, na qual os blocos de construção dependem das abstrações, em vez de dependerem das implementações
+* interfaces como abstrações
+
+**Modularização** (R1)
+
+* {glossary_url}information-hiding[ocultação de informação] e {glossary_url}encapsulation[encapsulamento]
+* {glossary_url}separation-of-concern[separação de preocupações] - SoC
+* acoplamento fraco, mas com funcionalidade suficiente, dos (R1) blocos de construção, consulte <<LG-03-06>>
+* alta {glossary_url}cohesion[coesão]
+* {glossary_url}open-close-principle[Princípio Aberto/Fechado]
+* {glossary_url}dependency-inversion[Princípio de inversão de dependência] por meio de interfaces ou abstrações semelhantes
+
+**Integridade conceitual** (R2-R3)
+
+* ou seja, uniformidade (homogeneidade, consistência) das soluções para problemas semelhantes (R2)
+* como um meio de alcançar o princípio da menor surpresa (também conhecido como _princípio do menor espanto_, POLA) (R3)
+* O Princípio de Substituição Liskov como forma de alcançar consistência, integridade conceitual e robustez (no sentido da segurança de tipos) (R3).
+
+**Redução da complexidade** (R3)
+
+* como o fator de condução por trás de KISS, YAGNI e CUPID <<north-cupid>>
+* DRY (Don’t Repeat Yourself) como uma opção para evitar repetições
+
+**Espere erros** (R2-R3)
+
+* como um meio de projetar sistemas robustos e resilientes (R3)
+* como uma generalização do princípio da robustez (_lei de Postel_) (R2)
+
+**Princípios SOLID** (R3)
+
+Os arquitetos de software conhecem os benefícios e as limitações dos princípios SOLID:
+Princípio da Responsabilidade Única, Princípio Aberto/Fechado, Princípio de Substituição Liskov, Princípio de Segregação da Interface, Princípio de Inversão de Dependências
+
+
+// end::PT[]
+
 ===== {references}
 <<liskov>>, <<solid>>

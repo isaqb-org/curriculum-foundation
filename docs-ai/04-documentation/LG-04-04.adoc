@@ -10,6 +10,28 @@ Note: The title of this learning goal has been chosen intentionally and is not a
 
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: 248b7072 | vocab: ed3444fd | reviewed: no
+[[LG-04-04]]
+==== OA 04-04 [nuevo]: Objetivo de aprendizaje no encontrado (R3)
+
+Los arquitectos de software son capaces de gestionar con soltura situaciones inesperadas.
+
+Nota: El título de este objetivo de aprendizaje se ha elegido intencionadamente y no se trata de un error técnico.
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 248b7072 | vocab: a874a25a | reviewed: no
+[[LG-04-04]]
+==== OA 04-04 [novo]: Objetivo de aprendizagem não encontrado (R3)
+
+Os arquitetos de software são capazes de lidar com elegância com situações inesperadas.
+
+Observação: O título deste objetivo de aprendizagem foi escolhido intencionalmente e não se trata de um erro técnico.
+
+// end::PT[]
+
 
 ===== {references}
 <<ietf-http>>

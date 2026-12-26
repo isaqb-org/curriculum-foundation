@@ -44,6 +44,7 @@ architectural domain,domínio de arquitetura,human,2021.1-PT,
 architectural pattern,padrão de arquitetura,human,2021.1-PT,inconsistent in 2021.1-PT: also padrão arquitetural and padrão arquitetônico
 architectural tactic,tática de projeto arquitetural,human,2021.1-PT,tática arquitetural would be shorter
 architectural view,visão arquitetural,human,2021.1-PT,inconsistent in 2021.1-PT: also visão de arquitetura
+architectural views,visões arquiteturais,human,2021.1-PT,plural of architectural view; without this entry DeepL writes visões arquitetônicas
 architecture,arquitetura,human,2021.1-PT,
 architecture analysis,análise de arquitetura,ai-proposed,,new in 2025.1
 architecture assessment,avaliação de arquitetura,ai-proposed,,new in 2025.1
@@ -122,6 +123,7 @@ certificate,certificação,human,2021.1-PT,rendered as certificação in 2021.1-
 certification,certificação,human,2021.1-PT,
 certification examination,exame de certificação,human,2021.1-PT,
 certification program,programa de certificação,human,2021.1-PT,
+Certified Professional for Software Architecture,Certified Professional for Software Architecture,human,2021.1-PT,kept in English by translators; without this entry DeepL translates the name in two different ways
 changeability,modificabilidade,human,2021.1-PT,
 channel,canal,human,2021.1-PT,
 chapter,capítulo,human,2021.1-PT,
@@ -324,6 +326,7 @@ formal review,revisão formal,human,2021.1-PT,
 formality,formalidade,human,2021.1-PT,
 formerly,anteriormente,human,2021.1-PT,
 formulate,formular,human,2021.1-PT,
+Foundation Level,Foundation Level,human,2021.1-PT,kept in English by translators; without this entry DeepL sometimes writes Nível Básico
 framework,framework,human,2021.1-PT,kept in English by translators; once rendered estruturas in OA 2-3
 fulfil,cumprir,human,2021.1-PT,fulfil requirements of documentation; meet requirements -> atender
 fulfilling requirements through architecture,atendimento de requisitos por meio da arquitetura,ai-proposed,,new in 2025.1 (LG 03-01 title)
@@ -361,6 +364,7 @@ higher programming language,linguagem de programação de alto nível,ai-propose
 homogeneity,homogeneidade,human,2021.1-PT,
 human-readable,legível por humanos,ai-proposed,,new in 2025.1
 identify,identificar,human,2021.1-PT,name (verb in LG 2-1) -> nomear
+if required,se necessário,ai-proposed,,without this entry DeepL adds conforme os requisitos (LG 03-07)
 illustrate,ilustrar,human,2021.1-PT,
 immutable infrastructure,infraestrutura imutável,ai-proposed,,new in 2025.1
 imperative programming,programação imperativa,human,2021.1-PT,
@@ -443,6 +447,8 @@ long-term impact,impacto de longo prazo,ai-proposed,,new in 2025.1
 loose coupling,acoplamento fraco,ai-proposed,,2021.1-PT garbled: acoplamento ... de blocos de construção soltos
 machine-readable,legível por máquina,ai-proposed,,new in 2025.1
 maintainability,mantenabilidade,human,2021.1-PT,manutenibilidade more common in pt-BR
+maintainability goal,objetivo de mantenabilidade,ai-proposed,,without this entry DeepL writes objetivo de mantenedor (LG 02-01)
+maintainability goals,objetivos de mantenabilidade,ai-proposed,,plural of maintainability goal
 maintenance,manutenção,human,2021.1-PT,
 make decisions,tomar decisões,human,2021.1-PT,
 manage,gerenciar,human,2021.1-PT,
@@ -697,10 +703,11 @@ specification of requirements,especificação de requisitos,ai-proposed,,new in 
 specify,especificar,human,2021.1-PT,
 split-brain problem,problema do cérebro dividido,human,2021.1-PT,split-brain often kept in English in pt-BR
 staff,pessoal,human,2021.1-PT,
-stakeholder,stakeholder,human,2021.1-PT,kept in English by translators; inconsistent in 2021.1-PT: also partes interessadas (stakeholders)
+stakeholder,parte interessada,human,2021.1-PT,2021.1-PT mostly kept stakeholder in English and also used partes interessadas; DeepL does not keep the English word consistently (first run: 27 of 38 places translated) so the Portuguese form is the entry
 stakeholder concern,preocupação das partes interessadas,human,2021.1-PT,
-stakeholder interview,entrevista com stakeholders,ai-proposed,,new in 2025.1
-stakeholder-oriented,orientado a stakeholders,human,2021.1-PT,also orientação a partes interessadas (stakeholders)
+stakeholder interview,entrevista com partes interessadas,ai-proposed,,new in 2025.1
+stakeholder-oriented,orientado às partes interessadas,human,2021.1-PT,2021.1-PT: orientado a stakeholders and orientação a partes interessadas (stakeholders)
+stakeholders,partes interessadas,human,2021.1-PT,plural of stakeholder; DeepL does not apply the singular entry reliably
 standard,norma,human,2021.1-PT,
 state machine,máquina de estado,human,2021.1-PT,
 state machine diagram,diagrama de máquina de estado,human,2021.1-PT,

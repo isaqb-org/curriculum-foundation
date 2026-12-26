@@ -24,5 +24,49 @@ Software architects know essential sources for design patterns, such as
 
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: b248b8f1 | vocab: ed3444fd | reviewed: no
+[[LG-03-09]]
+
+==== OA 03-09 [antes OA 2-5]: Describir, explicar y aplicar adecuadamente patrones de diseño importantes (R3)
+
+El estudiante debe ser capaz de describir varios de los siguientes patrones de diseño, explicar su relevancia para la arquitectura y para sistemas específicos, y dar ejemplos.
+
+* {glossary_url}combinator[Combinador]
+* Patrones de interfaz como {glossary_url}adapter[Adaptador], {glossary_url}facade[Fachada] y {glossary_url}proxy[Proxy].
+  Los arquitectos deben saber que estos patrones pueden utilizarse independientemente de un lenguaje de programación o marco de trabajo concretos.
+* {glossary_url}interpreter[Intérprete]
+* {glossary_url}observer[Observador]
+* {glossary_url}template-method[Método de plantilla] y {glossary_url}strategy[estrategia]
+* {glossary_url}visitor[Visitante]
+
+Los arquitectos de software conocen las fuentes esenciales sobre patrones de diseño, como <<gof,GOF>> y <<buschmanna,POSA>>.
+
+
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: b248b8f1 | vocab: a874a25a | reviewed: no
+[[LG-03-09]]
+
+==== OA 03-09 [anteriormente OA 2-5]: Descrever, explicar e aplicar adequadamente os padrões de projeto importantes (R3)
+
+O aluno deve ser capaz de descrever vários dos padrões de projeto a seguir, explicar sua relevância para a arquitetura e para sistemas específicos e apresentar exemplos.
+
+* {glossary_url}combinator[Combinador]
+* Padrões de interface, como {glossary_url}adapter[Adaptador], {glossary_url}facade[Fachada] e {glossary_url}proxy[Proxy].
+  Os arquitetos devem saber que esses padrões podem ser usados independentemente de uma linguagem de programação ou framework específico.
+* {glossary_url}interpreter[Intérprete]
+* {glossary_url}observer[Observador]
+* {glossary_url}template-method[Template Method] e {glossary_url}strategy[Estratégia]
+* {glossary_url}visitor[Visitante]
+
+Os arquitetos de software conhecem as fontes essenciais sobre padrões de projeto, como <<gof,GOF>> e <<buschmanna,POSA>>.
+
+
+
+// end::PT[]
+
 ===== {references}
 <<gof>>, <<buschmanna>>

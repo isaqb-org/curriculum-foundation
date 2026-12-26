@@ -18,3 +18,43 @@ They can formulate such requirements using scenarios.
 Quality; quality characteristics (also called quality attributes); DIN/ISO 25010; Q42; quality scenarios; tradeoffs and interactions between quality characteristics; requirements; constraints; stakeholder concerns
 
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 7cff091f | vocab: ed3444fd | reviewed: no
+== Requisitos y restricciones
+
+|===
+| Duración: 90 min. | Ejercicios: 90 min.
+|===
+
+=== Propósito
+Esta sección profundiza en la comprensión de los participantes sobre las preocupaciones de las partes interesadas, los requisitos y las cualidades de la arquitectura de software.
+Los participantes aprenden a identificar la influencia de las partes interesadas en las decisiones arquitectónicas y a evaluar los conflictos y las sinergias en el contexto de los proyectos de desarrollo.
+Al analizar diversos requisitos y restricciones, adquieren conocimientos para abordar de manera eficaz las necesidades de las partes interesadas y las restricciones del proyecto.
+Además, reconocen la importancia de las cualidades de los sistemas de software como impulsores del diseño arquitectónico.
+Son capaces de utilizar escenarios para formular dichos requisitos.
+
+=== Términos fundamentales
+Calidad; características de calidad (también denominadas atributos de calidad); DIN/ISO 25010; Q42; escenarios de calidad; compensaciones e interacciones entre características de calidad; requisitos; restricciones; preocupaciones de las partes interesadas
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 7cff091f | vocab: a874a25a | reviewed: no
+== Requisitos e restrições
+
+|===
+| Duração: 90 min. | Exercícios: 90 min.
+|===
+
+=== Propósito
+Esta seção aprofunda a compreensão dos participantes sobre as preocupações das partes interessadas, os requisitos e as qualidades da arquitetura de software.
+Os participantes aprendem a identificar a influência das partes interessadas nas decisões de arquitetura e a avaliar conflitos e sinergias no contexto de projetos de desenvolvimento.
+Ao explorar diversos requisitos e restrições, eles adquirem uma compreensão sobre como atender efetivamente às necessidades das partes interessadas e às restrições do projeto.
+Além disso, eles reconhecem a importância das qualidades dos sistemas de software como fatores determinantes para o projeto de arquitetura.
+Eles são capazes de formular tais requisitos utilizando cenários.
+
+=== Conceitos essenciais
+Qualidade; características de qualidade (também chamadas de atributos de qualidade); DIN/ISO 25010; Q42; cenários de qualidade; trade-offs e interações entre características de qualidade; requisitos; restrições; preocupações das partes interessadas
+
+// end::PT[]

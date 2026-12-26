@@ -7,3 +7,21 @@
 Software architects are able to assess whether the system’s implementation aligns with the architectural design and decisions, using methods such as code and architecture reviews or tool-supported analysis.
 
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 6a7857d1 | vocab: ed3444fd | reviewed: no
+[[LG-05-03]]
+==== OA 05-03: Evaluar la conformidad con las decisiones arquitectónicas (R2)
+
+Los arquitectos de software son capaces de evaluar si la implementación del sistema se ajusta al diseño arquitectónico y a las decisiones arquitectónicas, utilizando métodos como revisiones de código y de arquitectura o análisis asistidos por herramientas.
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 6a7857d1 | vocab: a874a25a | reviewed: no
+[[LG-05-03]]
+==== OA 05-03: Avaliar a conformidade com as decisões de arquitetura (R2)
+
+Os arquitetos de software são capazes de avaliar se a implementação do sistema está alinhada com o projeto de arquitetura e as decisões de arquitetura, utilizando métodos como revisões de código e arquitetura ou análises apoiadas por ferramentas.
+
+// end::PT[]

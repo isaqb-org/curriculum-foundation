@@ -8,3 +8,23 @@ Software architects are able to document and specify both internal and external 
 
 See also <<LG-03-07>>.
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 97336c50 | vocab: ed3444fd | reviewed: no
+[[LG-04-06]]
+==== OA 04-06 [antes OA 3-7]: Documentar interfaces (R1)
+
+Los arquitectos de software son capaces de documentar y especificar tanto las interfaces internas como las externas.
+
+Véase también <<LG-03-07>>.
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 97336c50 | vocab: a874a25a | reviewed: no
+[[LG-04-06]]
+==== OA 04-06 [anteriormente OA 3-7]: Documentar interfaces (R1)
+
+Os arquitetos de software são capazes de realizar a documentação e a especificação de interfaces internas e externas.
+
+Veja também <<LG-03-07>>.
+// end::PT[]

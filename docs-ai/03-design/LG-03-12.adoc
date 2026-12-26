@@ -18,5 +18,43 @@ Software architects know:
 * that it is impossible to determine the temporal order of events in a distributed system
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: 1760af3c | vocab: ed3444fd | reviewed: no
+[[LG-03-12]]
+==== OA 03-12 [antes OA 1-11]: Conocer los retos de los sistemas distribuidos (R3)
+
+Los arquitectos de software son capaces de:
+
+* identificar la distribución en una arquitectura de software determinada
+* analizar los criterios de coherencia para un problema empresarial concreto
+* explicar la causalidad de los eventos en un sistema distribuido
+
+Los arquitectos de software saben:
+
+* la comunicación puede fallar en un sistema distribuido
+* las limitaciones relativas a la consistencia en las bases de datos del mundo real
+* en qué consiste el problema del cerebro dividido y por qué es complicado
+* que es imposible determinar el orden temporal de los eventos en un sistema distribuido
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 1760af3c | vocab: a874a25a | reviewed: no
+[[LG-03-12]]
+==== OA 03-12 [anteriormente OA 1-11]: Conhecer os desafios dos sistemas distribuídos (R3)
+
+Os arquitetos de software são capazes de:
+
+* identificar a distribuição em uma determinada arquitetura de software
+* analisar critérios de consistência para um determinado problema empresarial
+* explicar a causalidade dos eventos em um sistema distribuído
+
+Os arquitetos de software sabem:
+
+* a comunicação pode falhar em um sistema distribuído
+* limitações relacionadas à consistência em bases de dados do mundo real
+* o que é o problema do cérebro dividido e por que ele é difícil
+* que é impossível determinar a ordem temporal dos eventos em um sistema distribuído
+// end::PT[]
+
 ===== {references}
 <<distributedsystems>>, <<buschmannb>>, <<fordhardparts>>, <<miller-distributed>>

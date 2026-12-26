@@ -10,3 +10,27 @@ The document is maintained in a https://github.com/isaqb-org/curriculum-foundati
 Please report any issues in our https://github.com/isaqb-org/curriculum-foundation/issues[public issue tracker] on https://github.com/isaqb-org/curriculum-foundation/issues.
 
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: a8c60d5e | vocab: ed3444fd | reviewed: no
+=== Versión actual y repositorio público
+
+Encontrarás la versión más reciente de este documento en la https://public.isaqb.org/curriculum-foundation/[página de descargas] oficial en https://isaqb-org.github.io/.
+
+El documento se mantiene en un https://github.com/isaqb-org/curriculum-foundation[repositorio público] en https://github.com/isaqb-org/curriculum-foundation, donde todos los cambios y modificaciones son públicos.
+
+Por favor, informa de cualquier incidencia en nuestro https://github.com/isaqb-org/curriculum-foundation/issues[gestor de incidencias público] en https://github.com/isaqb-org/curriculum-foundation/issues.
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: a8c60d5e | vocab: a874a25a | reviewed: no
+=== Versão atual e repositório público
+
+Você encontra a versão atual deste documento na https://public.isaqb.org/curriculum-foundation/[página oficial de download] em https://isaqb-org.github.io/.
+
+O documento é mantido em um https://github.com/isaqb-org/curriculum-foundation[repositório público] em https://github.com/isaqb-org/curriculum-foundation, e todas as alterações e modificações são públicas.
+
+Por favor, relate quaisquer problemas em nosso https://github.com/isaqb-org/curriculum-foundation/issues[rastreador de issues público] em https://github.com/isaqb-org/curriculum-foundation/issues.
+
+// end::PT[]

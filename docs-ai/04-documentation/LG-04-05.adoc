@@ -16,5 +16,39 @@ Software architects are able to use the following architectural views:
 Additional views might be used as needed to address further stakeholder concerns and requirements, such as functional safety, information view,  operational view or user-interface view (R3).
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: 664d76ab | vocab: ed3444fd | reviewed: no
+[[LG-04-05]]
+==== OA 04-05 [antes OA 3-4]: Explicar y utilizar vistas arquitectónicas (R1)
+Los arquitectos de software son capaces de utilizar las siguientes vistas arquitectónicas:
+
+* vista de contexto
+  ** contiene las interfaces externas de los sistemas
+  ** diferenciadas, cuando proceda, según el contexto empresarial y técnico
+
+* vista de bloque estructural o componente (composición de los bloques estructurales de software)
+* vista en tiempo de ejecución (vista dinámica, interacción entre los bloques estructurales de software en tiempo de ejecución, máquinas de estado)
+* vista de despliegue (infraestructura técnica y de hardware, así como el mapeo de los bloques estructurales de software con la infraestructura)
+
+Se pueden utilizar vistas adicionales según sea necesario para abordar otras preocupaciones y requisitos de las partes interesadas, como la seguridad funcional, la vista de información, la vista operativa o la vista de la interfaz de usuario (R3).
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 664d76ab | vocab: a874a25a | reviewed: no
+[[LG-04-05]]
+==== OA 04-05 [anteriormente OA 3-4]: Explicar e utilizar visões arquiteturais (R1)
+Os arquitetos de software são capazes de utilizar as seguintes visões arquiteturais:
+
+* visão de contexto
+  ** contém as interfaces externas dos sistemas
+  ** quando adequado, diferenciadas de acordo com o contexto comercial e técnico
+
+* visão de blocos de construção ou componentes (composição dos blocos de construção de software)
+* visão de tempo de execução (visão dinâmica, interação entre blocos de construção de software durante o tempo de execução, máquinas de estado)
+* visão de implantação (infraestrutura técnica e de hardware, bem como o mapeamento dos blocos de construção de software para a infraestrutura)
+
+Visões adicionais podem ser utilizadas conforme necessário para atender a outras preocupações e requisitos das partes interessadas, tais como segurança funcional, visão de informação, visão operacional ou visão de interface do usuário (R3).
+// end::PT[]
+
 ===== {references}
 <<kruchten95>>, <<rozanskiwoods>>, <<starkelorz>>, <<arc42>>, <<brownc4>>

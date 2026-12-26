@@ -13,5 +13,33 @@ Software architects know and understand the commonalities of many definitions of
 
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: 4778a131 | vocab: ed3444fd | reviewed: no
+[[LG-01-01]]
+==== OA 01-01: Entender las definiciones de la arquitectura de software (R1)
+
+Los arquitectos de software conocen y comprenden las similitudes de muchas definiciones de arquitectura de software:
+
+* {glossary_url}building-block[componentes/bloques estructurales] con interfaces y relaciones
+* «bloques estructurales» como término general, y «componentes» como una forma específica de los mismos
+* estructuras, {glossary_url}cross-cutting-concern[cuestiones transversales], principios
+* decisiones de arquitectura y sus consecuencias para el conjunto de los sistemas y su ciclo de vida
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: 4778a131 | vocab: a874a25a | reviewed: no
+[[LG-01-01]]
+==== OA 01-01: Compreender as definições de arquitetura de software (R1)
+
+Os arquitetos de software conhecem e compreendem os pontos em comum entre muitas definições de arquitetura de software:
+
+* {glossary_url}building-block[componentes/blocos de construção] com interfaces e relações
+* blocos de construção como termo geral, componentes como uma forma específica deles
+* estruturas, {glossary_url}cross-cutting-concern[preocupações transversais], princípios
+* decisões de arquitetura e suas consequências para os sistemas como um todo e seu ciclo de vida
+
+// end::PT[]
+
 ===== {references}
 <<iso42010>>, <<bass>>, <<kruchten>>, <<starkelorz>>

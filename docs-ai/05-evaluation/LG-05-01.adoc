@@ -12,3 +12,31 @@ Software architects understand that there are different possible reasons for per
 * verify that architecturally relevant stakeholder concerns are addressed
 
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: defc1ca6 | vocab: ed3444fd | reviewed: no
+[[LG-05-01]]
+==== OA 05-01: Conocer las razones para realizar un análisis de la arquitectura (R1)
+
+Los arquitectos de software comprenden que existen diferentes razones posibles para realizar un análisis de la arquitectura, por ejemplo:
+
+* identificar riesgos y posibles mejoras en el diseño arquitectónico (antes, durante o después de la implementación)
+* determinar si el diseño de la arquitectura cumple, o cumplirá, los requisitos
+* evaluar la conformidad de la implementación con las decisiones de arquitectura y el diseño de la arquitectura
+* verificar que se tengan en cuenta las preocupaciones de las partes interesadas relevantes desde el punto de vista arquitectónico
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: defc1ca6 | vocab: a874a25a | reviewed: no
+[[LG-05-01]]
+==== OA 05-01: Conhecer as razões para a análise de arquitetura (R1)
+
+Os arquitetos de software compreendem que existem diferentes motivos possíveis para realizar uma análise de arquitetura, por exemplo:
+
+* identificar riscos e possíveis melhorias no projeto de arquitetura (antes, durante ou após a implementação)
+* determinar se o projeto de arquitetura atende, ou atenderá, aos requisitos
+* avaliar a conformidade da implementação com as decisões de arquitetura e o projeto de arquitetura
+* verificar se as preocupações das partes interessadas de relevância arquitetônica foram atendidas
+
+// end::PT[]

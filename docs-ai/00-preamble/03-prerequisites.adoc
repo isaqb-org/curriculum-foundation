@@ -36,3 +36,79 @@ Furthermore, the following will be useful for understanding several concepts:
 ** technical documentation, especially documenting source code, system design or technical concepts
 
 // end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: f049494f | vocab: ed3444fd | reviewed: no
+=== Prerrequisitos
+
+====
+La iSAQB e. V. podrá comprobar los siguientes prerrequisitos en los exámenes de certificación mediante las preguntas correspondientes.
+====
+
+Los participantes deben contar con los siguientes conocimientos y/o experiencia.
+En particular, una experiencia práctica considerable en el desarrollo de software en equipo es un prerrequisito importante para comprender el material didáctico y obtener la certificación con éxito.
+
+* más de 18 meses de experiencia práctica en el desarrollo de software, adquirida mediante el desarrollo en equipo de varios sistemas al margen de la formación académica
+* conocimientos y experiencia práctica con al menos un lenguaje de programación de alto nivel, en especial:
+** conceptos de
+*** modularización (paquetes, espacios de nombres, etc.)
+*** * el paso de parámetros (_llamada por valor, llamada por referencia_)
+*** _alcance_, es decir, de la declaración y definición de tipos y variables
+** conceptos básicos de los sistemas de tipos (tipos estáticos frente a tipos dinámicos, tipos genéricos de datos)
+** tratamiento de errores y excepciones en el software
+** posibles problemas relacionados con el estado global y las variables globales
+
+* Conocimiento básico de:
+** modelado y abstracción
+** algoritmos y estructuras de datos (es decir, listas, árboles, tablas hash, diccionarios, mapas)
+** UML (diagramas de clases, paquetes, componentes y diagramas de secuencia) y su relación con el código fuente
+** enfoques para la prueba de software (p. ej., pruebas unitarias y de aceptación)
+
+
+Además, lo siguiente resultará útil para la comprensión de varios conceptos:
+
+* conceptos básicos y diferencias entre la programación imperativa, la programación declarativa, la programación orientada a objetos y la programación funcional
+* experiencia práctica en
+** un lenguaje de programación de alto nivel
+** el diseño y la implementación de aplicaciones distribuidas, como los sistemas cliente-servidor o las aplicaciones web
+** documentación técnica, especialmente la documentación del código fuente, el diseño del sistema o los conceptos técnicos
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: f049494f | vocab: a874a25a | reviewed: no
+=== Pré-requisitos
+
+====
+A iSAQB e. V. poderá verificar os seguintes pré-requisitos nos exames de certificação por meio de questões correspondentes.
+====
+
+Os participantes devem possuir os seguintes conhecimentos e/ou experiência.
+Em particular, uma experiência prática substancial em desenvolvimento de software em equipe é um pré-requisito importante para compreender o material didático e para obter a certificação.
+
+* mais de 18 meses de experiência prática em desenvolvimento de software, adquirida por meio do desenvolvimento em equipe de diversos sistemas fora da formação educacional formal
+* conhecimento e experiência prática com pelo menos uma linguagem de programação de alto nível, especialmente:
+** conceitos de
+*** modularização (pacotes, namespaces, etc.)
+*** passagem de parâmetros (_chamada por valor, chamada por referência_)
+*** _escopo_, ou seja, da declaração e definição de tipos e variáveis
+** noções básicas de tipagem (tipagem estática vs. dinâmica, tipos de dados genéricos)
+** tratamento de erros e exceções em software
+** problemas potenciais relacionados ao estado global e às variáveis globais
+
+* Conhecimentos básicos de:
+** modelagem e abstração
+** algoritmos e estruturas de dados (ou seja, listas, árvores, tabelas hash, dicionários, mapas)
+** UML (diagramas de classes, pacotes, componentes e diagramas de sequência) e sua relação com o código-fonte
+** abordagens para testes de software (por exemplo, testes unitários e de aceitação)
+
+
+Além disso, os seguintes itens serão úteis para compreender vários conceitos:
+
+* noções básicas e diferenças entre programação imperativa, programação declarativa, programação orientada a objetos e programação funcional
+* experiência prática em
+** uma linguagem de programação de alto nível
+** projeto e implementação de aplicações distribuídas, como sistemas cliente/servidor ou aplicativos da web
+** documentação técnica, especialmente a documentação de código-fonte, projeto de sistema ou conceitos técnicos
+
+// end::PT[]

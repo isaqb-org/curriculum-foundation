@@ -24,13 +24,13 @@ test
 use
 
 # didactic verbs of learning-goal statements: translation depends on the sentence
+# NOT in this list: analyze, assess, communicate, evaluate. Without an entry of their own,
+# DeepL bends these verbs to the noun of the glossary (evaluation -> evaluación) and writes
+# "realizar la evaluación de" where "evaluar" is meant (found in the first run, 2026-12).
 achieve
 adjust
-analyze
 apply
-assess
 clarify
-communicate
 comprehend
 consider
 consolidate
@@ -46,7 +46,6 @@ determine
 differentiate
 discuss
 distinguish
-evaluate
 explain
 formulate
 fulfil
@@ -77,6 +76,7 @@ verify
 content
 course
 essentials
+exercises
 formerly
 goal
 local
@@ -86,3 +86,6 @@ purpose
 remote
 sum
 total
+
+# kept in English with a translation in brackets: as a glossary entry DeepL writes the name twice
+Don't Repeat Yourself

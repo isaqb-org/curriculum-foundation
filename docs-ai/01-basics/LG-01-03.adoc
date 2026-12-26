@@ -15,6 +15,38 @@ They know how to analyze the impact of architectural decisions on the long-term 
 
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: cfb3cccc | vocab: ed3444fd | reviewed: no
+[[LG-01-03]]
+==== OA 01-03: Conocer el impacto a largo plazo de la arquitectura de software (R3)
+
+Los arquitectos de software conocen:
+
+* la relación entre las decisiones arquitectónicas y la adaptabilidad y mantenibilidad futuras del sistema
+* el impacto de los cambios en los requisitos, las tecnologías o el entorno del sistema sobre las decisiones arquitectónicas existentes
+* las consecuencias a largo plazo de las decisiones arquitectónicas sobre diversas características de calidad del sistema
+* las interdependencias entre los sistemas de TI y los procesos de negocio y operativos a los que dan soporte
+
+Saben cómo analizar el impacto de las decisiones arquitectónicas en la evolución a largo plazo de un sistema.
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: cfb3cccc | vocab: a874a25a | reviewed: no
+[[LG-01-03]]
+==== OA 01-03: Conhecer o impacto de longo prazo da arquitetura de software (R3)
+
+Os arquitetos de software sabem:
+
+* a relação entre as decisões de arquitetura e a adaptabilidade e mantenabilidade futuras do sistema
+* o impacto das mudanças nos requisitos, nas tecnologias ou no ambiente do sistema sobre as decisões de arquitetura existentes
+* as consequências de longo prazo das decisões de arquitetura sobre várias características de qualidade do sistema
+* as interdependências entre os sistemas de TI e os processos operacionais e de negócio que eles suportam
+
+Eles sabem como analisar o impacto das decisões de arquitetura na evolução de longo prazo de um sistema.
+
+// end::PT[]
+
 ===== {references}
 
 <<bass>>, <<lehman>>, <<lehmanwiki>>, <<lilienthal>>, <<ford>>, <<rajlich>>, <<richardsfundamentals>>

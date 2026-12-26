@@ -38,5 +38,83 @@ See also <<LG-04-06>>.
 
 // end::EN[]
 
+// tag::ES[]
+// translation: ai | en-hash: c3e790ce | vocab: ed3444fd | reviewed: no
+[[LG-03-07]]
+==== OA 03-07 [antes OA 2-9]: Diseñar y definir interfaces (R1-R3)
+
+Los arquitectos de software conocen la importancia fundamental de las interfaces para la interacción entre los bloques estructurales básicos de la arquitectura o entre el sistema y los elementos externos.
+Pueden diseñar y especificar dichas interfaces.
+
+Saben que:
+
+* características deseadas de las interfaces y cómo lograrlas al diseñar (R1):
+** fácil de aprender, fácil de utilizar, fácil de ampliar
+** difícil de utilizar de forma incorrecta
+** funcionalmente completo desde la perspectiva de los usuarios o de los bloques estructurales que los utilizan.
+
+* la necesidad de tratar de forma diferente las interfaces internas y externas (R2)
+
+* la distinción entre interfaz e implementación (R1):
+** las implementaciones pueden intercambiarse si es necesario.
+
+* diferentes características de las interfaces, por ejemplo (R3):
+** Canales de transporte (por ejemplo: TCP/IP como parte del modelo OSI de 7 capas, memoria compartida)
+** interno o externo
+** local o remoto
+** sincrónico o asincrónico
+** binario (solo legible por máquina) o textual (también legible por humanos)
+** sin estado o con estado
+** punto a punto o multipunto (difusión o multidifusión)
+** Llamada de función (p. ej., llamada a procedimiento remoto) o intercambio de mensajes
+** Por lotes, solicitud/respuesta o streaming
+
+* Enfoques de implementación para {glossary_url}service[interfaces de servicios] remotos, tales como (R3):
+** orientado a procedimientos (p. ej., GraphQL o servicios web basados en WS-*/SOAP)
+** orientados a recursos (REST, REpresentational State Transfer)
+
+Véase también <<LG-04-06>>.
+
+// end::ES[]
+
+// tag::PT[]
+// translation: ai | en-hash: c3e790ce | vocab: a874a25a | reviewed: no
+[[LG-03-07]]
+==== OA 03-07 [anteriormente OA 2-9]: Projetar e definir interfaces (R1-R3)
+
+Os arquitetos de software reconhecem a importância crítica das interfaces para a interação entre os blocos de construção da arquitetura ou entre o sistema e elementos externos.
+Eles podem projetar e especificar tais interfaces.
+
+Eles sabem:
+
+* características desejadas das interfaces e como alcançá-las no projeto (R1):
+** fácil de aprender, fácil de usar, fácil de estender
+** difícil de usar indevidamente
+** funcionalmente completo da perspectiva dos usuários ou dos blocos de construção que os utilizam.
+
+* a necessidade de tratar interfaces internas e externas de maneira diferente (R2)
+
+* a distinção entre interface e implementação (R1):
+** as implementações podem ser trocadas, se necessário.
+
+* diferentes características das interfaces, por exemplo (R3):
+** Canais de transporte (por exemplo: TCP/IP como parte do modelo OSI de 7 camadas, memória compartilhada)
+** interno ou externo
+** local ou remoto
+** síncrono ou assíncrono
+** binário (apenas legível por máquina) ou textual (também legível por humanos)
+** sem estado ou com estado
+** ponto a ponto ou multiponto (broadcast ou multicast)
+** Chamada de função (por exemplo, chamada de procedimento remoto) ou troca de mensagens
+** Em lote, requisição/resposta ou streaming
+
+* Abordagens de implementação para {glossary_url}service[interfaces de serviços] remotos, tais como (R3):
+** orientado a procedimentos (por exemplo, GraphQL ou serviços da Web baseados em WS-*/SOAP)
+** orientado a recursos (REST, REpresentational State Transfer)
+
+Veja também <<LG-04-06>>.
+
+// end::PT[]
+
 ===== {references}
 <<zimmermann-api>>, <<geewax>>
