@@ -292,5 +292,119 @@ class SyncTreeTest(unittest.TestCase):
         self.assertEqual([], report.missing_includes)
 
 
+REVIEWED_ES = [
+    "// tag::ES[]",
+    "// translation: ai | en-hash: 11111111 | vocab: 2025-12 | reviewed: ana, 2027-01-10",
+    "Español revisado por Ana.",
+    "// end::ES[]",
+]
+# what a reviewer may type in the web editor instead of the two tag lines of REVIEWED_ES
+MISTYPED = {
+    "end tag with one colon": (REVIEWED_ES[0], "// end:ES[]"),
+    "end tag missing": (REVIEWED_ES[0], ""),
+    "lower-case language": ("// tag::es[]", "// end::es[]"),
+    "blank before the brackets": ("// tag::ES []", "// end::ES []"),
+    "language with region": ("// tag::PT-BR[]", "// end::PT-BR[]"),
+    "text after the start tag": ("// tag::ES[] // reviewed", REVIEWED_ES[3]),
+    "text after the end tag": (REVIEWED_ES[0], "// end::ES[] ok"),
+    "tag lines deleted": ("", ""),
+}
+
+
+def mistyped(synced_text, start, end):
+    return with_translation(synced_text, [start] + REVIEWED_ES[1:3] + [end])
+
+
+class MalformedTagsTest(unittest.TestCase):
+
+    def setUp(self):
+        self.synced, _ = tl.sync_text(SOURCE, None, "01-basics/LG-01-01.adoc")
+
+    def test_well_formed_file_has_no_malformed_tags(self):
+        self.assertEqual([], tl.malformed_tags(with_translation(self.synced, REVIEWED_ES).splitlines()))
+
+    def test_mistyped_tag_lines_are_found(self):
+        for name, (start, end) in MISTYPED.items():
+            with self.subTest(name):
+                self.assertNotEqual([], tl.malformed_tags(mistyped(self.synced, start, end).splitlines()))
+
+    def test_finding_names_the_line(self):
+        lines = mistyped(self.synced, REVIEWED_ES[0], "// end:ES[]").splitlines()
+
+        self.assertEqual((lines.index("// tag::ES[]") + 1, "// tag::ES[]"), tl.malformed_tags(lines)[0])
+
+    def test_tag_inside_a_language_block_is_malformed(self):
+        nested = with_translation(self.synced, REVIEWED_ES[:3] + ["// tag::PT[]", "Texto.", "// end::PT[]", "// end::ES[]"])
+
+        self.assertEqual(["// tag::PT[]", "// end::PT[]"], [line for _, line in tl.malformed_tags(nested.splitlines())])
+
+
+class SyncKeepsWhatItDoesNotUnderstandTest(unittest.TestCase):
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.docs, self.ai = Path(self.tmp.name) / "docs", Path(self.tmp.name) / "docs-ai"
+        self.rel = "01-basics/LG-01-01.adoc"
+        for path, text in ((self.docs / self.rel, SOURCE),
+                           (self.docs / "curriculum-foundation.adoc", f"include::{self.rel}[]\n"),
+                           (self.ai / "curriculum-foundation.adoc", f"include::{self.rel}[]\n")):
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(text, encoding="utf-8")
+        tl.sync_tree(self.docs, self.ai)
+        self.target = self.ai / self.rel
+
+    def test_file_with_mistyped_tag_lines_is_not_rewritten(self):
+        synced = self.target.read_text(encoding="utf-8")
+        for name, (start, end) in MISTYPED.items():
+            for prune in (False, True):
+                with self.subTest(name, prune=prune):
+                    broken = mistyped(synced, start, end)
+                    self.target.write_text(broken, encoding="utf-8")
+
+                    report = tl.sync_tree(self.docs, self.ai, prune=prune)
+
+                    self.assertEqual(broken, self.target.read_text(encoding="utf-8"))
+                    self.assertEqual([self.rel], sorted({rel for rel, _, _ in report.malformed}))
+                    self.assertEqual([], report.updated)
+                    self.assertFalse(report.in_sync)
+
+    def en_block_disappears_below(self, block):
+        two_blocks = adoc("// tag::EN[]", "First.", "// end::EN[]", "", "// tag::EN[]", "Second.", "// end::EN[]")
+        (self.docs / self.rel).write_text(two_blocks, encoding="utf-8")
+        tl.sync_tree(self.docs, self.ai)
+        self.target.write_text(with_translation(self.target.read_text(encoding="utf-8"), block, after_en_index=1),
+                               encoding="utf-8")
+        (self.docs / self.rel).write_text(adoc("// tag::EN[]", "First.", "// end::EN[]"), encoding="utf-8")
+
+    def test_file_is_not_rewritten_when_a_translation_without_marker_would_be_dropped(self):
+        self.en_block_disappears_below(["// tag::ES[]", "Texto escrito por una persona.", "// end::ES[]"])
+
+        report = tl.sync_tree(self.docs, self.ai)
+
+        self.assertIn("Texto escrito por una persona.", self.target.read_text(encoding="utf-8"))
+        self.assertEqual([self.rel], report.blocked)
+
+    def test_file_is_not_rewritten_when_a_translation_with_an_invalid_marker_would_be_dropped(self):
+        self.en_block_disappears_below([
+            "// tag::ES[]", "// translation: ai | en-hash: 22222222 | vocab: 2025-12 | Reviewed: ana, 2027-01-10",
+            "Segundo.", "// end::ES[]"])
+
+        report = tl.sync_tree(self.docs, self.ai)
+
+        self.assertIn("Segundo.", self.target.read_text(encoding="utf-8"))
+        self.assertEqual([self.rel], report.blocked)
+
+    def test_unreviewed_ai_translation_is_still_dropped_with_its_en_block(self):
+        self.en_block_disappears_below([
+            "// tag::ES[]", "// translation: ai | en-hash: 22222222 | vocab: 2025-12 | reviewed: no",
+            "Segundo.", "// end::ES[]"])
+
+        report = tl.sync_tree(self.docs, self.ai)
+
+        self.assertNotIn("Segundo.", self.target.read_text(encoding="utf-8"))
+        self.assertEqual([], report.blocked)
+
+
 if __name__ == "__main__":
     unittest.main()

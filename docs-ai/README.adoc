@@ -39,6 +39,7 @@ From then on, no tool changes your block.
 
 Please note:
 
+* *Keep the tag lines and the marker spelled exactly as they are.* Tools read `// tag::ES[]`, `// end::ES[]` and the field names of the marker. They report a mistyped line and then leave the file alone until it is corrected.
 * *Do not edit the English block.* It is a copy and is overwritten from `docs/`. Report errors in the English text in the https://github.com/isaqb-org/curriculum-foundation/issues[issue tracker].
 * *If you replace a term,* change it in the vocabulary as well: `documentation/translation/vocabulary/en-<language>.csv`. Set `status` to `reviewed` and put the earlier term, your handle and the date into `note`. Otherwise other blocks keep the earlier term.
 * *If a block ends with a comment "AI proposal for the changed English text",* the English text changed after the review. Merge what applies into the text above the comment, replace the marker of the block by the marker inside the comment, enter your review and delete the comment.

@@ -129,6 +129,21 @@ class ProtectTest(unittest.TestCase):
             te.restore("Texto <b>simple</b>", slots)
 
 
+class UnconstrainedMarkupTest(unittest.TestCase):
+
+    def test_bold_written_with_two_asterisks_stays_translatable(self):
+        xml, slots = te.protect("**Abstraction** (R2)", "OA")
+
+        self.assertEqual('<g id="1">Abstraction</g> <x id="2"/>', xml)
+        self.assertEqual("**Abstracción** (R2)", te.restore('<g id="1">Abstracción</g> <x id="2"/>', slots))
+
+    def test_emphasis_written_with_two_underscores_stays_translatable(self):
+        xml, slots = te.protect("micro__service__s", "OA")
+
+        self.assertEqual('micro<g id="1">service</g>s', xml)
+        self.assertEqual("micro__servicio__s", te.restore('micro<g id="1">servicio</g>s', slots))
+
+
 class TranslateBlockTest(unittest.TestCase):
 
     def test_lines_without_text_are_copied(self):
@@ -229,6 +244,21 @@ class TranslateBlockTest(unittest.TestCase):
 
         with self.assertRaises(te.TranslationError):
             te.translate_block(["One.", "Two."], VOCAB, Short())
+
+
+    def test_vocabulary_entry_that_starts_with_punctuation_gets_its_capital(self):
+        result, _ = translate(["=== What Does this Curriculum Contain"],
+                              vocab={"what does this curriculum contain": "¿qué contiene este plan de estudios?"})
+
+        self.assertEqual(["=== ¿Qué contiene este plan de estudios?"], result)
+
+    def test_empty_answer_is_an_error(self):
+        with self.assertRaises(te.TranslationError):
+            translate(["Some text."], known={"Some text.": "  "})
+
+    def test_answer_with_a_line_break_is_an_error(self):
+        with self.assertRaises(te.TranslationError):
+            translate(["Some text."], known={"Some text.": "Texto.\n// end::ES[]"})
 
 
 class CountTest(unittest.TestCase):

@@ -2,7 +2,8 @@
 """Check the terms of the translations against the reference vocabulary. Sends nothing.
 
 Default: term use. Lists the translated blocks whose English text contains a vocabulary
-term while the translation does not contain its counterpart. The comparison tolerates
+term while the translation does not contain its counterpart, and the headings and table
+cells that are exactly a vocabulary term but not its counterpart. The comparison tolerates
 plural and gender endings; its findings are candidates, to be judged by a person:
 either the block or the vocabulary is corrected.
 
@@ -39,13 +40,14 @@ def term_use(ai_dir, vocab_dir, langs):
     found = 0
     for lang in langs:
         check = tl.TermCheck(tl.glossary_entries(lang, vocab_dir)[0])
+        vocabulary = tl.vocabulary_lookup(lang, vocab_dir)
         blocks, with_deviation, terms = 0, 0, Counter()
         for rel, group in groups_of(ai_dir):
             block = group.translations.get(lang)
             if block is None:
                 continue
             blocks += 1
-            deviations = check.deviations(group.en.text, "\n".join(te.translation_text(block)))
+            deviations = te.vocabulary_deviations(group.en.lines, tl.translation_text(block), check, vocabulary)
             if not deviations:
                 continue
             with_deviation += 1

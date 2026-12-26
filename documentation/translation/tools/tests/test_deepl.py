@@ -1,8 +1,12 @@
 """Tests for deepl_client: requests, retries, glossary upload. No network."""
 import json
 import sys
+import threading
+import time
 import unittest
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import deepl_client as dc  # noqa: E402
@@ -137,6 +141,21 @@ class ErrorTest(unittest.TestCase):
             c.usage()
         self.assertNotIn(KEY, str(caught.exception))
 
+    def test_error_message_never_contains_the_key_when_the_answer_is_not_json(self):
+        c = dc.DeepLClient(KEY, transport=lambda *request: (502, f"<html>bad gateway, key {KEY}</html>".encode()),
+                           sleep=lambda seconds: None)
+
+        with self.assertRaises(dc.DeepLError) as caught:
+            c.usage()
+        self.assertNotIn(KEY, str(caught.exception))
+        self.assertIn("502", str(caught.exception))
+
+    def test_server_url_must_use_https_unless_it_is_this_machine(self):
+        with self.assertRaises(dc.DeepLError):
+            dc.DeepLClient(KEY, server_url="http://example.org")
+        for url in ("https://api.deepl.com", "http://127.0.0.1:8080", "http://localhost:8080/"):
+            dc.DeepLClient(KEY, server_url=url)
+
     def test_empty_key_is_refused(self):
         with self.assertRaises(dc.DeepLError):
             dc.DeepLClient("  ")
@@ -169,10 +188,81 @@ class GlossaryTest(unittest.TestCase):
         with self.assertRaises(dc.DeepLError):
             c.find_glossary("iSAQB")
 
+    def test_entries_of_a_dictionary_are_read_as_pairs(self):
+        c, transport, _ = client((200, {"dictionaries": [{
+            "source_lang": "EN", "target_lang": "ES", "entries_format": "tsv",
+            "entries": "arc42\tarc42\nbuilding block\tbloque estructural"}]}))
+
+        self.assertEqual({"arc42": "arc42", "building block": "bloque estructural"}, c.glossary_entries("g-1", "en", "es"))
+        request = transport.requests[0]
+        self.assertEqual("GET", request["method"])
+        self.assertTrue(request["url"].endswith("/v3/glossaries/g-1/entries?source_lang=en&target_lang=es"), request["url"])
+
+    def test_entries_of_a_dictionary_the_glossary_does_not_have_are_an_error(self):
+        c, _, _ = client((200, {"dictionaries": []}))
+
+        with self.assertRaises(dc.DeepLError):
+            c.glossary_entries("g-1", "en", "es")
+
     def test_unknown_glossary_is_none(self):
         c, _, _ = client((200, {"glossaries": []}))
 
         self.assertIsNone(c.find_glossary("iSAQB"))
+
+
+class TransportTest(unittest.TestCase):
+    """http_transport against servers on this machine."""
+
+    def serve(self, respond):
+        class Handler(BaseHTTPRequestHandler):
+            def do_GET(self):
+                self.server.requests.append(dict(self.headers))
+                respond(self)
+
+            def log_message(self, *args):
+                pass
+
+        server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+        server.requests = []
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        return server, f"http://127.0.0.1:{server.server_address[1]}/v2/usage"
+
+    @staticmethod
+    def answer(handler, status=200, headers=()):
+        handler.send_response(status)
+        for name, value in headers:
+            handler.send_header(name, value)
+        handler.send_header("Content-Length", "2")
+        handler.end_headers()
+        handler.wfile.write(b"{}")
+
+    def test_answer_comes_back_with_its_status(self):
+        _, url = self.serve(self.answer)
+
+        self.assertEqual((200, b"{}"), dc.http_transport("GET", url, {}, None))
+
+    def test_connection_closed_without_an_answer_is_a_deepl_error(self):
+        _, url = self.serve(lambda handler: None)
+
+        with self.assertRaises(dc.DeepLError):
+            dc.http_transport("GET", url, {}, None)
+
+    def test_answer_that_takes_too_long_is_a_deepl_error(self):
+        _, url = self.serve(lambda handler: time.sleep(1))
+
+        with mock.patch.object(dc, "TIMEOUT", 0.2), self.assertRaises(dc.DeepLError):
+            dc.http_transport("GET", url, {}, None)
+
+    def test_redirect_is_not_followed_so_the_key_goes_nowhere_else(self):
+        elsewhere, other_url = self.serve(self.answer)
+        _, url = self.serve(lambda handler: self.answer(handler, 302, [("Location", other_url)]))
+
+        status, _ = dc.http_transport("GET", url, {"Authorization": f"DeepL-Auth-Key {KEY}"}, None)
+
+        self.assertEqual(302, status)
+        self.assertEqual([], elsewhere.requests)
 
 
 if __name__ == "__main__":

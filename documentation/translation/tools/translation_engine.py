@@ -6,7 +6,7 @@ section "Translating with DeepL".
 The translator (DeepL) only sees text. Before sending, inline markup is converted to XML:
 
   {glossary_url}building-block[building blocks]   ->  <g id="1">building blocks</g>
-  *will be*, _scope_                              ->  <g id="2">will be</g>   (text stays translatable)
+  *will be*, **Abstraction**, _scope_             ->  <g id="2">will be</g>   (text stays translatable)
   <<bass>>, https://ireb.org, {attribute}, (R1)   ->  <x id="3"/>             (cannot be changed)
   LG 03-05                                        ->  <x id="4"/>             (restored as "OA 03-05")
 
@@ -42,6 +42,8 @@ INLINE = re.compile(r"""
   | (?P<lg>\bLG[ ](?P<lg_number>\d+-\d+)\b)
   | (?P<relevance>""" + RELEVANCE + r""")
   | (?P<code>`[^`\s][^`]*`)
+  | (?P<strong2>\*\*(?P<strong2_text>[^\s*](?:[^*]*[^\s*])?)\*\*)
+  | (?P<emphasis2>__(?P<emphasis2_text>[^\s_](?:[^_]*[^\s_])?)__)
   | (?P<strong>(?<![\w*])\*(?P<strong_text>[^\s*](?:[^*]*[^\s*])?)\*(?![\w*]))
   | (?P<emphasis>(?<![\w_])_(?P<emphasis_text>[^\s_](?:[^_]*[^\s_])?)_(?![\w_]))
 """, re.X)
@@ -73,6 +75,10 @@ def protect(text, lg_abbreviation):
                     out.append(placeholder(m.group("link")))
             elif m.group("lg") is not None:
                 out.append(placeholder(f"{lg_abbreviation} {m.group('lg_number')}"))
+            elif m.group("strong2") is not None:
+                out.append(wrapped("**", m.group("strong2_text"), "**"))
+            elif m.group("emphasis2") is not None:
+                out.append(wrapped("__", m.group("emphasis2_text"), "__"))
             elif m.group("strong") is not None:
                 out.append(wrapped("*", m.group("strong_text"), "*"))
             elif m.group("emphasis") is not None:
@@ -222,8 +228,11 @@ def from_vocabulary(text, lookup):
     target = lookup.get(text.casefold())
     if target is None:
         return None
-    if text[:1].isupper() and target[:1].islower():
-        target = target[:1].upper() + target[1:]
+    if text[:1].isupper():
+        # capital for the first letter, also behind opening punctuation: "¿qué ..." -> "¿Qué ..."
+        first = next((i for i, c in enumerate(target) if c.isalnum() or c.isspace()), None)
+        if first is not None and target[first].islower():
+            target = target[:first] + target[first].upper() + target[first + 1:]
     return target
 
 
@@ -233,13 +242,27 @@ def _prepare(lines, vocabulary):
     parsed, units = parse(lines, abbreviation)
     for unit in units:
         unit.result = from_vocabulary(unit.text, lookup)
-    return parsed, [u for u in units if u.result is None], abbreviation
+    return parsed, units, abbreviation
+
+
+def vocabulary_deviations(en_lines, translation_lines, terms, vocabulary):
+    """Where a translation disagrees with the vocabulary: [(english, expected counterpart)].
+
+    terms: tl.TermCheck of the terms DeepL enforces, looked for inside the text.
+    vocabulary: all terms. A heading or cell that is exactly a term must be its counterpart.
+    """
+    text = "\n".join(translation_lines)
+    _, units, _ = _prepare(en_lines, vocabulary)
+    found = [(u.text, u.result) for u in units if u.result is not None and u.result not in text]
+    whole = {en.casefold() for en, _ in found}
+    return found + [(en, target) for en, target in terms.deviations("\n".join(en_lines), text)
+                    if en.casefold() not in whole]
 
 
 def characters_to_send(lines, vocabulary):
     """Number of characters of a block that would be sent to the translator."""
-    _, to_send, _ = _prepare(lines, vocabulary)
-    return sum(len(u.text) for u in to_send)
+    _, units, _ = _prepare(lines, vocabulary)
+    return sum(len(u.text) for u in units if u.result is None)
 
 
 def translate_block(lines, vocabulary, translator):
@@ -249,34 +272,39 @@ def translate_block(lines, vocabulary, translator):
                 is taken from it; the entry "LG" gives the abbreviation for learning goals.
     translator: object with translate(texts, context) -> translated texts, same order.
     """
-    parsed, to_send, abbreviation = _prepare(lines, vocabulary)
+    parsed, units, abbreviation = _prepare(lines, vocabulary)
+    to_send = [u for u in units if u.result is None]
     if to_send:
         protected = [protect(u.text, abbreviation) for u in to_send]
         answers = translator.translate([xml for xml, _ in protected], "\n".join(lines))
         if len(answers) != len(to_send):
             raise TranslationError(f"sent {len(to_send)} texts, got {len(answers)} back")
         for unit, (_, slots), answer in zip(to_send, protected, answers):
-            unit.result = restore(answer, slots).strip()
+            result = restore(answer, slots).strip()
+            if not result:
+                raise TranslationError(f"empty translation of {unit.text!r}")
+            if "\n" in result or "\r" in result:      # would add lines to the block
+                raise TranslationError(f"line break in the translation of {unit.text!r}")
+            unit.result = result
     return [line.render() for line in parsed]
 
 
 # --------------------------------------------------------------------------
 # the docs-ai tree: which blocks are translated, and how they are written
 
-PROPOSAL_TITLE = "AI proposal for the changed English text."
+PROPOSAL_TITLE, COMMENT_BLOCK = tl.PROPOSAL_TITLE, tl.COMMENT_BLOCK
 PROPOSAL_NOTE = [
     PROPOSAL_TITLE + " Merge what applies into the text above.",
     "Then replace the marker above by the one below, enter your review and delete this comment.",
 ]
-COMMENT_BLOCK = "////"
 
 
 @dataclass
 class Language:
     code: str                  # language tag in docs-ai, e.g. ES
-    vocabulary: dict           # all terms EN -> target: exact matches, abbreviation of "LG"
-    glossary: dict             # the terms DeepL enforces: basis of the term check
-    fingerprint: str           # identifies the vocabulary, written into the markers
+    vocabulary: dict           # all terms EN -> target: whole headings and cells, abbreviation of "LG"
+    glossary: dict             # the terms DeepL enforces inside the text
+    fingerprint: str           # identifies both, written into the markers
     translator: object = None  # translate(texts, context); not needed for a dry run
 
     def __post_init__(self):
@@ -289,6 +317,7 @@ class RunReport:
     proposed: list = field(default_factory=list)     # reviewed blocks that got an AI proposal
     remarked: list = field(default_factory=list)     # only the vocabulary fingerprint of the marker changed
     failed: list = field(default_factory=list)       # (file, language, error)
+    invalid: list = field(default_factory=list)      # (file, language, problem): invalid marker, not changed
     characters: int = 0                              # characters of the texts to send
     stopped: str = None                              # why the run ended early (API failure)
 
@@ -321,28 +350,18 @@ def put_translation(lines, en_index, lang, content):
     return lines[:after + 1] + [""] + new + lines[after + 1:]
 
 
-def split_proposal(block_lines):
-    """Return (lines without the AI proposal, en-hash of the proposal or None)."""
-    for i in range(len(block_lines) - 1):
-        if block_lines[i].strip() == COMMENT_BLOCK and block_lines[i + 1].startswith(PROPOSAL_TITLE):
-            end = next((j for j in range(i + 1, len(block_lines)) if block_lines[j].strip() == COMMENT_BLOCK),
-                       len(block_lines) - 1)
-            markers = [m for m in map(tl.parse_marker, block_lines[i:end]) if m]
-            rest = block_lines[:i] + block_lines[end + 1:]
-            while rest and not rest[-1].strip():
-                rest.pop()
-            return rest, (markers[0].get("en-hash") if markers else None)
-    return block_lines, None
-
-
 def _translate_group(lines, index, language, rel, report, dry_run):
     """Bring the block of one language below one EN block up to date. Returns the new lines."""
     group = tl.find_groups(lines)[0][index]
     block = group.translations.get(language.code)
     state, en_hash, _ = tl.block_state(group.en, block)
+    if state == "invalid-marker":             # nobody knows whether a person reviewed it: hands off
+        report.invalid.append((rel, language.code, block.marker_problem))
+        return lines
     marker = block.marker if block else {}
     action = plan(state, marker.get("reviewed"), marker.get("vocab"), language.fingerprint,
-                  lambda: bool(language.terms.deviations(group.en.text, block.text)))
+                  lambda: bool(vocabulary_deviations(group.en.lines, tl.translation_text(block),
+                                                     language.terms, language.vocabulary)))
     where = (rel, language.code)
     if action == "keep":
         return lines
@@ -354,7 +373,7 @@ def _translate_group(lines, index, language, rel, report, dry_run):
         report.remarked.append(where)
         return put_translation(lines, index, language.code, content)
 
-    reviewed_text, proposal_hash = split_proposal(block.lines) if action == "propose" else (None, None)
+    reviewed_text, proposal_hash = tl.split_proposal(block.lines) if action == "propose" else (None, None)
     if proposal_hash == en_hash:
         return lines                          # this English text already has its proposal
     done = report.translated if action == "translate" else report.proposed
@@ -415,12 +434,6 @@ def translate_tree(ai_dir, languages, dry_run=False, only=None, limit=None):
 class _Unchanged:
     def translate(self, texts, context):
         return texts
-
-
-def translation_text(block):
-    """The lines of a translation block without its marker and without an AI proposal."""
-    lines, _ = split_proposal(block.lines)
-    return [line for line in lines if not tl.parse_marker(line)]
 
 
 def similarity(a, b):

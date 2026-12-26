@@ -54,8 +54,13 @@ def main():
         print(f"WARNING docs-ai/{rel}: {dropped['lang']} translation {would}dropped, "
               f"its EN block no longer exists{reviewed}")
     for rel in report.blocked:
-        print(f"ERROR docs-ai/{rel}: not updated, a reviewed translation would be dropped because its "
-              f"EN block no longer exists. Move the text by hand, or use --prune to drop it.")
+        print(f"ERROR docs-ai/{rel}: not updated. A translation that is reviewed or has no valid marker "
+              f"would be dropped because its EN block no longer exists. Move the text by hand, "
+              f"or use --prune to drop it.")
+    for rel, number, line in report.malformed:
+        print(tl.malformed_message("docs-ai", rel, number, line))
+    for rel in sorted({rel for rel, _, _ in report.malformed}):
+        print(f"ERROR docs-ai/{rel}: not updated, see above.")
     for rel in report.orphans:
         if args.prune and not args.check:
             print(f"deleted  docs-ai/{rel}")
@@ -70,7 +75,8 @@ def main():
         if not report.in_sync:
             print("docs-ai/ is not in sync with docs/: run sync-ai-sources.py")
         return 0 if report.in_sync else 1
-    unresolved = report.blocked or report.missing_includes or (report.orphans and not args.prune)
+    unresolved = (report.blocked or report.malformed or report.missing_includes
+                  or (report.orphans and not args.prune))
     return 1 if unresolved else 0
 
 

@@ -96,6 +96,21 @@ class GlossaryTest(unittest.TestCase):
         self.assertNotEqual(before, tl.vocabulary_fingerprint("es", self.vocab))
         self.assertRegex(before, r"^[0-9a-f]{8}$")
 
+    def test_fingerprint_changes_with_a_term_that_is_not_uploaded_to_deepl(self):
+        before = tl.vocabulary_fingerprint("es", self.vocab)
+        path = self.vocab / "en-es.csv"
+
+        path.write_text(path.read_text(encoding="utf-8").replace("IT,TI,", "IT,T.I.,"), encoding="utf-8")
+
+        self.assertNotEqual(before, tl.vocabulary_fingerprint("es", self.vocab))
+
+    def test_fingerprint_changes_when_a_term_is_no_longer_uploaded_to_deepl(self):
+        before = tl.vocabulary_fingerprint("es", self.vocab)
+
+        (self.vocab / "deepl-exclude.txt").write_text("# ambiguous\nIT\nLG\n", encoding="utf-8")
+
+        self.assertNotEqual(before, tl.vocabulary_fingerprint("es", self.vocab))
+
     def test_duplicate_term_is_a_problem(self):
         path = self.vocab / "en-es.csv"
         path.write_text(path.read_text(encoding="utf-8") + "building block,otro,human,2025.1-ES,\n", encoding="utf-8")

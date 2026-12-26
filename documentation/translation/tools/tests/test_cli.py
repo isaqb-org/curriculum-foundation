@@ -188,5 +188,41 @@ class CheckCliTest(CliTest):
         self.assertIn("DE: 1 blocks: 1 current", result.stdout)
 
 
+class MistypedTagCliTest(CliTest):
+
+    def setUp(self):
+        super().setUp()
+        self.run_tool("sync-ai-sources.py")
+        self.translate_es()
+        self.path = self.ai / "01-basics" / "LG-01-01.adoc"
+        self.broken = self.path.read_text(encoding="utf-8").replace("// end::ES[]", "// end:ES[]")
+        self.path.write_text(self.broken, encoding="utf-8")
+
+    def test_sync_fails_names_the_line_and_keeps_the_file(self):
+        result = self.run_tool("sync-ai-sources.py")
+
+        line = self.broken.splitlines().index("// tag::ES[]") + 1
+        self.assertEqual(1, result.returncode, result.stdout + result.stderr)
+        self.assertIn(f"ERROR docs-ai/01-basics/LG-01-01.adoc:{line}", result.stdout)
+        self.assertEqual(self.broken, self.path.read_text(encoding="utf-8"))
+
+    def test_check_translations_names_the_line_and_strict_fails(self):
+        result = self.run_tool("check-translations.py", "--languages", "ES", "--strict")
+
+        line = self.broken.splitlines().index("// tag::ES[]") + 1
+        self.assertEqual(1, result.returncode, result.stdout + result.stderr)
+        self.assertIn(f"ERROR docs-ai/01-basics/LG-01-01.adoc:{line}", result.stdout)
+
+    def test_check_translations_lists_a_block_with_an_invalid_marker(self):
+        self.path.write_text(self.broken.replace("// end:ES[]", "// end::ES[]").replace("reviewed: no", "Reviewed: ana"),
+                             encoding="utf-8")
+
+        result = self.run_tool("check-translations.py", "--languages", "ES", "--list", "--strict")
+
+        self.assertEqual(1, result.returncode, result.stdout + result.stderr)
+        self.assertIn("1 invalid-marker", result.stdout)
+        self.assertRegex(result.stdout, r"ES invalid-marker\s+docs-ai/01-basics/LG-01-01.adoc:\d+")
+
+
 if __name__ == "__main__":
     unittest.main()

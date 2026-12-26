@@ -42,6 +42,9 @@ class FakeDeepL(BaseHTTPRequestHandler):
             self.answer(200, {"character_count": 1000 + self.server.billed, "character_limit": 500000})
         elif self.path == "/v3/glossaries":
             self.answer(200, {"glossaries": self.server.glossaries})
+        elif self.path == "/v3/glossaries/g-1/entries?source_lang=en&target_lang=es":
+            self.answer(200, {"dictionaries": [{"source_lang": "en", "target_lang": "es",
+                                                "entries": self.server.entries, "entries_format": "tsv"}]})
         else:
             self.answer(404, {"message": "not found"})
 
@@ -81,6 +84,7 @@ class TranslateCliTest(unittest.TestCase):
         entries, _ = tl.glossary_entries("es", self.vocab)
         self.server.glossaries = [{"glossary_id": "g-1", "name": "iSAQB CPSA Foundation", "dictionaries": [
             {"source_lang": "en", "target_lang": "es", "entry_count": len(entries)}]}]
+        self.server.entries = tl.glossary_tsv(entries)
         threading.Thread(target=self.server.serve_forever, daemon=True).start()
         self.addCleanup(self.server.server_close)
         self.addCleanup(self.server.shutdown)
@@ -174,14 +178,56 @@ class TranslateCliTest(unittest.TestCase):
         self.assertIn("sync-ai-sources.py", result.stdout + result.stderr)
         self.assertEqual([], self.translate_requests())
 
-    def test_refuses_to_run_when_the_glossary_at_deepl_is_not_the_local_vocabulary(self):
-        self.server.glossaries[0]["dictionaries"][0]["entry_count"] += 1
+    def test_refuses_to_run_when_a_corrected_term_was_not_uploaded_to_deepl(self):
+        # same number of entries: DeepL still holds the term from before the correction
+        self.server.entries = self.server.entries.replace("bloque estructural", "componente básico")
+
+        result = self.run_tool("translate-curriculum.py")
+
+        self.assertNotEqual(0, result.returncode)
+        self.assertIn("export-deepl-glossary.py --upload", result.stdout + result.stderr)
+        self.assertIn("building block", result.stdout)
+        self.assertEqual([], self.translate_requests())
+        self.assertNotIn("tag::ES[]", self.translation())
+
+    def test_refuses_to_run_when_deepl_holds_an_entry_the_vocabulary_no_longer_has(self):
+        self.server.entries += "\ncomponent\tcomponente"
+
+        result = self.run_tool("translate-curriculum.py")
+
+        self.assertNotEqual(0, result.returncode)
+        self.assertIn("component", result.stdout)
+        self.assertEqual([], self.translate_requests())
+
+    def test_refuses_to_run_when_the_glossary_has_no_dictionary_for_the_language(self):
+        self.server.glossaries[0]["dictionaries"][0]["target_lang"] = "pt"
 
         result = self.run_tool("translate-curriculum.py")
 
         self.assertNotEqual(0, result.returncode)
         self.assertIn("export-deepl-glossary.py --upload", result.stdout + result.stderr)
         self.assertEqual([], self.translate_requests())
+
+    def test_translation_without_the_glossary_is_not_offered(self):
+        result = self.run_tool("translate-curriculum.py", "--no-glossary")
+
+        self.assertNotEqual(0, result.returncode)
+        self.assertEqual([], self.translate_requests())
+        self.assertNotIn("tag::ES[]", self.translation())
+
+    def test_key_does_not_appear_in_the_output_when_deepl_refuses_it(self):
+        def refuse(handler):
+            handler.record()
+            handler.answer(403, {"message": "Invalid " + handler.headers.get("Authorization", "")})
+        original = FakeDeepL.do_GET
+        FakeDeepL.do_GET = refuse
+        self.addCleanup(setattr, FakeDeepL, "do_GET", original)
+
+        result = self.run_tool("translate-curriculum.py")
+
+        self.assertNotEqual(0, result.returncode)
+        self.assertIn("403", result.stdout)
+        self.assertNotIn(KEY, result.stdout + result.stderr)
 
     def test_refuses_to_run_without_the_glossary(self):
         self.server.glossaries.clear()
@@ -209,6 +255,32 @@ class TranslateCliTest(unittest.TestCase):
         self.assertEqual(1, result.returncode)
         self.assertIn("FAILED", result.stdout)
         self.assertNotIn("tag::ES[]", self.translation())
+
+    def test_refuses_to_run_on_a_file_with_a_mistyped_tag_and_names_the_line(self):
+        path = self.ai / "01-basics" / "LG-01-01.adoc"
+        broken = path.read_text(encoding="utf-8") + "\n// tag::ES[]\nTexto revisado.\n// end:ES[]\n"
+        path.write_text(broken, encoding="utf-8")
+
+        result = self.run_tool("translate-curriculum.py")
+
+        self.assertNotEqual(0, result.returncode)
+        self.assertIn(f"docs-ai/01-basics/LG-01-01.adoc:{broken.splitlines().index('// tag::ES[]') + 1}", result.stdout)
+        self.assertEqual([], self.translate_requests())
+        self.assertEqual(broken, path.read_text(encoding="utf-8"))
+
+    def test_block_with_an_invalid_marker_is_reported_and_the_run_fails(self):
+        path = self.ai / "01-basics" / "LG-01-01.adoc"
+        text = path.read_text(encoding="utf-8").replace(
+            "// end::EN[]", "// end::EN[]\n\n// tag::ES[]\n"
+            "// translation: ai | en-hash: 00000000 | vocab: v1 | Reviewed: ana, 2027-01-10\nTexto.\n// end::ES[]")
+        path.write_text(text, encoding="utf-8")
+
+        result = self.run_tool("translate-curriculum.py")
+
+        self.assertEqual(1, result.returncode, result.stdout + result.stderr)
+        self.assertIn("INVALID", result.stdout)
+        self.assertEqual(text, path.read_text(encoding="utf-8"))
+        self.assertEqual([], self.translate_requests())
 
 
 if __name__ == "__main__":

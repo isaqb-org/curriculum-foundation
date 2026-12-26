@@ -41,7 +41,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import translation_lib as tl  # noqa: E402
 
 DE_HASH = re.compile(r"^\s*//\s*en-hash:\s*([0-9a-f]{8})\s*$")
-STATES = ("current", "stale", "stale-reviewed", "missing", "no-marker", "orphan")
+STATES = ("current", "stale", "stale-reviewed", "missing", "no-marker", "invalid-marker", "orphan")
 
 
 def de_states(docs_dir):
@@ -105,15 +105,18 @@ def main():
             if r["state"] != "current":
                 path = f"{tree.get(r['lang'], 'docs-ai')}/{r['file']}"
                 where = f"{path}:{r['block_lines'][0]}" if r["block_lines"] else f"{path}:{r['en_lines'][0]} (EN)"
-                print(f"  {r['lang']} {r['state']:<15} {where}")
+                problem = f"  ({r['problem']})" if r.get("problem") else ""
+                print(f"  {r['lang']} {r['state']:<15} {where}{problem}")
     if args.json:
         Path(args.json).write_text(json.dumps(results, indent=1, ensure_ascii=False), encoding="utf-8")
 
     problems = [r for r in results if r["state"] != "current"]
     if ai_langs:
         sync = tl.sync_tree(docs_dir, ai_dir, write=False)
+        for rel, number, line in sync.malformed:
+            print(tl.malformed_message("docs-ai", rel, number, line))
         if not sync.in_sync:
-            changed = len(sync.created) + len(sync.updated) + len(sync.blocked)
+            changed = len(sync.created) + len(sync.updated) + len(sync.blocked) + len({m[0] for m in sync.malformed})
             print(f"WARNING docs-ai/ is not in sync with docs/ ({changed} files differ, "
                   f"{len(sync.orphans)} without source, {len(sync.missing_includes)} missing includes): "
                   f"run sync-ai-sources.py")

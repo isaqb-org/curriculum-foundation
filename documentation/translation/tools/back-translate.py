@@ -64,7 +64,7 @@ def main():
                 if block is None:
                     continue
                 try:
-                    compared = te.compare_with_back_translation(group.en.lines, te.translation_text(block), translator)
+                    compared = te.compare_with_back_translation(group.en.lines, tl.translation_text(block), translator)
                 except te.TranslationError as error:
                     print(f"FAILED docs-ai/{rel} {lang}: {error}")
                     failed = True

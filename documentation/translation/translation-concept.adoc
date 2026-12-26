@@ -182,7 +182,7 @@ How translations follow a vocabulary change:
 
 . The marker of every translated block records the fingerprint of the vocabulary it was translated with (`vocab`, see <<marker>>).
 . After a vocabulary change, the maintainer uploads the glossary again and runs the translation tool (<<deepl-run>>).
-. The tool looks at every block that was translated with an older vocabulary. If its terms still agree with the vocabulary, only the marker is updated and DeepL is not called. If they do not, an unreviewed block is translated again. A reviewed block is never changed: `check-terms.py` lists it for the reviewer.
+. The tool looks at every block that was translated with an older vocabulary. If its terms still agree with the vocabulary, only the marker is updated and DeepL is not called. This includes headings and table cells that are exactly a vocabulary term, also a term that is not uploaded to DeepL. If they do not, an unreviewed block is translated again. A reviewed block is never changed: `check-terms.py` lists it for the reviewer.
 
 So a corrected term reaches all unreviewed blocks with one run, and no reviewed text is overwritten.
 
@@ -306,7 +306,8 @@ python3 documentation/translation/tools/sync-ai-sources.py --check   # change no
 * The script is run by a person, after a change of the English text, and its result is committed. It is *not* part of the build: a build should not change source files, and a change of the translation tree should be visible as a commit.
 * The build only warns. When ES or PT is built, it runs `check-translations.py` and prints a warning if `docs-ai/` is behind `docs/` or translations are missing or stale.
 * The script never touches the files that exist only in `docs-ai/`. If `docs/curriculum-foundation.adoc` includes a file that the main document of `docs-ai/` does not include, it reports that.
-* When an English block was removed, its unreviewed translations are dropped and reported. A file with a *reviewed* translation of a removed block is not rewritten: a person moves the text or confirms the removal with `--prune`.
+* When an English block was removed, its unreviewed AI translations are dropped and reported. A file is not rewritten if the translation of a removed block is *reviewed* or has no valid marker, because it may be the work of a person: someone moves the text or confirms the removal with `--prune`.
+* A mistyped tag line, for example `// end:ES[]` or `// tag::es[]`, hides a block from the tools. Every tool reports such a line with file and line number, and no tool rewrites that file until the line is corrected.
 
 [[marker]]
 === Fingerprint marker
@@ -322,11 +323,13 @@ python3 documentation/translation/tools/sync-ai-sources.py --check   # change no
 
 | `translation` | `ai` = produced by DeepL with the reference vocabulary
 | `en-hash` | first 8 hex characters of the SHA-256 of the English block, after normalizing whitespace and line endings
-| `vocab` | fingerprint of the vocabulary used: first 8 hex characters of the SHA-256 of the glossary exported for that language
+| `vocab` | fingerprint of the vocabulary used: first 8 hex characters of the SHA-256 of all terms of that language, those in the DeepL glossary and those that are not uploaded (`deepl-exclude.txt`)
 | `reviewed` | `no`, or `<github-handle>, <date>` after review by a native speaker
 |===
 
 The marker is the first line of a translation block. It is an AsciiDoc comment and never appears in the rendered output.
+
+The tools decide by the marker whether they may replace a block. So a marker that deviates from this format, for example `Reviewed:` instead of `reviewed:` or a missing field, is not interpreted. Its block has the state `invalid-marker`: it is reported and stays unchanged until a person corrects the marker. A translation block without any marker is left alone as well.
 
 === When the English text changes
 
@@ -342,7 +345,7 @@ After a change in `docs/`, `sync-ai-sources.py` updates the English copy. `check
 | – | translation block missing | translate, add marker
 |===
 
-`check-translations.py` reports the state per language (blocks total, current, stale, missing, reviewed), and whether `docs-ai/` is in sync and the list of learning goals is up to date. With `--strict` it fails if anything is open, so it can run in CI on every pull request.
+`check-translations.py` reports the state per language (blocks total, current, stale, missing, reviewed, with an invalid marker), mistyped tag lines, and whether `docs-ai/` is in sync and the list of learning goals is up to date. With `--strict` it fails if anything is open, so it can run in CI on every pull request.
 
 [source,bash]
 ----
@@ -424,7 +427,7 @@ python3 check-translations.py --lg-list --strict          # 7. list of learning 
 
 Only steps 3 and 5 send anything to DeepL. They need the key in `DEEPL_AUTH_KEY` (<<api-key>>).
 
-`translate-curriculum.py` refuses to run when `docs-ai/` is not in sync with `docs/`, or when the glossary at DeepL is not the local vocabulary (missing dictionary, other number of entries). So a marker never claims a vocabulary that DeepL did not use.
+`translate-curriculum.py` refuses to run when `docs-ai/` is not in sync with `docs/`, or when the glossary at DeepL is not the local vocabulary. For that, it reads the entries DeepL holds and compares them with the local vocabulary, entry by entry. So a marker never claims a vocabulary that DeepL did not use, for example when a corrected term was not uploaded.
 With `--only 01-basics` or `--limit 5` a run can be restricted to a few blocks, for a first trial.
 
 A run is incremental. `translate-curriculum.py` translates a block only if
@@ -482,11 +485,11 @@ The unit of translation is one line of the source, or one table cell. A sentence
 | Check | What it finds | DeepL
 
 | Structure, inside `translate-curriculum.py`
-| A placeholder that is missing or doubled, unbalanced tags, a different number of lines. Such a block is not written but reported.
+| A placeholder that is missing or doubled, unbalanced tags, an empty answer, a line break inside an answer. Such a block is not written but reported.
 | no
 
 | `check-terms.py`
-| Blocks in which the English text contains a vocabulary term while the translation does not contain its counterpart. The comparison tolerates plural and gender endings; its hits are candidates, to be judged by a person.
+| Blocks in which the English text contains a vocabulary term while the translation does not contain its counterpart, and headings and table cells that are exactly a vocabulary term but not its counterpart. The comparison tolerates plural and gender endings; its hits are candidates, to be judged by a person.
 | no
 
 | `check-translations.py`
@@ -557,6 +560,7 @@ NOTE: The consumer "DeepL Pro" subscription for the web app does *not* include A
 * Can a glossary target `pt-BR` specifically? The DeepL documentation is contradictory on variant-specific glossaries, so the dictionaries use base codes (<<vocabulary>>).
 * Are glossaries available on the API Free plan, and with which limits? Not documented.
 * Does DeepL apply long glossary entries such as learning goal titles, and does it match them regardless of upper and lower case?
+* Does DeepL return glossary entries exactly as they were uploaded? The comparison before a run depends on it, and the documentation does not say whether entries are normalized. If they are, the tool names the differing entries.
 
 [[review]]
 == Human Review
@@ -625,6 +629,7 @@ Readers report errors in the issue tracker. A reviewer or maintainer transfers t
 === What the tools guarantee
 
 * No tool changes a reviewed translation block or a reviewed vocabulary entry.
+* A mistyped tag line or marker is reported, never guessed at: that file or block stays as it is until a person corrects the line.
 * Every automatic change arrives as a change in git, visible in a pull request.
 * The state of every language can be reported at any time: blocks total, current, stale, missing, reviewed.
 
@@ -652,6 +657,7 @@ export DEEPL_AUTH_KEY="$(security find-generic-password -w -s deepl-api-isaqb)"
 ----
 * If a `.env` file is used, it lives outside the repository or is listed in `.gitignore`.
 * Free keys end with `:fx`. The tools choose the endpoint (`api-free.deepl.com` or `api.deepl.com`) from the key.
+* The tools send the key to DeepL only, in the request header. They do not follow redirects. The environment variable `DEEPL_SERVER_URL` names another server for the tests of the tools; the tools refuse an address without `https`, except on the same machine.
 
 === Use in CI (optional, later)
 

@@ -200,6 +200,15 @@ class QualityCliTest(unittest.TestCase):
         self.assertEqual(0, result.returncode, result.stdout + result.stderr)
         self.assertIn("ES: 0 of 1 blocks", result.stdout)
 
+    def test_check_terms_reports_a_whole_heading_that_is_not_the_vocabulary_entry(self):
+        with (self.vocab / "en-es.csv").open("a", encoding="utf-8") as f:
+            f.write("understand,entender,human,2025.1-ES,\n")
+        self.write(self.vocab / "deepl-exclude.txt", "understand\n")     # not enforced by DeepL
+
+        result = self.run_tool("check-terms.py")
+
+        self.assertIn("Understand -> Entender", result.stdout)
+
     def test_coverage_lists_english_terms_without_entry(self):
         self.write(self.docs / "01-basics" / "LG-01-01.adoc",
                    SOURCE.replace("A building block and interfaces.",

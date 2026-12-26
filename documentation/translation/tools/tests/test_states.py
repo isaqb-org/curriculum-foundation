@@ -128,5 +128,78 @@ class LearningGoalListTest(TreeTest):
         self.assertNotIn("Understand Definitions", tl.lg_list_text(self.ai, ["ES"]))
 
 
+VALID_MARKER = "// translation: ai | en-hash: 11111111 | vocab: 5d2e9f10 | reviewed: ana, 2027-01-10"
+INVALID_MARKERS = {
+    "key in upper case": VALID_MARKER.replace("reviewed:", "Reviewed:"),
+    "key without colon": VALID_MARKER.replace("reviewed:", "reviewed by"),
+    "review without value": VALID_MARKER.replace("reviewed: ana, 2027-01-10", "reviewed:"),
+    "review missing": VALID_MARKER.replace(" | reviewed: ana, 2027-01-10", ""),
+    "vocabulary missing": VALID_MARKER.replace(" | vocab: 5d2e9f10", ""),
+    "hash too short": VALID_MARKER.replace("11111111", "1111"),
+    "unknown field": VALID_MARKER + " | checked: yes",
+    "field twice": VALID_MARKER + " | reviewed: no",
+    "first word in upper case": VALID_MARKER.replace("// translation:", "// Translation:"),
+    "first word without colon": VALID_MARKER.replace("// translation:", "// translation"),
+}
+
+
+class MarkerTest(TreeTest):
+
+    def test_marker_written_by_the_tools_is_valid(self):
+        self.assertIsNone(tl.marker_problem(tl.format_marker("11111111", "5d2e9f10")))
+        self.assertIsNone(tl.marker_problem(VALID_MARKER))
+
+    def test_line_that_is_no_marker_has_no_problem(self):
+        self.assertIsNone(tl.marker_problem("// a comment about the translation"))
+        self.assertIsNone(tl.marker_problem("Texto."))
+
+    def test_deviating_marker_is_named_as_a_problem(self):
+        for name, line in INVALID_MARKERS.items():
+            with self.subTest(name):
+                self.assertIsNotNone(tl.marker_problem(line))
+
+    def test_block_with_a_deviating_marker_has_its_own_state_whatever_its_hash(self):
+        for name, line in INVALID_MARKERS.items():
+            with self.subTest(name):
+                state = self.state(ai_file(es_block(line)))
+
+                self.assertEqual("invalid-marker", state["state"])
+                self.assertIn("marker", state["problem"])
+
+    def test_no_in_any_case_means_not_reviewed(self):
+        self.assertFalse(tl.is_reviewed("No"))
+        self.assertFalse(tl.is_reviewed(" NO "))
+        self.assertEqual("stale", self.state(ai_file(es_block(
+            "// translation: ai | en-hash: 00000000 | vocab: 5d2e9f10 | reviewed: No")))["state"])
+
+
+PROPOSAL = ["", "////", "AI proposal for the changed English text. Merge what applies into the text above.",
+            "Then replace the marker above by the one below, enter your review and delete this comment.",
+            "// translation: ai | en-hash: 22222222 | vocab: 5d2e9f10 | reviewed: no",
+            "[[LG-01-01]]", "==== OA 01-01: Propuesta de la IA (R1)", "", "Texto propuesto.", "////"]
+
+
+class ProposalTest(TreeTest):
+
+    def reviewed_block_with_proposal(self):
+        block = es_block(VALID_MARKER)
+        return block[:-1] + PROPOSAL + block[-1:]
+
+    def test_learning_goal_list_takes_the_reviewed_heading_not_the_one_of_the_proposal(self):
+        self.write("01-basics/LG-01-01.adoc", ai_file(self.reviewed_block_with_proposal()))
+
+        text = tl.lg_list_text(self.ai, ["ES"])
+
+        self.assertIn("- <<LG-01-01, OA 01-01: Comprender las definiciones (R1)>>", text)
+        self.assertEqual(1, text.count("<<LG-01-01,"))
+
+    def test_translation_text_is_the_block_without_marker_and_proposal(self):
+        self.write("01-basics/LG-01-01.adoc", ai_file(self.reviewed_block_with_proposal()))
+        groups, _ = tl.find_groups((self.ai / "01-basics/LG-01-01.adoc").read_text(encoding="utf-8").splitlines())
+
+        self.assertEqual(["[[LG-01-01]]", "==== OA 01-01: Comprender las definiciones (R1)", "", "Texto."],
+                         tl.translation_text(groups[0].translations["ES"]))
+
+
 if __name__ == "__main__":
     unittest.main()

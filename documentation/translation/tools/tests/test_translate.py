@@ -190,6 +190,27 @@ class TranslateTreeTest(unittest.TestCase):
         self.assertNotIn("Un componente básico.", self.read())
         self.assertEqual([(FILE, "ES")], report.translated)
 
+    def whole_heading_from_the_vocabulary(self, entry):
+        en = ["=== Purpose", "", "A building block."]
+        self.es.vocabulary = {"LG": "OA", "purpose": entry}
+        self.write(ai_file(block("ES", tl.format_marker(tl.en_hash("\n".join(en)), "v0"),
+                                 "=== Propósito", "", "Un bloque estructural."), en_lines=en))
+        return self.run_tree()
+
+    def test_changed_vocabulary_entry_that_is_a_whole_heading_reaches_the_block(self):
+        report = self.whole_heading_from_the_vocabulary("finalidad")
+
+        self.assertIn("=== Finalidad", self.read())
+        self.assertNotIn("Propósito", self.read())
+        self.assertEqual([(FILE, "ES")], report.translated)
+
+    def test_unchanged_whole_heading_from_the_vocabulary_only_updates_the_marker(self):
+        report = self.whole_heading_from_the_vocabulary("propósito")
+
+        self.assertEqual([], self.translator.sent)
+        self.assertIn("=== Propósito", self.read())
+        self.assertEqual([(FILE, "ES")], report.remarked)
+
     def test_dry_run_writes_nothing_and_counts_the_characters(self):
         self.write(ai_file())
         before = self.read()
@@ -240,6 +261,17 @@ class TranslateTreeTest(unittest.TestCase):
         self.assertNotIn("tag::ES[]", self.read())
         self.assertIn("tag::ES[]", self.read("02-requirements/LG-02-01.adoc"))
 
+    def test_limit_leaves_the_blocks_after_it_untouched(self):
+        self.write(ai_file())
+        self.write(ai_file(en_lines=["Second file."]), "02-requirements/LG-02-01.adoc")
+        second = self.read("02-requirements/LG-02-01.adoc")
+
+        self.run_tree(limit=1)
+
+        self.assertIn("ES:A building block.", self.read())
+        self.assertEqual(second, self.read("02-requirements/LG-02-01.adoc"))
+        self.assertNotIn("Second file.", self.translator.sent)
+
     def test_limit_stops_after_that_many_blocks(self):
         self.write(ai_file())
         self.write(ai_file(), "02-requirements/LG-02-01.adoc")
@@ -256,6 +288,27 @@ class TranslateTreeTest(unittest.TestCase):
         synced, _ = tl.sync_text(source, self.read(), FILE)
 
         self.assertEqual(self.read(), synced)
+
+    def test_block_with_an_invalid_marker_is_reported_and_never_changed(self):
+        text = ai_file(block("ES", "// translation: ai | en-hash: 00000000 | vocab: v1 | Reviewed: ana, 2027-01-10",
+                             "Texto revisado por Ana."))
+        self.write(text)
+
+        report = self.run_tree()
+
+        self.assertEqual(text, self.read())
+        self.assertEqual([], self.translator.sent)
+        self.assertEqual([(FILE, "ES")], [(rel, lang) for rel, lang, _ in report.invalid])
+        self.assertEqual([], report.translated)
+
+    def test_block_with_an_empty_review_is_reported_and_never_changed(self):
+        text = ai_file(block("ES", "// translation: ai | en-hash: 00000000 | vocab: v1 | reviewed:", "Texto."))
+        self.write(text)
+
+        report = self.run_tree()
+
+        self.assertEqual(text, self.read())
+        self.assertEqual(1, len(report.invalid))
 
 
 if __name__ == "__main__":

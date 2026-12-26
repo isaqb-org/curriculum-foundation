@@ -17,7 +17,6 @@ Options:
   --dry-run           send nothing, change nothing: list the blocks and count the characters
   --only PART ...     only files whose path contains one of the parts, e.g. --only 01-basics
   --limit N           stop after N blocks, for a first trial
-  --no-glossary       translate without the glossary (for comparison only)
   --glossary-name NAME, --docs DIR, --docs-ai DIR, --vocabulary DIR
 """
 import argparse
@@ -31,20 +30,29 @@ import translation_engine as te  # noqa: E402
 import translation_lib as tl  # noqa: E402
 
 
-def glossary_problems(glossary, name, entries_by_lang):
-    """Is the glossary at DeepL the local vocabulary? Returns the reasons why not."""
+def glossary_problems(client, glossary, name, entries_by_lang):
+    """Is the glossary at DeepL the local vocabulary, entry by entry? Returns the reasons why not.
+
+    The markers record the local vocabulary. A block must not get that record when DeepL
+    translated it with other terms, for example because a corrected term was not uploaded.
+    """
     if glossary is None:
         return [f"DeepL has no glossary named {name!r}"]
-    dictionaries = {d.get("target_lang", "").lower(): d for d in glossary.get("dictionaries", [])}
+    dictionaries = {str(d.get("target_lang")).lower() for d in glossary.get("dictionaries", [])
+                    if str(d.get("source_lang", "en")).lower() == "en"}
     problems = []
     for lang, entries in entries_by_lang.items():
         code = tl.GLOSSARY_TARGET.get(lang.lower(), lang.lower())
-        dictionary = dictionaries.get(code)
-        if dictionary is None:
+        if code not in dictionaries:
             problems.append(f"the glossary {name!r} has no dictionary en -> {code}")
-        elif dictionary.get("entry_count") not in (None, len(entries)):
-            problems.append(f"the dictionary en -> {code} has {dictionary['entry_count']} entries at DeepL, "
-                            f"the local vocabulary has {len(entries)}")
+            continue
+        at_deepl = client.glossary_entries(glossary["glossary_id"], "en", code)
+        differing = sorted(en for en in set(entries) | set(at_deepl) if entries.get(en) != at_deepl.get(en))
+        if differing:
+            examples = "; ".join(f"{en!r}: local {entries.get(en)!r}, DeepL {at_deepl.get(en)!r}"
+                                 for en in differing[:5])
+            problems.append(f"the dictionary en -> {code} at DeepL differs from the local vocabulary "
+                            f"in {len(differing)} entries, for example {examples}")
     return problems
 
 
@@ -58,7 +66,6 @@ def main():
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--only", nargs="*")
     parser.add_argument("--limit", type=int)
-    parser.add_argument("--no-glossary", action="store_true")
     parser.add_argument("--glossary-name", default=tl.GLOSSARY_NAME)
     parser.add_argument("--docs", default=str(tl.DOCS_DIR))
     parser.add_argument("--docs-ai", default=str(tl.AI_DOCS_DIR))
@@ -73,7 +80,13 @@ def main():
         print("ERROR no languages: docs-ai/config/i18n-definitions.adoc has no language blocks")
         return 2
 
-    if not tl.sync_tree(docs_dir, ai_dir, write=False).in_sync:
+    sync = tl.sync_tree(docs_dir, ai_dir, write=False)
+    for rel, number, line in sync.malformed:
+        print(tl.malformed_message("docs-ai", rel, number, line))
+    if sync.malformed:
+        print("ERROR nothing was translated: correct the lines above first")
+        return 2
+    if not sync.in_sync:
         print("ERROR docs-ai/ is not in sync with docs/: run sync-ai-sources.py first")
         return 2
 
@@ -90,15 +103,14 @@ def main():
     if not args.dry_run:
         try:
             client = dc.DeepLClient(os.environ.get("DEEPL_AUTH_KEY", ""), server_url=os.environ.get("DEEPL_SERVER_URL"))
-            if not args.no_glossary:
-                glossary = client.find_glossary(args.glossary_name)
-                problems = glossary_problems(glossary, args.glossary_name, entries_by_lang)
-                if problems:
-                    for problem in problems:
-                        print(f"ERROR {problem}")
-                    print(f"Run export-deepl-glossary.py --upload --languages {','.join(l.lower() for l in langs)} first.")
-                    return 2
-                glossary_id = glossary["glossary_id"]
+            glossary = client.find_glossary(args.glossary_name)
+            problems = glossary_problems(client, glossary, args.glossary_name, entries_by_lang)
+            if problems:
+                for problem in problems:
+                    print(f"ERROR {problem}")
+                print(f"Run export-deepl-glossary.py --upload --languages {','.join(l.lower() for l in langs)} first.")
+                return 2
+            glossary_id = glossary["glossary_id"]
             print(f"DeepL usage before the run: {usage_text(client.usage())}")
         except dc.DeepLError as error:
             print(f"ERROR {error}")
@@ -123,11 +135,14 @@ def main():
         print(f"{would}re-marked   docs-ai/{rel} {lang} (agrees with the new vocabulary, not sent)")
     for rel, lang, error in report.failed:
         print(f"FAILED      docs-ai/{rel} {lang}: {error}")
+    for rel, lang, problem in report.invalid:
+        print(f"INVALID     docs-ai/{rel} {lang}: {problem}. The block was not changed: correct its marker by hand.")
     if report.stopped:
         print(f"ERROR the run stopped: {report.stopped}")
 
     print(f"{len(report.translated)} translated, {len(report.proposed)} proposals for reviewed blocks, "
-          f"{len(report.remarked)} markers updated, {len(report.failed)} failed")
+          f"{len(report.remarked)} markers updated, {len(report.failed)} failed, "
+          f"{len(report.invalid)} with an invalid marker")
     if args.dry_run:
         print(f"nothing was sent or changed; a run would send {report.characters:,} characters")
         return 0
@@ -138,7 +153,7 @@ def main():
         print(f"DeepL usage after the run: {usage_text(client.usage())}")
     except dc.DeepLError as error:
         print(f"WARNING could not read the usage: {error}")
-    return 1 if report.failed or report.stopped else 0
+    return 1 if report.failed or report.stopped or report.invalid else 0
 
 
 if __name__ == "__main__":

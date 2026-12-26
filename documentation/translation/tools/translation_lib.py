@@ -49,6 +49,14 @@ INCLUDE = re.compile(r"^include::(\S+?)\[")
 TAG_START = re.compile(r"^\s*//\s*tag::([A-Z]{2})\[\]\s*$")
 TAG_END = re.compile(r"^\s*//\s*end::([A-Z]{2})\[\]\s*$")
 MARKER = re.compile(r"^\s*//\s*translation:\s*(?P<fields>.*)$")
+# what a person may have meant as a tag line or as a marker, however it is spelled
+TAG_LIKE = re.compile(r"\b(?:tag|end)::", re.I)
+MARKER_LIKE = re.compile(r"^\s*//\s*translation\b", re.I)
+MARKER_FIELDS = ("en-hash", "vocab", "reviewed")
+
+# a reviewed block whose English text changed carries the new AI translation as a comment
+PROPOSAL_TITLE = "AI proposal for the changed English text."
+COMMENT_BLOCK = "////"
 
 
 # --------------------------------------------------------------------------
@@ -134,9 +142,14 @@ def glossary_tsv(entries):
 
 
 def vocabulary_fingerprint(lang, vocab_dir=VOCAB_DIR):
-    """Identifies the vocabulary a block was translated with: changes with every glossary entry."""
+    """Identifies the vocabulary a block was translated with.
+
+    Changes with every term: those DeepL enforces (the glossary) and those the tools only use
+    for whole headings and cells (deepl-exclude.txt). Notes, status and source do not count.
+    """
     entries, _ = glossary_entries(lang, vocab_dir)
-    return hashlib.sha256(glossary_tsv(entries).encode("utf-8")).hexdigest()[:8]
+    text = glossary_tsv(entries) + "\n\n" + glossary_tsv(vocabulary_lookup(lang, vocab_dir))
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()[:8]
 
 
 def vocabulary_lookup(lang, vocab_dir=VOCAB_DIR):
@@ -300,6 +313,7 @@ class Block:
     end: int              # line index of "// end::XX[]"
     lines: list           # content lines between the tag lines
     marker: dict = field(default_factory=dict)  # parsed translation marker, if any
+    marker_problem: str = None                  # why the marker line is not a valid marker
 
     @property
     def text(self):
@@ -321,6 +335,37 @@ def parse_marker(line):
     return result
 
 
+def marker_problem(line):
+    """Why a line that looks like a translation marker is not a valid one, or None.
+
+    The tools decide by the marker whether they may replace a block. So a marker that
+    deviates from the format is never guessed at: its block is reported and left alone.
+    """
+    if not MARKER_LIKE.match(line):
+        return None
+    m = MARKER.match(line)
+    if not m:
+        return 'the marker does not start with "// translation:"'
+    kind, *fields = [p.strip() for p in m.group("fields").split("|")]
+    if not kind or ":" in kind:
+        return 'the marker does not name the translator after "translation:"'
+    values = {}
+    for part in fields:
+        key, colon, value = part.partition(":")
+        key = key.strip()
+        if not colon or key not in MARKER_FIELDS:
+            return f"unknown marker field {part!r}"
+        if key in values:
+            return f"the marker field {key!r} occurs twice"
+        values[key] = value.strip()
+    for key in MARKER_FIELDS:
+        if not values.get(key):
+            return f"the marker field {key!r} is missing or empty"
+    if not re.fullmatch(r"[0-9a-f]{8}", values["en-hash"]):
+        return "the en-hash of the marker is not 8 hexadecimal digits"
+    return None
+
+
 def format_marker(en_hash, vocab, reviewed="no", translation="ai"):
     return f"// translation: {translation} | en-hash: {en_hash} | vocab: {vocab} | reviewed: {reviewed}"
 
@@ -340,13 +385,51 @@ def find_blocks(lines):
             block = Block(lang, s, i, content)
             for c in content:
                 if c.strip():
-                    marker = parse_marker(c)
-                    if marker:
-                        block.marker = marker
+                    block.marker = parse_marker(c) or {}
+                    block.marker_problem = marker_problem(c)
                     break
             blocks.append(block)
             open_tag = None
     return blocks
+
+
+def malformed_tags(lines):
+    """Lines that look like a language tag or a translation marker, but are not part of a
+    well-formed language block: [(line number, line)].
+
+    A mistyped tag line hides a block from the tools. A file with such a line is
+    reported and never rewritten.
+    """
+    blocks = find_blocks(lines)
+    tag_lines = {i for b in blocks for i in (b.start, b.end)}
+    inside = {i for b in blocks for i in range(b.start + 1, b.end)}
+    return [(i + 1, line) for i, line in enumerate(lines) if i not in tag_lines
+            and (TAG_LIKE.search(line) or (i not in inside and MARKER_LIKE.match(line)))]
+
+
+def malformed_message(tree, rel, number, line):
+    return (f"ERROR {tree}/{rel}:{number}: looks like a language tag or a translation marker, but is not "
+            f"part of a well-formed language block. Correct it by hand: {line.strip()}")
+
+
+def split_proposal(block_lines):
+    """Return (lines without the AI proposal, en-hash of the proposal or None)."""
+    for i in range(len(block_lines) - 1):
+        if block_lines[i].strip() == COMMENT_BLOCK and block_lines[i + 1].startswith(PROPOSAL_TITLE):
+            end = next((j for j in range(i + 1, len(block_lines)) if block_lines[j].strip() == COMMENT_BLOCK),
+                       len(block_lines) - 1)
+            markers = [m for m in map(parse_marker, block_lines[i:end]) if m]
+            rest = block_lines[:i] + block_lines[end + 1:]
+            while rest and not rest[-1].strip():
+                rest.pop()
+            return rest, (markers[0].get("en-hash") if markers else None)
+    return block_lines, None
+
+
+def translation_text(block):
+    """The lines of a translation block without its marker and without an AI proposal."""
+    lines, _ = split_proposal(block.lines)
+    return [line for line in lines if not MARKER_LIKE.match(line)]
 
 
 def normalize(text):
@@ -404,8 +487,9 @@ def find_groups(lines):
 def align(old, new):
     """For every item of new, the index of its counterpart in old, or None.
 
-    Equal items are matched wherever they moved to. Items that changed in place are
-    paired in order, so a translation stays with its (changed) EN block.
+    Items that are equal and in the same order are matched. Items that changed in place
+    are paired in order, so a translation stays with its (changed) EN block. An item that
+    moved past another one is not followed: it counts as removed and added.
     """
     result = [None] * len(new)
     matcher = difflib.SequenceMatcher(None, old, new, autojunk=False)
@@ -422,7 +506,11 @@ def align(old, new):
 
 
 def _dropped(block):
-    return {"lang": block.lang, "reviewed": block.marker.get("reviewed"), "lines": block.lines}
+    """A translation block the sync would drop. protected: it may hold the work of a person
+    (reviewed, or without a valid marker that says it is an unreviewed AI translation)."""
+    reviewed = block.marker.get("reviewed")
+    protected = is_reviewed(reviewed) or bool(block.marker_problem) or not block.marker
+    return {"lang": block.lang, "reviewed": reviewed, "protected": protected, "lines": block.lines}
 
 
 def sync_text(source_text, ai_text, rel):
@@ -471,13 +559,15 @@ class SyncReport:
     updated: list = field(default_factory=list)
     unchanged: list = field(default_factory=list)
     dropped: list = field(default_factory=list)           # (file, dropped translation block)
-    blocked: list = field(default_factory=list)           # not written: would drop a reviewed translation
+    blocked: list = field(default_factory=list)           # not written: would drop the work of a person
+    malformed: list = field(default_factory=list)         # (file, line number, line): not written either
     orphans: list = field(default_factory=list)           # docs-ai files without a source in docs/
     missing_includes: list = field(default_factory=list)  # content files the docs-ai main document lacks
 
     @property
     def in_sync(self):
-        return not (self.created or self.updated or self.blocked or self.orphans or self.missing_includes)
+        return not (self.created or self.updated or self.blocked or self.malformed or self.orphans
+                    or self.missing_includes)
 
 
 def includes(path):
@@ -488,26 +578,31 @@ def includes(path):
 
 
 def is_reviewed(reviewed):
-    return reviewed not in (None, "", "no")
+    return reviewed is not None and reviewed.strip().lower() not in ("", "no")
 
 
 def sync_tree(docs_dir=DOCS_DIR, ai_dir=AI_DOCS_DIR, write=True, prune=False):
     """Bring docs-ai/ in line with docs/. With write=False nothing is changed, only reported.
 
-    A file is not rewritten if that would drop a reviewed translation (its EN block is gone),
-    unless prune is set. prune also deletes docs-ai files that have no source in docs/.
+    A file is not rewritten if that would drop a translation that is reviewed or has no valid
+    marker (its EN block is gone), unless prune is set. prune also deletes docs-ai files that
+    have no source in docs/. A file with a mistyped tag line is never rewritten.
     """
     report = SyncReport()
     mirrored = content_files(docs_dir)
     for rel in mirrored:
         target = ai_dir / rel
         existing = target.read_text(encoding="utf-8") if target.exists() else None
+        malformed = malformed_tags(existing.splitlines()) if existing is not None else []
+        if malformed:
+            report.malformed += [(rel, number, line) for number, line in malformed]
+            continue
         text, dropped = sync_text((docs_dir / rel).read_text(encoding="utf-8"), existing, rel)
         report.dropped += [(rel, d) for d in dropped]
         if text == existing:
             report.unchanged.append(rel)
             continue
-        if not prune and any(is_reviewed(d["reviewed"]) for d in dropped):
+        if not prune and any(d["protected"] for d in dropped):
             report.blocked.append(rel)
             continue
         (report.created if existing is None else report.updated).append(rel)
@@ -552,13 +647,14 @@ def block_state(en_block, block):
     expected = en_hash(en_block.text)
     if block is None:
         return "missing", expected, None
+    if block.marker_problem:
+        return "invalid-marker", expected, None
     if not block.marker:
         return "no-marker", expected, None
     found = block.marker.get("en-hash")
     if found == expected:
         return "current", expected, found
-    reviewed = block.marker.get("reviewed", "no")
-    return ("stale" if reviewed == "no" else "stale-reviewed"), expected, found
+    return ("stale-reviewed" if is_reviewed(block.marker.get("reviewed")) else "stale"), expected, found
 
 
 def translation_states(ai_dir=AI_DOCS_DIR, langs=()):
@@ -576,12 +672,14 @@ def translation_states(ai_dir=AI_DOCS_DIR, langs=()):
                     "en_lines": [group.en.start + 1, group.en.end + 1],
                     "block_lines": [block.start + 1, block.end + 1] if block else None,
                     "reviewed": block.marker.get("reviewed") if block and block.marker else None,
+                    "problem": block.marker_problem if block else None,
                 })
         for block in stray:
             if block.lang in langs:
                 results.append({"file": rel, "lang": block.lang, "index": None, "state": "orphan",
                                 "en_hash": None, "marker_hash": None, "en_lines": None,
-                                "block_lines": [block.start + 1, block.end + 1], "reviewed": None})
+                                "block_lines": [block.start + 1, block.end + 1], "reviewed": None,
+                                "problem": None})
     return results
 
 
@@ -605,7 +703,7 @@ def lg_list_text(ai_dir=AI_DOCS_DIR, langs=()):
     for rel in translated_files(ai_dir):
         for block in find_blocks((ai_dir / rel).read_text(encoding="utf-8").splitlines()):
             if block.lang in goals:
-                for m in LG_HEADING.finditer(block.text):
+                for m in LG_HEADING.finditer("\n".join(translation_text(block))):
                     goals[block.lang].append((int(m.group(3)), int(m.group(4)), m.group(1), m.group(2).strip()))
     out = [LG_LIST_NOTE, ""]
     for lang in langs:
