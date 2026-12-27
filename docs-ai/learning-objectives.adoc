@@ -43,6 +43,49 @@
 - <<LG-06-02, OA 06-02 [anterior OA 5-2]: Comprender la implementación técnica de una solución (R3)>>
 // end::ES[]
 
+// tag::IT[]
+== Indice degli obiettivi di apprendimento
+
+- <<LG-01-01, OA 01-01: Comprendere le definizioni di architettura software (R1)>>
+- <<LG-01-02, OA 01-02: Comprendere e spiegare obiettivi e benefici dell'architettura software (R1)>>
+- <<LG-01-03, OA 01-03: Conoscere gli impatti a lungo termine dell'architettura software (R3)>>
+- <<LG-01-04, OA 01-04: Comprendere attività e responsabilità degli architetti software (R1)>>
+- <<LG-01-05, OA 01-05 [ex OA 1-9]: Distinzione tra architettura software e altri domini di architettura (R3)>>
+- <<LG-01-06, OA 01-06: Mettere in relazione il ruolo degli architetti software con altri stakeholder (R1)>>
+- <<LG-01-07, OA 01-07: Importanza dei dati e dei modelli di dati (R2)>>
+- <<LG-02-01, OA 02-01: Comprendere le esigenze degli stakeholder (R1,R3)>>
+- <<LG-02-02, OA 02-02 [ex OA 2-3]: Chiarire e considerare requisiti e vincoli (R1-R3)>>
+- <<LG-02-03, OA 02-03 [ex OA 4-1]: Comprendere e spiegare le qualità di un sistema software (R1)>>
+- <<LG-02-04, OA 02-04 [ex OA 4-2]: Formulare i requisiti relativi alle qualità (R1-R3)>>
+- <<LG-02-05, OA 02-05 [ex OA 1-8]: Preferire affermazioni esplicite ad assunzioni implicite (R1)>>
+- <<LG-03-01, OA 03-01 [ex OA 2-8, nuovi contenuti]: Soddisfare i requisiti tramite l'architettura (R1)>>
+- <<LG-03-02, OA 03-02 [ex OA 2-2]: Progettare architetture software (R1)>>
+- <<LG-03-03, OA 03-03 [ex OA 2-1]: Selezionare e usare approcci ed euristiche per lo sviluppo dell'architettura (R1,R3)>>
+- <<LG-03-04, OA 03-04 [ex OA 2-6]: Spiegare e applicare principi di progettazione (R1-R3)>>
+- <<LG-03-05, OA 03-05 [ex OA 1-6]: Relazione tra cicli di feedback e rischi (R1, R2)>>
+- <<LG-03-06, OA 03-06 [ex OA 2-7]: Gestire le dipendenze tra building blocks (elementi costitutivi) (R1)>>
+- <<LG-03-07, OA 03-07 [ex OA 2-9]: Progettare e definire le interfacce (R1-R3)>>
+- <<LG-03-08, OA 03-08 [ex OA 2-5]: Descrivere, spiegare e applicare in modo adeguato i principali pattern architetturali (R1, R3)>>
+- <<LG-03-09, OA 03-09 [ex OA 2-5]: Descrivere, spiegare e applicare correttamente i principali pattern di progettazione (R3)>>
+- <<LG-03-10, OA 03-10 [ex OA 2-4]: Identificare, progettare e implementare i cross-cutting concerns (R1)>>
+- <<LG-03-11, OA 03-11 [ex OA 2-10]: Conoscere i principi fondamentali del deployment del software (R3)>>
+- <<LG-03-12, OA 03-12 [ex OA 1-11]: Conoscere le sfide dei sistemi distribuiti (R3)>>
+- <<LG-04-01, OA 04-01 [ex OA 3-1]: Spiegare e considerare i requisiti della documentazione tecnica (R1)>>
+- <<LG-04-02, OA 04-02 [ex OA 3-2]: Descrivere e comunicare le architetture software (R1-R3)>>
+- <<LG-04-03, OA 04-03 [ex OA 3-3]: Spiegare e applicare notazioni/modelli per descrivere l'architettura software (R2-R3)>>
+- <<LG-04-04, OA 04-04 [nuovo]: Obiettivo di apprendimento non trovato (R3)>>
+- <<LG-04-05, OA 04-05 [ex OA 3-4]: Spiegare e applicare le viste architetturali (R1)>>
+- <<LG-04-06, OA 04-06 [ex OA 3-7]: Documentare le interfacce (R1)>>
+- <<LG-04-07, OA 04-07 [ex OA 3-06]: Documentare e comunicare i cross-cutting concerns (R2)>>
+- <<LG-04-08, OA 04-08 [ex OA 3-8]: Spiegare e documentare le decisioni architetturali (R1-R2)>>
+- <<LG-04-09, OA 04-09 [ex OA 3-9]: Conoscere ulteriori risorse e strumenti per la documentazione (R3)>>
+- <<LG-05-01, OA 05-01: Conoscere le ragioni dell'analisi architetturale (R1)>>
+- <<LG-05-02, OA 05-02 [ex OA 4-3 e 4-4]: Analizzare le qualità di un sistema software (R1, R3)>>
+- <<LG-05-03, OA 05-03: Valutare la conformità alle decisioni architetturali (R2)>>
+- <<LG-06-01, OA 06-01 [ex OA 5-1]: Conoscere la relazione tra requisiti, vincoli e soluzioni (R3)>>
+- <<LG-06-02, OA 06-02 [ex OA 5-2]: Comprendere l'implementazione tecnica di una soluzione (R3)>>
+// end::IT[]
+
 // tag::PT[]
 == Índice dos objetivos de aprendizagem
 

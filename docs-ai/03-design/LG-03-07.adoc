@@ -77,6 +77,45 @@ Véase también <<LG-04-06>>.
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: c3e790ce | vocab: 91b44119 | reviewed: no
+[[LG-03-07]]
+==== OA 03-07 [ex OA 2-9]: Progettare e definire le interfacce (R1-R3)
+
+Gli architetti software conoscono l’importanza fondamentale delle interfacce per l’interazione tra gli elementi costitutivi architetturali o tra il sistema e gli elementi esterni.
+Sono in grado di progettare e specificare tali interfacce.
+
+Conoscono:
+
+* le caratteristiche desiderate delle interfacce e sono in grado di realizzarle in fase di progettazione (R1):
+** facili da imparare, facili da usare, facili da estendere
+** difficili da usare impropriamente
+** funzionalmente complete dal punto di vista degli utenti o degli elementi costitutivi che le usano.
+
+* la necessità di trattare in modo diverso le interfacce interne ed esterne (R2)
+
+* la distinzione tra interfaccia e implementazione (R1):
+** le implementazioni possono essere sostituite se necessario.
+
+* diverse caratteristiche delle interfacce, ad esempio (R3):
+** Canali di trasporto (ad esempio: TCP/IP come parte del modello OSI 7 livelli, memoria condivisa)
+** interne o esterne
+** locali o remote
+** sincrone o asincrone
+** binarie (leggibili dalle macchine) o testuali (leggibili dall'uomo)
+** stateless o stateful
+** punto-punto o multipunto (broadcast o multicast)
+** Chiamata a funzione (ad es. Remote Procedure Call) o scambio messaggi
+** Batch, request-response o streaming
+
+* Approcci di implementazione per {glossary_url}service[le interfacce di servizio] remote, quali (R3):
+** orientati alla procedura (ad es. GraphQL o servizi web basati su WS-*/SOAP)
+** orientati alle risorse (REST, REpresentational State Transfer)
+
+Vedi anche <<LG-04-06>>.
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: c3e790ce | vocab: a874a25a | reviewed: no
 [[LG-03-07]]

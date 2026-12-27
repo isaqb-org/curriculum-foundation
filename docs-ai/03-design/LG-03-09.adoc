@@ -5,7 +5,7 @@
 
 ==== LG 03-09 [previously LG 2-5]: Describe, Explain, and Appropriately Apply Important Design Patterns (R3)
 
-Software can describe several of the following design patterns, explain their relevance for the architecture and specific systems and give examples. 
+Software architects can describe several of the following design patterns, explain their relevance for the architecture and specific systems and give examples.
 
 * {glossary_url}combinator[Combinator]
 * Interfacing patterns like {glossary_url}adapter[Adapter], {glossary_url}facade[Facade],
@@ -25,12 +25,12 @@ Software architects know essential sources for design patterns, such as
 // end::EN[]
 
 // tag::ES[]
-// translation: ai | en-hash: b248b8f1 | vocab: ed3444fd | reviewed: no
+// translation: ai | en-hash: 94638f17 | vocab: ed3444fd | reviewed: no
 [[LG-03-09]]
 
 ==== OA 03-09 [antes OA 2-5]: Describir, explicar y aplicar adecuadamente patrones de diseño importantes (R3)
 
-El estudiante debe ser capaz de describir varios de los siguientes patrones de diseño, explicar su relevancia para la arquitectura y para sistemas específicos, y dar ejemplos.
+Los arquitectos de software pueden describir varios de los siguientes patrones de diseño, explicar su relevancia para la arquitectura y para sistemas específicos, y dar ejemplos.
 
 * {glossary_url}combinator[Combinador]
 * Patrones de interfaz como {glossary_url}adapter[Adaptador], {glossary_url}facade[Fachada] y {glossary_url}proxy[Proxy].
@@ -46,13 +46,35 @@ Los arquitectos de software conocen las fuentes esenciales sobre patrones de dis
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 94638f17 | vocab: 91b44119 | reviewed: no
+[[LG-03-09]]
+
+==== OA 03-09 [ex OA 2-5]: Descrivere, spiegare e applicare correttamente i principali pattern di progettazione (R3)
+
+Gli architetti software sono in grado di descrivere diversi dei seguenti pattern di progettazione, spiegarne la rilevanza per l’architettura e per sistemi specifici e fornire esempi.
+
+* {glossary_url}combinator[Combinator]
+* Pattern di interfaccia come {glossary_url}adapter[Adapter], {glossary_url}facade[Facade] e {glossary_url}proxy[Proxy].
+  Gli architetti dovrebbero sapere che questi pattern possono essere usati indipendentemente da un particolare linguaggio di programmazione o framework.
+* {glossary_url}interpreter[Interpreter]
+* {glossary_url}observer[Observer]
+* {glossary_url}template-method[Template Method] e {glossary_url}strategy[Strategy]
+* {glossary_url}visitor[Visitor]
+
+Gli architetti software conoscono le fonti fondamentali relative ai pattern di progettazione, quali <<gof,GOF>> e <<buschmanna,POSA>>.
+
+
+
+// end::IT[]
+
 // tag::PT[]
-// translation: ai | en-hash: b248b8f1 | vocab: a874a25a | reviewed: no
+// translation: ai | en-hash: 94638f17 | vocab: a874a25a | reviewed: no
 [[LG-03-09]]
 
 ==== OA 03-09 [anteriormente OA 2-5]: Descrever, explicar e aplicar adequadamente os padrões de projeto importantes (R3)
 
-O aluno deve ser capaz de descrever vários dos padrões de projeto a seguir, explicar sua relevância para a arquitetura e para sistemas específicos e apresentar exemplos.
+Os arquitetos de software são capazes de descrever vários dos padrões de projeto a seguir, explicar sua relevância para a arquitetura e para sistemas específicos e apresentar exemplos.
 
 * {glossary_url}combinator[Combinador]
 * Padrões de interface, como {glossary_url}adapter[Adaptador], {glossary_url}facade[Fachada] e {glossary_url}proxy[Proxy].

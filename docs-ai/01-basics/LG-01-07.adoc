@@ -37,6 +37,25 @@ Arquitectos de software
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: ef6d9563 | vocab: 91b44119 | reviewed: no
+[[LG-01-07]]
+==== OA 01-07: Importanza dei dati e dei modelli di dati (R2)
+
+Gli architetti software comprendono l’importanza dei dati e dei modelli di dati (indipendentemente dalla rappresentazione fisica) per l’architettura.
+Essi
+
+* sono in grado di identificare i modelli di dati che hanno un impatto significativo sull’architettura.
+* sono in grado di progettare tali modelli di dati in modo sistematico.
+* comprendono la differenza tra {glossary_url}product[prodotti] e {glossary_url}sum[somme] nella modellazione dei dati.
+
+Gli architetti software
+
+* comprendono l’importanza del disaccoppiamento dei modelli di dati dalla loro rappresentazione in database, file e protocolli di trasmissione.
+* sono in grado di spiegare l’impatto dei dati sulle decisioni architetturali relative, ad esempio, allo storage, alla sicurezza, alla scalabilità, all’affidabilità, alla performance, ecc.
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: ef6d9563 | vocab: a874a25a | reviewed: no
 [[LG-01-07]]

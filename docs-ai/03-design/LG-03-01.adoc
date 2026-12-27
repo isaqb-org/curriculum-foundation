@@ -27,6 +27,20 @@ Los arquitectos de software:
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 80747c24 | vocab: 91b44119 | reviewed: no
+[[LG-03-01]]
+==== OA 03-01 [ex OA 2-8, nuovi contenuti]: Soddisfare i requisiti tramite l'architettura (R1)
+
+Gli architetti software:
+
+* comprendono che le attività architetturali dovrebbero essere guidate dalla necessità di raggiungere o migliorare qualità specifiche
+* sono in grado di proporre una progettazione architetturale idonea a soddisfare i requisiti
+* sono in grado di valutare quali qualità migliorano attraverso specifiche attività o decisioni architetturali
+* sono in grado di identificare e comunicare i possibili trade-off tra alternative progettuali e i rischi ad esse associati
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 80747c24 | vocab: a874a25a | reviewed: no
 [[LG-03-01]]

@@ -25,6 +25,19 @@ Saben que solo las audiencias objetivo pueden evaluar la capacidad de la documen
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai | en-hash: 19ee7f39 | vocab: 3a6ac02e | reviewed: no
+[[LG-04-01]]
+==== OA 04-01 [ex OA 3-1]: Spiegare e considerare i requisiti della documentazione tecnica (R1)
+Gli architetti software conoscono i requisiti essenziali della documentazione tecnica e sono in grado di tenerne conto e soddisfarli durante la documentazione dei sistemi:
+
+* comprensibilità, correttezza, efficienza, appropriatezza, manutenibilità
+* forma, contenuto e livello di dettaglio adeguati al gruppo target della documentazione
+
+Sanno che solo il pubblico destinatario può valutare la comprensibilità della documentazione tecnica.
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 19ee7f39 | vocab: a874a25a | reviewed: no
 [[LG-04-01]]

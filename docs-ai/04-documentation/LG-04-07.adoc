@@ -19,6 +19,16 @@ Los arquitectos de software son capaces de documentar y comunicar adecuadamente 
 Véase también <<LG-03-10>>
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 6dd50808 | vocab: 91b44119 | reviewed: no
+[[LG-04-07]]
+==== OA 04-07 [ex OA 3-06]: Documentare e comunicare i cross-cutting concerns (R2)
+
+Gli architetti software sono in grado di documentare e comunicare adeguatamente i tipici cross-cutting concerns e i corrispondenti concetti di soluzione (concetti cross-cutting), ad esempio: persistenza, controllo del flusso, UI, deployment/integrazione, logging.
+
+Vedi anche <<LG-03-10>>
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 6dd50808 | vocab: a874a25a | reviewed: no
 [[LG-04-07]]

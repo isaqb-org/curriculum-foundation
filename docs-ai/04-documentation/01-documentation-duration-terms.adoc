@@ -33,6 +33,23 @@ Además, los participantes aprenderán a documentar las decisiones arquitectóni
 Vistas (arquitectónicas); estructuras; conceptos (técnicos); documentación; comunicación; descripción; alineación con los grupos destinatarios y las preocupaciones de las partes interesadas; estructuras y plantillas para la descripción y la comunicación; contexto del sistema; bloques estructurales; vista de bloque estructural; vista de tiempo de ejecución; vista de despliegue; nodo; canal; artefactos de despliegue; mapeo de bloques estructurales a artefactos de despliegue; mapeo de artefactos de despliegue a nodos; descripción de interfaces y decisiones de diseño; UML; herramientas para la documentación
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 868f7805 | vocab: 91b44119 | reviewed: no
+== Specifica e comunicazione delle architetture software
+
+|===
+| Durata: 180 min. | Esercizi: 60 min.
+|===
+
+=== Obiettivo
+Lo scopo di questa sezione è consentire ai partecipanti di documentare e comunicare le architetture software in modo da soddisfare le esigenze degli stakeholder importanti e supportare il processo di sviluppo.
+L’attenzione è rivolta alla comprensione dei requisiti essenziali per la documentazione tecnica, all’uso di modelli e notazioni appropriati per descrivere le architetture e all’applicazione delle viste architetturali chiave.
+Inoltre, i partecipanti impareranno a documentare le decisioni architetturali chiave, le interfacce e i cross-cutting concerns, garantendo una documentazione chiara, corretta e rilevante per gli stakeholder.
+
+=== Termini rilevanti
+Viste (architetturali); strutture; concetti (tecnici); documentazione; comunicazione; descrizione; allineamento con i gruppi target e le esigenze degli stakeholder; strutture e template per la descrizione e la comunicazione; contesto del sistema; elementi costitutivi; vista degli elementi costitutivi; vista di runtime; vista di deployment; nodo; canale; artefatti di deployment; mappatura degli elementi costitutivi sugli artefatti di deployment; mappatura degli artefatti di deployment sui nodi; descrizione delle interfacce e delle decisioni di progettazione; UML; strumenti per la documentazione
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 868f7805 | vocab: a874a25a | reviewed: no
 == Especificação e comunicação de arquiteturas de software

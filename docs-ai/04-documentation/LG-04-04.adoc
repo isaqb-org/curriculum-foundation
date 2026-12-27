@@ -21,6 +21,17 @@ Nota: El título de este objetivo de aprendizaje se ha elegido intencionadamente
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai | en-hash: 248b7072 | vocab: 3a6ac02e | reviewed: no
+[[LG-04-04]]
+==== OA 04-04 [nuovo]: Obiettivo di apprendimento non trovato (R3)
+
+Gli architetti software sono in grado di gestire con disinvoltura situazioni inattese.
+
+Nota: il titolo di questo obiettivo di apprendimento è stato scelto intenzionalmente e non costituisce un errore tecnico.
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 248b7072 | vocab: a874a25a | reviewed: no
 [[LG-04-04]]

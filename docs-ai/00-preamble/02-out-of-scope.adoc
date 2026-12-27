@@ -40,6 +40,26 @@ El objetivo de la formación es proporcionar los fundamentos necesarios para adq
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai | en-hash: 11a40a6b | vocab: 3a6ac02e | reviewed: no
+=== Argomenti non trattati
+Questo piano di studio riflette i contenuti attualmente ritenuti dai membri dell’iSAQB necessari e utili per il raggiungimento degli obiettivi di apprendimento del CPSA-F. Non si tratta di una descrizione esaustiva dell’intero dominio dell’«architettura software».
+
+I seguenti argomenti o concetti non fanno parte del CPSA-F:
+
+* tecnologie di implementazione specifiche, framework o librerie
+* programmazione o linguaggi di programmazione
+* modelli di processo specifici
+* fondamenti delle notazioni di modellazione (come UML) o fondamenti della modellazione stessa
+* analisi di sistema e ingegneria dei requisiti (si prega di fare riferimento al programma di formazione e certificazione dell’IREB e. V. https://ireb.org, International Requirements Engineering Board)
+* testing del software (si prega di fare riferimento al programma di formazione e certificazione dell’ISTQB e.V. https://istqb.org, International Software Testing Qualification Board)
+* project management o product management
+* introduzione a specifici strumenti software.
+
+L’obiettivo della formazione è fornire le basi per l’acquisizione delle conoscenze e delle competenze avanzate necessarie per la rispettiva applicazione.
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 11a40a6b | vocab: a874a25a | reviewed: no
 === Escopo negativo

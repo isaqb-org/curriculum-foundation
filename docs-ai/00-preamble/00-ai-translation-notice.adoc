@@ -35,6 +35,38 @@ This translation has not yet been reviewed by native speakers.
 ====
 // end::ES[]
 
+// tag::IT[]
+[discrete]
+== {ai-notice-title}
+
+[IMPORTANT]
+====
+Questa traduzione è stata realizzata con il supporto dell'intelligenza artificiale (DeepL), sulla base della versione ufficiale in inglese {translation-base} e di un vocabolario di riferimento ricavato da precedenti traduzioni umane di questo piano di studio ({translation-sources}).
+
+Può contenere imprecisioni o errori di traduzione.
+*In caso di dubbio fanno fede le versioni ufficiali in inglese e in tedesco.*
+Il gruppo di lavoro Foundation Level di iSAQB ne garantisce la coerenza: https://public.isaqb.org/curriculum-foundation/
+
+Si prega di segnalare errori o proposte di miglioramento nel nostro issue tracker pubblico: https://github.com/isaqb-org/curriculum-foundation/issues
+
+Questa traduzione non è ancora stata rivista da madrelingua.
+====
+
+[IMPORTANT]
+.About this translation
+====
+This translation was created with the support of AI (DeepL), based on the official English version {translation-base} and a reference vocabulary derived from earlier human translations of this curriculum ({translation-sources}).
+
+It may contain inaccuracies or translation errors.
+*In case of doubt, the official English and German versions are authoritative.*
+The iSAQB Foundation Level Working Group ensures that both are consistent: https://public.isaqb.org/curriculum-foundation/
+
+Please report errors or improvements in our public issue tracker: https://github.com/isaqb-org/curriculum-foundation/issues
+
+This translation has not yet been reviewed by native speakers.
+====
+// end::IT[]
+
 // tag::PT[]
 [discrete]
 == {ai-notice-title}

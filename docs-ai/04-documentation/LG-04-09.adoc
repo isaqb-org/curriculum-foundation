@@ -31,6 +31,22 @@ Los arquitectos de software conocen:
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 37c3efc2 | vocab: 91b44119 | reviewed: no
+[[LG-04-09]]
+==== OA 04-09 [ex OA 3-9]: Conoscere ulteriori risorse e strumenti per la documentazione (R3)
+
+Gli architetti software conoscono:
+
+* i fondamenti di diversi framework pubblicati per la descrizione delle architetture software, ad esempio:
+** ISO/IEC/IEEE 42010,
+** arc42,
+** C4, vedi <<brownc4>>
+* idee ed esempi di checklist per la creazione, la documentazione e la revisione delle architetture software
+* possibili strumenti per la creazione e la gestione della documentazione architetturale
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 37c3efc2 | vocab: a874a25a | reviewed: no
 [[LG-04-09]]

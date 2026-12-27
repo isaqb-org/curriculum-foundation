@@ -31,6 +31,22 @@ Saben cómo analizar el impacto de las decisiones arquitectónicas en la evoluci
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: cfb3cccc | vocab: 3a6ac02e | reviewed: no
+[[LG-01-03]]
+==== OA 01-03: Conoscere gli impatti a lungo termine dell'architettura software (R3)
+
+Gli architetti software conoscono:
+
+* la relazione tra le decisioni architetturali e la futura adattabilità e manutenibilità del sistema
+* l’impatto delle modifiche ai requisiti, alle tecnologie o all’ambiente di sistema sulle decisioni architetturali esistenti
+* le conseguenze a lungo termine delle decisioni architetturali sulle varie caratteristiche di qualità del sistema
+* le interdipendenze tra i sistemi IT e i processi di business e operativi supportati
+
+Sanno come analizzare l’impatto delle decisioni architetturali sull’evoluzione di lungo periodo di un sistema.
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: cfb3cccc | vocab: a874a25a | reviewed: no
 [[LG-01-03]]

@@ -23,6 +23,18 @@ Por favor, informa de cualquier incidencia en nuestro https://github.com/isaqb-o
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai | en-hash: a8c60d5e | vocab: 3a6ac02e | reviewed: no
+=== Versione attuale e archivio pubblico
+
+La versione più recente di questo documento è disponibile sulla https://public.isaqb.org/curriculum-foundation/[pagina di download] ufficiale su https://isaqb-org.github.io/.
+
+Il documento è gestito in un https://github.com/isaqb-org/curriculum-foundation[archivio pubblico] all'indirizzo https://github.com/isaqb-org/curriculum-foundation, tutte le modifiche e gli aggiornamenti sono pubblici.
+
+Si prega di segnalare eventuali problemi nel nostro https://github.com/isaqb-org/curriculum-foundation/issues[sistema pubblico di issue tracker] su https://github.com/isaqb-org/curriculum-foundation/issues.
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: a8c60d5e | vocab: a874a25a | reviewed: no
 === Versão atual e repositório público

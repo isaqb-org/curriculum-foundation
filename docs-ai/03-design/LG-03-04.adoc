@@ -111,6 +111,62 @@ Principio de responsabilidad única, principio abierto/cerrado, principio de sus
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 36501762 | vocab: 91b44119 | reviewed: no
+
+[[LG-03-04]]
+==== OA 03-04 [ex OA 2-6]: Spiegare e applicare principi di progettazione (R1-R3)
+
+Gli architetti software sono in grado di spiegare cosa sono i principi di progettazione.
+Sono in grado di delinearne gli obiettivi generali e la loro applicazione nell’ambito dell’architettura software. (R2)
+
+Gli architetti software sono in grado di:
+
+* spiegare i principi di progettazione elencati di seguito e illustrarli con esempi
+* spiegare come applicare tali principi
+* spiegare in che modo i requisiti determinano quali principi debbano essere applicati
+* spiegare l’impatto dei principi di progettazione sull’implementazione
+* analizzare il codice sorgente e la progettazione architetturale per valutare se questi principi di progettazione siano stati applicati o debbano essere applicati
+
+**Astrazione** (R2)
+
+* nel senso di uno strumento per ricavare generalizzazioni utili
+* come tecnica di progettazione, in cui gli elementi costitutivi dipendono dalle astrazioni piuttosto che dalle implementazioni
+* le interfacce come astrazioni
+
+**Modularizzazione** (R1)
+
+* {glossary_url}information-hiding[information hiding] e {glossary_url}encapsulation[incapsulamento]
+* {glossary_url}separation-of-concern[separazione delle responsabilità] - SoC
+* accoppiamento debole, ma funzionalmente sufficiente, (R1) degli elementi costitutivi, vedi <<LG-03-06>>
+* alta {glossary_url}cohesion[coesione]
+* {glossary_url}open-close-principle[Open/Closed Principle]
+* {glossary_url}dependency-inversion[Dependency Inversion Principle] tramite interfacce o astrazioni simili
+
+**Integrità concettuale** (R2-R3)
+
+* significato dell’uniformità (omogeneità, coerenza) delle soluzioni per problemi simili (R2)
+* come strumento per attuare il principio della minima sorpresa (noto anche come  _principio del minimo stupore_, POLA) (R3)
+* Il Liskov Substitution Principle come strumento per ottenere coerenza, integrità concettuale e robustezza (nel senso di type safety) (R3).
+
+**Riduzione della complessità** (R3)
+
+* come fattore trainante alla base di KISS, YAGNI e CUPID <<north-cupid>>
+* DRY (Don't Repeat Yourself) come opzione per evitare ripetizioni
+
+**Aspettarsi errori** (R2-R3)
+
+* come strumento per progettare sistemi robusti e resilienti (R3)
+* come generalizzazione del principio di robustezza (_legge di Postel_) (R2)
+
+**Principi SOLID** (R3)
+
+Gli architetti software conoscono i benefici e le limitazioni dei principi SOLID:
+Single Responsibility Principle, Open/Closed Principle, Liskov Substitution Principle, Interface Segregation Principle, Dependency Inversion Principle
+
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 36501762 | vocab: a874a25a | reviewed: no
 

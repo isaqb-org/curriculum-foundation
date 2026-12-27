@@ -73,6 +73,41 @@ Saben:
 * fuentes adicionales de patrones relacionadas con su ámbito técnico o de aplicación específico.
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: d1504848 | vocab: 91b44119 | reviewed: no
+[[LG-03-08]]
+
+==== OA 03-08 [ex OA 2-5]: Descrivere, spiegare e applicare in modo adeguato i principali pattern architetturali (R1, R3)
+
+Gli architetti software sono in grado di spiegare e fornire esempi dei seguenti pattern architetturali (R1):
+
+* {glossary_url}layers[Layer]
+* {glossary_url}pipes-and-filters[Pipes and Filters]
+* {glossary_url}microservices[Microservices]
+
+Gli architetti software sono in grado di illustrare diversi dei seguenti pattern architetturali, spiegarne la rilevanza per sistemi concreti e fornire esempi. (R3)
+
+* {glossary_url}blackboard[Blackboard]
+* {glossary_url}broker[Broker]
+* {glossary_url}cqrs[CQRS (Command-Query-Responsibility-Segregation)]
+* {glossary_url}event-sourcing[Event Sourcing]
+* {glossary_url}dependency-injection[Dependency Injection] (vedi anche <<LG-03-06>>)
+* Pattern di integrazione e di messaggistica (ad es. da <<hohpe>>)
+* {glossary_url}remote-procedure-call[Remote Procedure Call]
+* {glossary_url}model-view-controller[MVC] (Model View Controller), {glossary_url}model-view-viewmodel[MVVM] (Model View ViewModel), {glossary_url}model-view-update[MVU] (Model View Update), {glossary_url}presentation-abstraction-control[PAC] (Presentation Abstraction Control)
+* {glossary_url}plugin[Plugin]
+* {glossary_url}ports-and-adapters[Ports and Adapters] (sinonimi: Onion Architecture, Hexagonal Architecture, Clean Architecture)
+* {glossary_url}service-oriented-architecture[SOA] (Service-Oriented Architecture)
+
+Gli architetti software conoscono le fonti essenziali relative ai pattern architetturali, quali POSA (ad es. <<buschmanna>>) e PoEAA (<<fowler>>) (per i sistemi informativi). (R3)
+
+Sanno:
+
+* che i pattern sono un modo per ottenere determinate qualità per determinati problemi e requisiti all’interno di contesti specifici.
+* che esistono diverse categorie di pattern.
+* che esistono fonti aggiuntive di pattern relativi al proprio specifico dominio tecnico o di applicazione.
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: d1504848 | vocab: a874a25a | reviewed: no
 [[LG-03-08]]

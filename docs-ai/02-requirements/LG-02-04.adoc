@@ -25,6 +25,19 @@ Arquitectos de software:
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 6f72348f | vocab: 91b44119 | reviewed: no
+[[LG-02-04]]
+==== OA 02-04 [ex OA 4-2]: Formulare i requisiti relativi alle qualità (R1-R3)
+
+Gli architetti software:
+
+* sono in grado di formulare scenari per determinate qualità, includendo contesto, stimolo, reazione e misurazione, per una varietà di scopi, ad esempio per chiarire i requisiti, fornire input per le valutazioni architetturali, ecc. (R1)
+* comprendono che un requisito relativo a una determinata qualità dovrebbe specificare un metodo di analisi (vedi <<LG-05-02>>) (R1)
+* sanno che l’uso di una metrica come obiettivo può portare alla sua invalidazione (R2), come descritto, ad esempio, dalla legge di Goodhart (R3)
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 6f72348f | vocab: a874a25a | reviewed: no
 [[LG-02-04]]

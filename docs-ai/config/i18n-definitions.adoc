@@ -9,6 +9,13 @@
 :ai-notice-title: Acerca de esta traducción
 // end::ES[]
 
+// tag::IT[]
+:learning_goals: Obiettivi di Apprendimento
+:introduction: Introduzione
+:references: Riferimenti
+:ai-notice-title: Informazioni su questa traduzione
+// end::IT[]
+
 // tag::PT[]
 :learning_goals: Objetivos de aprendizagem
 :introduction: Introdução

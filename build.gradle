@@ -3,7 +3,7 @@ ext {
     validity = project.file("./document.validity").text.trim()
     // DE and EN are built from docs/. All other languages are AI-supported translations,
     // built from docs-ai/ (see documentation/translation/translation-concept.adoc). Select them with:
-    //   ./gradle-tools/gradlew buildDocs -PcurriculumLanguages=DE,EN,ES,PT
+    //   ./gradle-tools/gradlew buildDocs -PcurriculumLanguages=DE,EN,ES,IT,PT
     languages = (project.findProperty("curriculumLanguages") ?: "DE,EN").split(",").collect { it.trim().toUpperCase() }.findAll { it }
     aiLanguages = languages - ["DE", "EN"]
 }

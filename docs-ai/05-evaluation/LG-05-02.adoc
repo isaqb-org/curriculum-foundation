@@ -63,6 +63,38 @@ Véase también <<LG-02-03>>, <<LG-02-04>>.
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 11689916 | vocab: 91b44119 | reviewed: no
+[[LG-05-02]]
+==== OA 05-02 [ex OA 4-3 e 4-4]: Analizzare le qualità di un sistema software (R1, R3)
+
+Gli architetti software
+
+* comprendono che, per una data qualità, potrebbero essere disponibili diversi metodi di analisi per un particolare sistema software, quali
+** analisi dei risultati del testing di accettazione (R1)
+** misurazione quantitativa del comportamento in runtime (R1)
+** valutazione qualitativa tramite interviste, sondaggi, penetration test ecc. (R1)
+** analisi basata su scenari (R1)
+** metriche architetturali relative all’accoppiamento, quali il grado delle dipendenze entranti e uscenti (R1)
+** analisi costi-benefici (R3)
+** Architecture Trade-Off Analysis Method <<bass>> (R3)
+
+* conoscono le fonti di informazione per un’analisi della qualità:
+** documentazione dei requisiti (R1)
+** documentazione dell'architettura (R1)
+** modelli di architettura e progettazione (R1)
+** codice sorgente (R1)
+** metriche relative al codice sorgente, quali le linee di codice e la complessità ciclomatica (R1)
+** test case e risultati dei test (R1)
+** errori e loro posizioni nel codice sorgente, in particolare i cluster di errori (R1)
+** altra documentazione relativa al sistema, come la documentazione operativa o di test (R1)
+** log degli eventi di runtime e metriche (R1)
+** cronologia delle revisioni, come il tasso di modifica per componente (R3)
+
+Vedi anche <<LG-02-03>>, <<LG-02-04>>.
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 11689916 | vocab: a874a25a | reviewed: no
 [[LG-05-02]]

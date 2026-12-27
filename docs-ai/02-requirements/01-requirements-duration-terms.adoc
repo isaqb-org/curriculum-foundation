@@ -39,6 +39,26 @@ Calidad; características de calidad (también denominadas atributos de calidad)
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 7cff091f | vocab: 91b44119 | reviewed: no
+== Requisiti e vincoli
+
+|===
+| Durata: 90 min. | Esercizi: 90 min.
+|===
+
+=== Obiettivo
+Questa sezione approfondisce la comprensione dei partecipanti riguardo alle esigenze degli stakeholder, ai requisiti e alle qualità dell’architettura software.
+I partecipanti imparano a identificare l’influenza degli stakeholder sulle decisioni architetturali e a valutare conflitti e sinergie nel contesto dei progetti di sviluppo.
+Esplorando i diversi requisiti e vincoli, acquisiscono una comprensione approfondita di come affrontare efficacemente le esigenze degli stakeholder e i vincoli del progetto.
+Inoltre, riconoscono l’importanza delle qualità dei sistemi software come driver per la progettazione architetturale.
+Sono in grado di formulare tali requisiti usando scenari.
+
+=== Termini rilevanti
+Qualità; caratteristiche di qualità (chiamate anche attributi di qualità); DIN/ISO 25010; Q42; scenari di qualità; compromessi e interazioni tra caratteristiche di qualità; requisiti; vincoli; esigenze degli stakeholder
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 7cff091f | vocab: a874a25a | reviewed: no
 == Requisitos e restrições

@@ -17,6 +17,15 @@ Los arquitectos de software comprenden la realización técnica (implementación
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai | en-hash: d8d7e659 | vocab: 3a6ac02e | reviewed: no
+[[LG-06-02]]
+==== OA 06-02 [ex OA 5-2]: Comprendere l'implementazione tecnica di una soluzione (R3)
+
+Gli architetti software comprendono la realizzazione tecnica (implementazione, concetti tecnici, prodotti usati, decisioni architetturali, strategie di soluzione) di almeno una soluzione.
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: d8d7e659 | vocab: a874a25a | reviewed: no
 [[LG-06-02]]

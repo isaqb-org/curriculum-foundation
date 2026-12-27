@@ -37,6 +37,25 @@ Los arquitectos de software:
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 5121fc81 | vocab: 91b44119 | reviewed: no
+
+[[LG-03-11]]
+==== OA 03-11 [ex OA 2-10]: Conoscere i principi fondamentali del deployment del software (R3)
+
+Gli architetti software:
+
+* sanno che il deployment del software è il processo che garantisce la disponibilità del software nuovo o aggiornato agli utenti
+* sono in grado di nominare e spiegare i concetti fondamentali del deployment del software:
+** deployment automatizzato
+** build ripetibile
+** ambienti coerenti (ad es. usare infrastrutture immutabili e monouso)
+** sottoporre tutto al version control
+** le release sono facilmente annullabili
+
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 5121fc81 | vocab: a874a25a | reviewed: no
 

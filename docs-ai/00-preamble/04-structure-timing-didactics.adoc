@@ -63,6 +63,38 @@ Los tipos (dominios y tecnologías) de los ejemplos y ejercicios pueden ser dete
 |===
 // end::ES[]
 
+// tag::IT[]
+// translation: ai | en-hash: d880e299 | vocab: 3a6ac02e | reviewed: no
+=== Struttura, durata e metodi didattici
+
+I tempi di studio indicati nelle seguenti sezioni del piano di studio sono solo indicativi.
+La durata di un corso di formazione dovrebbe essere di almeno tre giorni, ma può anche essere più lunga.
+I fornitori possono variare nell’approccio alla durata, ai metodi didattici, al tipo e alla struttura degli esercizi, nonché alla suddivisione del corso.
+I tipi (domini e tecnologie) di esempi ed esercizi possono essere stabiliti individualmente dai training provider.
+
+
+[cols="<,>", options="header,footer"]
+|===
+
+| Contenuto | Durata suggerita (min)
+
+| 1. Concetti fondamentali dell’architettura software | 120
+
+| 2. Requisiti e vincoli | 180
+
+| 3. Progettazione e sviluppo | 360
+
+| 4. Specifica e comunicazione | 240
+
+| 5. Analisi e valutazione | 90
+
+| 6. Esempi | 90
+
+| Totale | 1080
+
+|===
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: d880e299 | vocab: a874a25a | reviewed: no
 === Estrutura, duração, didática

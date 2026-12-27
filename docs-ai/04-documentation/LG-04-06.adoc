@@ -19,6 +19,16 @@ Los arquitectos de software son capaces de documentar y especificar tanto las in
 Véase también <<LG-03-07>>.
 // end::ES[]
 
+// tag::IT[]
+// translation: ai | en-hash: 97336c50 | vocab: 3a6ac02e | reviewed: no
+[[LG-04-06]]
+==== OA 04-06 [ex OA 3-7]: Documentare le interfacce (R1)
+
+Gli architetti software sono in grado di documentare e specificare sia le interfacce interne che quelle esterne.
+
+Vedi anche <<LG-03-07>>.
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 97336c50 | vocab: a874a25a | reviewed: no
 [[LG-04-06]]

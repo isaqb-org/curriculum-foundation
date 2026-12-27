@@ -1,4 +1,4 @@
-// Configuration of the AI-supported translations (ES, PT).
+// Configuration of the AI-supported translations (ES, IT, PT).
 // Concept: documentation/translation/translation-concept.adoc
 //
 // The shared settings come from docs/config/setup.adoc.
@@ -15,6 +15,13 @@ ifeval::["{language}" == "ES"]
 :toc-title: Contenido
 :translation-base: 2025.1-rev2
 :translation-sources: 2021.1-ES, 2025.1-rev2-ES
+endif::[]
+
+ifeval::["{language}" == "IT"]
+:curriculum-header-title: Piano di studio iSAQB per Foundation Level · traduzione assistita dall'IA
+:toc-title: Indice dei contenuti
+:translation-base: 2025.1-rev2
+:translation-sources: 2021.1-IT, 2025.1-rev2-IT
 endif::[]
 
 ifeval::["{language}" == "PT"]

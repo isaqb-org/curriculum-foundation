@@ -35,6 +35,24 @@ Véase también <<LG-04-07>>.
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: b794d9ad | vocab: 91b44119 | reviewed: no
+[[LG-03-10]]
+==== OA 03-10 [ex OA 2-4]: Identificare, progettare e implementare i cross-cutting concerns (R1)
+
+Gli architetti software sono in grado di:
+
+* spiegare il significato dei {glossary_url}cross-cutting-concern[cross-cutting concerns]
+* identificare i cross-cutting concerns
+* progettare concetti cross-cutting, ad esempio persistenza, comunicazione, GUI, gestione degli errori, concorrenza, efficienza energetica
+* identificare e valutare potenziali interdipendenze.
+
+Gli architetti software sanno che tali concetti cross-cutting possono essere usati in diversi sistemi.
+
+Vedi anche <<LG-04-07>>.
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: b794d9ad | vocab: a874a25a | reviewed: no
 [[LG-03-10]]

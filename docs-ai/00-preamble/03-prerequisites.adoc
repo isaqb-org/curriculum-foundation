@@ -75,6 +75,44 @@ Además, lo siguiente resultará útil para la comprensión de varios conceptos:
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: f049494f | vocab: 91b44119 | reviewed: no
+=== Prerequisiti
+
+====
+L’iSAQB e. V. può verificare i seguenti prerequisiti negli esami di certificazione tramite domande specifiche.
+====
+
+I partecipanti dovrebbero possedere le seguenti conoscenze e/o esperienze.
+In particolare, una solida esperienza pratica nello sviluppo software in team costituisce un prerequisito importante per comprendere il materiale didattico e superare la certificazione.
+
+* oltre 18 mesi di esperienza pratica nello sviluppo software, acquisita attraverso lo sviluppo in team di diversi sistemi al di fuori della formazione formale
+* conoscenza ed esperienza pratica con almeno un linguaggio di programmazione di alto livello, in particolare:
+** concetti di
+*** modularizzazione (package, namespace, ecc.)
+*** passaggio di parametri (_Call-by-Value, Call-by-Reference_)
+*** _ambito di validità_, ovvero della dichiarazione e definizione di tipi e variabili
+** nozioni di base sui sistemi di tipi (tipizzazione statica vs. dinamica, tipi di dati generici)
+** gestione degli errori e delle eccezioni nel software
+** potenziali problemi legati allo stato globale e alle variabili globali
+
+* Conoscenze di base relative a:
+** modellazione e astrazione
+** algoritmi e strutture di dati (ad es. liste, alberi, tabelle hash, dizionari, mappe)
+** UML (class, package, component e sequence diagram) e la loro relazione con il codice sorgente
+** approcci al collaudo del software (ad es. unit testing e testing di accettazione)
+
+
+Inoltre, quanto segue sarà utile per comprendere diversi concetti:
+
+* nozioni di base e differenze tra programmazione imperativa, programmazione dichiarativa, programmazione object-oriented e programmazione funzionale
+* esperienza pratica in
+** un linguaggio di programmazione di alto livello
+** progettazione e implementazione di applicazioni distribuite, quali sistemi client/server o applicazioni web
+** documentazione tecnica, in particolare la documentazione del codice sorgente, della progettazione di sistemi o dei concetti tecnici
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: f049494f | vocab: a874a25a | reviewed: no
 === Pré-requisitos

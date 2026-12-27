@@ -29,6 +29,21 @@ Los arquitectos de software son capaces de nombrar, explicar y utilizar enfoques
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 33cde403 | vocab: 91b44119 | reviewed: no
+[[LG-03-03]]
+==== OA 03-03 [ex OA 2-1]: Selezionare e usare approcci ed euristiche per lo sviluppo dell'architettura (R1,R3)
+Gli architetti software sono in grado di nominare, spiegare e usare gli approcci fondamentali dello sviluppo dell’architettura, ad esempio:
+
+* approcci top-down e bottom-up alla progettazione, vedi <<gharbietal>>, <<starke>> (R1)
+* sviluppo architetturale view-based, vedi <<rozanskiwoods>>, <<kruchten95>> (R1)
+* Domain-Driven Design, vedi <<evans>> (R3)
+* architettura evolutiva, vedi <<ford>> (R3)
+* analisi globale, vedi <<hofmeister>> (R3)
+* progettazione model-based (R3)
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 33cde403 | vocab: a874a25a | reviewed: no
 [[LG-03-03]]

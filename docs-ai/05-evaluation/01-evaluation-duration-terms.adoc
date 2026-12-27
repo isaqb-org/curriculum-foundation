@@ -35,6 +35,24 @@ Al comprender diversos métodos de análisis, como las pruebas de aceptación, l
 Análisis de la arquitectura; Identificación de riesgos; Métodos de análisis de la calidad; Escenarios; Análisis basado en escenarios; Métricas; Análisis asistido por herramientas
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 4d93aac3 | vocab: 91b44119 | reviewed: no
+== Analisi e valutazione delle architetture software
+
+|===
+| Durata: 60 min. | Esercizi: 30 min.
+|===
+
+=== Obiettivo
+Lo scopo di questa sezione è fornire agli architetti software le competenze e le conoscenze necessarie per eseguire efficacemente l’analisi architetturale.
+Imparano a identificare i rischi, a valutare la conformità alle decisioni architetturali e a valutare la qualità complessiva di un sistema sulla base della sua progettazione e implementazione.
+Comprendendo i vari metodi di analisi, quali il testing di accettazione, le metriche architetturali, l’analisi basata su scenari e l’analisi costi-benefici, gli architetti possono garantire che un’architettura software soddisfi i requisiti degli stakeholder e sia allineata alla progettazione prevista.
+
+=== Termini rilevanti
+
+Analisi architetturale; Identificazione dei rischi; Metodi di analisi della qualità; Scenari; Analisi basata su scenari; Metriche; Analisi supportata da strumenti
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 4d93aac3 | vocab: a874a25a | reviewed: no
 == Análise e avaliação de arquiteturas de software

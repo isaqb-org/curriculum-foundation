@@ -21,6 +21,17 @@ Esta sección no es relevante para el examen.
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai | en-hash: efd5c3d4 | vocab: 3a6ac02e | reviewed: no
+== Esempi di architetture software
+|===
+| Durata: 90 min. | Esercizi: nessuno
+|===
+
+Questa sezione non è rilevante per l'esame.
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: efd5c3d4 | vocab: a874a25a | reviewed: no
 == Exemplos de arquiteturas de software

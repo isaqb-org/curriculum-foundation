@@ -48,6 +48,30 @@ Los arquitectos de software comprenden las dependencias y el acoplamiento entre 
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 21ae60eb | vocab: 91b44119 | reviewed: no
+[[LG-03-06]]
+==== OA 03-06 [ex OA 2-7]: Gestire le dipendenze tra building blocks (elementi costitutivi) (R1)
+
+Gli architetti software comprendono le dipendenze e l’accoppiamento tra gli elementi costitutivi e sono in grado di usarli in modo mirato. Essi:
+
+* conoscono e comprendono i diversi tipi di dipendenze degli elementi costitutivi (ad es. accoppiamento tramite uso/delega, messaging/eventi, composizione, creazione, ereditarietà, accoppiamento temporale, accoppiamento tramite dati, tipi di dati o hardware)
+* comprendono in che modo le dipendenze aumentano l’accoppiamento
+* sono in grado di distinguere almeno le seguenti categorie di accoppiamento:
+** accoppiamento statico e dinamico
+** accoppiamento efferente e afferente
+* sanno che rinunciare alle dipendenze statiche a favore di quelle dinamiche non riduce necessariamente l’accoppiamento sottostante
+* sono in grado di identificare l’accoppiamento e valutarne le conseguenze
+* sono in grado di prendere decisioni motivate sul fatto che una dipendenza sia appropriata o vada rimossa alla luce dei requisiti e dei vincoli
+* conoscono e sanno applicare le possibilità per ridurre o eliminare l’accoppiamento, ad esempio:
+** pattern
+// (refer to <<LG-2-5, LG 2-5>>)
+** principi fondamentali di progettazione
+// (refer to <<LG-2-6, LG 2-6>>)
+** esternalizzazione delle dipendenze, ovvero la definizione di dipendenze concrete al momento dell’installazione o in fase di runtime, ad esempio usando {glossary_url}dependency-injection[Dependency Injection] (R3) (vedi anche <<LG-03-08>>).
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 21ae60eb | vocab: a874a25a | reviewed: no
 [[LG-03-06]]

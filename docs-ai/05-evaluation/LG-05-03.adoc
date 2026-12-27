@@ -17,6 +17,15 @@ Los arquitectos de software son capaces de evaluar si la implementación del sis
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai | en-hash: 6a7857d1 | vocab: 3a6ac02e | reviewed: no
+[[LG-05-03]]
+==== OA 05-03: Valutare la conformità alle decisioni architetturali (R2)
+
+Gli architetti software sono in grado di valutare se l’implementazione del sistema sia in linea con la progettazione architetturale e le decisioni architetturali, utilizzando metodi quali revisioni del codice e dell’architettura o analisi supportate da strumenti.
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 6a7857d1 | vocab: a874a25a | reviewed: no
 [[LG-05-03]]

@@ -35,6 +35,24 @@ Deben adaptar su contribución al desarrollo del sistema en función del context
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 584116b6 | vocab: 91b44119 | reviewed: no
+[[LG-01-06]]
+==== OA 01-06: Mettere in relazione il ruolo degli architetti software con altri stakeholder (R1)
+Gli architetti software sono in grado di spiegare il proprio ruolo.
+Essi dovrebbero adattare il proprio contributo allo sviluppo del sistema a seconda del contesto specifico e in relazione agli altri stakeholder e alle unità organizzative, in particolare a:
+
+* product management e product owner
+* project manager
+* requirements engineer (requirements analyst o business analyst, requirements manager, system analyst, business owner, subject-matter expert, ecc.)
+* sviluppatori
+* quality assurance e tester
+* IT operator e administrator (si applica principalmente agli ambienti di produzione o ai data center per i sistemi informativi),
+* sviluppatori hardware e architetti di sistema (si applica principalmente ai sistemi embedded e relativi all'hardware)
+* enterprise architect e membri dell'architecture board
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 584116b6 | vocab: a874a25a | reviewed: no
 [[LG-01-06]]

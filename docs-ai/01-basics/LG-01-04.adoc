@@ -47,6 +47,30 @@ Deben reconocer de forma independiente la necesidad de iteraciones en todas las 
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: e5648b66 | vocab: 91b44119 | reviewed: no
+[[LG-01-04]]
+==== OA 01-04: Comprendere attività e responsabilità degli architetti software (R1)
+
+Gli architetti software sono responsabili del soddisfacimento dei requisiti e della progettazione architetturale di una soluzione.
+A seconda dell’approccio effettivo o del modello di processo usato, devono allineare questa responsabilità con la responsabilità complessiva del progetto del project management o di altri ruoli.
+
+Attività e responsabilità degli architetti software:
+
+* chiarire e vagliare i requisiti e i vincoli.
+Coordinare e concordare eventuali affinamenti necessari con gli stakeholder corrispondenti.
+* decidere come scomporre il sistema in elementi costitutivi, determinando al contempo le dipendenze e le interfacce tra gli elementi stessi
+* prendere decisioni sui cross-cutting concerns (ad esempio persistenza, comunicazione, GUI)
+* comunicare e documentare l’architettura software sulla base di viste, pattern architetturali, cross-cutting concerns e aspetti tecnici
+* accompagnare la realizzazione e l’implementazione dell’architettura; integrare nell’architettura, se necessario, il feedback degli stakeholder rilevanti; verificare e garantire la coerenza tra il codice sorgente e l’architettura software
+* analizzare e valutare l’architettura software, in particolare per quanto riguarda i rischi legati al soddisfacimento dei requisiti.
+//Refer to <<LG-4-3>> and <<LG-4-4>>,
+* identificare, evidenziare e giustificare le conseguenze delle decisioni architetturali nei confronti degli altri stakeholder
+
+Dovrebbero riconoscere autonomamente la necessità di iterazioni in tutte le attività e indicare le possibilità di un feedback appropriato e di rilevanza adeguata.
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: e5648b66 | vocab: a874a25a | reviewed: no
 [[LG-01-04]]

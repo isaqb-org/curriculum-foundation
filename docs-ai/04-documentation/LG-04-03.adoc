@@ -43,6 +43,28 @@ Los arquitectos de software conocen notaciones alternativas a los diagramas UML,
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: f4b89e14 | vocab: 91b44119 | reviewed: no
+[[LG-04-03]]
+==== OA 04-03 [ex OA 3-3]: Spiegare e applicare notazioni/modelli per descrivere l'architettura software (R2-R3)
+
+Gli architetti software conoscono almeno i seguenti diagrammi UML per descrivere le viste architetturali:
+
+* class, package, component (tutti R2) e composite-structure diagram (R3)
+* deployment diagram (R2)
+* sequence e activity diagram (R2)
+* state machine diagram (R3)
+
+Gli architetti software conoscono notazioni alternative ai diagrammi UML, ad esempio: (R3)
+
+* ArchiMate
+* SysML
+* C4, vedi <<brownc4>>
+* Entity-Relationship diagram, vedi <<erd>>
+* per le viste di runtime, ad esempio flow chart, elenchi numerati o Business Process Modelling Notation (BPMN).
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: f4b89e14 | vocab: a874a25a | reviewed: no
 [[LG-04-03]]

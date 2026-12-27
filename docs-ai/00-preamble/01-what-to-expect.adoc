@@ -65,8 +65,41 @@ Además, estas formaciones abarcan:
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: b075d463 | vocab: 91b44119 | reviewed: no
+=== Cosa contiene questo piano di studio
+Il presente piano di studio per la certificazione «Certified Professional for Software Architecture – Foundation Level» (CPSA-F) delinea gli obiettivi di apprendimento essenziali che devono essere acquisiti per ricoprire il ruolo di architetto software.
+
+Il corso ha una struttura basata sulle attività e sulle responsabilità fondamentali dell’architettura software intesa come ruolo:
+
+* Chiarire requisiti e vincoli degli stakeholder
+* Progettare e sviluppare architetture software, prendendo così decisioni strutturali e concettuali
+* Comunicare e documentare l’architettura per i vari stakeholder
+* Analizzare e valutare le architetture software
+
+
+=== Cosa trasmette una formazione di livello Foundation?
+I corsi di formazione per la certificazione «Certified Professional for Software Architecture – Foundation Level» (CPSA-F) forniranno ai partecipanti le conoscenze e le competenze necessarie per progettare, specificare e documentare un’architettura software adeguata a soddisfare i rispettivi requisiti per sistemi di piccole e medie dimensioni.
+Sulla base della propria esperienza pratica individuale e delle competenze già acquisite, i partecipanti impareranno a formulare decisioni architetturali partendo da una visione del sistema esistente e da requisiti adeguatamente dettagliati.
+I corsi di formazione CPSA-F insegnano metodi e principi per la progettazione, la documentazione e la valutazione delle architetture software, indipendentemente dagli specifici processi di sviluppo.
+
+L’attenzione è rivolta alla formazione e all’addestramento delle seguenti competenze:
+
+*	discutere e conciliare le decisioni architetturali fondamentali con gli stakeholder provenienti dai settori dei requisiti, del management, dello sviluppo, dell'operatività e dei test
+*	comprendere le attività essenziali dell’architettura software e metterle in pratica per sistemi di piccole e medie dimensioni
+*	documentare e comunicare le architetture software sulla base di viste architetturali, pattern architetturali e concetti tecnici.
+
+Inoltre, tali corsi di formazione trattano:
+
+* il termine «architettura software» e il suo significato
+* le attività e le responsabilità degli architetti software
+* i ruoli degli architetti software all’interno dei progetti di sviluppo
+* metodi e tecniche all’avanguardia per lo sviluppo di architetture software.
+
+// end::IT[]
+
 // tag::PT[]
-// translation: ai | en-hash: b075d463 | vocab: a874a25a | reviewed: no
+// translation: ai-edited | en-hash: b075d463 | vocab: a874a25a | reviewed: no
 === O que este programa contém
 Este programa para o Certified Professional for Software Architecture – Foundation Level (CPSA-F) descreve os objetivos de aprendizagem essenciais que devem ser dominados para assumir o papel de arquiteto de software.
 

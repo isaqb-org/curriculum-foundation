@@ -27,6 +27,20 @@ Los arquitectos de software conocen y comprenden las similitudes de muchas defin
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai | en-hash: 4778a131 | vocab: 3a6ac02e | reviewed: no
+[[LG-01-01]]
+==== OA 01-01: Comprendere le definizioni di architettura software (R1)
+
+Gli architetti software conoscono e comprendono gli elementi comuni presenti in molte definizioni di architettura software:
+
+* {glossary_url}building-block[componenti/elementi costitutivi] dotati di interfacce e relazioni
+* «elemento costitutivo» come termine generale, «componente» come forma specifica degli stessi
+* strutture, {glossary_url}cross-cutting-concern[cross-cutting concerns], principi
+* decisioni architetturali e le loro conseguenze sull’intero sistema e sul suo ciclo di vita
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 4778a131 | vocab: a874a25a | reviewed: no
 [[LG-01-01]]

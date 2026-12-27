@@ -82,6 +82,47 @@ Los arquitectos pueden utilizar las preocupaciones de las partes interesadas par
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: d9bf59e0 | vocab: 91b44119 | reviewed: no
+[[LG-02-01]]
+==== OA 02-01: Comprendere le esigenze degli stakeholder (R1,R3)
+
+Gli architetti sono in grado di identificare gli stakeholder e le loro esigenze, nonché il loro impatto sull’architettura software o sul processo di progettazione e sviluppo. (R1)
+
+Esempi di stakeholder ed esigenze (R3):
+
+|===
+|Stakeholder |Esigenza degli stakeholder
+
+| product management e product owner
+| ad es., il tempo necessario per l’implementazione dei requisiti
+
+| sviluppatori
+| ad esempio, componenti e interfacce da implementare, protocolli, requisiti tecnici e vincoli
+
+| requirements engineer, product owner, business analyst
+| ad es., il soddisfacimento dei requisiti
+
+| project manager
+| ad esempio, i tempi e il budget necessari per l’implementazione, i rischi associati all’approccio architetturale scelto
+
+| quality assurance e tester
+| ad es., testing isolato dei componenti
+
+| operation
+| ad esempio, i requisiti infrastrutturali relativi all'operatività del sistema
+
+|===
+
+Gli architetti software sono in grado di identificare potenziali conflitti tra obiettivi di breve termine e obiettivi di lungo termine (ad esempio, obiettivi di business e di progetto rispetto a obiettivi di architettura e di manutenibilità).
+Comprendono che è necessario coinvolgere gli stakeholder rilevanti per risolvere tali conflitti. (R1)
+
+Gli architetti comprendono che non tutte le esigenze degli stakeholder possono o saranno tradotte in requisiti, ma devono comunque essere prese in considerazione. (R3)
+
+Gli architetti possono usare le esigenze degli stakeholder per individuare requisiti mancanti o in conflitto e/o per convalidare i requisiti e i vincoli relativi all’architettura, ad esempio nel corso di interviste con gli stakeholder. (R3)
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: d9bf59e0 | vocab: a874a25a | reviewed: no
 [[LG-02-01]]

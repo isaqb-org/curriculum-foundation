@@ -81,6 +81,47 @@ Algunos de ellos se utilizan en las descripciones de los objetivos de aprendizaj
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai | en-hash: 02cb6499 | vocab: 3a6ac02e | reviewed: no
+=== Obiettivi di apprendimento e importanza per l'esame
+La struttura dei capitoli del piano di studio segue una serie di obiettivi di apprendimento ordinati per priorità.
+Per ciascun obiettivo di apprendimento, viene chiaramente indicata l’importanza per l’esame di tale obiettivo o dei suoi sotto elementi (tramite la classificazione R1, R2, R3; si veda la tabella sottostante).
+Ogni obiettivo di apprendimento descrive i contenuti da insegnare, compresi i termini e i concetti chiave.
+
+Per quanto riguarda l'importanza per l'esame, in questo piano di studio vengono usate le seguenti categorie:
+
+
+[cols="1,2,6,2",options="header"]
+|===
+| ID
+| Categoria dell'obiettivo di apprendimento
+| Significato
+| Importanza per l'esame
+
+| R1
+| Essere in grado di
+| Si tratta dei contenuti che i partecipanti dovranno essere in grado di mettere in pratica in modo autonomo al termine del corso. Nell’ambito del corso, tali contenuti saranno affrontati attraverso esercizi e discussioni.
+| I contenuti *saranno* parte dell’esame.
+
+| R2
+| Comprendere
+| Questi sono i contenuti che i partecipanti sono tenuti a comprendere in linea di principio.
+Normalmente non costituiranno l’obiettivo principale degli esercizi durante la formazione.
+| I contenuti *possono essere* parte dell'esame.
+
+| R3
+| Conoscere
+| Questi contenuti (termini, concetti, metodi, pratiche o simili) possono favorire la comprensione e stimolare l’interesse per l’argomento.
+Se necessario, potranno essere trattati durante la formazione.
+| I contenuti *non sono* parte dell'esame.
+|===
+
+Se necessario, gli obiettivi di apprendimento includono riferimenti a letture aggiuntive, standard o altre fonti.
+Le sezioni «Termini e concetti» di ciascun capitolo elencano i termini associati ai contenuti del capitolo.
+Alcuni di essi sono usati nelle descrizioni degli obiettivi di apprendimento.
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 02cb6499 | vocab: a874a25a | reviewed: no
 === Objetivos de aprendizagem e relevância para o exame

@@ -31,6 +31,22 @@ Los arquitectos de software pueden justificar los siguientes objetivos y benefic
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai | en-hash: 80a97a60 | vocab: 3a6ac02e | reviewed: no
+[[LG-01-02]]
+==== OA 01-02: Comprendere e spiegare obiettivi e benefici dell'architettura software (R1)
+
+Gli architetti software possono giustificare i seguenti obiettivi e benefici essenziali dell’architettura software:
+
+* supportare la progettazione, l’implementazione, la manutenzione e l’operatività dei sistemi
+* soddisfare i requisiti funzionali o garantire che possano essere soddisfatti
+* soddisfare requisiti quali affidabilità, manutenibilità, modificabilità, sicurezza, efficienza energetica ecc.
+* garantire che le strutture e i concetti del sistema siano compresi da tutti {glossary_url}stakeholder[gli stakeholder] rilevanti
+* ridurre sistematicamente la complessità
+* specificare linee guida architetturalmente rilevanti per l’implementazione e l’operatività
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 80a97a60 | vocab: a874a25a | reviewed: no
 [[LG-01-02]]

@@ -15,6 +15,14 @@ Se espera que los arquitectos de software reconozcan y comprendan la correlació
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai | en-hash: 2d8925fa | vocab: 3a6ac02e | reviewed: no
+[[LG-06-01]]
+==== OA 06-01 [ex OA 5-1]: Conoscere la relazione tra requisiti, vincoli e soluzioni (R3)
+Gli architetti software devono essere in grado di riconoscere e comprendere la correlazione tra requisiti e vincoli, e le soluzioni adottate, usando almeno un esempio.
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 2d8925fa | vocab: a874a25a | reviewed: no
 [[LG-06-01]]

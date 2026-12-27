@@ -27,6 +27,20 @@ Los arquitectos de software comprenden que existen diferentes razones posibles p
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: defc1ca6 | vocab: 91b44119 | reviewed: no
+[[LG-05-01]]
+==== OA 05-01: Conoscere le ragioni dell'analisi architetturale (R1)
+
+Gli architetti software comprendono che esistono diverse ragioni possibili per eseguire l’analisi architetturale, ad esempio:
+
+* identificare i rischi e i possibili miglioramenti nella progettazione architetturale (prima, durante o dopo l’implementazione)
+* determinare se la progettazione architetturale soddisfa, o soddisferà, i requisiti
+* valutare la conformità dell’implementazione alle decisioni architetturali e alla progettazione architetturale
+* verificare che le esigenze architetturalmente rilevanti degli stakeholder siano state prese in considerazione
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: defc1ca6 | vocab: a874a25a | reviewed: no
 [[LG-05-01]]

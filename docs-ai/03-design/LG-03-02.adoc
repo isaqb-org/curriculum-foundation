@@ -37,6 +37,25 @@ Los arquitectos de software son capaces de:
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai | en-hash: eba0c5f2 | vocab: 3a6ac02e | reviewed: no
+[[LG-03-02]]
+==== OA 03-02 [ex OA 2-2]: Progettare architetture software (R1)
+
+Gli architetti software sono in grado di:
+
+* progettare, comunicare e documentare in modo appropriato le architetture software sulla base di requisiti funzionali e di qualità noti per sistemi software che non sono né safety-critical né business-critical
+* prendere decisioni strutturali relative alla decomposizione del sistema e alla struttura degli elementi costitutivi, definendo così le dipendenze tra gli elementi costitutivi (vedi <<LG-03-06>>)
+* riconoscere e giustificare le interdipendenze e i trade-off tra {glossary_url}architectural-decision[le decisioni architetturali];
+* spiegare i termini {glossary_url}blackbox[black-box] e {glossary_url}whitebox[white-box] e applicarli in modo mirato
+* applicare l'affinamento graduale e la specifica degli elementi costitutivi
+* progettare le viste architetturali, in particolare la vista degli elementi costitutivi, la vista di runtime e la vista di deployment (vedi <<LG-04-05>>)
+* spiegare le conseguenze delle decisioni sul codice sorgente corrispondente
+* distinguere gli elementi tecnici da quelli relativi al dominio nelle architetture e giustificare tali decisioni
+* identificare i rischi legati alle decisioni architetturali.
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: eba0c5f2 | vocab: a874a25a | reviewed: no
 [[LG-03-02]]

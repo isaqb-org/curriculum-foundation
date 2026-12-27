@@ -51,6 +51,32 @@ Los arquitectos de software pueden explicar que:
 Entienden que un único requisito puede estar relacionado con varias cualidades.
 // end::ES[]
 
+// tag::IT[]
+// translation: ai | en-hash: d464f0ce | vocab: 3a6ac02e | reviewed: no
+[[LG-02-03]]
+==== OA 02-03 [ex OA 4-1]: Comprendere e spiegare le qualità di un sistema software (R1)
+
+Gli architetti software sanno che il termine «qualità» viene usato in modo diverso a seconda dei contesti:
+
+* riferendosi all’«eccellenza» nel contesto del quality management, e
+* riferendosi a una «proprietà specifica (di un sistema software)» in altri casi.
+
+Questo obiettivo di apprendimento si riferisce a quest’ultimo aspetto.
+
+Gli architetti software sono in grado di spiegare che:
+
+* esistono diverse tassonomie di categorizzazione delle qualità dei sistemi software
+* alcune categorizzazioni distinguono tra funzionalità e qualità, ad esempio l’IREB <<IREBFoundation>>
+* l’architettura software può influire sulle qualità di un sistema software,
+* l’influenza su una qualità può ripercuotersi su altre, rendendo necessari trade-off, quali:
+** configurabilità contro affidabilità
+** consumo di memoria contro efficienza prestazionale
+** sicurezza contro usabilità
+** flessibilità a runtime contro manutenibilità.
+
+Comprendono che un singolo requisito possa riguardare diverse qualità.
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: d464f0ce | vocab: a874a25a | reviewed: no
 [[LG-02-03]]

@@ -1,4 +1,4 @@
-// Main document of the AI-supported translations (ES, PT).
+// Main document of the AI-supported translations (ES, IT, PT).
 // Concept: documentation/translation/translation-concept.adoc
 //
 // Counterpart of docs/curriculum-foundation.adoc, maintained by hand.
@@ -10,6 +10,11 @@ include::config/setup.adoc[]
 
 ifeval::["{language}" == "ES"]
 = Programa de Estudio depass:q[<br><br>]Certified Professional forpass:q[<br>]Software Architecture (CPSA)^(R)^pass:q[<br><br>]: *Foundation Level*pass:q[<br><br>]_Traducción asistida por IA_
+:toc: left
+endif::[]
+
+ifeval::["{language}" == "IT"]
+= Piano di Studiopass:q[<br><br>]Certified Professional forpass:q[<br>]Software Architecture (CPSA)^(R)^pass:q[<br><br>]: *Foundation Level*pass:q[<br><br>]_Traduzione assistita dall'IA_
 :toc: left
 endif::[]
 

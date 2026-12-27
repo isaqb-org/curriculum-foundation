@@ -65,6 +65,39 @@ factores de influencia
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 372143a0 | vocab: 91b44119 | reviewed: no
+== Concetti fondamentali dell'architettura software
+
+|===
+| Durata: 120 min. | Esercizi: nessuno
+|===
+
+
+=== Obiettivo
+Lo scopo di questa sezione è fornire ai partecipanti alla formazione una comprensione di base dei termini e dei concetti chiave dell’architettura software.
+Acquisiscono familiarità con le varie definizioni e i loro elementi comuni, comprendono gli obiettivi e i benefici fondamentali dell’architettura software e sono in grado di comunicarli agli altri stakeholder.
+Inoltre, saranno in grado di nominare e spiegare le attività e le responsabilità più importanti degli architetti software.
+Inoltre, la sezione approfondisce il ruolo degli architetti software nel contesto architetturale più ampio e le loro interazioni con gli altri stakeholder, preparando i partecipanti a contribuire efficacemente a diversi progetti di sviluppo software.
+
+=== Termini rilevanti
+{glossary_url}software-architecture[Architettura software];
+domini di architettura; {glossary_url}structure[struttura];
+{glossary_url}building-block[elementi costitutivi];
+{glossary_url}component[componenti];
+{glossary_url}interface[interfacce];
+{glossary_url}relationship[relazioni];
+{glossary_url}cross-cutting-concern[cross-cutting concerns];
+benefici dell’architettura software;
+architetti software e le loro responsabilità;
+attività e competenze richieste;
+stakeholder e le loro esigenze;
+requisiti;
+{glossary_url}constraint[vincoli];
+fattori di influenza
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 372143a0 | vocab: a874a25a | reviewed: no
 == Conceitos básicos de arquitetura de software

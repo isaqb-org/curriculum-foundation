@@ -89,6 +89,51 @@ Los arquitectos de software son capaces de describir cómo esos factores pueden 
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 6b981acf | vocab: 91b44119 | reviewed: no
+[[LG-02-02]]
+==== OA 02-02 [ex OA 2-3]: Chiarire e considerare requisiti e vincoli (R1-R3)
+
+Gli architetti software comprendono che sia i requisiti che i vincoli possono avere un impatto sull’architettura e sul lavoro architetturale (R2).
+Sono in grado di chiarire i requisiti e i vincoli e di tenerne conto nel processo di progettazione e sviluppo dell’architettura.
+Comprendono che le loro decisioni possono introdurre nuovi requisiti o rendere necessarie modifiche ai requisiti esistenti.
+
+
+Dovrebbero riconoscere e tenere conto dell’impatto di:
+
+* requisiti relativi al prodotto quali (R1)
+** requisiti funzionali
+** {glossary_url}quality-requirement[requisiti di qualità]
+
+* vincoli tecnologici quali
+** infrastruttura hardware e software esistente o pianificata (R1)
+** vincoli tecnologici relativi alle strutture di dati e alle interfacce (R2)
+** architetture di riferimento, librerie, componenti e framework (R1)
+** linguaggi di programmazione (R2)
+
+* vincoli organizzativi quali
+** struttura organizzativa dei team di sviluppo e del cliente (R1), in particolare la legge di Conway (R2).
+** cultura aziendale e di team (R3)
+** partnership e accordi di cooperazione (R2)
+** standard, linee guida e modelli di processo (ad es. processi di approvazione e di release) (R2)
+** risorse disponibili quali budget, tempo e personale (R1)
+** disponibilità, insieme delle competenze e coinvolgimento del personale (R1)
+
+* vincoli normativi quali (R2)
+** vincoli legali locali e internazionali
+** questioni relative ai contratti e alla responsabilità
+** normative in materia di protezione dei dati e privacy
+** questioni di conformità o obblighi di prova
+
+* tendenze quali (R3)
+** trend di mercato
+** trend tecnologici (ad es. cloud, Microservices, container, IA generativa o LLM)
+** trend metodologici (ad es. Agile)
+
+Gli architetti software sono in grado di descrivere in che modo tali fattori possano influenzare le decisioni architetturali e di approfondire le conseguenze di un cambiamento dei fattori di influenza, fornendo esempi per alcuni di essi (R2).
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 6b981acf | vocab: a874a25a | reviewed: no
 [[LG-02-02]]

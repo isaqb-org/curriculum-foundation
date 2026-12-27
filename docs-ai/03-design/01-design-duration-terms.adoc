@@ -66,6 +66,39 @@ diseño guiado por el dominio
 
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 2ddb697b | vocab: 91b44119 | reviewed: no
+== Progettazione e sviluppo delle architetture software
+
+|===
+| Durata: 270 min. | Esercizi: 90 min.
+|===
+
+=== Obiettivo
+Questa sezione mira a consentire ai partecipanti di prendere decisioni architetturali in modo da soddisfare i requisiti degli stakeholder, rispettando al contempo i vincoli imposti dal contesto del sistema.
+Impareranno a sviluppare progetti architetturali, a prendere decisioni informate sulla decomposizione del sistema e a definire le dipendenze tra gli elementi costitutivi.
+A tal fine, imparano ad applicare approcci di base ed euristiche nello sviluppo dell’architettura.
+Riconoscono l’importanza dei principi di progettazione e dei pattern di soluzione e sono in grado di applicarli.
+Inoltre, questa sezione affronta la gestione dei cross-cutting concerns, i principi del deployment del software e le sfide dei sistemi distribuiti.
+
+=== Termini rilevanti
+Progettazione; approccio alla progettazione; {glossary_url}architectural-decision[decisione architetturale]; viste;
+{glossary_url}interface[interfacce];
+concetti tecnici e {glossary_url}cross-cutting-concern[cross-cutting concerns];
+pattern architetturale;
+pattern di progettazione;
+linguaggi di pattern;
+principi di progettazione;
+dipendenza;
+accoppiamento;
+coesione;
+approcci top-down e bottom-up;
+progettazione model-based;
+progettazione iterativa;
+Domain-Driven Design
+
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 2ddb697b | vocab: a874a25a | reviewed: no
 == Projeto e desenvolvimento de arquiteturas de software

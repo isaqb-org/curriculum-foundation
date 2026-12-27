@@ -33,6 +33,23 @@ Los arquitectos de software son capaces de utilizar las siguientes vistas arquit
 Se pueden utilizar vistas adicionales según sea necesario para abordar otras preocupaciones y requisitos de las partes interesadas, como la seguridad funcional, la vista de información, la vista operativa o la vista de la interfaz de usuario (R3).
 // end::ES[]
 
+// tag::IT[]
+// translation: ai-edited | en-hash: 664d76ab | vocab: 91b44119 | reviewed: no
+[[LG-04-05]]
+==== OA 04-05 [ex OA 3-4]: Spiegare e applicare le viste architetturali (R1)
+Gli architetti software sono in grado di usare le seguenti viste architetturali:
+
+* vista di contesto
+  ** contiene le interfacce esterne dei sistemi
+  ** se opportuno, differenziata in contesto di business e contesto tecnico
+
+* vista degli elementi costitutivi o dei componenti (composizione degli elementi costitutivi del software)
+* vista di runtime (vista dinamica, interazione tra gli elementi costitutivi del software durante l’esecuzione, state machine)
+* vista di deployment (infrastruttura hardware e tecnica, nonché la mappatura degli elementi costitutivi del software sull’infrastruttura)
+
+Se necessario, si possono usare ulteriori viste per rispondere a ulteriori esigenze e requisiti degli stakeholder, quali la safety funzionale, la vista delle informazioni, la vista operativa o la vista dell'interfaccia utente (R3).
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 664d76ab | vocab: a874a25a | reviewed: no
 [[LG-04-05]]

@@ -38,6 +38,25 @@ Además, los arquitectos de software están familiarizados con otros dominios ar
 Estos dominios de arquitectura no constituyen el enfoque temático de CPSA-F.
 // end::ES[]
 
+// tag::IT[]
+// translation: ai | en-hash: 29d3fd6a | vocab: 3a6ac02e | reviewed: no
+[[LG-01-05]]
+==== OA 01-05 [ex OA 1-9]: Distinzione tra architettura software e altri domini di architettura (R3)
+
+Il livello Foundation Level del CPSA dell’iSAQB si concentra sulle strutture e sui concetti dei singoli sistemi software.
+
+Inoltre, gli architetti software hanno familiarità con altri domini di architettura, ad esempio:
+
+* architettura IT aziendale: struttura degli scenari applicativi
+* architettura di business e di processo: struttura, tra l’altro, dei processi di business
+* architettura dell'informazione: struttura e uso trasversale delle informazioni e dei dati tra i sistemi
+* architettura infrastrutturale o tecnologica: struttura dell’infrastruttura tecnica, dell’hardware, delle reti, ecc.
+* architettura del processore o dell’hardware (per i sistemi relativi all'hardware)
+* architettura di sistema (può assumere significati diversi, a seconda della definizione di «sistema»)
+
+Questi domini di architettura non costituiscono il fulcro contenutistico del CPSA-F.
+// end::IT[]
+
 // tag::PT[]
 // translation: ai | en-hash: 29d3fd6a | vocab: a874a25a | reviewed: no
 [[LG-01-05]]
