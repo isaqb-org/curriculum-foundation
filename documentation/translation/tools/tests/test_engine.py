@@ -314,6 +314,12 @@ class TranslateBlockTest(unittest.TestCase):
 
         self.assertEqual(["Los arquitectos deciden.", "* TCP para las conexiones"], result)
 
+    def test_first_letter_stays_for_a_name_with_capitals_inside(self):
+        result, _ = translate(["* domain-driven design, see the book"],
+                              known={"domain-driven design, see the book": "Domain-Driven Design, vedi il libro"})
+
+        self.assertEqual(["* Domain-Driven Design, vedi il libro"], result)
+
     def test_first_letter_inside_a_link_follows_the_english_text(self):
         result, _ = translate(["{glossary_url}component[components];"],
                               known={'<g id="1">components</g>;': '<g id="1">Componentes</g>;'})
@@ -332,6 +338,22 @@ class TranslateBlockTest(unittest.TestCase):
                                   vocab=dict(VOCAB, previously="antes"))
 
         self.assertEqual(2, len(translator.sent))
+
+    def test_longer_note_takes_the_word_before_the_abbreviation_from_the_vocabulary(self):
+        sent, _ = te.protect("previously LG 4-3 and 4-4", "OA")
+        result, _ = translate(["==== LG 05-02 [previously LG 4-3 and 4-4]: Analyze (R1)"],
+                              vocab=dict(VOCAB, previously="antes"),
+                              known={sent: sent.replace("previously", "con anterioridad").replace(" and ", " y ")})
+
+        self.assertEqual(["==== OA 05-02 [antes OA 4-3 y 4-4]: ES:Analyze (R1)"], result)
+
+    def test_longer_note_without_vocabulary_entry_stays_as_translated(self):
+        sent, _ = te.protect("previous LG 4-3 and 4-4", "OA")
+        result, _ = translate(["==== LG 05-02 [previous LG 4-3 and 4-4]: Analyze (R1)"],
+                              vocab=dict(VOCAB, previously="antes"),
+                              known={sent: sent.replace("previous", "anterior").replace(" and ", " y ")})
+
+        self.assertEqual(["==== OA 05-02 [anterior OA 4-3 y 4-4]: ES:Analyze (R1)"], result)
 
 
 class CountTest(unittest.TestCase):

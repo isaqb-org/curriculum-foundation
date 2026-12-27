@@ -174,6 +174,35 @@ class HumanGoalsTest(unittest.TestCase):
     def test_goals_of_another_abbreviation_are_not_found(self):
         self.assertEqual({}, te.human_goals(HUMAN_TEXT, "LZ", "Referenzen"))
 
+    def test_list_of_learning_goals_without_bullets_is_not_taken_for_the_goals(self):
+        text = "\n".join([
+            "Indice degli obiettivi di apprendimento",
+            "OA 01-01: Comprendere le definizioni (R1)",
+            "OA 01-02 [ex OA 1-9]: Spiegare i benefici dell'architettura software per lo sviluppo",
+            "(R1)",
+            "OA 01-03: Conoscere gli impatti (R3)",
+            "",
+            "Introduzione",
+            "Questo piano di studio include gli obiettivi di apprendimento.",
+            "",
+            "OA 01-01: Comprendere le definizioni (R1)",
+            "Gli architetti conoscono le definizioni.",
+            "OA 01-02 [ex OA 1-9]: Spiegare i benefici dell'architettura software per lo sviluppo",
+            "(R1)",
+            "Gli architetti spiegano i benefici.",
+            "OA 01-03: Conoscere gli impatti (R3)",
+            "Gli architetti conoscono gli impatti.",
+        ])
+
+        goals = te.human_goals(text, "OA", "Riferimenti")
+
+        self.assertEqual({
+            (1, 1): "OA 01-01: Comprendere le definizioni (R1) Gli architetti conoscono le definizioni.",
+            (1, 2): "OA 01-02 [ex OA 1-9]: Spiegare i benefici dell'architettura software per lo sviluppo (R1) "
+                    "Gli architetti spiegano i benefici.",
+            (1, 3): "OA 01-03: Conoscere gli impatti (R3) Gli architetti conoscono gli impatti.",
+        }, goals)
+
 
 class MatchGoalsTest(unittest.TestCase):
     AI = [

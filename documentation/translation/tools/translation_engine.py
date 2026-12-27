@@ -156,15 +156,18 @@ def restore(xml, slots):
 
 
 FIRST_LETTER = re.compile(r"^((?:\s|<[^>]*>)*)([^\W\d_])([^\W\d_]?)")
+FIRST_WORD = re.compile(r"[^\s<]*")
 
 
 def follow_case(source_xml, answer_xml):
     """Lower case for the first letter of a translation whose English text starts in lower case.
 
-    DeepL capitalizes some list items and link texts and leaves others. An acronym stays.
+    DeepL capitalizes some list items and link texts and leaves others. An acronym stays,
+    and so does a name with capitals inside its first word ("Domain-Driven Design").
     """
     source, answer = FIRST_LETTER.match(source_xml), FIRST_LETTER.match(answer_xml)
-    if source and answer and source.group(2).islower() and answer.group(2).isupper() and not answer.group(3).isupper():
+    if source and answer and source.group(2).islower() and answer.group(2).isupper() \
+            and not any(c.isupper() for c in FIRST_WORD.match(answer_xml[answer.end(2):]).group()):
         return answer_xml[:answer.start(2)] + answer.group(2).lower() + answer_xml[answer.end(2):]
     return answer_xml
 
@@ -178,6 +181,7 @@ LIST_ITEM = re.compile(r"^(\s*(?:\*+|-|\.+)\s+)(.*\S)\s*$")
 LG_HEADING = tl.LG_TITLE
 SENTENCE_END = re.compile(r"[.;:!?)]$")
 NOTE = re.compile(r"^(\w+) LG (\d+-\d+)$")
+LONG_NOTE = re.compile(r"^(\w+) LG \d+-\d+\b.")       # "previously LG 4-3 and 4-4", "previously LG 2-8, new content"
 ABBREVIATION_END = re.compile(r"(?:\bvs|\be\.g|\bi\.e|\bcf)\.$")    # these never end a sentence
 
 
@@ -186,6 +190,7 @@ class Unit:
     """A piece of text that is translated as a whole."""
     text: str
     result: str = None
+    lead: str = None        # word of the vocabulary that starts the translation, see LONG_NOTE
 
 
 @dataclass
@@ -288,6 +293,9 @@ def _prepare(lines, vocabulary, continued=True):
             unit.result = f"{from_vocabulary(note.group(1), lookup)} {abbreviation} {note.group(2)}"
         if unit.result is None and not any(c.isalpha() for c in unit.text):
             unit.result = unit.text           # a number: DeepL would reformat it (1080 -> 1.080)
+        long_note = LONG_NOTE.match(unit.text)
+        if unit.result is None and long_note:
+            unit.lead = from_vocabulary(long_note.group(1), lookup)
     return parsed, units, abbreviation
 
 
@@ -331,6 +339,8 @@ def translate_block(lines, vocabulary, translator, continued=True):
                 raise TranslationError(f"empty translation of {unit.text!r}")
             if "\n" in result or "\r" in result:      # would add lines to the block
                 raise TranslationError(f"line break in the translation of {unit.text!r}")
+            if unit.lead:           # DeepL words the start of a longer note differently in every heading
+                result = re.sub(rf"^.*?(?={re.escape(abbreviation)} \d)", unit.lead + " ", result, count=1)
             unit.result = result
     return [line.render() for line in parsed]
 
@@ -364,15 +374,17 @@ class RunReport:
     remarked: list = field(default_factory=list)     # only the vocabulary fingerprint of the marker changed
     failed: list = field(default_factory=list)       # (file, language, error)
     invalid: list = field(default_factory=list)      # (file, language, problem): invalid marker, not changed
+    corrections_replaced: list = field(default_factory=list)   # translated again, were corrected by hand
     characters: int = 0                              # characters of the texts to send
     stopped: str = None                              # why the run ended early (API failure)
 
 
-def plan(state, reviewed, marker_vocab, vocab, deviates, again=False):
+def plan(state, reviewed, marker_vocab, vocab, deviates, again=False, edited=False):
     """What to do with a translation block: translate, propose, update-marker or keep.
 
     deviates: function, called only if needed: does the block disagree with the vocabulary?
     again: translate a current block again, e.g. after a change of the tools. Never a reviewed one.
+    edited: the block was corrected by hand. It is translated again only when its English text changed.
     """
     if state == "missing":
         return "translate"
@@ -380,6 +392,8 @@ def plan(state, reviewed, marker_vocab, vocab, deviates, again=False):
         return "propose" if state == "stale-reviewed" else "keep"
     if state == "stale":
         return "translate"
+    if edited:
+        return "keep"
     if state == "current" and again:
         return "translate"
     if state == "current" and marker_vocab != vocab:
@@ -408,9 +422,10 @@ def _translate_group(lines, index, language, rel, report, dry_run, again=False):
         report.invalid.append((rel, language.code, block.marker_problem))
         return lines
     marker = block.marker if block else {}
+    edited = marker.get("translation") == tl.EDITED
     action = plan(state, marker.get("reviewed"), marker.get("vocab"), language.fingerprint,
                   lambda: bool(vocabulary_deviations(group.en.lines, tl.translation_text(block),
-                                                     language.terms, language.vocabulary)), again)
+                                                     language.terms, language.vocabulary)), again, edited)
     where = (rel, language.code)
     if action == "keep":
         return lines
@@ -429,6 +444,7 @@ def _translate_group(lines, index, language, rel, report, dry_run, again=False):
     report.characters += characters_to_send(group.en.lines, language.vocabulary)
     if dry_run:
         done.append(where)
+        report.corrections_replaced += [where] if edited else []
         return lines
     try:
         translated = translate_block(group.en.lines, language.vocabulary, language.translator)
@@ -444,6 +460,7 @@ def _translate_group(lines, index, language, rel, report, dry_run, again=False):
     else:
         content = reviewed_text + ["", COMMENT_BLOCK] + PROPOSAL_NOTE + [new_marker] + translated + [COMMENT_BLOCK]
     done.append(where)
+    report.corrections_replaced += [where] if edited else []
     return put_translation(lines, index, language.code, content)
 
 
@@ -533,10 +550,26 @@ def human_goals(text, abbreviation, references_title=None):
 
     start = re.compile(rf"^\s*{re.escape(abbreviation)}\s+(\d+)-(\d+)\s*(?:[\[(][^\])]*[\])])?\s*:")
     chapter = re.compile(r"^\s*(\d+)\.\s+\S")
+    # A list of learning goals at the beginning repeats the headings. Its entries follow each other
+    # directly, at most a wrapped title lies between them, and each goal comes again later:
+    # they are not the goals.
+    lines = [line for line in lines if line.strip()]
+    headings = [(i, tuple(int(n) for n in start.match(line).groups()))
+                for i, line in enumerate(lines) if start.match(line)]
+    last = {number: i for i, number in headings}
+    listed = set()
+    for n, (i, number) in enumerate(headings):
+        next_is_close = n + 1 < len(headings) and headings[n + 1][0] - i <= 2
+        ends_the_list = n > 0 and headings[n - 1][0] in listed and i - headings[n - 1][0] <= 2
+        if last[number] > i and (next_is_close or ends_the_list):
+            listed.add(i)
+
     goals, key = {}, None
-    for line in lines:
-        heading = start.match(line)
-        if heading:
+    for i, line in enumerate(lines):
+        heading = None if i in listed else start.match(line)
+        if i in listed:
+            key = None
+        elif heading:
             key = (int(heading.group(1)), int(heading.group(2)))
             key = None if key in goals else key        # a goal is taken where it occurs first
             if key:
@@ -545,7 +578,7 @@ def human_goals(text, abbreviation, references_title=None):
             next_chapter = chapter.match(line)
             if line.strip() == references_title or (next_chapter and int(next_chapter.group(1)) == key[0] + 1):
                 key = None
-            elif line.strip():
+            else:
                 goals[key].append(re.sub(r"^[•◦▪■○]\s*", "", line.strip()))
     return {key: " ".join(" ".join(parts).split()) for key, parts in goals.items()}
 

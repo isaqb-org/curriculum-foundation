@@ -160,6 +160,39 @@ class TranslateCliTest(unittest.TestCase):
         self.assertGreater(len(self.translate_requests()), sent)
         self.assertIn("1 translated", result.stdout)
 
+    def mark_as_corrected_by_hand(self, en_hash=None):
+        path = self.ai / "01-basics" / "LG-01-01.adoc"
+        text = self.translation().replace("// translation: ai |", f"// translation: {tl.EDITED} |")
+        if en_hash:
+            marker = next(tl.parse_marker(line) for line in text.splitlines() if tl.parse_marker(line))
+            text = text.replace(marker["en-hash"], en_hash)
+        path.write_text(text, encoding="utf-8")
+
+    def test_block_corrected_by_hand_is_counted_and_not_sent_again(self):
+        self.run_tool("translate-curriculum.py")
+        self.mark_as_corrected_by_hand()
+        sent = len(self.translate_requests())
+
+        again = self.run_tool("translate-curriculum.py", "--again")
+        check = self.run_tool("check-translations.py", "--strict")
+
+        self.assertEqual(sent, len(self.translate_requests()))
+        self.assertIn("0 translated", again.stdout)
+        self.assertEqual(0, check.returncode, check.stdout + check.stderr)
+        self.assertIn("ES: 1 blocks: 1 current; 0 reviewed, 1 corrected by hand", check.stdout)
+
+    def test_replaced_corrections_are_named_also_by_a_dry_run(self):
+        self.run_tool("translate-curriculum.py")
+        self.mark_as_corrected_by_hand(en_hash="00000000")
+
+        dry = self.run_tool("translate-curriculum.py", "--dry-run", key=None)
+        result = self.run_tool("translate-curriculum.py")
+
+        for output, would in ((dry.stdout, "would be "), (result.stdout, "")):
+            self.assertIn(f"{would}translated  docs-ai/01-basics/LG-01-01.adoc ES", output)
+            self.assertIn("docs-ai/01-basics/LG-01-01.adoc ES was corrected by hand", output)
+        self.assertIn("// translation: ai |", self.translation())
+
     def test_dry_run_needs_no_key_sends_nothing_and_changes_nothing(self):
         before = self.translation()
 

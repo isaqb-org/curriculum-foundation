@@ -4,11 +4,13 @@
 A block is translated if it has no translation yet, if its English text changed, or if
 the vocabulary changed and the translation no longer agrees with it. Reviewed blocks are
 never changed: when their English text changed, they get an AI proposal as a comment.
+A block corrected by hand (marker "translation: ai-edited") is translated again only when
+its English text changed; the run names it, because the corrections are replaced.
 See documentation/translation/translation-concept.adoc, section "Translating with DeepL".
 
 Before a run:
   python3 sync-ai-sources.py                                   # docs-ai/ in sync with docs/
-  python3 export-deepl-glossary.py --upload --languages es,pt  # glossary at DeepL up to date
+  python3 export-deepl-glossary.py --upload                    # glossary at DeepL up to date
 
 The API key is read ONLY from the environment variable DEEPL_AUTH_KEY. It is never printed.
 
@@ -18,7 +20,8 @@ Options:
   --only PART ...     only files whose path contains one of the parts, e.g. --only 01-basics
   --limit N           stop after N blocks, for a first trial
   --again             also translate the current blocks again, e.g. after a change of the tools.
-                      Reviewed blocks are never changed. Combine it with --only.
+                      Reviewed blocks and blocks corrected by hand are not changed.
+                      Combine it with --only.
   --glossary-name NAME, --docs DIR, --docs-ai DIR, --vocabulary DIR
 """
 import argparse
@@ -136,6 +139,9 @@ def main():
         print(f"{would}proposed    docs-ai/{rel} {lang} (reviewed block: not changed, AI proposal added as comment)")
     for rel, lang in report.remarked:
         print(f"{would}re-marked   docs-ai/{rel} {lang} (agrees with the new vocabulary, not sent)")
+    for rel, lang in report.corrections_replaced:
+        print(f"NOTE        docs-ai/{rel} {lang} was corrected by hand and its English text changed: "
+              f"the corrections {'would be' if args.dry_run else 'are'} replaced, see the previous version (git diff)")
     for rel, lang, error in report.failed:
         print(f"FAILED      docs-ai/{rel} {lang}: {error}")
     for rel, lang, problem in report.invalid:

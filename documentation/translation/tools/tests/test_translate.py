@@ -70,6 +70,15 @@ class PlanTest(unittest.TestCase):
     def test_reviewed_block_is_kept_also_on_request(self):
         self.assertEqual("keep", te.plan("current", "ana, 2027-01-10", "v1", "v1", lambda: False, again=True))
 
+    def test_block_corrected_by_hand_is_kept_when_the_vocabulary_changed(self):
+        self.assertEqual("keep", te.plan("current", "no", "v0", "v1", lambda: True, edited=True))
+
+    def test_block_corrected_by_hand_is_kept_also_on_request(self):
+        self.assertEqual("keep", te.plan("current", "no", "v1", "v1", lambda: False, again=True, edited=True))
+
+    def test_block_corrected_by_hand_is_translated_again_when_the_english_text_changed(self):
+        self.assertEqual("translate", te.plan("stale", "no", "v1", "v1", lambda: False, edited=True))
+
     def test_block_without_marker_is_kept_also_on_request(self):
         self.assertEqual("keep", te.plan("no-marker", None, None, "v1", lambda: False, again=True))
 
@@ -198,6 +207,33 @@ class TranslateTreeTest(unittest.TestCase):
 
         self.assertNotIn("Un componente básico.", self.read())
         self.assertEqual([(FILE, "ES")], report.translated)
+
+    def test_block_corrected_by_hand_survives_a_change_of_the_vocabulary(self):
+        text = ai_file(block("ES", tl.format_marker(EN_HASH, "v0", translation=tl.EDITED), "Un componente básico."))
+        self.write(text)
+
+        report = self.run_tree()
+
+        self.assertEqual([], self.translator.sent)
+        self.assertEqual(text, self.read())
+        self.assertEqual(([], []), (report.translated, report.remarked))
+
+    def test_block_corrected_by_hand_is_replaced_and_reported_when_the_english_text_changed(self):
+        self.write(ai_file(block("ES", tl.format_marker("00000000", "v1", translation=tl.EDITED), "Un componente.")))
+
+        report = self.run_tree()
+
+        self.assertIn(tl.format_marker(EN_HASH, "v1"), self.read())
+        self.assertNotIn("Un componente.", self.read())
+        self.assertEqual([(FILE, "ES")], report.translated)
+        self.assertEqual([(FILE, "ES")], report.corrections_replaced)
+
+    def test_replaced_translation_without_corrections_is_not_reported_as_such(self):
+        self.write(ai_file(block("ES", tl.format_marker("00000000", "v1"), "Un componente.")))
+
+        report = self.run_tree()
+
+        self.assertEqual([], report.corrections_replaced)
 
     def whole_heading_from_the_vocabulary(self, entry):
         en = ["=== Purpose", "", "A building block."]

@@ -15,6 +15,9 @@ Block states:
   no-marker         block exists but has no translation marker
   orphan            translation block without an EN block before it
 
+The summary also counts the blocks corrected by hand: their marker starts with
+"translation: ai-edited". They are translated again only when their EN block changes.
+
 The script also warns when docs-ai/ is not in sync with docs/ (see sync-ai-sources.py)
 and when the list of learning goals (docs-ai/learning-objectives.adoc) is outdated.
 
@@ -97,8 +100,10 @@ def main():
         total = sum(v for k, v in counts.items() if k != "orphan")
         reviewed = sum(1 for r in results if r["lang"] == lang and r["state"] == "current"
                        and tl.is_reviewed(r["reviewed"]))
+        edited = sum(1 for r in results if r["lang"] == lang and r.get("translation") == tl.EDITED)
         parts = ", ".join(f"{counts[s]} {s}" for s in STATES if counts[s])
-        print(f"{lang}: {total} blocks: {parts or 'none'}; {reviewed} reviewed")
+        print(f"{lang}: {total} blocks: {parts or 'none'}; {reviewed} reviewed"
+              + (f", {edited} corrected by hand" if edited else ""))
 
     if args.list:
         for r in results:
