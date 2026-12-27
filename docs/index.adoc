@@ -47,7 +47,7 @@ In case of doubt, the German and English versions take precedence. See link:tran
 | 2025.1
 | human translators
 | link:{curriculumFileName}-it.pdf[PDF]
-| not yet available
+| link:vocabulary-it.html[English-Italian]
 
 | Portuguese (Brazil)
 | 2021.1 (outdated)

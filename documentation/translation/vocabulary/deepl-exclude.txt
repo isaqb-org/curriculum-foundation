@@ -81,6 +81,7 @@ formerly
 goal
 local
 none
+previous
 previously
 purpose
 remote

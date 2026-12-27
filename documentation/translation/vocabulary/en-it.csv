@@ -1,0 +1,854 @@
+en,it,status,source,note
+abstraction,astrazione,human,2021.1-IT; 2025.1-IT,
+abstraction layer,strato di astrazione,human,2021.1-IT,
+acceptance testing,testing di accettazione,human,2025.1-IT,2025.1-IT also keeps acceptance testing in the prerequisites
+accessibility,accessibilità,human,2021.1-IT; 2025.1-IT,
+activity,attività,human,2021.1-IT; 2025.1-IT,
+activity diagram,activity diagram,human,2021.1-IT; 2025.1-IT,
+adaptability,adattabilità,human,2021.1-IT; 2025.1-IT,
+adapter,Adapter,human,2021.1-IT; 2025.1-IT,
+adjust,adattare,human,2021.1-IT; 2025.1-IT,
+administrator,administrator,human,2025.1-IT,
+administrators,administrator,human,2025.1-IT,"plural; a foreign noun does not change in the Italian plural, DeepL keeps the English s without this entry"
+Advanced Level,Advanced Level,human,2021.1-IT; 2025.1-IT,
+Advanced Level module,modulo Advanced Level,ai-proposed,,new in 2027.1
+advantages and disadvantages of patterns,vantaggi e svantaggi dei pattern,ai-proposed,,new in 2027.1
+afferent coupling,accoppiamento afferente,human,2025.1-IT,
+Agile,Agile,human,2021.1-IT; 2025.1-IT,
+AI,IA,human,2025.1-IT,
+AI agent,agente IA,ai-proposed,,new in 2027.1
+AI-assisted architecture,architettura assistita dall'IA,ai-proposed,,new in 2027.1
+AI-based system,sistema basato sull'IA,ai-proposed,,new in 2027.1
+AI-generated artifact,artefatto generato dall'IA,ai-proposed,,new in 2027.1
+AI-generated output,output generato dall'IA,ai-proposed,,new in 2027.1
+algorithm,algoritmo,human,2021.1-IT; 2025.1-IT,
+analysis,analisi,human,2021.1-IT; 2025.1-IT,
+analysis and assessment,analisi e valutazione,human,2021.1-IT; 2025.1-IT,
+analysis and assessment of software architectures,analisi e valutazione delle architetture software,human,2021.1-IT; 2025.1-IT,
+analysis method,metodo di analisi,human,2025.1-IT,
+analyze,analizzare,human,2021.1-IT; 2025.1-IT,
+analyze the qualities of a software system,analizzare le qualità di un sistema software,human,2025.1-IT,
+application domain,dominio di applicazione,human,2025.1-IT,
+application landscape,scenari applicativi,human,2025.1-IT,2025.1-IT; alternative: panorama applicativo. Not to be confused with scenario (quality scenario)
+application landscapes,scenari applicativi,human,2025.1-IT,plural of application landscape; DeepL does not apply the singular entry
+apply,applicare,human,2021.1-IT; 2025.1-IT,
+appropriateness,appropriatezza,human,2021.1-IT; 2025.1-IT,
+approval process,processo di approvazione,human,2021.1-IT; 2025.1-IT,
+architect,architetto,human,2021.1-IT; 2025.1-IT,
+architectural,architetturale,human,2021.1-IT; 2025.1-IT,DeepL writes architettonico without this entry; 2021.1-IT also has architettonico
+architectural decision,decisione architetturale,human,2021.1-IT; 2025.1-IT,
+architectural design,progettazione architetturale,human,2025.1-IT,
+architectural documentation,documentazione architetturale,human,2021.1-IT; 2025.1-IT,
+architectural domain,dominio architetturale,human,2021.1-IT; 2025.1-IT,
+architectural pattern,pattern architetturale,human,2021.1-IT; 2025.1-IT,
+architectural tactic,tattica architetturale,ai-proposed,,
+architectural view,vista architetturale,human,2021.1-IT; 2025.1-IT,
+architecturally relevant,architetturalmente rilevante,human,2025.1-IT,
+architecture,architettura,human,2021.1-IT; 2025.1-IT,
+architecture analysis,analisi architetturale,human,2025.1-IT,
+architecture assessment,valutazione architetturale,human,2021.1-IT; 2025.1-IT,
+architecture board,architecture board,human,2021.1-IT; 2025.1-IT,
+architecture decision,decisione architetturale,human,2021.1-IT; 2025.1-IT,
+Architecture Decision Record,Architecture Decision Record,human,2021.1-IT; 2025.1-IT,
+architecture design,progettazione architetturale,human,2021.1-IT; 2025.1-IT,2025.1-IT also: progettazione dell'architettura
+architecture development,sviluppo dell'architettura,human,2021.1-IT; 2025.1-IT,
+architecture documentation,documentazione dell'architettura,human,2021.1-IT; 2025.1-IT,
+architecture domain,dominio di architettura,human,2025.1-IT,
+architecture domains,domini di architettura,human,2025.1-IT,plural of architecture domain; DeepL does not form it from the singular entry
+architecture metric,metrica architetturale,human,2025.1-IT,
+architecture pattern,pattern architetturale,human,2021.1-IT; 2025.1-IT,
+architecture review,revisione dell'architettura,human,2025.1-IT,
+Architecture Trade-Off Analysis Method,Architecture Trade-Off Analysis Method,human,2025.1-IT,
+architecture view,vista architetturale,human,2021.1-IT; 2025.1-IT,
+architecture work,lavoro architetturale,human,2025.1-IT,
+artifact,artefatto,human,2021.1-IT; 2025.1-IT,
+artificial intelligence,intelligenza artificiale,ai-proposed,,new in 2027.1
+assess,valutare,human,2021.1-IT; 2025.1-IT,
+assessment,valutazione,human,2021.1-IT; 2025.1-IT,
+assumption,assunzione,human,2021.1-IT; 2025.1-IT,
+asynchronous,asincrono,human,2025.1-IT,
+authentication mechanism,meccanismo di autenticazione,ai-proposed,,new in 2027.1
+automated deployment,deployment automatizzato,human,2025.1-IT,
+automated test,test automatizzato,ai-proposed,,new in 2027.1
+availability,disponibilità,human,2021.1-IT; 2025.1-IT,
+basic concepts of software architecture,concetti fondamentali dell'architettura software,human,2025.1-IT,2021.1-IT: Concetti Base dell'Architettura Software
+batch,batch,human,2021.1-IT; 2025.1-IT,
+batch system,sistema batch,human,2021.1-IT,
+be able to,essere in grado di,human,2021.1-IT; 2025.1-IT,
+be familiar with,avere familiarità con,ai-proposed,,
+being able to,essere in grado di,human,2021.1-IT; 2025.1-IT,
+benefit,beneficio,human,2021.1-IT; 2025.1-IT,
+binary,binario,human,2025.1-IT,
+black box,black-box,human,2025.1-IT,
+blackboard,Blackboard,human,2025.1-IT,
+bottom-up,bottom-up,human,2021.1-IT; 2025.1-IT,
+bottom-up approach,approccio bottom-up,human,2021.1-IT; 2025.1-IT,
+broadcast,broadcast,human,2025.1-IT,
+broker,Broker,human,2021.1-IT; 2025.1-IT,
+budget,budget,human,2021.1-IT; 2025.1-IT,
+buffer time,tempo di riserva,ai-proposed,,new in 2027.1
+building block,elemento costitutivo,human,2021.1-IT; 2025.1-IT,2025.1-IT also keeps building block in brackets: elementi costitutivi (building block); 2021.1-IT also: blocco di costruzione
+building-block view,vista degli elementi costitutivi,human,2021.1-IT; 2025.1-IT,2021.1-IT: building-block view (vista dell'elemento costitutivo)
+burden of proof,obbligo di prova,human,2021.1-IT; 2025.1-IT,2025.1-IT; legal term: onere della prova
+business analyst,business analyst,human,2021.1-IT; 2025.1-IT,
+business analysts,business analyst,human,2021.1-IT; 2025.1-IT,"plural; a foreign noun does not change in the Italian plural, DeepL keeps the English s without this entry"
+business and process architecture,architettura di business e di processo,human,2021.1-IT; 2025.1-IT,
+business component,componente di business,ai-proposed,,new in 2027.1
+business context,contesto di business,human,2025.1-IT,
+business domain,dominio di business,ai-proposed,,new in 2027.1
+business event,evento di business,ai-proposed,,new in 2027.1
+business goal,obiettivo di business,human,2025.1-IT,
+business intelligence,business intelligence,human,2021.1-IT,
+business model,modello di business,human,2021.1-IT,
+business object,oggetto di business,ai-proposed,,new in 2027.1
+business objective,obiettivo di business,ai-proposed,,new in 2027.1
+business owner,business owner,human,2021.1-IT; 2025.1-IT,
+business owners,business owner,human,2021.1-IT; 2025.1-IT,"plural; a foreign noun does not change in the Italian plural, DeepL keeps the English s without this entry"
+business perspective,prospettiva di business,ai-proposed,,new in 2027.1
+business problem,problema funzionale,human,2025.1-IT,2025.1-IT; literally: problema di business
+business process,processo di business,human,2021.1-IT; 2025.1-IT,
+business process modeling notation,Business Process Modelling Notation,human,2025.1-IT,
+business requirement,requisito di business,ai-proposed,,new in 2027.1
+business role,ruolo di business,ai-proposed,,new in 2027.1
+business rule,regola di business,ai-proposed,,new in 2027.1
+business-critical,business-critical,human,2025.1-IT,
+call-by-reference,Call-by-Reference,human,2021.1-IT; 2025.1-IT,
+call-by-value,Call-by-Value,human,2021.1-IT; 2025.1-IT,
+capability,capacità,ai-proposed,,
+categorization,categorizzazione,human,2025.1-IT,
+category of patterns,categoria di pattern,human,2021.1-IT; 2025.1-IT,
+causality,causalità,human,2021.1-IT; 2025.1-IT,
+certificate,certificato,human,2021.1-IT,
+certification,certificazione,human,2021.1-IT; 2025.1-IT,
+certification examination,esame di certificazione,human,2021.1-IT; 2025.1-IT,
+Certified Professional for Software Architecture,Certified Professional for Software Architecture,human,2021.1-IT; 2025.1-IT,
+changeability,modificabilità,human,2021.1-IT; 2025.1-IT,
+channel,canale,human,2021.1-IT; 2025.1-IT,
+chapter,capitolo,human,2021.1-IT; 2025.1-IT,
+checklist,checklist,human,2021.1-IT; 2025.1-IT,
+clarify,chiarire,human,2021.1-IT; 2025.1-IT,
+clarify and consider requirements and constraints,chiarire e considerare requisiti e vincoli,human,2025.1-IT,
+class diagram,class diagram,human,2021.1-IT,
+clean architecture,Clean Architecture,human,2025.1-IT,
+client-server system,sistema client/server,human,2021.1-IT; 2025.1-IT,
+closure of operations,chiusura delle operazioni,ai-proposed,,
+cloud,cloud,human,2025.1-IT,
+code review,revisione del codice,human,2025.1-IT,
+coding agent,agente di programmazione,ai-proposed,,new in 2027.1
+cohesion,coesione,human,2021.1-IT; 2025.1-IT,
+combinator,Combinator,human,2021.1-IT; 2025.1-IT,
+Command-Query-Responsibility-Segregation,Command-Query-Responsibility-Segregation,human,2021.1-IT; 2025.1-IT,
+commitment,coinvolgimento,human,2021.1-IT; 2025.1-IT,2025.1-IT; alternative: impegno
+commonality,elemento comune,human,2025.1-IT,
+communicate,comunicare,human,2021.1-IT; 2025.1-IT,
+communication,comunicazione,human,2021.1-IT; 2025.1-IT,
+company culture,cultura aziendale,human,2021.1-IT; 2025.1-IT,
+complexity,complessità,human,2021.1-IT; 2025.1-IT,
+complexity reduction,riduzione della complessità,human,2025.1-IT,
+compliance,conformità,human,2021.1-IT; 2025.1-IT,
+component,componente,human,2021.1-IT; 2025.1-IT,
+component diagram,component diagram,human,2021.1-IT; 2025.1-IT,
+component view,vista dei componenti,human,2025.1-IT,
+composite-structure diagram,composite-structure diagram,human,2021.1-IT; 2025.1-IT,
+composition,composizione,human,2021.1-IT; 2025.1-IT,
+concept,concetto,human,2021.1-IT; 2025.1-IT,
+conceptual decision,decisione concettuale,human,2025.1-IT,
+conceptual integrity,integrità concettuale,human,2021.1-IT; 2025.1-IT,
+concern,esigenza,human,2025.1-IT,2025.1-IT: esigenze degli stakeholder; cross-cutting concern stays English
+concurrency,concorrenza,human,2021.1-IT; 2025.1-IT,
+configurability,configurabilità,human,2021.1-IT; 2025.1-IT,
+conflict,conflitto,human,2021.1-IT; 2025.1-IT,
+conformance,conformità,human,2025.1-IT,
+consequence,conseguenza,human,2021.1-IT; 2025.1-IT,
+consider,considerare,human,2021.1-IT; 2025.1-IT,
+consistency,coerenza,human,2021.1-IT; 2025.1-IT,
+consistency criteria,criteri di coerenza,human,2021.1-IT; 2025.1-IT,
+consistent environment,ambiente coerente,human,2025.1-IT,
+consolidate,consolidare,human,2021.1-IT; 2025.1-IT,
+constraint,vincolo,human,2021.1-IT; 2025.1-IT,
+container,container,human,2025.1-IT,
+contents may be part of the examination,i contenuti possono essere parte dell'esame,human,2021.1-IT; 2025.1-IT,
+contents will be part of the examination,i contenuti saranno parte dell'esame,human,2021.1-IT,
+contents will not be part of examination,i contenuti non sono parte dell'esame,human,2021.1-IT; 2025.1-IT,
+context,contesto,human,2021.1-IT; 2025.1-IT,
+context view,vista di contesto,human,2025.1-IT,
+continuous integration,continuous integration,ai-proposed,,new in 2027.1
+Conway's law,legge di Conway,human,2025.1-IT,
+cooperation agreement,cooperazione,human,2025.1-IT,2025.1-IT: partnership e cooperazioni
+copyright,copyright,human,2021.1-IT,
+correctness,correttezza,human,2021.1-IT; 2025.1-IT,
+correlation between feedback loops and risks,relazione tra cicli di feedback e rischi,human,2025.1-IT,
+cost-benefit analysis,analisi costi-benefici,human,2025.1-IT,
+coupling,accoppiamento,human,2021.1-IT; 2025.1-IT,
+course,corso,human,2021.1-IT; 2025.1-IT,
+course outline,suddivisione del corso,human,2021.1-IT; 2025.1-IT,2025.1-IT: suddivisione dettagliata del corso
+creation,creazione,human,2021.1-IT; 2025.1-IT,
+cross-cutting concept,concetto cross-cutting,human,2021.1-IT; 2025.1-IT,
+cross-cutting concern,cross-cutting concern,human,2025.1-IT,kept in English by 2025.1-IT; plural mostly cross-cutting concerns
+cross-cutting concerns,cross-cutting concerns,human,2025.1-IT,"plural; 2025.1-IT writes it mostly with the English s, sometimes without"
+current version and public repository,versione attuale e archivio pubblico,human,2021.1-IT; 2025.1-IT,
+curriculum,piano di studio,human,2021.1-IT; 2025.1-IT,
+customer,cliente,human,2021.1-IT; 2025.1-IT,
+cyclomatic complexity,complessità ciclomatica,human,2021.1-IT; 2025.1-IT,
+data,dati,human,2021.1-IT; 2025.1-IT,
+data center,data center,human,2021.1-IT; 2025.1-IT,
+data flow,flusso di dati,human,2021.1-IT,
+data model,modello di dati,human,2025.1-IT,
+data modelling,modellazione dei dati,human,2025.1-IT,
+data protection,protezione dei dati,human,2021.1-IT; 2025.1-IT,
+data structure,struttura di dati,human,2021.1-IT; 2025.1-IT,
+data type,tipo di dati,human,2021.1-IT; 2025.1-IT,
+data warehouse,data warehouse,human,2021.1-IT,
+database,database,human,2021.1-IT; 2025.1-IT,
+decide,decidere,human,2021.1-IT; 2025.1-IT,
+deciding on the use of AI in architecture work,decidere sull'uso dell'IA nel lavoro architetturale,ai-proposed,,new in 2027.1
+decision support system,sistema di supporto a decisioni,human,2021.1-IT,
+declarative programming,programmazione dichiarativa,human,2021.1-IT; 2025.1-IT,
+decompose,decomporre,human,2021.1-IT,
+decomposition,decomposizione,human,2021.1-IT; 2025.1-IT,
+decoupling,disaccoppiamento,human,2021.1-IT,
+define,definire,human,2021.1-IT; 2025.1-IT,
+definition,definizione,human,2021.1-IT; 2025.1-IT,
+degradation of critical skills,degrado delle competenze critiche,ai-proposed,,new in 2027.1
+degree of formality,grado di formalità,ai-proposed,,new in 2027.1
+delegation,delega,human,2021.1-IT; 2025.1-IT,
+dependency,dipendenza,human,2021.1-IT; 2025.1-IT,
+dependency injection,Dependency Injection,human,2021.1-IT; 2025.1-IT,2021.1-IT: iniezione di dipendenza
+dependency inversion principle,Dependency Inversion Principle,human,2025.1-IT,2021.1-IT: principio di inversione delle dipendenze
+deployment,deployment,human,2021.1-IT; 2025.1-IT,
+deployment artifact,artefatto di deployment,human,2021.1-IT; 2025.1-IT,
+deployment diagram,deployment diagram,human,2021.1-IT; 2025.1-IT,
+deployment view,vista di deployment,human,2025.1-IT,2021.1-IT: deployment view (vista deployment)
+describe,descrivere,human,2021.1-IT; 2025.1-IT,
+describe and communicate software architectures,descrivere e comunicare le architetture software,human,2021.1-IT; 2025.1-IT,
+"describe, explain and apply important architectural patterns","descrivere, spiegare e applicare in modo adeguato i principali pattern architetturali",human,2025.1-IT,
+"describe, explain and apply important patterns","descrivere, spiegare e applicare i principali pattern",ai-proposed,,new in 2027.1
+"describe, explain, and appropriately apply important design patterns","descrivere, spiegare e applicare correttamente i principali pattern di progettazione",human,2025.1-IT,
+description,descrizione,human,2021.1-IT; 2025.1-IT,
+design,progettazione,human,2021.1-IT; 2025.1-IT,2025.1-IT also keeps design: design architetturale
+design and define interfaces,progettare e definire le interfacce,human,2025.1-IT,
+design and development,progettazione e sviluppo,human,2021.1-IT; 2025.1-IT,
+design and development of software architectures,progettazione e sviluppo delle architetture software,human,2021.1-IT; 2025.1-IT,
+design approach,approccio alla progettazione,human,2025.1-IT,
+design construct,costrutto di progettazione,human,2021.1-IT,
+design decision,decisione di progettazione,human,2021.1-IT; 2025.1-IT,
+design model,modello di progettazione,human,2021.1-IT; 2025.1-IT,
+design pattern,pattern di progettazione,human,2025.1-IT,
+design principle,principio di progettazione,human,2021.1-IT; 2025.1-IT,
+design software architectures,progettare architetture software,human,2021.1-IT; 2025.1-IT,
+design technique,tecnica di progettazione,human,2025.1-IT,
+desired behavior,comportamento desiderato,ai-proposed,,new in 2027.1
+determine,determinare,human,2021.1-IT; 2025.1-IT,
+developer,sviluppatore,human,2025.1-IT,
+development,sviluppo,human,2021.1-IT; 2025.1-IT,
+development process,processo di sviluppo,human,2021.1-IT; 2025.1-IT,
+development project,progetto di sviluppo,human,2021.1-IT; 2025.1-IT,
+development team,team di sviluppo,human,2021.1-IT; 2025.1-IT,
+diagram,diagramma,human,2021.1-IT; 2025.1-IT,
+differentiate,differenziare,human,2021.1-IT,
+disclosure,divulgazione,ai-proposed,,new in 2027.1
+discuss,discutere,human,2021.1-IT,
+disposable infrastructure,infrastruttura monouso,human,2025.1-IT,
+distinction between software architecture and other architectural domains,distinzione tra architettura software e altri domini di architettura,human,2025.1-IT,
+distinguish,distinguere,human,2021.1-IT; 2025.1-IT,
+distributed application,applicazione distribuita,human,2021.1-IT; 2025.1-IT,
+distributed system,sistema distribuito,human,2021.1-IT; 2025.1-IT,
+distribution,distribuzione,human,2021.1-IT; 2025.1-IT,
+document and communicate cross-cutting concerns,documentare e comunicare i cross-cutting concerns,human,2025.1-IT,
+document interfaces,documentare le interfacce,human,2025.1-IT,
+documentation,documentazione,human,2021.1-IT; 2025.1-IT,
+documentation format,formato della documentazione,human,2021.1-IT; 2025.1-IT,
+domain,dominio,human,2021.1-IT; 2025.1-IT,
+domain object,oggetto di dominio,human,2021.1-IT,
+domain-driven design,Domain-Driven Design,human,2021.1-IT; 2025.1-IT,
+domain-related,relativo al dominio,human,2021.1-IT; 2025.1-IT,
+domain-specific language,linguaggio specifico di dominio,ai-proposed,,
+Don't Repeat Yourself,Don't Repeat Yourself,human,2025.1-IT,
+download page,pagina di download,ai-proposed,,2025.1-IT: per il download dalla pagina ufficiale
+driver,driver,human,2025.1-IT,
+drivers,driver,human,2025.1-IT,"plural; a foreign noun does not change in the Italian plural, DeepL keeps the English s without this entry"
+duration,durata,human,2021.1-IT; 2025.1-IT,
+dynamic coupling,accoppiamento dinamico,human,2025.1-IT,
+dynamic dependency,dipendenza dinamica,ai-proposed,,2025.1-IT writes accoppiamento dinamico in LG 03-06
+dynamic typing,tipizzazione dinamica,human,2021.1-IT; 2025.1-IT,
+dynamic view,vista dinamica,human,2021.1-IT; 2025.1-IT,
+easy to extend,facile da estendere,human,2025.1-IT,
+easy to learn,facile da imparare,human,2025.1-IT,
+easy to use,facile da usare,human,2025.1-IT,
+edge case,caso limite,ai-proposed,,new in 2027.1
+education and certification program,programma di formazione e certificazione,human,2025.1-IT,
+efferent coupling,accoppiamento efferente,human,2025.1-IT,
+efficiency,efficienza,human,2021.1-IT; 2025.1-IT,
+embedded system,sistema embedded,human,2021.1-IT,
+encapsulation,incapsulamento,human,2021.1-IT; 2025.1-IT,
+energy efficiency,efficienza energetica,human,2025.1-IT,
+enterprise architect,enterprise architect,human,2021.1-IT; 2025.1-IT,
+enterprise architects,enterprise architect,human,2021.1-IT; 2025.1-IT,"plural; a foreign noun does not change in the Italian plural, DeepL keeps the English s without this entry"
+enterprise IT architecture,architettura IT aziendale,human,2025.1-IT,
+entity-relationship diagram,Entity-Relationship diagram,human,2025.1-IT,
+error cluster,cluster di errori,human,2021.1-IT; 2025.1-IT,
+error handling,gestione degli errori,human,2021.1-IT; 2025.1-IT,2025.1-IT also keeps error handling (LG 03-10)
+escalation path,percorso di escalation,ai-proposed,,new in 2027.1
+essentials,elementi essenziali,ai-proposed,,new in 2027.1
+ethical externality,esternalità etica,ai-proposed,,new in 2027.1
+evaluate,valutare,human,2021.1-IT; 2025.1-IT,
+evaluate conformance to architectural decisions,valutare la conformità alle decisioni architetturali,human,2025.1-IT,
+evaluation,valutazione,human,2021.1-IT; 2025.1-IT,
+event,evento,human,2021.1-IT; 2025.1-IT,
+event flow,flusso di eventi,ai-proposed,,new in 2027.1
+event log,log degli eventi,human,2025.1-IT,
+event sourcing,Event Sourcing,human,2021.1-IT; 2025.1-IT,
+evolution,evoluzione,human,2025.1-IT,
+evolutionary architecture,architettura evolutiva,human,2021.1-IT; 2025.1-IT,
+exam,esame,human,2021.1-IT; 2025.1-IT,
+examination,esame,human,2021.1-IT; 2025.1-IT,
+example,esempio,human,2021.1-IT; 2025.1-IT,
+examples,esempi,human,2021.1-IT; 2025.1-IT,
+examples of software architectures,esempi di architetture software,human,2021.1-IT; 2025.1-IT,
+excellence,eccellenza,ai-proposed,,2025.1-IT paraphrases: bontà/qualità intrinseca
+exception handling,gestione delle eccezioni,human,2025.1-IT,
+exercise,esercizio,human,2021.1-IT; 2025.1-IT,
+exercises,esercizi,human,2021.1-IT; 2025.1-IT,
+expect errors,aspettarsi errori,human,2021.1-IT; 2025.1-IT,
+explain,spiegare,human,2021.1-IT; 2025.1-IT,
+explain and apply notations/models to describe software architecture,spiegare e applicare notazioni/modelli per descrivere l'architettura software,human,2025.1-IT,
+explain and consider the requirements of technical documentation,spiegare e considerare i requisiti della documentazione tecnica,human,2025.1-IT,
+explain and document architectural decisions,spiegare e documentare le decisioni architetturali,human,2021.1-IT; 2025.1-IT,
+explain and use architectural views,spiegare e applicare le viste architetturali,human,2025.1-IT,"2025.1-IT writes the title in three variants: le views (viste), le viste (views), le view (viste)"
+explain and use design principles,spiegare e applicare principi di progettazione,human,2025.1-IT,
+explicit statement,affermazione esplicita,human,2021.1-IT; 2025.1-IT,
+extensibility,estensibilità,ai-proposed,,
+external actor,attore esterno,ai-proposed,,new in 2027.1
+external interface,interfaccia esterna,human,2021.1-IT; 2025.1-IT,
+externality,esternalità,ai-proposed,,new in 2027.1
+externalization of dependencies,esternalizzazione delle dipendenze,human,2021.1-IT; 2025.1-IT,
+facade,Facade,human,2021.1-IT; 2025.1-IT,
+feedback,feedback,human,2021.1-IT; 2025.1-IT,
+feedback loop,ciclo di feedback,human,2025.1-IT,
+file,file,human,2025.1-IT,
+filter,filtro,human,2021.1-IT; 2025.1-IT,
+flow chart,flow chart,human,2025.1-IT,
+forbidden action,azione vietata,ai-proposed,,new in 2027.1
+formal education,formazione formale,human,2021.1-IT; 2025.1-IT,
+formal method,metodo formale,ai-proposed,,new in 2027.1
+formal review,revisione formale,human,2021.1-IT; 2025.1-IT,
+formality,formalità,human,2021.1-IT; 2025.1-IT,
+formulate,formulare,human,2021.1-IT; 2025.1-IT,
+formulate requirements on qualities,formulare i requisiti relativi alle qualità,human,2025.1-IT,
+Foundation Level,Foundation Level,human,2021.1-IT; 2025.1-IT,
+framework,framework,human,2021.1-IT; 2025.1-IT,
+fulfil,soddisfare,human,2021.1-IT; 2025.1-IT,
+fulfilling requirements through architecture,soddisfare i requisiti tramite l'architettura,human,2025.1-IT,
+function call,chiamata a funzione,human,2025.1-IT,
+functional architecture,architettura funzionale,human,2021.1-IT,
+functional programming,programmazione funzionale,human,2025.1-IT,
+functional requirement,requisito funzionale,human,2021.1-IT; 2025.1-IT,
+functional safety,safety funzionale,human,2025.1-IT,2025.1-IT keeps safety to tell it from security (sicurezza); also used: sicurezza funzionale
+functionality,funzionalità,human,2021.1-IT; 2025.1-IT,
+functionally complete,funzionalmente completo,human,2025.1-IT,
+further development,successivo sviluppo,human,2025.1-IT,2025.1-IT: successivi sviluppi
+general term,termine generale,human,2025.1-IT,
+generalization,generalizzazione,human,2021.1-IT; 2025.1-IT,
+generative AI,IA generativa,human,2025.1-IT,
+generic data type,tipo di dati generico,human,2021.1-IT; 2025.1-IT,
+global analysis,analisi globale,human,2021.1-IT; 2025.1-IT,
+global state,stato globale,human,2021.1-IT; 2025.1-IT,
+global variable,variabile globale,human,2021.1-IT; 2025.1-IT,
+Goodhart's law,legge di Goodhart,human,2025.1-IT,
+group of authors,gruppo di autori,human,2021.1-IT; 2025.1-IT,
+GUI,GUI,human,2021.1-IT; 2025.1-IT,
+guideline,linea guida,human,2021.1-IT; 2025.1-IT,
+hard to misuse,difficile da usare impropriamente,human,2025.1-IT,
+hardware,hardware,human,2021.1-IT; 2025.1-IT,
+hardware architecture,architettura hardware,human,2021.1-IT; 2025.1-IT,
+hardware developer,sviluppatore hardware,human,2025.1-IT,
+hardware-related system,sistema relativo all'hardware,human,2025.1-IT,
+harmonise,armonizzare,human,2021.1-IT; 2025.1-IT,
+heuristic,euristica,human,2021.1-IT; 2025.1-IT,
+hexagonal architecture,Hexagonal Architecture,human,2021.1-IT; 2025.1-IT,
+high cohesion,alta coesione,human,2021.1-IT; 2025.1-IT,
+higher programming language,linguaggio di programmazione di alto livello,human,2025.1-IT,
+homogeneity,omogeneità,human,2021.1-IT; 2025.1-IT,
+human-readable,leggibile dall'uomo,human,2025.1-IT,
+identify,identificare,human,2021.1-IT; 2025.1-IT,
+"identify, design and implement cross-cutting concerns","identificare, progettare e implementare i cross-cutting concerns",human,2025.1-IT,
+illustrate,illustrare,human,2025.1-IT,
+immutable infrastructure,infrastruttura immutabile,human,2025.1-IT,
+imperative programming,programmazione imperativa,human,2021.1-IT; 2025.1-IT,
+implement,implementare,human,2021.1-IT; 2025.1-IT,
+implementation,implementazione,human,2021.1-IT; 2025.1-IT,
+implementation approach,approccio di implementazione,human,2025.1-IT,
+implementation technology,tecnologia di implementazione,human,2025.1-IT,
+implicit assumption,assunzione implicita,human,2021.1-IT; 2025.1-IT,
+importance of data and data models,importanza dei dati e dei modelli di dati,human,2025.1-IT,
+important notice,avviso importante,human,2021.1-IT,
+improvement,miglioramento,human,2025.1-IT,
+inbound dependency,dipendenza entrante,human,2025.1-IT,
+incoming dependency,dipendenza entrante,human,2025.1-IT,
+influencing factor,fattore di influenza,human,2021.1-IT; 2025.1-IT,2025.1-IT also: fattore d'influenza
+information architecture,architettura dell'informazione,human,2025.1-IT,
+information hiding,information hiding,human,2021.1-IT; 2025.1-IT,2021.1-IT: principio di segretezza (Information Hiding)
+information ownership,proprietà delle informazioni,ai-proposed,,new in 2027.1
+information system,sistema informativo,human,2021.1-IT; 2025.1-IT,
+information view,vista delle informazioni,ai-proposed,,2025.1-IT: viste relative alle informazioni
+infrastructure,infrastruttura,human,2021.1-IT; 2025.1-IT,
+infrastructure architecture,architettura infrastrutturale,ai-proposed,,
+infrastructure or technology architecture,architettura infrastrutturale o tecnologica,human,2021.1-IT; 2025.1-IT,LG 01-05; DeepL mixes the two terms without this entry
+infrastructure requirement,requisito infrastrutturale,human,2025.1-IT,
+inheritance,ereditarietà,human,2021.1-IT; 2025.1-IT,
+integration,integrazione,human,2021.1-IT; 2025.1-IT,
+integration pattern,pattern di integrazione,ai-proposed,,2025.1-IT keeps the English: Integration e Messaging-Patterns
+intellectual property,proprietà intellettuale,ai-proposed,,new in 2027.1
+interaction,interazione,human,2021.1-IT; 2025.1-IT,
+interdependency,interdipendenza,human,2021.1-IT; 2025.1-IT,
+interface,interfaccia,human,2021.1-IT; 2025.1-IT,
+interface segregation principle,Interface Segregation Principle,human,2025.1-IT,
+interface table,tabella delle interfacce,ai-proposed,,new in 2027.1
+interfacing pattern,pattern di interfaccia,human,2025.1-IT,
+internal interface,interfaccia interna,human,2021.1-IT; 2025.1-IT,
+interpreter,Interpreter,human,2021.1-IT; 2025.1-IT,
+interview,intervista,human,2025.1-IT,
+introduction,introduzione,human,2021.1-IT; 2025.1-IT,
+invalidation,invalidazione,human,2025.1-IT,
+isolated testing,testing isolato,human,2025.1-IT,
+issue tracker,issue tracker,human,2025.1-IT,
+IT operator,IT operator,human,2025.1-IT,
+IT operators,IT operator,human,2025.1-IT,"plural; a foreign noun does not change in the Italian plural, DeepL keeps the English s without this entry"
+IT system,sistema IT,human,2021.1-IT; 2025.1-IT,
+iteration,iterazione,human,2021.1-IT; 2025.1-IT,
+iterative approach,approccio iterativo,human,2025.1-IT,
+iterative design,progettazione iterativa,human,2025.1-IT,
+iterative/incremental design,progettazione iterativa/incrementale,human,2021.1-IT,
+justify,giustificare,human,2021.1-IT; 2025.1-IT,2025.1-IT also: motivare
+know,conoscere,human,2021.1-IT; 2025.1-IT,
+know additional resources and tools for documentation,conoscere ulteriori risorse e strumenti per la documentazione,human,2025.1-IT,
+know fundamental principles of software deployment,conoscere i principi fondamentali del deployment del software,human,2025.1-IT,
+know long-term impact of software architecture,conoscere gli impatti a lungo termine dell'architettura software,human,2025.1-IT,
+know reasons for architecture analysis,conoscere le ragioni dell'analisi architetturale,human,2025.1-IT,
+know the challenges of distributed systems,conoscere le sfide dei sistemi distribuiti,human,2025.1-IT,
+"know the relation between requirements, constraints, and solutions","conoscere la relazione tra requisiti, vincoli e soluzioni",human,2021.1-IT; 2025.1-IT,
+knowing,conoscere,human,2021.1-IT; 2025.1-IT,
+knowledge,conoscenza,human,2021.1-IT; 2025.1-IT,
+labor-market pressure,pressione sul mercato del lavoro,ai-proposed,,new in 2027.1
+layer,layer,human,2021.1-IT; 2025.1-IT,OSI model: livello; 2021.1-IT: strato
+layers,Layer,human,2021.1-IT; 2025.1-IT,"name of the pattern, kept in English by 2025.1-IT"
+learning goal,obiettivo di apprendimento,human,2021.1-IT; 2025.1-IT,
+learning goal not found,obiettivo di apprendimento non trovato,human,2025.1-IT,
+learning goals and relevance for the examination,obiettivi di apprendimento e importanza per l'esame,human,2021.1-IT; 2025.1-IT,
+learning process,processo di apprendimento,ai-proposed,,new in 2027.1
+learning-goal category,categoria dell'obiettivo di apprendimento,human,2021.1-IT; 2025.1-IT,
+legal constraint,vincolo legale,human,2021.1-IT; 2025.1-IT,
+legal notice,note legali,human,2021.1-IT,
+legal risk,rischio legale,ai-proposed,,new in 2027.1
+legend,legenda,ai-proposed,,new in 2027.1
+level of abstraction,livello di astrazione,ai-proposed,,new in 2027.1
+level of detail,livello di dettaglio,human,2021.1-IT; 2025.1-IT,
+LG,OA,human,2021.1-IT; 2025.1-IT,
+liability,responsabilità,human,2021.1-IT; 2025.1-IT,
+library,libreria,human,2021.1-IT; 2025.1-IT,
+license,licenza,human,2021.1-IT,
+license agreement,contratto di licenza,human,2021.1-IT,
+license and copyright,licenza e copyright,ai-proposed,,new in 2027.1
+license model,modello di licenza,human,2021.1-IT,
+lifecycle,ciclo di vita,human,2021.1-IT; 2025.1-IT,
+limitation,limitazione,human,2021.1-IT; 2025.1-IT,2025.1-IT also: limite
+lines of code,linee di codice,human,2021.1-IT; 2025.1-IT,
+Liskov substitution principle,Liskov Substitution Principle,human,2025.1-IT,2025.1-IT: Liskov's Substitution Principle
+list of learning goals,indice degli obiettivi di apprendimento,human,2021.1-IT; 2025.1-IT,
+local,locale,human,2021.1-IT; 2025.1-IT,
+logging,logging,human,2021.1-IT; 2025.1-IT,
+long-term evolution,evoluzione di lungo periodo,human,2025.1-IT,
+long-term goal,obiettivo di lungo termine,human,2025.1-IT,
+loose coupling,accoppiamento debole,human,2025.1-IT,2021.1-IT: accoppiamento lasco
+machine-readable,leggibile dalle macchine,human,2025.1-IT,
+maintainability,manutenibilità,human,2021.1-IT; 2025.1-IT,
+maintenance,manutenzione,human,2021.1-IT; 2025.1-IT,
+manage,gestire,human,2021.1-IT; 2025.1-IT,
+manage dependencies between building blocks,gestire le dipendenze tra building blocks (elementi costitutivi),human,2025.1-IT,
+management,management,human,2021.1-IT; 2025.1-IT,
+mapping,mappatura,human,2025.1-IT,2021.1-IT: mapping
+market trend,trend di mercato,human,2025.1-IT,
+meaning,significato,human,2021.1-IT; 2025.1-IT,
+measurement,misurazione,human,2021.1-IT; 2025.1-IT,
+memory requirement,consumo di memoria,human,2025.1-IT,2025.1-IT; 2021.1-IT: requisiti di memoria
+message exchange,scambio messaggi,human,2025.1-IT,
+message format,formato dei messaggi,ai-proposed,,new in 2027.1
+messaging,messaging,human,2025.1-IT,
+messaging pattern,pattern di messaggistica,ai-proposed,,2025.1-IT keeps the English: Integration e Messaging-Patterns
+meta model,metamodello,human,2025.1-IT,
+meta structure,meta-struttura,human,2021.1-IT,
+method,metodo,human,2021.1-IT; 2025.1-IT,
+method of analysis,metodo di analisi,human,2025.1-IT,
+methodology trend,trend metodologico,human,2025.1-IT,
+metric,metrica,human,2021.1-IT; 2025.1-IT,
+microservice,microservizio,human,2021.1-IT; 2025.1-IT,
+microservices,Microservices,human,2021.1-IT; 2025.1-IT,"name of the pattern, kept in English by 2025.1-IT"
+misunderstanding,fraintendimento,human,2025.1-IT,
+mobile system,sistema mobile,ai-proposed,,2021.1-IT: sistemi cellulari
+model,modello,human,2021.1-IT; 2025.1-IT,
+model bias,bias del modello,ai-proposed,,new in 2027.1
+model provider,fornitore del modello,ai-proposed,,new in 2027.1
+Model View Controller,Model View Controller,human,2025.1-IT,
+Model View Update,Model View Update,human,2025.1-IT,
+Model View ViewModel,Model View ViewModel,human,2025.1-IT,
+model-based design,progettazione model-based,human,2021.1-IT; 2025.1-IT,
+modelling,modellazione,human,2021.1-IT; 2025.1-IT,
+modelling notation,notazione di modellazione,human,2021.1-IT,
+modifiability,modificabilità,human,2021.1-IT,
+modularization,modularizzazione,human,2021.1-IT; 2025.1-IT,
+multicast,multicast,human,2025.1-IT,
+multipoint,multipunto,human,2025.1-IT,
+namespace,namespace,human,2021.1-IT; 2025.1-IT,
+net teaching time,tempo netto di insegnamento,ai-proposed,,new in 2027.1
+new content,nuovi contenuti,human,2025.1-IT,
+node,nodo,human,2021.1-IT; 2025.1-IT,
+non-standard element,elemento non standard,ai-proposed,,new in 2027.1
+notation,notazione,human,2021.1-IT; 2025.1-IT,
+note,nota,human,2025.1-IT,
+numbered list,elenco numerato,human,2025.1-IT,
+object-oriented programming,programmazione object-oriented,human,2021.1-IT; 2025.1-IT,2025.1-IT; also used: programmazione orientata agli oggetti
+observer,Observer,human,2025.1-IT,
+onion architecture,Onion Architecture,human,2021.1-IT; 2025.1-IT,
+open source,open source,ai-proposed,,new in 2027.1
+open-source ecosystem,ecosistema open source,ai-proposed,,new in 2027.1
+open/closed principle,Open/Closed Principle,human,2025.1-IT,
+operation,operatività,human,2021.1-IT; 2025.1-IT,2025.1-IT for the operation of systems
+operational documentation,documentazione operativa,human,2021.1-IT; 2025.1-IT,
+operational process,processo operativo,human,2025.1-IT,
+operational view,vista operativa,ai-proposed,,2025.1-IT: viste relative all'operatività
+operations,operation,human,2021.1-IT; 2025.1-IT,"2025.1-IT keeps the English word, in the singular"
+organizational constraint,vincolo organizzativo,human,2025.1-IT,
+organizational structure,struttura organizzativa,human,2021.1-IT; 2025.1-IT,
+organizational unit,unità organizzativa,human,2021.1-IT; 2025.1-IT,
+OSI 7-layer model,modello OSI 7 livelli,human,2025.1-IT,
+out of scope,argomenti non trattati,human,2025.1-IT,heading; 2021.1-IT kept Out of scope
+outbound dependency,dipendenza uscente,human,2025.1-IT,
+outgoing dependency,dipendenza uscente,human,2025.1-IT,
+package,package,human,2021.1-IT; 2025.1-IT,
+package diagram,package diagram,human,2021.1-IT,
+parameter passing,passaggio di parametri,human,2025.1-IT,
+participant,partecipante,human,2021.1-IT; 2025.1-IT,
+partner organization,organizzazione partner,ai-proposed,,new in 2027.1
+partnership,partnership,human,2021.1-IT; 2025.1-IT,
+pattern,pattern,human,2021.1-IT; 2025.1-IT,
+pattern language,linguaggio di pattern,human,2025.1-IT,
+patterns,pattern,human,2021.1-IT; 2025.1-IT,"plural; a foreign noun does not change in the Italian plural, DeepL keeps the English s without this entry"
+penetration test,penetration test,human,2025.1-IT,
+performance,performance,human,2025.1-IT,
+performance efficiency,efficienza prestazionale,human,2025.1-IT,2021.1-IT: efficienza delle prestazioni
+persistence,persistenza,human,2021.1-IT; 2025.1-IT,
+persona,persona,ai-proposed,,new in 2027.1
+physical representation,rappresentazione fisica,human,2025.1-IT,
+pipe,pipe,human,2021.1-IT; 2025.1-IT,
+pipes and filters,Pipes and Filters,human,2025.1-IT,
+plugin,plugin,human,2025.1-IT,
+point-to-point,punto-punto,human,2025.1-IT,
+policy,policy,ai-proposed,,new in 2027.1
+political destabilization,destabilizzazione politica,ai-proposed,,new in 2027.1
+ports and adapters,Ports and Adapters,human,2025.1-IT,
+Postel's law,legge di Postel,human,2021.1-IT,
+practical experience,esperienza pratica,human,2021.1-IT; 2025.1-IT,
+predictability,prevedibilità,human,2025.1-IT,
+prefer,preferire,human,2025.1-IT,
+prefer explicit statements over implicit assumptions,preferire affermazioni esplicite ad assunzioni implicite,human,2025.1-IT,
+prerequisite,prerequisito,human,2021.1-IT; 2025.1-IT,
+Presentation Abstraction Control,Presentation Abstraction Control,human,2025.1-IT,
+previous,ex,human,2025.1-IT,"in LG titles: [previous LG 5-1] -> [ex OA 5-1], same as previously"
+previously,ex,human,2025.1-IT,
+principle,principio,human,2021.1-IT; 2025.1-IT,
+principle of least astonishment,principle of least astonishment,human,2025.1-IT,"kept in English by 2025.1-IT, next to principio della minima sorpresa"
+principle of least surprise,principio della minima sorpresa,human,2021.1-IT; 2025.1-IT,
+privacy,privacy,human,2021.1-IT; 2025.1-IT,
+procedure-oriented,orientato alla procedura,human,2025.1-IT,
+process model,modello di processo,human,2021.1-IT; 2025.1-IT,
+process step,fase del processo,ai-proposed,,new in 2027.1
+processor architecture,architettura del processore,human,2025.1-IT,
+product,prodotto,human,2021.1-IT; 2025.1-IT,
+product management,product management,human,2021.1-IT; 2025.1-IT,
+product owner,product owner,human,2021.1-IT; 2025.1-IT,
+product owners,product owner,human,2021.1-IT; 2025.1-IT,"plural; a foreign noun does not change in the Italian plural, DeepL keeps the English s without this entry"
+product-related requirement,requisito relativo al prodotto,human,2025.1-IT,
+production environment,ambiente di produzione,human,2021.1-IT; 2025.1-IT,
+programming,programmazione,human,2021.1-IT; 2025.1-IT,
+programming language,linguaggio di programmazione,human,2021.1-IT; 2025.1-IT,
+project goal,obiettivo di progetto,human,2021.1-IT; 2025.1-IT,
+project management,project management,human,2021.1-IT; 2025.1-IT,
+project manager,project manager,human,2021.1-IT; 2025.1-IT,
+project managers,project manager,human,2021.1-IT; 2025.1-IT,"plural; a foreign noun does not change in the Italian plural, DeepL keeps the English s without this entry"
+prompt,prompt,ai-proposed,,new in 2027.1
+prompt injection,prompt injection,ai-proposed,,new in 2027.1
+property,proprietà,human,2021.1-IT; 2025.1-IT,
+propose,proporre,human,2025.1-IT,
+protocol,protocollo,human,2025.1-IT,
+proxy,Proxy,human,2021.1-IT; 2025.1-IT,
+public infrastructure,infrastruttura pubblica,ai-proposed,,new in 2027.1
+public repository,archivio pubblico,human,2021.1-IT; 2025.1-IT,
+purpose,obiettivo,human,2021.1-IT; 2025.1-IT,
+QA,QA,human,2025.1-IT,
+qualitative analysis,analisi qualitativa,human,2021.1-IT,
+qualitative evaluation,valutazione qualitativa,human,2025.1-IT,
+qualities,qualità,human,2021.1-IT; 2025.1-IT,
+qualities of a software system,qualità di un sistema software,human,2025.1-IT,
+quality,qualità,human,2021.1-IT; 2025.1-IT,
+quality analysis,analisi della qualità,human,2025.1-IT,
+quality analysis method,metodo di analisi della qualità,human,2025.1-IT,
+quality assurance,quality assurance,human,2021.1-IT; 2025.1-IT,
+quality attribute,attributo di qualità,human,2021.1-IT; 2025.1-IT,
+quality characteristic,caratteristica di qualità,human,2021.1-IT; 2025.1-IT,
+quality goal,obiettivo di qualità,human,2021.1-IT,
+quality management,quality management,human,2025.1-IT,
+quality model,modello di qualità,human,2021.1-IT,
+quality requirement,requisito di qualità,human,2021.1-IT; 2025.1-IT,
+quality scenario,scenario di qualità,human,2021.1-IT; 2025.1-IT,
+quality tree,albero di qualità,human,2021.1-IT,
+quantitative evaluation,valutazione quantitativa,human,2021.1-IT,
+quantitative measurement,misurazione quantitativa,human,2025.1-IT,
+rate of change,tasso di modifica,human,2025.1-IT,
+real-time system,sistema real-time,human,2021.1-IT,
+realization,realizzazione,human,2021.1-IT; 2025.1-IT,
+recognize,riconoscere,human,2021.1-IT; 2025.1-IT,
+"recognize the risks, ethical and societal externalities of AI",riconoscere i rischi e le esternalità etiche e sociali dell'IA,ai-proposed,,new in 2027.1
+recommended duration,durata suggerita,human,2021.1-IT; 2025.1-IT,
+reference architecture,architettura di riferimento,human,2025.1-IT,
+references,riferimenti,human,2021.1-IT; 2025.1-IT,
+refinement,affinamento,human,2025.1-IT,
+registered association,associazione registrata,human,2021.1-IT,
+regulatory body,ente regolatore,ai-proposed,,new in 2027.1
+regulatory constraint,vincolo normativo,human,2025.1-IT,
+relate,mettere in relazione,human,2025.1-IT,
+relate the role of software architects to other stakeholders,mettere in relazione il ruolo degli architetti software con altri stakeholder,human,2025.1-IT,2025.1-IT names both genders: degli/delle architetti/e software
+relationship,relazione,human,2021.1-IT; 2025.1-IT,
+release,release,human,2025.1-IT,
+release process,processo di release,human,2025.1-IT,
+relevance,rilevanza,human,2021.1-IT; 2025.1-IT,
+relevance for examination,importanza per l'esame,human,2021.1-IT; 2025.1-IT,
+relevance for the examination,importanza per l'esame,human,2021.1-IT; 2025.1-IT,as relevance for examination; the single word relevance is rilevanza
+relevant terms,termini rilevanti,human,2025.1-IT,2021.1-IT: Termini Importanti
+reliability,affidabilità,human,2021.1-IT; 2025.1-IT,
+remote,remoto,human,2021.1-IT; 2025.1-IT,
+remote procedure call,Remote Procedure Call,human,2021.1-IT; 2025.1-IT,
+repeatable build,build ripetibile,human,2025.1-IT,
+request/response,request-response,human,2025.1-IT,
+requirement,requisito,human,2021.1-IT; 2025.1-IT,
+requirement engineers,requirements engineer,human,2021.1-IT; 2025.1-IT,"plural, as written in LG 01-06"
+requirements analyst,requirements analyst,human,2021.1-IT; 2025.1-IT,2025.1-IT: requirement analyst
+requirements and constraints,requisiti e vincoli,human,2021.1-IT; 2025.1-IT,
+requirements documentation,documentazione dei requisiti,human,2025.1-IT,
+requirements engineer,requirements engineer,human,2021.1-IT; 2025.1-IT,2025.1-IT also: requirement engineer
+requirements engineering,ingegneria dei requisiti,human,2025.1-IT,2025.1-IT adds the English in brackets
+requirements engineers,requirements engineer,ai-proposed,,"plural; a foreign noun does not change in the Italian plural, DeepL keeps the English s without this entry"
+requirements manager,requirements manager,human,2021.1-IT; 2025.1-IT,2025.1-IT: requirement manager
+requirements managers,requirements manager,human,2021.1-IT; 2025.1-IT,"plural; a foreign noun does not change in the Italian plural, DeepL keeps the English s without this entry"
+resilient,resiliente,human,2021.1-IT; 2025.1-IT,
+resource,risorsa,human,2021.1-IT; 2025.1-IT,
+resource-oriented,orientato alle risorse,human,2021.1-IT; 2025.1-IT,
+response,reazione,human,2025.1-IT,"2025.1-IT, in quality scenarios; also used: risposta"
+responsibility,responsabilità,human,2021.1-IT; 2025.1-IT,
+reuse,riutilizzo,human,2021.1-IT,
+review,revisione,human,2021.1-IT; 2025.1-IT,
+revision history,cronologia delle revisioni,human,2025.1-IT,
+risk,rischio,human,2021.1-IT; 2025.1-IT,
+risk identification,identificazione dei rischi,human,2025.1-IT,
+robust,robusto,human,2021.1-IT; 2025.1-IT,
+robustness,robustezza,human,2021.1-IT; 2025.1-IT,
+robustness principle,principio di robustezza,human,2021.1-IT; 2025.1-IT,
+role,ruolo,human,2021.1-IT; 2025.1-IT,
+run-time behaviour,comportamento in runtime,human,2025.1-IT,
+runtime,runtime,human,2021.1-IT; 2025.1-IT,
+runtime flexibility,flessibilità a runtime,human,2025.1-IT,
+runtime performance,performance a runtime,ai-proposed,,
+runtime view,vista di runtime,human,2025.1-IT,2021.1-IT: runtime view (vista runtime)
+safety-critical,safety-critical,human,2021.1-IT; 2025.1-IT,
+scalability,scalabilità,human,2025.1-IT,
+scenario,scenario,human,2021.1-IT; 2025.1-IT,
+scenario-based analysis,analisi basata su scenari,human,2025.1-IT,
+scope,ambito di validità,human,2025.1-IT,"of declarations, in the prerequisites"
+scrutinize,analizzare,human,2021.1-IT; 2025.1-IT,2025.1-IT; closer: esaminare criticamente
+section,sezione,human,2021.1-IT; 2025.1-IT,
+security,sicurezza,human,2021.1-IT; 2025.1-IT,
+security risk,rischio di sicurezza,ai-proposed,,new in 2027.1
+see,vedi,human,2021.1-IT; 2025.1-IT,
+see also,vedi anche,human,2025.1-IT,
+select,selezionare,human,2021.1-IT; 2025.1-IT,
+select and use approaches and heuristics for architecture development,selezionare e usare approcci ed euristiche per lo sviluppo dell'architettura,human,2025.1-IT,
+separation of concerns,separazione delle responsabilità,human,2025.1-IT,2025.1-IT adds the English in brackets; 2021.1-IT: separazione delle aree di competenza
+sequence diagram,sequence diagram,human,2021.1-IT; 2025.1-IT,
+service,servizio,human,2021.1-IT; 2025.1-IT,
+service dependency,dipendenza tra servizi,ai-proposed,,new in 2027.1
+service interface,interfaccia di servizio,human,2025.1-IT,
+Service-Level Agreement,Service-Level Agreement,ai-proposed,,new in 2027.1
+service-oriented,orientato ai servizi,ai-proposed,,
+service-oriented architecture,Service-Oriented Architecture,human,2025.1-IT,
+shared memory,memoria condivisa,human,2025.1-IT,
+short-term goal,obiettivo di breve termine,human,2021.1-IT; 2025.1-IT,
+sign-off process,processo di approvazione,human,2021.1-IT; 2025.1-IT,
+simplicity,semplicità,human,2021.1-IT,
+single responsibility principle,Single Responsibility Principle,human,2025.1-IT,2021.1-IT: principio di responsabilità unica
+skill,competenza,human,2021.1-IT; 2025.1-IT,2025.1-IT also: capacità
+skill set,insieme delle competenze,human,2025.1-IT,
+small- and medium-sized system,sistema di piccole e medie dimensioni,human,2021.1-IT; 2025.1-IT,
+societal externality,esternalità sociale,ai-proposed,,new in 2027.1
+software,software,human,2021.1-IT; 2025.1-IT,
+software architect,architetto software,human,2021.1-IT; 2025.1-IT,"2025.1-IT mostly names both genders: gli/le architetti/e software. The generic form is used here, as in 2021.1-IT, because DeepL cannot form the paired article"
+software architecture,architettura software,human,2021.1-IT; 2025.1-IT,
+software architecture and quality,architettura software e qualità,human,2021.1-IT,
+software deployment,deployment del software,human,2025.1-IT,
+software development,sviluppo software,human,2021.1-IT; 2025.1-IT,
+software system,sistema software,human,2021.1-IT; 2025.1-IT,
+software testing,testing del software,human,2021.1-IT; 2025.1-IT,2025.1-IT also keeps software testing
+software tool,strumento software,human,2021.1-IT; 2025.1-IT,
+SOLID principles,principi SOLID,human,2021.1-IT; 2025.1-IT,
+solution,soluzione,human,2021.1-IT; 2025.1-IT,
+solution pattern,pattern di soluzione,human,2025.1-IT,
+solution strategy,strategia di soluzione,human,2021.1-IT; 2025.1-IT,
+source code,codice sorgente,human,2021.1-IT; 2025.1-IT,
+specification,specifica,human,2021.1-IT; 2025.1-IT,
+specification and communication,specifica e comunicazione,human,2021.1-IT; 2025.1-IT,
+specification and communication of software architectures,specifica e comunicazione delle architetture software,human,2021.1-IT; 2025.1-IT,
+specify,specificare,human,2021.1-IT; 2025.1-IT,
+split-brain problem,problema dello split-brain,human,2021.1-IT; 2025.1-IT,
+staff,personale,human,2021.1-IT; 2025.1-IT,
+stakeholder,stakeholder,human,2021.1-IT; 2025.1-IT,kept in English by 2021.1-IT and 2025.1-IT
+stakeholder concern,esigenza degli stakeholder,human,2025.1-IT,
+stakeholder interview,intervista con gli stakeholder,human,2025.1-IT,
+stakeholder-oriented,stakeholder-oriented,human,2021.1-IT,kept in English by 2021.1-IT; alternative: orientato agli stakeholder
+stakeholders,stakeholder,human,2021.1-IT; 2025.1-IT,plural of stakeholder; without this entry DeepL writes parti interessate in some places
+standard,standard,human,2021.1-IT; 2025.1-IT,
+state machine,state machine,human,2025.1-IT,
+state machine diagram,state machine diagram,human,2025.1-IT,
+state of the art,all'avanguardia,human,2025.1-IT,"2025.1-IT, used as an adjective; 2021.1-IT: stato dell'arte"
+stateful,stateful,human,2025.1-IT,
+stateless,stateless,human,2025.1-IT,
+statement of purpose,dichiarazione di intenti,ai-proposed,,new in 2027.1
+static analysis,analisi statica,ai-proposed,,new in 2027.1
+static coupling,accoppiamento statico,human,2025.1-IT,
+static dependency,dipendenza statica,ai-proposed,,2025.1-IT writes accoppiamento statico in LG 03-06
+static typing,tipizzazione statica,human,2021.1-IT; 2025.1-IT,
+stepwise refinement,affinamento graduale,human,2025.1-IT,
+stimulus,stimolo,human,2025.1-IT,
+storage,storage,human,2025.1-IT,
+strategy,Strategy,human,2021.1-IT; 2025.1-IT,
+streaming,streaming,human,2025.1-IT,
+structural decision,decisione strutturale,human,2025.1-IT,
+structure,struttura,human,2021.1-IT; 2025.1-IT,
+"structure, duration and teaching methods","struttura, durata e metodi didattici",human,2021.1-IT; 2025.1-IT,
+study time,tempo di studio,human,2021.1-IT; 2025.1-IT,
+sub-element,sotto elemento,human,2025.1-IT,
+subject-matter expert,subject-matter expert,human,2021.1-IT; 2025.1-IT,
+subject-matter experts,subject-matter expert,human,2021.1-IT; 2025.1-IT,"plural; a foreign noun does not change in the Italian plural, DeepL keeps the English s without this entry"
+sum,somma,human,2025.1-IT,
+survey,sondaggio,human,2025.1-IT,
+synchronous,sincrono,human,2025.1-IT,
+synergy,sinergia,human,2025.1-IT,
+system,sistema,human,2021.1-IT; 2025.1-IT,
+system analysis,analisi di sistema,human,2021.1-IT; 2025.1-IT,
+system analyst,system analyst,human,2021.1-IT; 2025.1-IT,
+system analysts,system analyst,human,2021.1-IT; 2025.1-IT,"plural; a foreign noun does not change in the Italian plural, DeepL keeps the English s without this entry"
+system architect,architetto di sistema,human,2025.1-IT,
+system architecture,architettura di sistema,human,2025.1-IT,
+system context,contesto del sistema,human,2025.1-IT,2025.1-IT also: contesto di sistema
+system decomposition,decomposizione del sistema,human,2025.1-IT,
+system design,progettazione di sistemi,human,2021.1-IT; 2025.1-IT,
+system environment,ambiente di sistema,human,2021.1-IT; 2025.1-IT,
+system vision,visione del sistema,ai-proposed,,2021.1-IT: vision di un sistema
+systemic risk,rischio sistemico,ai-proposed,,new in 2027.1
+table of contents,indice dei contenuti,human,2021.1-IT; 2025.1-IT,
+tabular representation,rappresentazione tabellare,ai-proposed,,new in 2027.1
+target audience,pubblico destinatario,human,2025.1-IT,2025.1-IT also: destinatari
+target group,gruppo target,human,2021.1-IT; 2025.1-IT,
+task,attività,human,2021.1-IT; 2025.1-IT,2025.1-IT: attività e responsabilità; 2021.1-IT: compito
+taxonomy,tassonomia,human,2025.1-IT,
+teaching method,metodo didattico,human,2021.1-IT; 2025.1-IT,
+team culture,cultura di team,human,2025.1-IT,
+technical architecture,architettura tecnica,human,2021.1-IT,
+technical concept,concetto tecnico,human,2021.1-IT; 2025.1-IT,
+technical context,contesto tecnico,human,2021.1-IT; 2025.1-IT,
+technical documentation,documentazione tecnica,human,2021.1-IT; 2025.1-IT,
+technical domain,settore tecnico,human,2025.1-IT,
+technical error,errore tecnico,human,2025.1-IT,
+technical implementation,implementazione tecnica,human,2021.1-IT; 2025.1-IT,
+technical infrastructure,infrastruttura tecnica,human,2021.1-IT; 2025.1-IT,
+technical realization,realizzazione tecnica,human,2021.1-IT; 2025.1-IT,
+technical requirement,requisito tecnico,human,2025.1-IT,
+technique,tecnica,human,2021.1-IT; 2025.1-IT,
+technological constraint,vincolo tecnologico,human,2025.1-IT,
+technology architecture,architettura tecnologica,human,2025.1-IT,
+technology stack,stack tecnologico,ai-proposed,,new in 2027.1
+technology trend,trend tecnologico,human,2025.1-IT,
+template,template,human,2021.1-IT; 2025.1-IT,
+template method,Template Method,human,2025.1-IT,
+template-based documentation,documentazione basata su template,human,2021.1-IT; 2025.1-IT,
+templates,template,human,2021.1-IT; 2025.1-IT,"plural; a foreign noun does not change in the Italian plural, DeepL keeps the English s without this entry"
+temporal coupling,accoppiamento temporale,human,2021.1-IT; 2025.1-IT,
+temporal order,ordine temporale,human,2021.1-IT; 2025.1-IT,
+terms and concepts,termini e concetti,human,2021.1-IT; 2025.1-IT,
+test case,test case,human,2021.1-IT; 2025.1-IT,
+test documentation,documentazione di test,human,2025.1-IT,
+test result,risultato dei test,human,2025.1-IT,
+tester,tester,human,2021.1-IT; 2025.1-IT,
+testers,tester,human,2021.1-IT; 2025.1-IT,"plural; a foreign noun does not change in the Italian plural, DeepL keeps the English s without this entry"
+textual,testuale,human,2025.1-IT,
+textual representation,rappresentazione testuale,ai-proposed,,new in 2027.1
+third-party model provider,fornitore terzo del modello,ai-proposed,,new in 2027.1
+this section is not relevant for the exam,questa sezione non è rilevante per l'esame,human,2025.1-IT,
+to design,progettare,human,2021.1-IT; 2025.1-IT,
+to document,documentare,human,2021.1-IT; 2025.1-IT,
+to name,nominare,human,2025.1-IT,
+to outline,delineare,human,2021.1-IT,
+to use,usare,human,2021.1-IT; 2025.1-IT,
+tool,strumento,human,2021.1-IT; 2025.1-IT,
+tool-supported analysis,analisi supportata da strumenti,human,2025.1-IT,
+top-down,top-down,human,2021.1-IT; 2025.1-IT,
+top-down approach,approccio top-down,human,2021.1-IT; 2025.1-IT,
+total,totale,human,2021.1-IT; 2025.1-IT,
+trade-off,trade-off,human,2021.1-IT; 2025.1-IT,2025.1-IT also: compromesso
+trainer,formatore,human,2021.1-IT,
+training,formazione,human,2021.1-IT; 2025.1-IT,
+training course,corso di formazione,human,2021.1-IT,
+training provider,training provider,human,2021.1-IT; 2025.1-IT,
+transaction boundary,confine transazionale,ai-proposed,,new in 2027.1
+transmission protocol,protocollo di trasmissione,human,2025.1-IT,
+transport channel,canale di trasporto,human,2025.1-IT,
+trend,trend,human,2025.1-IT,
+type safety,type safety,human,2025.1-IT,
+type system,sistema di tipi,human,2025.1-IT,
+UI,UI,human,2021.1-IT; 2025.1-IT,
+UML diagram,diagramma UML,human,2021.1-IT; 2025.1-IT,
+uncertainty,incertezza,human,2021.1-IT; 2025.1-IT,
+understand,comprendere,human,2021.1-IT; 2025.1-IT,
+understand and explain qualities of a software system,comprendere e spiegare le qualità di un sistema software,human,2025.1-IT,
+understand and explain the goals and benefits of software architecture,comprendere e spiegare obiettivi e benefici dell'architettura software,human,2021.1-IT; 2025.1-IT,
+understand definitions of software architecture,comprendere le definizioni di architettura software,human,2025.1-IT,
+understand stakeholder concerns,comprendere le esigenze degli stakeholder,human,2025.1-IT,
+understand the tasks and responsibilities of software architects,comprendere attività e responsabilità degli architetti software,human,2025.1-IT,2025.1-IT names both genders: degli/delle architetti/e software
+understand the technical implementation of a solution,comprendere l'implementazione tecnica di una soluzione,human,2025.1-IT,
+understandability,comprensibilità,human,2021.1-IT; 2025.1-IT,
+understanding,comprendere,human,2021.1-IT; 2025.1-IT,
+unexpected situation,situazione inattesa,human,2025.1-IT,
+uniformity,uniformità,human,2021.1-IT; 2025.1-IT,
+unit testing,unit testing,ai-proposed,,
+usability,usabilità,human,2021.1-IT; 2025.1-IT,
+usage authorization,autorizzazione di utilizzo,human,2021.1-IT,
+usage license,licenza d'uso,human,2025.1-IT,2021.1-IT: licenza di utilizzo
+use and risks of artificial intelligence,uso e rischi dell'intelligenza artificiale,ai-proposed,,new in 2027.1
+use of AI,uso dell'IA,ai-proposed,,new in 2027.1
+use of business perspective,uso della prospettiva di business,ai-proposed,,new in 2027.1
+user interface,interfaccia utente,human,2025.1-IT,
+user-interface view,vista dell'interfaccia utente,ai-proposed,,2025.1-IT: viste relative all'interfaccia utente
+verbal communication,comunicazione orale,human,2021.1-IT; 2025.1-IT,
+verification,verifica,ai-proposed,,new in 2027.1
+verification approach,approccio di verifica,ai-proposed,,new in 2027.1
+verification of AI-generated artifacts,verifica degli artefatti generati dall'IA,ai-proposed,,new in 2027.1
+verify,verificare,human,2025.1-IT,
+version control,version control,human,2025.1-IT,
+view,vista,human,2021.1-IT; 2025.1-IT,2025.1-IT sometimes adds the English: view (viste)
+view-based architecture development,sviluppo architetturale view-based,human,2021.1-IT; 2025.1-IT,
+visitor,Visitor,human,2021.1-IT; 2025.1-IT,
+web application,applicazione web,human,2021.1-IT; 2025.1-IT,
+web service,servizio web,human,2021.1-IT; 2025.1-IT,
+what does a foundation level training convey,cosa trasmette una formazione di livello Foundation,human,2025.1-IT,
+what does this curriculum contain,cosa contiene questo piano di studio,human,2025.1-IT,
+white box,white-box,human,2025.1-IT,
+workflow management,controllo del flusso,human,2025.1-IT,2025.1-IT; alternative: gestione del workflow
+working copy,copia di lavoro,human,2021.1-IT,
+written communication,comunicazione scritta,human,2021.1-IT,
