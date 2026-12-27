@@ -44,6 +44,7 @@ architectural domain,domínio de arquitetura,human
 architectural pattern,padrão de arquitetura,human
 architectural tactic,tática de projeto arquitetural,human
 architectural view,visão arquitetural,human
+architectural views,visões arquiteturais,human
 architecture,arquitetura,human
 architecture analysis,análise de arquitetura,AI-proposed
 architecture assessment,avaliação de arquitetura,AI-proposed
@@ -122,6 +123,7 @@ certificate,certificação,human
 certification,certificação,human
 certification examination,exame de certificação,human
 certification program,programa de certificação,human
+Certified Professional for Software Architecture,Certified Professional for Software Architecture,human
 changeability,modificabilidade,human
 channel,canal,human
 chapter,capítulo,human
@@ -324,6 +326,7 @@ formal review,revisão formal,human
 formality,formalidade,human
 formerly,anteriormente,human
 formulate,formular,human
+Foundation Level,Foundation Level,human
 framework,framework,human
 fulfil,cumprir,human
 fulfilling requirements through architecture,atendimento de requisitos por meio da arquitetura,AI-proposed
@@ -361,6 +364,7 @@ higher programming language,linguagem de programação de alto nível,AI-propose
 homogeneity,homogeneidade,human
 human-readable,legível por humanos,AI-proposed
 identify,identificar,human
+if required,se necessário,AI-proposed
 illustrate,ilustrar,human
 immutable infrastructure,infraestrutura imutável,AI-proposed
 imperative programming,programação imperativa,human
@@ -443,6 +447,8 @@ long-term impact,impacto de longo prazo,AI-proposed
 loose coupling,acoplamento fraco,AI-proposed
 machine-readable,legível por máquina,AI-proposed
 maintainability,mantenabilidade,human
+maintainability goal,objetivo de mantenabilidade,AI-proposed
+maintainability goals,objetivos de mantenabilidade,AI-proposed
 maintenance,manutenção,human
 make decisions,tomar decisões,human
 manage,gerenciar,human
@@ -697,10 +703,11 @@ specification of requirements,especificação de requisitos,AI-proposed
 specify,especificar,human
 split-brain problem,problema do cérebro dividido,human
 staff,pessoal,human
-stakeholder,stakeholder,human
+stakeholder,parte interessada,human
 stakeholder concern,preocupação das partes interessadas,human
-stakeholder interview,entrevista com stakeholders,AI-proposed
-stakeholder-oriented,orientado a stakeholders,human
+stakeholder interview,entrevista com partes interessadas,AI-proposed
+stakeholder-oriented,orientado às partes interessadas,human
+stakeholders,partes interessadas,human
 standard,norma,human
 state machine,máquina de estado,human
 state machine diagram,diagrama de máquina de estado,human
