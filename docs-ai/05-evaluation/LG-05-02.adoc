@@ -96,13 +96,13 @@ Vedi anche <<LG-02-03>>, <<LG-02-04>>.
 // end::IT[]
 
 // tag::PT[]
-// translation: ai | en-hash: 11689916 | vocab: a874a25a | reviewed: no
+// translation: ai-edited | en-hash: 11689916 | vocab: a874a25a | reviewed: no
 [[LG-05-02]]
 ==== OA 05-02 [anteriormente OA 4-3 e 4-4]: Analisar as qualidades de um sistema de software (R1, R3)
 
 Arquitetos de software
 
-* entenda que, para qualquer nível de qualidade, diferentes métodos de análise podem estar disponíveis para um determinado sistema de software, tais como
+* compreendem que, para qualquer qualidade, diferentes métodos de análise podem estar disponíveis para um determinado sistema de software, tais como
 ** análise dos resultados dos testes de aceitação (R1)
 ** medição quantitativa do comportamento em tempo de execução (R1)
 ** avaliação qualitativa por meio de entrevistas, pesquisas, testes de penetração etc. (R1)
@@ -111,7 +111,7 @@ Arquitetos de software
 ** análise de custo-benefício (R3)
 ** Architecture Trade-Off Analysis Method <<bass>> (R3)
 
-* conhecer as fontes de informação para uma análise de qualidade:
+* conhecem as fontes de informação para uma análise de qualidade:
 ** documentação de requisitos (R1)
 ** documentação de arquitetura (R1)
 ** modelos de arquitetura e design (R1)

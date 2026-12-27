@@ -4,8 +4,21 @@ ext {
     // DE and EN are built from docs/. All other languages are AI-supported translations,
     // built from docs-ai/ (see documentation/translation/translation-concept.adoc). Select them with:
     //   ./gradle-tools/gradlew buildDocs -PcurriculumLanguages=DE,EN,ES,IT,PT
-    languages = (project.findProperty("curriculumLanguages") ?: "DE,EN").split(",").collect { it.trim().toUpperCase() }.findAll { it }
+    // The default is what a release publishes. A language listed here must not have a PDF in docs-ext/.
+    languages = (project.findProperty("curriculumLanguages") ?: "DE,EN,PT").split(",").collect { it.trim().toUpperCase() }.findAll { it }
     aiLanguages = languages - ["DE", "EN"]
+}
+
+// The release workflow copies docs-ext/curriculum-*.pdf over the build result. A human translation left
+// there would silently replace the AI-supported one of the same language.
+def replaced = aiLanguages.collect { "docs-ext/${curriculumFileName}-${it.toLowerCase()}.pdf" }.findAll { file(it).exists() }
+if (replaced) {
+    def message = "${replaced.join(', ')}: a release would publish this PDF instead of the AI-supported translation. " +
+            "Remove it from docs-ext/, or remove the language from the build."
+    if (System.getenv("RELEASE_VERSION")) {
+        throw new GradleException(message)
+    }
+    logger.warn("WARNING: ${message}")
 }
 
 defaultTasks 'buildDocs'

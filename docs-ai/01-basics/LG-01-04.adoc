@@ -72,12 +72,12 @@ Dovrebbero riconoscere autonomamente la necessità di iterazioni in tutte le att
 // end::IT[]
 
 // tag::PT[]
-// translation: ai | en-hash: e5648b66 | vocab: a874a25a | reviewed: no
+// translation: ai-edited | en-hash: e5648b66 | vocab: a874a25a | reviewed: no
 [[LG-01-04]]
 ==== OA 01-04: Compreender as tarefas e responsabilidades dos arquitetos de software (R1)
 
 Os arquitetos de software são responsáveis por atender aos requisitos e por criar o projeto de arquitetura de uma solução.
-Dependendo da abordagem ou do modelo de processo efetivamente utilizado, devem alinhar essa responsabilidade com a responsabilidade geral do projeto, que cabe ao gerenciamento de projetos ou a outros papéis.
+Dependendo da abordagem ou do modelo de processo efetivamente utilizado, eles devem alinhar essa responsabilidade com a responsabilidade geral do projeto, que cabe ao gerenciamento de projetos ou a outros papéis.
 
 Tarefas e responsabilidades dos arquitetos de software:
 
@@ -91,6 +91,6 @@ Coordenar e chegar a um acordo sobre quaisquer refinamentos necessários com os 
 //Refer to <<LG-4-3>> and <<LG-4-4>>,
 * identificar, destacar e justificar as consequências das decisões de arquitetura para outras partes interessadas
 
-Eles devem reconhecer de forma independente a necessidade de iterações em todas as tarefas e apontar possibilidades para um feedback adequado e de relevância.
+Eles devem reconhecer de forma independente a necessidade de iterações em todas as tarefas e apontar possibilidades para um feedback adequado e relevante.
 
 // end::PT[]

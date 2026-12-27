@@ -50,8 +50,8 @@ In case of doubt, the German and English versions take precedence. See link:tran
 | link:vocabulary-it.html[English-Italian]
 
 | Portuguese (Brazil)
-| 2021.1 (outdated)
-| human translators
+| 2025.1
+| AI-supported (DeepL), not yet reviewed
 | link:{curriculumFileName}-pt.pdf[PDF]
 | link:vocabulary-pt.html[English-Portuguese]
 

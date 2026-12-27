@@ -8,14 +8,14 @@ link:index.html[Back to the curriculum overview]
 
 The Foundation Level Working Group maintains the German and English versions of this curriculum. Only these two are authoritative. In case of doubt, they take precedence over any translation.
 
-The translations currently available were made by human translators. We are preparing AI-supported translations, which will replace them step by step:
+The Spanish and Italian translations were made by human translators. The Portuguese translation is AI-supported and has not yet been reviewed by native speakers. This is how we make AI-supported translations:
 
 . We collect the established terms from earlier human translations in a vocabulary for each language.
 . DeepL translates the English text, using this vocabulary.
 . Scripts check the result, for example for correct terms and for sections that are out of date.
 . Native speakers can review and correct the text. Reviewed text is never overwritten automatically.
 
-Every AI-supported translation is clearly marked as such. The details are in our https://github.com/isaqb-org/curriculum-foundation/blob/main/documentation/translation/translation-concept.adoc[translation concept].
+Every AI-supported translation is clearly marked as such. The details are in our https://github.com/isaqb-org/curriculum-foundation/blob/2025.1-rev3/documentation/translation/translation-concept.adoc[translation concept].
 
 Found a mistake, or would you like to review? Please https://github.com/isaqb-org/curriculum-foundation/issues[open an issue on GitHub].
 

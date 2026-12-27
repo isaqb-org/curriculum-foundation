@@ -73,21 +73,21 @@ Gli architetti software comprendono le dipendenze e l’accoppiamento tra gli el
 // end::IT[]
 
 // tag::PT[]
-// translation: ai | en-hash: 21ae60eb | vocab: a874a25a | reviewed: no
+// translation: ai-edited | en-hash: 21ae60eb | vocab: a874a25a | reviewed: no
 [[LG-03-06]]
 ==== OA 03-06 [anteriormente OA 2-7]: Gerenciar dependências entre blocos de construção (R1)
 
 Os arquitetos de software compreendem as dependências e o acoplamento entre os blocos de construção e sabem utilizá-los de maneira direcionada. Eles:
 
-* conhecer e compreender os diferentes tipos de dependências dos blocos de construção (por exemplo, acoplamento por meio de uso/delegação, mensagens/eventos, composição, criação, herança, acoplamento temporal, acoplamento por meio de dados, tipos de dados ou hardware)
-* compreender como as dependências aumentam o acoplamento
-* é possível diferenciar, no mínimo, as seguintes categorias de acoplamento:
+* conhecem e compreendem os diferentes tipos de dependências dos blocos de construção (por exemplo, acoplamento por meio de uso/delegação, mensagens/eventos, composição, criação, herança, acoplamento temporal, acoplamento por meio de dados, tipos de dados ou hardware)
+* compreendem como as dependências aumentam o acoplamento
+* são capazes de diferenciar, no mínimo, as seguintes categorias de acoplamento:
 ** acoplamento estático e dinâmico
 ** acoplamento eferente e aferente
-* saiba que abrir mão de dependências estáticas em favor de dependências dinâmicas não reduz necessariamente o acoplamento subjacente
-* é capaz de identificar o acoplamento e avaliar suas consequências
-* pode tomar decisões fundamentadas sobre se uma dependência é adequada ou deve ser removida, levando em conta os requisitos e as restrições
-* conhece e sabe aplicar possibilidades para reduzir ou eliminar o acoplamento, por exemplo:
+* sabem que abrir mão de dependências estáticas em favor de dependências dinâmicas não reduz necessariamente o acoplamento subjacente
+* são capazes de identificar o acoplamento e avaliar suas consequências
+* podem tomar decisões fundamentadas sobre se uma dependência é adequada ou deve ser removida, levando em conta os requisitos e as restrições
+* conhecem e sabem aplicar possibilidades para reduzir ou eliminar o acoplamento, por exemplo:
 ** padrões
 // (refer to <<LG-2-5, LG 2-5>>)
 ** princípios fundamentais de projeto

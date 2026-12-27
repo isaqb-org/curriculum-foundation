@@ -168,7 +168,7 @@ Single Responsibility Principle, Open/Closed Principle, Liskov Substitution Prin
 // end::IT[]
 
 // tag::PT[]
-// translation: ai | en-hash: 36501762 | vocab: a874a25a | reviewed: no
+// translation: ai-edited | en-hash: 36501762 | vocab: a874a25a | reviewed: no
 
 [[LG-03-04]]
 ==== OA 03-04 [anteriormente OA 2-6]: Explicar e utilizar princípios de projeto (R1-R3)
@@ -179,14 +179,14 @@ Eles podem descrever seus objetivos gerais e sua aplicação no que diz respeito
 Os arquitetos de software são capazes de:
 
 * explicar os princípios de projeto listados abaixo e ilustrá-los com exemplos
-* explique como esses princípios devem ser aplicados
-* explique como os requisitos determinam quais princípios devem ser aplicados
-* explique o impacto dos princípios de projeto na implementação
-* analisar o código-fonte e os projetos de arquitetura para avaliar se esses princípios de projeto foram aplicados ou se deveriam ser aplicados
+* explicar como esses princípios devem ser aplicados
+* explicar como os requisitos determinam quais princípios devem ser aplicados
+* explicar o impacto dos princípios de projeto na implementação
+* analisar o código-fonte e os projetos de arquitetura e avaliar se esses princípios de projeto foram aplicados ou se deveriam ser aplicados
 
 **Abstração** (R2)
 
-* no significado de um meio para derivar generalizações úteis
+* no sentido de um meio para derivar generalizações úteis
 * como uma técnica de projeto, na qual os blocos de construção dependem das abstrações, em vez de dependerem das implementações
 * interfaces como abstrações
 
@@ -194,7 +194,7 @@ Os arquitetos de software são capazes de:
 
 * {glossary_url}information-hiding[ocultação de informação] e {glossary_url}encapsulation[encapsulamento]
 * {glossary_url}separation-of-concern[separação de preocupações] - SoC
-* acoplamento fraco, mas com funcionalidade suficiente, dos (R1) blocos de construção, consulte <<LG-03-06>>
+* acoplamento fraco, mas funcionalmente suficiente (R1), dos blocos de construção, consulte <<LG-03-06>>
 * alta {glossary_url}cohesion[coesão]
 * {glossary_url}open-close-principle[Princípio Aberto/Fechado]
 * {glossary_url}dependency-inversion[Princípio de inversão de dependência] por meio de interfaces ou abstrações semelhantes
@@ -210,7 +210,7 @@ Os arquitetos de software são capazes de:
 * como o fator de condução por trás de KISS, YAGNI e CUPID <<north-cupid>>
 * DRY (Don’t Repeat Yourself) como uma opção para evitar repetições
 
-**Espere erros** (R2-R3)
+**Esperar erros** (R2-R3)
 
 * como um meio de projetar sistemas robustos e resilientes (R3)
 * como uma generalização do princípio da robustez (_lei de Postel_) (R2)

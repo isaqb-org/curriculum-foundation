@@ -33,10 +33,11 @@ The Spanish, Italian and Portuguese PDFs published with 2025.1 were in fact tran
 |:----|:----|:----|
 | Spanish | translation of 2021.1 | translation of 2025.1 |
 | Italian | translation of 2021.1 | translation of 2025.1 |
-| Portuguese (Brazil) | translation of 2021.1 | unchanged, now marked as outdated |
+| Portuguese (Brazil) | translation of 2021.1 | AI-supported translation of 2025.1 |
 
-* All three were made by human translators. In case of doubt, the German and English versions take precedence.
-* AI-supported translations into Spanish, Italian and Portuguese are in preparation ([#876](https://github.com/isaqb-org/curriculum-foundation/issues/876)). The drafts are in the folder `docs-ai/`. They have not been reviewed by native speakers and are not among the published PDFs.
+* The Spanish and Italian translations were made by human translators. In case of doubt, the German and English versions take precedence.
+* The Portuguese translation was made with DeepL and a vocabulary taken from our earlier human translation ([#876](https://github.com/isaqb-org/curriculum-foundation/issues/876)). It is marked as AI-supported and has not been reviewed by native speakers.
+* Drafts of AI-supported translations into Spanish and Italian are in the folder `docs-ai/`. They are not among the published PDFs.
 
 ## Website
 

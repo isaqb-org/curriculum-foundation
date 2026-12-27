@@ -27,7 +27,7 @@ endif::[]
 ifeval::["{language}" == "PT"]
 :curriculum-header-title: Syllabus iSAQB para Foundation Level · tradução assistida por IA
 :toc-title: Sumário
-:translation-base: 2025.1-rev2
+:translation-base: 2025.1-rev3
 :translation-sources: 2021.1-PT
 endif::[]
 

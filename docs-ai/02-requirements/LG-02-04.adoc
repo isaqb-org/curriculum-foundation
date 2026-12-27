@@ -39,15 +39,15 @@ Gli architetti software:
 // end::IT[]
 
 // tag::PT[]
-// translation: ai | en-hash: 6f72348f | vocab: a874a25a | reviewed: no
+// translation: ai-edited | en-hash: 6f72348f | vocab: a874a25a | reviewed: no
 [[LG-02-04]]
 ==== OA 02-04 [anteriormente OA 4-2]: Formular Requisitos sobre Qualidades (R1-R3)
 
 Arquitetos de software:
 
-* é capaz de formular cenários para determinadas qualidades, incluindo contexto, estímulo, resposta e medição, para diversos fins, por exemplo, para esclarecer requisitos, fornecer informações para avaliações de arquitetura, etc. (R1)
-* compreender que um requisito para uma determinada qualidade deve especificar um método de análise (ver <<LG-05-02>>) (R1)
-* saber que o uso de uma métrica como meta pode levar à sua invalidação (R2), conforme descrito, por exemplo, pela lei de Goodhart (R3)
+* são capazes de formular cenários para determinadas qualidades, incluindo contexto, estímulo, resposta e medição, para diversos fins, por exemplo, para esclarecer requisitos, fornecer informações para avaliações de arquitetura, etc. (R1)
+* compreendem que um requisito para uma determinada qualidade deve especificar um método de análise (ver <<LG-05-02>>) (R1)
+* sabem que o uso de uma métrica como meta pode levar à sua invalidação (R2), conforme descrito, por exemplo, pela lei de Goodhart (R3)
 
 // end::PT[]
 

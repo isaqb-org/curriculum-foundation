@@ -117,7 +117,7 @@ Vedi anche <<LG-04-06>>.
 // end::IT[]
 
 // tag::PT[]
-// translation: ai | en-hash: c3e790ce | vocab: a874a25a | reviewed: no
+// translation: ai-edited | en-hash: c3e790ce | vocab: a874a25a | reviewed: no
 [[LG-03-07]]
 ==== OA 03-07 [anteriormente OA 2-9]: Projetar e definir interfaces (R1-R3)
 
@@ -129,7 +129,7 @@ Eles sabem:
 * características desejadas das interfaces e como alcançá-las no projeto (R1):
 ** fácil de aprender, fácil de usar, fácil de estender
 ** difícil de usar indevidamente
-** funcionalmente completo da perspectiva dos usuários ou dos blocos de construção que os utilizam.
+** funcionalmente completa da perspectiva dos usuários ou dos blocos de construção que as utilizam.
 
 * a necessidade de tratar interfaces internas e externas de maneira diferente (R2)
 

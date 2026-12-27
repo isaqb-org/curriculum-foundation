@@ -57,7 +57,7 @@ Gli architetti software
 // end::IT[]
 
 // tag::PT[]
-// translation: ai | en-hash: ef6d9563 | vocab: a874a25a | reviewed: no
+// translation: ai-edited | en-hash: ef6d9563 | vocab: a874a25a | reviewed: no
 [[LG-01-07]]
 ==== OA 01-07: Importância dos dados e dos modelos de dados (R2)
 
@@ -70,7 +70,7 @@ Eles
 
 Arquitetos de software
 
-* compreender a importância de dissociar os modelos de dados de sua representação em bases de dados, arquivos e protocolos de transmissão.
+* compreendem a importância de dissociar os modelos de dados de sua representação em bases de dados, arquivos e protocolos de transmissão.
 * são capazes de explicar o impacto dos dados nas decisões de arquitetura relacionadas, por exemplo, a armazenamento, segurança, escalabilidade, confiabilidade, desempenho etc.
 
 // end::PT[]

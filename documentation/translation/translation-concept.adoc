@@ -7,7 +7,7 @@
 [.lead]
 How the Foundation Level curriculum is translated into languages other than German and English with the help of AI (DeepL), based on a reference vocabulary derived from earlier human translations.
 
-*Status:* proposed, developed in issue https://github.com/isaqb-org/curriculum-foundation/issues/876[#876]. Spanish, Portuguese and Italian are translated and checked in a proof of concept, not yet released (<<poc-findings>>, <<work-plan>>) +
+*Status:* proposed, developed in issue https://github.com/isaqb-org/curriculum-foundation/issues/876[#876]. Spanish, Portuguese and Italian are translated and checked in a proof of concept. Portuguese is released with 2025.1-rev3 (<<poc-findings>>, <<work-plan>>) +
 *Responsible:* iSAQB Foundation Level Working Group (FLWG) +
 *Decision record:* link:../decisions/017-ai-supported-translation.md[017 – AI-supported translation]
 
@@ -429,7 +429,7 @@ Known limitation: the build tooling formats the validity date in the page footer
 
 Building the AI-supported translations:
 
-* 2025.1 (Gradle): `./gradle-tools/gradlew buildDocs -PcurriculumLanguages=DE,EN,ES,IT,PT`. Without the property, only DE and EN are built. Five languages need 2 GiB of memory for Gradle, set in `gradle.properties`. `build.gradle` points the tasks of every language other than DE and EN to `docs-ai/`; the build tooling in `gradle-tools/` is unchanged.
+* 2025.1 (Gradle): `./gradle-tools/gradlew buildDocs -PcurriculumLanguages=DE,EN,ES,IT,PT`. Without the property, the languages of the release are built: DE, EN and PT. A released AI-supported translation must not have a PDF in `docs-ext/`, because the release workflow would publish that one instead; the release build fails in this case. Five languages need 2 GiB of memory for Gradle, set in `gradle.properties`. `build.gradle` points the tasks of every language other than DE and EN to `docs-ai/`; the build tooling in `gradle-tools/` is unchanged.
 * 2027.1 (builder image): the builder needs the same switch of the source directory for these languages.
 
 Once a language is fully reviewed (<<review>>), the label "AI-supported" may be removed from title page and header. The notice page then says "AI-supported, reviewed by ...".
@@ -859,7 +859,7 @@ There are no native-speaking reviewers yet. All AI translations therefore stay m
 
 *Proof of concept first:* Spanish and Portuguese as a revision of release 2025.1, on the branch `2025.1-rev3-translations`, created from tag `2025.1-rev2`. The 2027.1 release follows the same process on `main`.
 
-*Status in December 2026:* steps 1 to 8 are done for Spanish and Portuguese, and afterwards for Italian (<<poc-findings>>). Step 9, the release, comes next. Whether Italian is released with them is open: a human translation of 2025.1 exists for Italian, as for Spanish.
+*Status in December 2026:* steps 1 to 8 are done for Spanish and Portuguese, and afterwards for Italian (<<poc-findings>>). Step 9: `2025.1-rev3` contains the AI-supported translation for Portuguese only. For Spanish and Italian it contains the human translations of 2025.1; their AI-supported translations stay drafts.
 
 [cols="1,6,2,1",options="header"]
 |===
@@ -873,7 +873,7 @@ There are no native-speaking reviewers yet. All AI translations therefore stay m
 | 6 | Set up the DeepL account and API key (<<api-key>>), create the glossary | – | yes
 | 7 | Translate ES and PT block by block into `docs-ai/`, with fingerprint markers (<<deepl-run>>) | branch | yes
 | 8 | Quality check without reviewers: `check-terms.py`; ES against the human 2025.1-ES, LG by LG, and PT against 2021.1-PT where content is unchanged (`compare-with-human.py`); back-translation into EN (`back-translate.py`). Fix the vocabulary, translate again where needed | branch | yes
-| 9 | Release ES and PT as a 2025.1 revision, marked as AI-supported | branch | no
+| 9 | Release PT as a 2025.1 revision, marked as AI-supported. ES and IT are released as human translations | branch | no
 | 10 | Decide DeepL Free vs API Pro, based on actual usage in steps 7–8 | – | –
 | 11 | Repeat for 2027.1 on `main`; extend to ZH (2023.1-CN). IT is done on the branch (<<poc-italian>>). `main` no longer builds with Gradle: its build needs the switch of the source directory to `docs-ai/` for these languages (<<marking>>) | `main` | yes
 | 12 | Cleanup: remove outdated 2021 PDFs from `docs-ext/` and `index.adoc`, fix the broken 2023.1 download links | `main` | no
