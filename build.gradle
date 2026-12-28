@@ -3,22 +3,14 @@ ext {
     validity = project.file("./document.validity").text.trim()
     // DE and EN are built from docs/. All other languages are AI-supported translations,
     // built from docs-ai/ (see documentation/translation/translation-concept.adoc). Select them with:
-    //   ./gradle-tools/gradlew buildDocs -PcurriculumLanguages=DE,EN,ES,IT,PT
-    // The default is what a release publishes. A language listed here must not have a PDF in docs-ext/.
-    languages = (project.findProperty("curriculumLanguages") ?: "DE,EN,PT").split(",").collect { it.trim().toUpperCase() }.findAll { it }
+    //   ./gradle-tools/gradlew buildDocs -PcurriculumLanguages=DE,EN,ES
+    // The default is what a release publishes.
+    languages = (project.findProperty("curriculumLanguages") ?: "DE,EN,ES,IT,PT,ZH").split(",").collect { it.trim().toUpperCase() }.findAll { it }
     aiLanguages = languages - ["DE", "EN"]
-}
-
-// The release workflow copies docs-ext/curriculum-*.pdf over the build result. A human translation left
-// there would silently replace the AI-supported one of the same language.
-def replaced = aiLanguages.collect { "docs-ext/${curriculumFileName}-${it.toLowerCase()}.pdf" }.findAll { file(it).exists() }
-if (replaced) {
-    def message = "${replaced.join(', ')}: a release would publish this PDF instead of the AI-supported translation. " +
-            "Remove it from docs-ext/, or remove the language from the build."
-    if (System.getenv("RELEASE_VERSION")) {
-        throw new GradleException(message)
-    }
-    logger.warn("WARNING: ${message}")
+    // The release workflow copies the human translations docs-ext/curriculum-*.pdf into the build result.
+    // Such a PDF keeps the plain file name, curriculum-foundation-es.pdf. The AI-supported translation
+    // of the same language is published next to it, as curriculum-foundation-es-ai.pdf.
+    aiBesideHuman = aiLanguages.findAll { file("docs-ext/${curriculumFileName}-${it.toLowerCase()}.pdf").exists() }
 }
 
 defaultTasks 'buildDocs'
@@ -75,6 +67,21 @@ if (aiLanguages) {
                     sourceDir = aiDocs
                     baseDir = aiDocs
                     dependsOn rootProject.tasks.named("checkAiTranslations")
+                }
+            }
+        }
+        aiBesideHuman.each { lang ->
+            ["pdf", "html"].each { format ->
+                tools.tasks.named("${format}${lang}") {
+                    doLast {
+                        def name = "${curriculumFileName}-${lang.toLowerCase()}"
+                        def built = file("build/${name}.${format}")
+                        def beside = file("build/${name}-ai.${format}")
+                        beside.delete()
+                        if (!built.renameTo(beside)) {
+                            throw new GradleException("could not rename ${built} to ${beside.name}")
+                        }
+                    }
                 }
             }
         }

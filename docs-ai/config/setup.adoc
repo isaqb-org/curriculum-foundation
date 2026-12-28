@@ -13,14 +13,14 @@ include::../../docs/config/setup.adoc[]
 ifeval::["{language}" == "ES"]
 :curriculum-header-title: Programa de estudio iSAQB de Foundation Level · traducción asistida por IA
 :toc-title: Contenido
-:translation-base: 2025.1-rev2
+:translation-base: 2025.1-rev3
 :translation-sources: 2021.1-ES, 2025.1-rev2-ES
 endif::[]
 
 ifeval::["{language}" == "IT"]
 :curriculum-header-title: Piano di studio iSAQB per Foundation Level · traduzione assistita dall'IA
 :toc-title: Indice dei contenuti
-:translation-base: 2025.1-rev2
+:translation-base: 2025.1-rev3
 :translation-sources: 2021.1-IT, 2025.1-rev2-IT
 endif::[]
 

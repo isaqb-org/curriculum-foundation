@@ -29,6 +29,10 @@ These two versions are authoritative.
 
 |===
 
+*Revisions 3 and 4 (December 2026):* learning goals, content and exam relevance are unchanged, training material stays valid. +
+They add translations: Portuguese and Chinese (AI-supported), and AI-supported Spanish and Italian next to the human translations. +
+One sentence of LG 03-09 was corrected in the English version. Details are in the https://github.com/isaqb-org/curriculum-foundation/releases/tag/{release-version}[release notes].
+
 ==== Translations
 
 In case of doubt, the German and English versions take precedence. See link:translations.html[On Our Translations].
@@ -41,19 +45,35 @@ In case of doubt, the German and English versions take precedence. See link:tran
 | 2025.1
 | human translators
 | link:{curriculumFileName}-es.pdf[PDF]
-| link:vocabulary-es.html[English-Spanish]
+.2+| link:vocabulary-es.html[English-Spanish]
+
+| Spanish
+| 2025.1
+| AI-supported (DeepL), not yet reviewed
+| link:{curriculumFileName}-es-ai.pdf[PDF]
 
 | Italian
 | 2025.1
 | human translators
 | link:{curriculumFileName}-it.pdf[PDF]
-| link:vocabulary-it.html[English-Italian]
+.2+| link:vocabulary-it.html[English-Italian]
+
+| Italian
+| 2025.1
+| AI-supported (DeepL), not yet reviewed
+| link:{curriculumFileName}-it-ai.pdf[PDF]
 
 | Portuguese (Brazil)
 | 2025.1
 | AI-supported (DeepL), not yet reviewed
 | link:{curriculumFileName}-pt.pdf[PDF]
 | link:vocabulary-pt.html[English-Portuguese]
+
+| Chinese (simplified)
+| 2025.1
+| AI-supported (DeepL), not yet reviewed
+| link:{curriculumFileName}-zh.pdf[PDF]
+| link:vocabulary-zh.html[English-Chinese]
 
 |===
 

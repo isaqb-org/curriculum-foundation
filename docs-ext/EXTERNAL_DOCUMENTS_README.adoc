@@ -12,5 +12,6 @@ Example: `curriculum-web-es.pdf` <- Spanish version of the WEB curriculum.
 **ATTENTION:** For every document that you add to `docs-ext`, you also have to create an entry in `index.adoc`
 so that people can access it from the overview page of this curriculum.
 
-**AI-supported translations do not belong here.** They are built from `docs-ai/`. When a language is added to the default
-languages in `build.gradle`, remove its PDF from `docs-ext`. Otherwise the release publishes the old PDF. The release build checks this.
+**AI-supported translations do not belong here.** They are built from `docs-ai/`.
+If this folder holds a human translation of a language, the build publishes the AI-supported translation of that language next to it,
+as `curriculum-xxxx-lc-ai.pdf`. Without a human translation here, the AI-supported one gets the plain name `curriculum-xxxx-lc.pdf`.

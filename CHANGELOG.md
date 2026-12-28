@@ -1,8 +1,11 @@
 ## Table of Contents
-- [Changes in 2025.1-rev3](#changes-in-20251-rev3)
-  - [Curriculum Text](#curriculum-text)
+- [Changes in 2025.1-rev4](#changes-in-20251-rev4)
   - [Translations](#translations)
   - [Website](#website)
+- [Changes in 2025.1-rev3](#changes-in-20251-rev3)
+  - [Curriculum Text](#curriculum-text)
+  - [Translations](#translations-1)
+  - [Website](#website-1)
 - [Changes in 2025.1](#changes-in-20251)
   - [Very Short Summary](#very-short-summary)
   - [Summary](#summary)
@@ -15,6 +18,31 @@
 > * LGI: Learning goal item (_bullet item_ within LG)
 > * RC: Release candidate
   
+
+# Changes in 2025.1-rev4
+
+The baseline for the following comparison is `2025.1-rev3`.
+The German and English texts have not changed. Learning goals and exam relevance are the same. Training material does not need to be adjusted.
+
+## Translations
+
+| Language | 2025.1-rev3 | From 2025.1-rev4 |
+|:----|:----|:----|
+| Spanish | human translation | human translation, and next to it an AI-supported translation |
+| Italian | human translation | human translation, and next to it an AI-supported translation |
+| Portuguese (Brazil) | AI-supported translation | unchanged |
+| Chinese (simplified) | none | AI-supported translation |
+
+* The AI-supported translations were made with DeepL and a vocabulary taken from our earlier human translations ([#876](https://github.com/isaqb-org/curriculum-foundation/issues/876)). They are marked as AI-supported and have not been reviewed by native speakers. In case of doubt, the German and English versions take precedence.
+* The Chinese vocabulary comes from the human translation of 2023.1.
+* File names: `curriculum-foundation-es.pdf` and `curriculum-foundation-it.pdf` remain the human translations. The AI-supported ones are `curriculum-foundation-es-ai.pdf` and `curriculum-foundation-it-ai.pdf`. Portuguese and Chinese have no human translation of 2025.1: `curriculum-foundation-pt.pdf` and `curriculum-foundation-zh.pdf` are AI-supported.
+
+## Website
+
+These changes concern [public.isaqb.org/curriculum-foundation](https://public.isaqb.org/curriculum-foundation/):
+
+* The download page lists the new translations. Below the German and English downloads, three lines say what revisions 3 and 4 change.
+* New page with the English-Chinese vocabulary.
 
 # Changes in 2025.1-rev3
 

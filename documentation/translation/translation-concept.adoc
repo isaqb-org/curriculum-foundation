@@ -429,7 +429,8 @@ Known limitation: the build tooling formats the validity date in the page footer
 
 Building the AI-supported translations:
 
-* 2025.1 (Gradle): `./gradle-tools/gradlew buildDocs -PcurriculumLanguages=DE,EN,ES,IT,PT`. Without the property, the languages of the release are built: DE, EN and PT. A released AI-supported translation must not have a PDF in `docs-ext/`, because the release workflow would publish that one instead; the release build fails in this case. Five languages need 2 GiB of memory for Gradle, set in `gradle.properties`. `build.gradle` points the tasks of every language other than DE and EN to `docs-ai/`; the build tooling in `gradle-tools/` is unchanged.
+* 2025.1 (Gradle): `./gradle-tools/gradlew buildDocs` builds the languages of the release: DE, EN, ES, IT, PT and ZH. `-PcurriculumLanguages=DE,EN,ES` builds a selection. Where `docs-ext/` holds a human translation of a language, that PDF keeps the plain file name (`curriculum-foundation-es.pdf`) and the AI-supported translation is published next to it as `curriculum-foundation-es-ai.pdf`. This is the case for ES and IT. PT and ZH have no human translation of 2025.1: their AI-supported PDFs have the plain name. Six languages need 2 GiB of memory for Gradle, set in `gradle.properties`. `build.gradle` points the tasks of every language other than DE and EN to `docs-ai/`; the build tooling in `gradle-tools/` is unchanged.
+* Chinese needs a font of its own. The shared theme in `pdf-theme/` has none, and that folder is a git submodule used by all curricula. `pdf-theme-cjk/` in this repository adds Noto Sans SC (SIL Open Font License, about 5 MB) in a theme that extends the shared one; `build.gradle` selects it for ZH. The attribute `scripts: cjk` lets the PDF converter break lines between Chinese characters.
 * 2027.1 (builder image): the builder needs the same switch of the source directory for these languages.
 
 Once a language is fully reviewed (<<review>>), the label "AI-supported" may be removed from title page and header. The notice page then says "AI-supported, reviewed by ...".
@@ -731,6 +732,65 @@ The Italian text names the generic form "gli architetti software", as 2021.1-IT 
 
 Consumption for Italian: two translation runs with 38,400 and 23,500 characters, two back-translations with 44,000 each. The account stands at about 715,000 of 1,000,000 characters.
 
+[[poc-chinese]]
+==== Chinese (simplified)
+
+Chinese followed with the vocabulary `en-zh.csv` from 2023.1-rev3-CN: 50 blocks, none failed.
+
+[cols="3,2",options="header"]
+|===
+| Check | ZH
+
+| Back-translation: average similarity of 570 lines
+| 0.75
+
+| Comparison with the human translation: average similarity per learning goal
+| 0.60 (2023.1-rev3-CN, 33 goals)
+
+| `check-terms.py`: blocks with candidates
+| 17 of 50
+
+| Blocks corrected by hand
+| 30 of 50
+|===
+
+The values are lower than for the other languages for two reasons. The human translation is one of 2023.1, whose learning goals were numbered and worded differently: 5 goals of 2025.1 have no counterpart there. And a back-translation from Chinese chooses English words more freely.
+The lines with the lowest similarity were read one by one: none had lost text. All 50 blocks were also read in Chinese.
+
+[cols="1,1",options="header"]
+|===
+| Finding | Consequence
+
+| Chinese text has no blanks between words. AsciiDoc recognizes `+*bold*+` and `+_emphasis_+` only next to a blank or a punctuation mark, and an address with link text only after a blank. Without this, the markup appears as text in the PDF.
+| The tool writes `+**bold**+` and `+__emphasis__+` where a letter or Chinese character is directly next to the markup, and puts `link:` in front of a link that follows a character directly. A bare address followed by a Chinese character becomes `link:address[]`. The rule applies to all languages; the Spanish, Italian and Portuguese texts did not change.
+
+| `check-terms.py` and `compare-with-human.py` split text into words at blanks.
+| Every Chinese character counts as a word. A Chinese term is found as a sequence of characters.
+
+| DeepL added the name of the target language at the end of three lines: "Simplified Chinese (Mainland)" twice, "简体中文（大陆）" once.
+| Removed by hand. No tool finds this: a script that lists the Latin words a translation has and its English block does not found two of them, reading found the third.
+
+| Sentences with both a link and a bare address came out garbled, and one address was written twice.
+| Corrected by hand (section on the public repository, section on topics out of scope).
+
+| DeepL applies an entry without regard to the context: _communication_ became "沟通" also for communication between systems ("通信"), _if required_ became "如有需求" because of _requirement_, _introduction to tools_ became "引言".
+| Corrected by hand in the text. The entries stay: they are right in most places.
+
+| The human translation calls the category of R1 "能够或掌握" (being able to). DeepL wrote this in running text as well: "软件架构师能够或掌握：".
+| The entry now says "能够"; the note records the human wording.
+
+| "min." became "分钟。", with a full stop inside a table cell.
+| Corrected by hand.
+
+| The human translation keeps "LG" in the headings. Notes of a heading read "原 LG 2-6" (previously LG 2-6).
+| Taken over: "LG" is the abbreviation in Chinese, too.
+
+| The shared PDF theme has no font with Chinese characters.
+| `pdf-theme-cjk/`, see <<marking>>. `check-translations.py` reports a character that the font lacks; the PDF build only prints a warning and shows an empty box.
+|===
+
+Consumption for Chinese: translation runs with 38,800 characters in total and one of 2,200 after a change of the vocabulary; one back-translation with 10,900, because Chinese text has far fewer characters. The account stands at 847,015 of 1,000,000 characters.
+
 [[review]]
 == Human Review
 
@@ -859,7 +919,9 @@ There are no native-speaking reviewers yet. All AI translations therefore stay m
 
 *Proof of concept first:* Spanish and Portuguese as a revision of release 2025.1, on the branch `2025.1-rev3-translations`, created from tag `2025.1-rev2`. The 2027.1 release follows the same process on `main`.
 
-*Status in December 2026:* steps 1 to 8 are done for Spanish and Portuguese, and afterwards for Italian (<<poc-findings>>). Step 9: `2025.1-rev3` contains the AI-supported translation for Portuguese only. For Spanish and Italian it contains the human translations of 2025.1; their AI-supported translations stay drafts.
+*Status in December 2026:* steps 1 to 8 are done for Spanish and Portuguese, and afterwards for Italian and Chinese (<<poc-findings>>). Step 9: `2025.1-rev3` contains the AI-supported translation for Portuguese only. `2025.1-rev4`, prepared on the branch `2025.1-rev4-translations`, adds the AI-supported translations into Spanish and Italian next to the human ones, and Chinese.
+
+*Decided for 2027.1:* Spanish, Italian and Portuguese are translated with AI support, and maybe further languages.
 
 [cols="1,6,2,1",options="header"]
 |===
@@ -867,15 +929,15 @@ There are no native-speaking reviewers yet. All AI translations therefore stay m
 
 | 1 | Write this concept and decision record 017, archive the human translations in `sources/` | `main` | no
 | 2 | Create the 2025.1 branch from `2025.1-rev2`, carrying the concept | branch | no
-| 3 | Build the vocabularies `en-es.csv` and `en-pt.csv` (pt-BR) from 2021.1-ES, 2025.1-ES and 2021.1-PT, plus `keep-as-is.csv`. Added later: `en-it.csv` from 2021.1-IT and 2025.1-IT | branch | no
+| 3 | Build the vocabularies `en-es.csv` and `en-pt.csv` (pt-BR) from 2021.1-ES, 2025.1-ES and 2021.1-PT, plus `keep-as-is.csv`. Added later: `en-it.csv` from 2021.1-IT and 2025.1-IT, `en-zh.csv` from 2023.1-rev3-CN | branch | no
 | 4 | Tools: `check-vocabulary.py`, `export-deepl-glossary.py`, `sync-ai-sources.py`, `check-translations.py`, `translate-curriculum.py`, `check-terms.py`, `back-translate.py`, `compare-with-human.py` | branch, later `main` | no
 | 5 | `docs-ai/` tree and build setup for ES and PT: title, page header, notice page, section titles | branch | no
 | 6 | Set up the DeepL account and API key (<<api-key>>), create the glossary | – | yes
 | 7 | Translate ES and PT block by block into `docs-ai/`, with fingerprint markers (<<deepl-run>>) | branch | yes
 | 8 | Quality check without reviewers: `check-terms.py`; ES against the human 2025.1-ES, LG by LG, and PT against 2021.1-PT where content is unchanged (`compare-with-human.py`); back-translation into EN (`back-translate.py`). Fix the vocabulary, translate again where needed | branch | yes
-| 9 | Release PT as a 2025.1 revision, marked as AI-supported. ES and IT are released as human translations | branch | no
+| 9 | Release PT as a 2025.1 revision (`2025.1-rev3`), marked as AI-supported. `2025.1-rev4`: AI-supported ES and IT next to the human translations, and ZH | branch | no
 | 10 | Decide DeepL Free vs API Pro, based on actual usage in steps 7–8 | – | –
-| 11 | Repeat for 2027.1 on `main`; extend to ZH (2023.1-CN). IT is done on the branch (<<poc-italian>>). `main` no longer builds with Gradle: its build needs the switch of the source directory to `docs-ai/` for these languages (<<marking>>) | `main` | yes
+| 11 | Repeat for 2027.1 on `main`, with ES, IT and PT, maybe further languages. IT and ZH are done on the branch (<<poc-italian>>, <<poc-chinese>>). `main` no longer builds with Gradle: its build needs the switch of the source directory to `docs-ai/` for these languages (<<marking>>) | `main` | yes
 | 12 | Cleanup: remove outdated 2021 PDFs from `docs-ext/` and `index.adoc`, fix the broken 2023.1 download links | `main` | no
 | 13 | Run the tests of the tools, `check-vocabulary.py` and `check-translations.py --strict` in CI for pull requests that touch `docs-ai/` or `documentation/translation/` | `main` | no
 | 14 | Find native-speaking reviewers (<<review>>) | – | no
