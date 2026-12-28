@@ -1,0 +1,90 @@
+// Synced from docs/01-basics/LG-01-06.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-01-06]]
+==== LG 01-06: Relate the Role of Software Architects to Other Stakeholders (R1)
+Software architects are able to explain their role. 
+They should adapt their contribution to system development depending on the specific context and in relation to other stakeholders and organizational units, in particular to:
+
+* product management and product owners
+* project managers
+* requirement engineers (requirements- or business analysts, requirements managers, system analysts, business owners, subject-matter experts, etc.)
+* developers
+* quality assurance and testers
+* IT operators and administrators (applies primarily to production environment or data centers for information systems),
+* hardware developers and system architects (applies primarily to embedded and hardware-related systems)
+* enterprise architects and architecture board members
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 584116b6 | vocab: ed3444fd | reviewed: no
+[[LG-01-06]]
+==== OA 01-06: Relacionar el papel de los arquitectos de software con otros implicados (R1)
+Los arquitectos de software son capaces de explicar su rol.
+Deben adaptar su contribución al desarrollo del sistema en función del contexto específico y en relación con otras partes interesadas y unidades organizativas, en particular con:
+
+* gestión de producto y propietarios de producto
+* jefes de proyectos
+* ingenieros de requisitos (analistas de requisitos o de negocio, gestores de requisitos, analistas de sistemas, propietarios de negocio, expertos en la materia, etc.)
+* desarrolladores
+* personal de aseguramiento de la calidad y probadores
+* operadores y administradores TIC (se aplica principalmente a entornos de producción o centros de datos para sistemas de información),
+* desarrolladores de hardware y arquitectos de sistemas (se aplica principalmente a sistemas embebidos y relacionados con el hardware)
+* arquitectos corporativos y miembros del comité de arquitectura
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: 584116b6 | vocab: 91b44119 | reviewed: no
+[[LG-01-06]]
+==== OA 01-06: Mettere in relazione il ruolo degli architetti software con altri stakeholder (R1)
+Gli architetti software sono in grado di spiegare il proprio ruolo.
+Essi dovrebbero adattare il proprio contributo allo sviluppo del sistema a seconda del contesto specifico e in relazione agli altri stakeholder e alle unità organizzative, in particolare a:
+
+* product management e product owner
+* project manager
+* requirements engineer (requirements analyst o business analyst, requirements manager, system analyst, business owner, subject-matter expert, ecc.)
+* sviluppatori
+* quality assurance e tester
+* IT operator e administrator (si applica principalmente agli ambienti di produzione o ai data center per i sistemi informativi),
+* sviluppatori hardware e architetti di sistema (si applica principalmente ai sistemi embedded e relativi all'hardware)
+* enterprise architect e membri dell'architecture board
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: 584116b6 | vocab: a874a25a | reviewed: no
+[[LG-01-06]]
+==== OA 01-06: Relacionar o papel dos arquitetos de software com outras partes interessadas (R1)
+Os arquitetos de software são capazes de explicar seu papel.
+Eles devem adaptar sua contribuição ao desenvolvimento do sistema dependendo do contexto específico e em relação a outras partes interessadas e unidades organizacionais, em particular a:
+
+* gerenciamento de produtos e product owners
+* gerentes de projeto
+* engenheiros de requisitos (analistas de requisitos ou de negócios, gerentes de requisitos, analistas de sistemas, responsáveis pelo negócio, especialistas no assunto, etc.)
+* desenvolvedores
+* garantia de qualidade e testadores
+* Operadores e administradores de TI (aplica-se principalmente a ambientes de produção ou data centers para sistemas de informação),
+* desenvolvedores de hardware e arquitetos de sistemas (aplica-se principalmente a sistemas embarcados e relacionados a hardware)
+* arquitetos corporativos e membros do conselho de arquitetura
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 584116b6 | vocab: f6cdd367 | reviewed: no
+[[LG-01-06]]
+==== LG 01-06: 将软件架构师的角色与其他利益相关方联系起来 (R1)
+软件架构师能够阐明自己的角色。
+他们应根据具体上下文，并结合其他利益相关方和组织单元的情况，调整其在系统开发中的贡献，特别是针对：
+
+* 产品管理与产品负责人
+* 项目经理
+* 需求工程师（需求分析师或业务分析师、需求经理、系统分析师、业务负责人、领域专家等）
+* 开发人员
+* 质量保证和测试人员
+* IT运营人员和管理员（主要适用于信息系统的生产环境或数据中心）
+* 硬件开发人员和系统架构师（主要适用于嵌入式系统及硬件相关系统）
+* 企业架构师和架构委员会成员
+
+// end::ZH[]

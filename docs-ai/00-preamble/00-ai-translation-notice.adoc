@@ -1,0 +1,132 @@
+// Notice page of the AI-supported translations, shown directly after the license page.
+// Maintained by hand, not produced by the translation tool.
+// Concept: documentation/translation/translation-concept.adoc
+// Each language block contains the notice in that language AND in English.
+
+// tag::ES[]
+[discrete]
+== {ai-notice-title}
+
+[IMPORTANT]
+====
+Esta traducción se ha elaborado con ayuda de inteligencia artificial (DeepL), a partir de la versión oficial en inglés {translation-base} y de un vocabulario de referencia derivado de traducciones humanas anteriores de este programa de estudio ({translation-sources}).
+
+Puede contener imprecisiones o errores de traducción.
+*En caso de duda, prevalecen las versiones oficiales en inglés y alemán.*
+El grupo de trabajo Foundation Level de iSAQB garantiza la coherencia entre ambas: https://public.isaqb.org/curriculum-foundation/
+
+Le rogamos que comunique errores o propuestas de mejora en nuestro gestor público de incidencias: https://github.com/isaqb-org/curriculum-foundation/issues
+
+Esta traducción aún no ha sido revisada por hablantes nativos.
+====
+
+[IMPORTANT]
+.About this translation
+====
+This translation was created with the support of AI (DeepL), based on the official English version {translation-base} and a reference vocabulary derived from earlier human translations of this curriculum ({translation-sources}).
+
+It may contain inaccuracies or translation errors.
+*In case of doubt, the official English and German versions are authoritative.*
+The iSAQB Foundation Level Working Group ensures that both are consistent: https://public.isaqb.org/curriculum-foundation/
+
+Please report errors or improvements in our public issue tracker: https://github.com/isaqb-org/curriculum-foundation/issues
+
+This translation has not yet been reviewed by native speakers.
+====
+// end::ES[]
+
+// tag::IT[]
+[discrete]
+== {ai-notice-title}
+
+[IMPORTANT]
+====
+Questa traduzione è stata realizzata con il supporto dell'intelligenza artificiale (DeepL), sulla base della versione ufficiale in inglese {translation-base} e di un vocabolario di riferimento ricavato da precedenti traduzioni umane di questo piano di studio ({translation-sources}).
+
+Può contenere imprecisioni o errori di traduzione.
+*In caso di dubbio fanno fede le versioni ufficiali in inglese e in tedesco.*
+Il gruppo di lavoro Foundation Level di iSAQB ne garantisce la coerenza: https://public.isaqb.org/curriculum-foundation/
+
+Si prega di segnalare errori o proposte di miglioramento nel nostro issue tracker pubblico: https://github.com/isaqb-org/curriculum-foundation/issues
+
+Questa traduzione non è ancora stata rivista da madrelingua.
+====
+
+[IMPORTANT]
+.About this translation
+====
+This translation was created with the support of AI (DeepL), based on the official English version {translation-base} and a reference vocabulary derived from earlier human translations of this curriculum ({translation-sources}).
+
+It may contain inaccuracies or translation errors.
+*In case of doubt, the official English and German versions are authoritative.*
+The iSAQB Foundation Level Working Group ensures that both are consistent: https://public.isaqb.org/curriculum-foundation/
+
+Please report errors or improvements in our public issue tracker: https://github.com/isaqb-org/curriculum-foundation/issues
+
+This translation has not yet been reviewed by native speakers.
+====
+// end::IT[]
+
+// tag::PT[]
+[discrete]
+== {ai-notice-title}
+
+[IMPORTANT]
+====
+Esta tradução foi elaborada com o apoio de inteligência artificial (DeepL), com base na versão oficial em inglês {translation-base} e em um vocabulário de referência derivado de traduções humanas anteriores deste programa ({translation-sources}).
+
+Ela pode conter imprecisões ou erros de tradução.
+*Em caso de dúvida, prevalecem as versões oficiais em inglês e alemão.*
+O grupo de trabalho Foundation Level do iSAQB garante a consistência entre ambas: https://public.isaqb.org/curriculum-foundation/
+
+Por favor, informe erros ou sugestões de melhoria em nosso rastreador público de issues: https://github.com/isaqb-org/curriculum-foundation/issues
+
+Esta tradução ainda não foi revisada por falantes nativos.
+====
+
+[IMPORTANT]
+.About this translation
+====
+This translation was created with the support of AI (DeepL), based on the official English version {translation-base} and a reference vocabulary derived from earlier human translations of this curriculum ({translation-sources}).
+
+It may contain inaccuracies or translation errors.
+*In case of doubt, the official English and German versions are authoritative.*
+The iSAQB Foundation Level Working Group ensures that both are consistent: https://public.isaqb.org/curriculum-foundation/
+
+Please report errors or improvements in our public issue tracker: https://github.com/isaqb-org/curriculum-foundation/issues
+
+This translation has not yet been reviewed by native speakers.
+====
+// end::PT[]
+
+// tag::ZH[]
+[discrete]
+== {ai-notice-title}
+
+[IMPORTANT]
+====
+本译文借助人工智能（DeepL）完成，依据的是官方英文版 {translation-base} 以及一份参考词汇表。该词汇表源自本课程大纲此前的人工译本（{translation-sources}）。
+
+译文可能存在不准确之处或翻译错误。
+*如有疑义，以官方英文版和德文版为准。*
+iSAQB 基础级工作组负责确保这两个版本保持一致： https://public.isaqb.org/curriculum-foundation/
+
+如发现错误或有改进建议，请在我们的公开问题跟踪器中反馈： https://github.com/isaqb-org/curriculum-foundation/issues
+
+本译文尚未经过母语人士审校。
+====
+
+[IMPORTANT]
+.About this translation
+====
+This translation was created with the support of AI (DeepL), based on the official English version {translation-base} and a reference vocabulary derived from earlier human translations of this curriculum ({translation-sources}).
+
+It may contain inaccuracies or translation errors.
+*In case of doubt, the official English and German versions are authoritative.*
+The iSAQB Foundation Level Working Group ensures that both are consistent: https://public.isaqb.org/curriculum-foundation/
+
+Please report errors or improvements in our public issue tracker: https://github.com/isaqb-org/curriculum-foundation/issues
+
+This translation has not yet been reviewed by native speakers.
+====
+// end::ZH[]

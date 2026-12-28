@@ -1,0 +1,73 @@
+// Synced from docs/01-basics/LG-01-01.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-01-01]]
+==== LG 01-01: Understand Definitions of Software Architecture (R1)
+
+Software architects know and understand the commonalities of many definitions of software architecture:
+
+* {glossary_url}building-block[components/building blocks] with interfaces and relationships
+* building blocks as a general term, components as a special form thereof
+* structures, {glossary_url}cross-cutting-concern[cross-cutting concerns], principles
+* architecture decisions and their consequences on the entire systems and its lifecycle
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 4778a131 | vocab: ed3444fd | reviewed: no
+[[LG-01-01]]
+==== OA 01-01: Entender las definiciones de la arquitectura de software (R1)
+
+Los arquitectos de software conocen y comprenden las similitudes de muchas definiciones de arquitectura de software:
+
+* {glossary_url}building-block[componentes/bloques estructurales] con interfaces y relaciones
+* «bloques estructurales» como término general, y «componentes» como una forma específica de los mismos
+* estructuras, {glossary_url}cross-cutting-concern[cuestiones transversales], principios
+* decisiones de arquitectura y sus consecuencias para el conjunto de los sistemas y su ciclo de vida
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai | en-hash: 4778a131 | vocab: 3a6ac02e | reviewed: no
+[[LG-01-01]]
+==== OA 01-01: Comprendere le definizioni di architettura software (R1)
+
+Gli architetti software conoscono e comprendono gli elementi comuni presenti in molte definizioni di architettura software:
+
+* {glossary_url}building-block[componenti/elementi costitutivi] dotati di interfacce e relazioni
+* «elemento costitutivo» come termine generale, «componente» come forma specifica degli stessi
+* strutture, {glossary_url}cross-cutting-concern[cross-cutting concerns], principi
+* decisioni architetturali e le loro conseguenze sull’intero sistema e sul suo ciclo di vita
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: 4778a131 | vocab: a874a25a | reviewed: no
+[[LG-01-01]]
+==== OA 01-01: Compreender as definições de arquitetura de software (R1)
+
+Os arquitetos de software conhecem e compreendem os pontos em comum entre muitas definições de arquitetura de software:
+
+* {glossary_url}building-block[componentes/blocos de construção] com interfaces e relações
+* blocos de construção como termo geral, componentes como uma forma específica deles
+* estruturas, {glossary_url}cross-cutting-concern[preocupações transversais], princípios
+* decisões de arquitetura e suas consequências para os sistemas como um todo e seu ciclo de vida
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: 4778a131 | vocab: d09a9edb | reviewed: no
+[[LG-01-01]]
+==== LG 01-01: 理解软件架构的定义 (R1)
+
+软件架构师了解并理解软件架构多种定义中的相似之处：
+
+* 具有接口和关系的link:{glossary_url}building-block[组件/构建块]
+* “构建块”作为通用术语，“组件”则是其特殊形式
+* 结构、link:{glossary_url}cross-cutting-concern[横切关注点]、原则
+* 架构决策及其对整个系统及其生命周期的后果
+
+// end::ZH[]
+
+===== {references}
+<<iso42010>>, <<bass>>, <<kruchten>>, <<starkelorz>>

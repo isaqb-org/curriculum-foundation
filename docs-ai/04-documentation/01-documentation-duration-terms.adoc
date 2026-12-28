@@ -1,0 +1,85 @@
+// Synced from docs/04-documentation/01-documentation-duration-terms.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+== Specification and Communication of Software Architectures
+
+|===
+| Duration: 180 min. | Exercises: 60 min.
+|===
+
+=== Purpose
+The purpose of this section is to enable participants to document and communicate software architectures in a way that meets the needs of important stakeholders and supports the development process.
+The focus is on understanding the essential requirements for technical documentation, using appropriate models and notations to describe architectures, and applying key architectural views.
+Additionally, participants will learn to document key architectural decisions, interfaces, and cross-cutting concerns, ensuring clear, correct, and stakeholder-relevant documentation.
+
+=== Relevant Terms
+(Architectural) Views; structures; (technical) concepts; documentation; communication; description; alignment with target-groups and stakeholder concerns; structures and templates for description and communication; system context; building blocks; building-block view; runtime view; deployment view; node; channel; deployment artifacts; mapping building blocks onto deployment artifacts; mapping deployment artifacts onto nodes; description of interfaces and design decisions; UML; tools for documentation
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 868f7805 | vocab: ed3444fd | reviewed: no
+== Especificación y comunicación de arquitecturas de software
+
+|===
+| Duración: 180 min. | Ejercicios: 60 min.
+|===
+
+=== Propósito
+El objetivo de esta sección es capacitar a los participantes para documentar y comunicar arquitecturas de software de una manera que satisfaga las necesidades de las partes interesadas clave y respalde el proceso de desarrollo.
+El objetivo es comprender los requisitos esenciales de la documentación técnica, utilizando modelos y notaciones adecuados para describir arquitecturas y aplicando vistas arquitectónicas clave.
+Además, los participantes aprenderán a documentar las decisiones arquitectónicas clave, las interfaces y las cuestiones transversales, garantizando una documentación clara, correcta y relevante para las partes interesadas.
+
+=== Términos fundamentales
+Vistas (arquitectónicas); estructuras; conceptos (técnicos); documentación; comunicación; descripción; alineación con los grupos destinatarios y las preocupaciones de las partes interesadas; estructuras y plantillas para la descripción y la comunicación; contexto del sistema; bloques estructurales; vista de bloque estructural; vista de tiempo de ejecución; vista de despliegue; nodo; canal; artefactos de despliegue; mapeo de bloques estructurales a artefactos de despliegue; mapeo de artefactos de despliegue a nodos; descripción de interfaces y decisiones de diseño; UML; herramientas para la documentación
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: 868f7805 | vocab: 91b44119 | reviewed: no
+== Specifica e comunicazione delle architetture software
+
+|===
+| Durata: 180 min. | Esercizi: 60 min.
+|===
+
+=== Obiettivo
+Lo scopo di questa sezione è consentire ai partecipanti di documentare e comunicare le architetture software in modo da soddisfare le esigenze degli stakeholder importanti e supportare il processo di sviluppo.
+L’attenzione è rivolta alla comprensione dei requisiti essenziali per la documentazione tecnica, all’uso di modelli e notazioni appropriati per descrivere le architetture e all’applicazione delle viste architetturali chiave.
+Inoltre, i partecipanti impareranno a documentare le decisioni architetturali chiave, le interfacce e i cross-cutting concerns, garantendo una documentazione chiara, corretta e rilevante per gli stakeholder.
+
+=== Termini rilevanti
+Viste (architetturali); strutture; concetti (tecnici); documentazione; comunicazione; descrizione; allineamento con i gruppi target e le esigenze degli stakeholder; strutture e template per la descrizione e la comunicazione; contesto del sistema; elementi costitutivi; vista degli elementi costitutivi; vista di runtime; vista di deployment; nodo; canale; artefatti di deployment; mappatura degli elementi costitutivi sugli artefatti di deployment; mappatura degli artefatti di deployment sui nodi; descrizione delle interfacce e delle decisioni di progettazione; UML; strumenti per la documentazione
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: 868f7805 | vocab: a874a25a | reviewed: no
+== Especificação e comunicação de arquiteturas de software
+
+|===
+| Duração: 180 min. | Exercícios: 60 min.
+|===
+
+=== Propósito
+O objetivo desta seção é capacitar os participantes a documentar e comunicar arquiteturas de software de forma a atender às necessidades das partes interessadas importantes e apoiar o processo de desenvolvimento.
+O foco está na compreensão dos requisitos essenciais para a documentação técnica, utilizando modelos e notações adequadas para descrever arquiteturas e aplicando visões arquiteturais-chave.
+Além disso, os participantes aprenderão a documentar as principais decisões de arquitetura, interfaces e preocupações transversais, garantindo uma documentação clara, correta e de relevância para as partes interessadas.
+
+=== Conceitos essenciais
+Visões arquiteturais; estruturas; conceitos (técnicos); documentação; comunicação; descrição; alinhamento com públicos-alvo e preocupações das partes interessadas; estruturas e modelos para descrição e comunicação; contexto do sistema; blocos de construção; visão de blocos de construção; visão de tempo de execução; visão de implantação; nó; canal; artefatos de implantação; mapeamento de blocos de construção para artefatos de implantação; mapeamento de artefatos de implantação para nós; descrição de interfaces e decisões de projeto; UML; ferramentas para documentação
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 868f7805 | vocab: f6cdd367 | reviewed: no
+== 软件架构的规格说明与沟通
+
+|===
+| 时长：180 分钟 | 练习：60 分钟
+|===
+
+=== 目的
+本节旨在帮助参与者以满足重要利益相关方需求并支持开发过程的方式，对软件架构进行记录和沟通。
+重点在于理解技术文档的基本需求，使用适当的模型和符号来描述架构，并应用关键的架构视图。
+此外，参与者还将学习如何记录关键的架构决策、接口和横切关注点，以确保文档清晰、正确且与利益相关方相关。
+
+=== 相关术语
+（架构）视图；结构；（技术）概念；文档；沟通；描述；与目标群体及利益相关方关注点的对齐；描述与沟通的结构和模板；系统上下文；构建块；构建块视图；运行时视图；部署视图；节点；通道；部署工件；将构建块映射到部署工件；将部署工件映射到节点；接口和设计决策的描述；UML；文档编制工具
+// end::ZH[]

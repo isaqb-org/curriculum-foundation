@@ -1,0 +1,65 @@
+// Synced from docs/03-design/LG-03-05.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-03-05]]
+==== LG 03-05 [previously LG 1-6]: Correlation between Feedback Loops and Risks (R1, R2)
+
+Software architects understand the necessity of iterations, especially when decisions are made in the face of uncertainties. They
+
+* are able to explain the influence of iterative approaches on architectural decisions (with regard to risks and predictability). (R1)
+* can work and make decisions iteratively. (R1)
+* understand the necessity for feedback on architecture decisions. (R1)
+* can systematically obtain feedback from other stakeholders. (R2)
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: c0bb111d | vocab: ed3444fd | reviewed: no
+[[LG-03-05]]
+==== OA 03-05 [antes OA 1-6]: Correlación entre los bucles de retroalimentación y los riesgos (R1, R2)
+
+Los arquitectos de software comprenden la necesidad de las iteraciones, especialmente cuando las decisiones se toman ante situaciones de incertidumbre. Son capaces de:
+
+* son capaces de explicar la influencia de los enfoques iterativos en las decisiones arquitectónicas (en lo que respecta a los riesgos y la previsibilidad). (R1)
+* pueden trabajar y tomar decisiones de forma iterativa. (R1)
+* comprenden la necesidad de recibir retroalimentación sobre las decisiones de arquitectura. (R1)
+* pueden recabar sistemáticamente retroalimentación de otras partes interesadas. (R2)
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: c0bb111d | vocab: 91b44119 | reviewed: no
+[[LG-03-05]]
+==== OA 03-05 [ex OA 1-6]: Relazione tra cicli di feedback e rischi (R1, R2)
+
+Gli architetti software comprendono la necessità delle iterazioni, specialmente quando le decisioni vengono prese in presenza di incertezze. Essi
+
+* sono in grado di spiegare l’influenza degli approcci iterativi sulle decisioni architetturali (in termini di rischi e prevedibilità). (R1)
+* sono in grado di lavorare e prendere decisioni in modo iterativo. (R1)
+* comprendono la necessità di un feedback sulle decisioni architetturali. (R1)
+* sono in grado di ottenere sistematicamente un feedback da altri stakeholder. (R2)
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: c0bb111d | vocab: a874a25a | reviewed: no
+[[LG-03-05]]
+==== OA 03-05 [anteriormente OA 1-6]: Correlação entre ciclos de feedback e riscos (R1, R2)
+
+Os arquitetos de software compreendem a necessidade de iterações, especialmente quando as decisões são tomadas diante de incertezas. Eles
+
+* são capazes de explicar a influência dos procedimentos iterativos nas decisões de arquitetura (no que diz respeito a riscos e previsibilidade). (R1)
+* são capazes de trabalhar e tomar decisões de forma iterativa. (R1)
+* compreendem a necessidade de feedback sobre as decisões de arquitetura. (R1)
+* podem obter feedback de outras partes interessadas de maneira sistemática. (R2)
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: c0bb111d | vocab: d09a9edb | reviewed: no
+[[LG-03-05]]
+==== LG 03-05 [原 LG 1-6]: 反馈循环与风险之间的相关性 (R1, R2)
+
+软件架构师理解迭代的必要性，特别是在面临不确定性时做出决策的情况下。他们
+
+* 能够阐明迭代方法对架构决策的影响（涉及风险和可预测性）。 (R1)
+* 能够以迭代方式开展工作并做出决策。 (R1)
+* 理解架构决策中反馈的必要性。 (R1)
+* 能够系统地从其他利益相关方处获取反馈。 (R2)
+// end::ZH[]

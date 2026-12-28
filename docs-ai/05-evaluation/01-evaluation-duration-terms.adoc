@@ -1,0 +1,90 @@
+// Synced from docs/05-evaluation/01-evaluation-duration-terms.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+== Analysis and Assessment of Software Architectures
+
+|===
+| Duration: 60 min. | Exercises: 30 min.
+|===
+
+=== Purpose
+The purpose of this section is to equip software architects with the skills and knowledge needed to effectively perform architecture analysis.
+They learn to identify risks, evaluate conformance to architectural decisions, and assess the overall quality of a system based on its design and implementation.
+By understanding various analysis methods, such as acceptance testing, architecture metrics, scenario-based analysis, and cost-benefit analysis, architects can ensure that a software architecture meets stakeholder requirements and is aligned with the intended design.
+
+=== Relevant Terms
+
+Architecture analysis; Risk identification; Quality analysis methods; Scenarios; Scenario-based analysis; Metrics; Tool-supported analysis
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 4d93aac3 | vocab: ed3444fd | reviewed: no
+== Análisis y evaluación de arquitecturas de software
+
+|===
+| Duración: 60 min. | Ejercicios: 30 min.
+|===
+
+=== Propósito
+El objetivo de esta sección es dotar a los arquitectos de software de las competencias y el conocimiento necesarios para realizar de forma eficaz el análisis de la arquitectura.
+Aprenden a identificar riesgos, evaluar la conformidad con las decisiones arquitectónicas y evaluar la calidad general de un sistema basándose en su diseño e implementación.
+Al comprender diversos métodos de análisis, como las pruebas de aceptación, las métricas de arquitectura, el análisis basado en escenarios y el análisis de coste-beneficio, los arquitectos pueden garantizar que una arquitectura de software cumpla los requisitos de las partes interesadas y se ajuste al diseño previsto.
+
+=== Términos fundamentales
+
+Análisis de la arquitectura; Identificación de riesgos; Métodos de análisis de la calidad; Escenarios; Análisis basado en escenarios; Métricas; Análisis asistido por herramientas
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: 4d93aac3 | vocab: 91b44119 | reviewed: no
+== Analisi e valutazione delle architetture software
+
+|===
+| Durata: 60 min. | Esercizi: 30 min.
+|===
+
+=== Obiettivo
+Lo scopo di questa sezione è fornire agli architetti software le competenze e le conoscenze necessarie per eseguire efficacemente l’analisi architetturale.
+Imparano a identificare i rischi, a valutare la conformità alle decisioni architetturali e a valutare la qualità complessiva di un sistema sulla base della sua progettazione e implementazione.
+Comprendendo i vari metodi di analisi, quali il testing di accettazione, le metriche architetturali, l’analisi basata su scenari e l’analisi costi-benefici, gli architetti possono garantire che un’architettura software soddisfi i requisiti degli stakeholder e sia allineata alla progettazione prevista.
+
+=== Termini rilevanti
+
+Analisi architetturale; Identificazione dei rischi; Metodi di analisi della qualità; Scenari; Analisi basata su scenari; Metriche; Analisi supportata da strumenti
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: 4d93aac3 | vocab: a874a25a | reviewed: no
+== Análise e avaliação de arquiteturas de software
+
+|===
+| Duração: 60 min. | Tempo de exercícios: 30 min.
+|===
+
+=== Propósito
+O objetivo desta seção é dotar os arquitetos de software das habilidades e dos conhecimentos necessários para realizar a análise de arquitetura de maneira eficaz.
+Eles aprendem a identificar riscos, avaliar a conformidade com as decisões de arquitetura e avaliar a qualidade geral de um sistema com base em seu projeto e implementação.
+Ao compreender vários métodos de análise, como testes de aceitação, métricas de arquitetura, análise baseada em cenários e análise de custo-benefício, os arquitetos podem garantir que uma arquitetura de software atenda aos requisitos das partes interessadas e esteja alinhada com o projeto pretendido.
+
+=== Conceitos essenciais
+
+Análise de arquitetura; Identificação de riscos; Métodos de análise de qualidade; Cenários; Análise baseada em cenários; Métricas; Análise apoiada por ferramentas
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 4d93aac3 | vocab: f6cdd367 | reviewed: no
+== 软件架构的分析与评估
+
+|===
+| 时长：60 分钟 | 练习：30 分钟
+|===
+
+=== 目的
+本节旨在使软件架构师掌握有效进行架构分析所需的技能和知识。
+他们将学会识别风险、评估与架构决策的符合性，并基于系统的设计和实现来评估其整体质量。
+通过了解各种分析方法，例如验收测试、架构度量、基于场景的分析和成本效益分析，架构师可以确保软件架构满足利益相关方的需求，并与预期设计保持一致。
+
+=== 相关术语
+
+架构分析；风险识别；质量分析方法；场景；基于场景的分析；度量指标；工具支持的分析
+// end::ZH[]

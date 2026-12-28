@@ -1,0 +1,50 @@
+// Synced from docs/04-documentation/LG-04-06.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-04-06]]
+==== LG 04-06 [previously LG 3-7]: Document Interfaces (R1)
+
+Software architects are able to document and specify both internal and external interfaces.
+
+See also <<LG-03-07>>.
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 97336c50 | vocab: ed3444fd | reviewed: no
+[[LG-04-06]]
+==== OA 04-06 [antes OA 3-7]: Documentar interfaces (R1)
+
+Los arquitectos de software son capaces de documentar y especificar tanto las interfaces internas como las externas.
+
+Véase también <<LG-03-07>>.
+// end::ES[]
+
+// tag::IT[]
+// translation: ai | en-hash: 97336c50 | vocab: 3a6ac02e | reviewed: no
+[[LG-04-06]]
+==== OA 04-06 [ex OA 3-7]: Documentare le interfacce (R1)
+
+Gli architetti software sono in grado di documentare e specificare sia le interfacce interne che quelle esterne.
+
+Vedi anche <<LG-03-07>>.
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: 97336c50 | vocab: a874a25a | reviewed: no
+[[LG-04-06]]
+==== OA 04-06 [anteriormente OA 3-7]: Documentar interfaces (R1)
+
+Os arquitetos de software são capazes de realizar a documentação e a especificação de interfaces internas e externas.
+
+Veja também <<LG-03-07>>.
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: 97336c50 | vocab: d09a9edb | reviewed: no
+[[LG-04-06]]
+==== LG 04-06 [原 LG 3-7]: 记录接口 (R1)
+
+软件架构师能够对内部接口和外部接口进行文档记录和规范定义。
+
+另请参见 <<LG-03-07>>。
+// end::ZH[]

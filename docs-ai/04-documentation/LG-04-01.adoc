@@ -1,0 +1,69 @@
+// Synced from docs/04-documentation/LG-04-01.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-04-01]]
+==== LG 04-01 [previously LG 3-1]: Explain and Consider the Requirements of Technical Documentation (R1)
+Software architects know the essential requirements for technical documentation and can consider and fulfil them when documenting systems:
+
+* understandability, correctness, efficiency, appropriateness, maintainability
+* form, content, and level of detail tailored to the target group of the documentation
+
+They know that only the target audiences can assess the understandability of technical documentation.
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 19ee7f39 | vocab: ed3444fd | reviewed: no
+[[LG-04-01]]
+==== OA 04-01 [antes OA 3-1]: Explicar y considerar los requisitos de la documentación técnica (R1)
+Los arquitectos de software conocen los requisitos esenciales de la documentación técnica y son capaces de tenerlos en cuenta y cumplirlos a la hora de documentar sistemas:
+
+* capacidad de ser comprendido, corrección, eficiencia, adecuación y mantenibilidad
+* forma, contenido y nivel de detalle adaptados al grupo objetivo de la documentación
+
+Saben que solo las audiencias objetivo pueden evaluar la capacidad de la documentación técnica para ser comprendida.
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai | en-hash: 19ee7f39 | vocab: 3a6ac02e | reviewed: no
+[[LG-04-01]]
+==== OA 04-01 [ex OA 3-1]: Spiegare e considerare i requisiti della documentazione tecnica (R1)
+Gli architetti software conoscono i requisiti essenziali della documentazione tecnica e sono in grado di tenerne conto e soddisfarli durante la documentazione dei sistemi:
+
+* comprensibilità, correttezza, efficienza, appropriatezza, manutenibilità
+* forma, contenuto e livello di dettaglio adeguati al gruppo target della documentazione
+
+Sanno che solo il pubblico destinatario può valutare la comprensibilità della documentazione tecnica.
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: 19ee7f39 | vocab: a874a25a | reviewed: no
+[[LG-04-01]]
+==== OA 04-01 [anteriormente OA 3-1]: Explicar e considerar os requisitos da documentação técnica (R1)
+Os arquitetos de software conhecem os requisitos essenciais da documentação técnica e são capazes de considerá-los e atendê-los ao documentar sistemas:
+
+* compreensibilidade, corretude, eficiência, adequação, mantenabilidade
+* forma, conteúdo e nível de detalhe adaptados ao público-alvo da documentação
+
+Eles sabem que somente o público-alvo pode avaliar a compreensibilidade da documentação técnica.
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: 19ee7f39 | vocab: d09a9edb | reviewed: no
+[[LG-04-01]]
+==== LG 04-01 [原 LG 3-1]: 解释并考虑技术文档的需求 (R1)
+软件架构师了解技术文档的基本需求，并在记录系统时能够考虑并满足这些需求：
+
+* 可理解性、正确性、效率、适当性、维护性
+* 形式、内容及详细程度均应针对文档的目标群体进行调整
+
+他们知道，只有目标受众才能评估技术文档的可理解性。
+
+// end::ZH[]
+
+
+===== {references}
+<<starkelorz>>, <<zoerner>>, <<clementsdoc>>

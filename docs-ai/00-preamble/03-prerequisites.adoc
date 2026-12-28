@@ -1,0 +1,190 @@
+// Synced from docs/00-preamble/03-prerequisites.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+=== Prerequisites
+
+====
+The iSAQB e. V. may check the following prerequisites in certification examinations via corresponding questions.
+====
+
+Participants should have the following knowledge and/or experience. 
+In particular, substantial practical experience from software development in a team is an important prerequisite for understanding the learning material and successful certification.
+
+* more than 18 months of practical experience with software development, gained through team-based development of several systems outside of formal education
+* knowledge of and practical experience with at least one higher programming language, especially:
+** concepts of 
+*** modularization (packages, namespaces, etc.)
+*** parameter-passing (_call-by-value, call-by-reference_)
+*** _scope_, i.e. of type and variable declaration and definition
+** basics of type systems (static vs. dynamic typing, generic data types)
+** error and exception handling in software
+** potential problems of global state and global variables
+
+* Basic knowledge of:
+** modelling and abstraction
+** algorithms and data structures (i.e. Lists, Trees, HashTable, Dictionary, Map)
+** UML (class, package, component and sequence diagrams) and their relation to source code
+** approaches to testing of software (e.g. unit- and acceptance testing)
+
+
+Furthermore, the following will be useful for understanding several concepts:
+
+* basics and differences of imperative, declarative, object-oriented and functional programming
+* practical experience in 
+** a higher level programming language
+** designing and implementing distributed applications, such as client-server systems or web applications
+** technical documentation, especially documenting source code, system design or technical concepts
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: f049494f | vocab: ed3444fd | reviewed: no
+=== Prerrequisitos
+
+====
+La iSAQB e. V. podrá comprobar los siguientes prerrequisitos en los exámenes de certificación mediante las preguntas correspondientes.
+====
+
+Los participantes deben contar con los siguientes conocimientos y/o experiencia.
+En particular, una experiencia práctica considerable en el desarrollo de software en equipo es un prerrequisito importante para comprender el material didáctico y obtener la certificación con éxito.
+
+* más de 18 meses de experiencia práctica en el desarrollo de software, adquirida mediante el desarrollo en equipo de varios sistemas al margen de la formación académica
+* conocimientos y experiencia práctica con al menos un lenguaje de programación de alto nivel, en especial:
+** conceptos de
+*** modularización (paquetes, espacios de nombres, etc.)
+*** * el paso de parámetros (_llamada por valor, llamada por referencia_)
+*** _alcance_, es decir, de la declaración y definición de tipos y variables
+** conceptos básicos de los sistemas de tipos (tipos estáticos frente a tipos dinámicos, tipos genéricos de datos)
+** tratamiento de errores y excepciones en el software
+** posibles problemas relacionados con el estado global y las variables globales
+
+* Conocimiento básico de:
+** modelado y abstracción
+** algoritmos y estructuras de datos (es decir, listas, árboles, tablas hash, diccionarios, mapas)
+** UML (diagramas de clases, paquetes, componentes y diagramas de secuencia) y su relación con el código fuente
+** enfoques para la prueba de software (p. ej., pruebas unitarias y de aceptación)
+
+
+Además, lo siguiente resultará útil para la comprensión de varios conceptos:
+
+* conceptos básicos y diferencias entre la programación imperativa, la programación declarativa, la programación orientada a objetos y la programación funcional
+* experiencia práctica en
+** un lenguaje de programación de alto nivel
+** el diseño y la implementación de aplicaciones distribuidas, como los sistemas cliente-servidor o las aplicaciones web
+** documentación técnica, especialmente la documentación del código fuente, el diseño del sistema o los conceptos técnicos
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: f049494f | vocab: 91b44119 | reviewed: no
+=== Prerequisiti
+
+====
+L’iSAQB e. V. può verificare i seguenti prerequisiti negli esami di certificazione tramite domande specifiche.
+====
+
+I partecipanti dovrebbero possedere le seguenti conoscenze e/o esperienze.
+In particolare, una solida esperienza pratica nello sviluppo software in team costituisce un prerequisito importante per comprendere il materiale didattico e superare la certificazione.
+
+* oltre 18 mesi di esperienza pratica nello sviluppo software, acquisita attraverso lo sviluppo in team di diversi sistemi al di fuori della formazione formale
+* conoscenza ed esperienza pratica con almeno un linguaggio di programmazione di alto livello, in particolare:
+** concetti di
+*** modularizzazione (package, namespace, ecc.)
+*** passaggio di parametri (_Call-by-Value, Call-by-Reference_)
+*** _ambito di validità_, ovvero della dichiarazione e definizione di tipi e variabili
+** nozioni di base sui sistemi di tipi (tipizzazione statica vs. dinamica, tipi di dati generici)
+** gestione degli errori e delle eccezioni nel software
+** potenziali problemi legati allo stato globale e alle variabili globali
+
+* Conoscenze di base relative a:
+** modellazione e astrazione
+** algoritmi e strutture di dati (ad es. liste, alberi, tabelle hash, dizionari, mappe)
+** UML (class, package, component e sequence diagram) e la loro relazione con il codice sorgente
+** approcci al collaudo del software (ad es. unit testing e testing di accettazione)
+
+
+Inoltre, quanto segue sarà utile per comprendere diversi concetti:
+
+* nozioni di base e differenze tra programmazione imperativa, programmazione dichiarativa, programmazione object-oriented e programmazione funzionale
+* esperienza pratica in
+** un linguaggio di programmazione di alto livello
+** progettazione e implementazione di applicazioni distribuite, quali sistemi client/server o applicazioni web
+** documentazione tecnica, in particolare la documentazione del codice sorgente, della progettazione di sistemi o dei concetti tecnici
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: f049494f | vocab: a874a25a | reviewed: no
+=== Pré-requisitos
+
+====
+A iSAQB e. V. poderá verificar os seguintes pré-requisitos nos exames de certificação por meio de questões correspondentes.
+====
+
+Os participantes devem possuir os seguintes conhecimentos e/ou experiência.
+Em particular, uma experiência prática substancial em desenvolvimento de software em equipe é um pré-requisito importante para compreender o material didático e para obter a certificação.
+
+* mais de 18 meses de experiência prática em desenvolvimento de software, adquirida por meio do desenvolvimento em equipe de diversos sistemas fora da formação educacional formal
+* conhecimento e experiência prática com pelo menos uma linguagem de programação de alto nível, especialmente:
+** conceitos de
+*** modularização (pacotes, namespaces, etc.)
+*** passagem de parâmetros (_chamada por valor, chamada por referência_)
+*** _escopo_, ou seja, da declaração e definição de tipos e variáveis
+** noções básicas de tipagem (tipagem estática vs. dinâmica, tipos de dados genéricos)
+** tratamento de erros e exceções em software
+** problemas potenciais relacionados ao estado global e às variáveis globais
+
+* Conhecimentos básicos de:
+** modelagem e abstração
+** algoritmos e estruturas de dados (ou seja, listas, árvores, tabelas hash, dicionários, mapas)
+** UML (diagramas de classes, pacotes, componentes e diagramas de sequência) e sua relação com o código-fonte
+** abordagens para testes de software (por exemplo, testes unitários e de aceitação)
+
+
+Além disso, os seguintes itens serão úteis para compreender vários conceitos:
+
+* noções básicas e diferenças entre programação imperativa, programação declarativa, programação orientada a objetos e programação funcional
+* experiência prática em
+** uma linguagem de programação de alto nível
+** projeto e implementação de aplicações distribuídas, como sistemas cliente/servidor ou aplicativos da web
+** documentação técnica, especialmente a documentação de código-fonte, projeto de sistema ou conceitos técnicos
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: f049494f | vocab: f6cdd367 | reviewed: no
+=== 前提条件
+
+====
+iSAQB e. V. 可能会在认证考试中通过相应试题来核查以下前提条件。
+====
+
+参与者应具备以下知识和/或经验。
+特别是，在团队中进行软件开发的丰富实践经验，是理解学习内容并成功通过认证的重要前提条件。
+
+* 通过在正式教育体系外参与多个系统的团队开发，积累超过18个月的软件开发实践经验
+* 至少掌握一种高级编程语言的相关知识和实践经验，特别是：
+** 概念
+*** 模块化（包、命名空间等）
+*** 参数传递（_按值调用、按引用调用_）
+*** _作用域_，即类型和变量的声明与定义
+** 类型系统的基础知识（静态类型与动态类型、泛型数据类型）
+** 软件中的错误处理和异常处理
+** 全局状态和全局变量可能引发的问题
+
+* 具备以下基础知识：
+** 建模与抽象
+** 算法和数据结构（即列表、树、哈希表、字典、映射）
+** UML（类图、包图、组件图和序列图）及其与源代码的关系
+** 软件测试的方法（例如单元测试和验收测试）
+
+
+此外，以下内容将有助于理解若干概念：
+
+* 命令式编程、声明式编程、面向对象编程和函数式编程的基础知识及其区别
+* 在以下方面的实践经验：
+** 一种高级编程语言
+** 设计和实现分布式应用程序，例如客户端-服务器系统或 Web应用程序
+** 技术文档编写，特别是源代码、系统设计或技术概念的记录
+
+// end::ZH[]

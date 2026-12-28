@@ -1,0 +1,31 @@
+// Section titles of the AI-supported translations.
+// A language with a block in this file is a language of docs-ai/:
+// the translation tools read their list of languages from here.
+
+// tag::ES[]
+:learning_goals: Objetivos de aprendizaje
+:introduction: Introducción
+:references: Referencias
+:ai-notice-title: Acerca de esta traducción
+// end::ES[]
+
+// tag::IT[]
+:learning_goals: Obiettivi di Apprendimento
+:introduction: Introduzione
+:references: Riferimenti
+:ai-notice-title: Informazioni su questa traduzione
+// end::IT[]
+
+// tag::PT[]
+:learning_goals: Objetivos de aprendizagem
+:introduction: Introdução
+:references: Referências
+:ai-notice-title: Sobre esta tradução
+// end::PT[]
+
+// tag::ZH[]
+:learning_goals: 学习目标
+:introduction: 引言
+:references: 参考资料
+:ai-notice-title: 关于本译文
+// end::ZH[]

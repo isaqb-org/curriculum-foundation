@@ -1,0 +1,88 @@
+// Synced from docs/04-documentation/LG-04-05.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-04-05]]
+==== LG 04-05 [previously LG 3-4]: Explain and Use Architectural Views (R1)
+Software architects are able to use the following architectural views:
+
+* context view
+  ** contains the external interfaces of systems 
+  ** when appropriate differentiated according to business and technical context
+
+* building block or component view (composition of software building blocks)
+* runtime view (dynamic view, interaction between software building blocks at runtime, state machines)
+* deployment view (hardware and technical infrastructure as well as the mapping of software building blocks onto the infrastructure)
+
+Additional views might be used as needed to address further stakeholder concerns and requirements, such as functional safety, information view,  operational view or user-interface view (R3).
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 664d76ab | vocab: ed3444fd | reviewed: no
+[[LG-04-05]]
+==== OA 04-05 [antes OA 3-4]: Explicar y utilizar vistas arquitectónicas (R1)
+Los arquitectos de software son capaces de utilizar las siguientes vistas arquitectónicas:
+
+* vista de contexto
+  ** contiene las interfaces externas de los sistemas
+  ** diferenciadas, cuando proceda, según el contexto empresarial y técnico
+
+* vista de bloque estructural o componente (composición de los bloques estructurales de software)
+* vista en tiempo de ejecución (vista dinámica, interacción entre los bloques estructurales de software en tiempo de ejecución, máquinas de estado)
+* vista de despliegue (infraestructura técnica y de hardware, así como el mapeo de los bloques estructurales de software con la infraestructura)
+
+Se pueden utilizar vistas adicionales según sea necesario para abordar otras preocupaciones y requisitos de las partes interesadas, como la seguridad funcional, la vista de información, la vista operativa o la vista de la interfaz de usuario (R3).
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: 664d76ab | vocab: 91b44119 | reviewed: no
+[[LG-04-05]]
+==== OA 04-05 [ex OA 3-4]: Spiegare e applicare le viste architetturali (R1)
+Gli architetti software sono in grado di usare le seguenti viste architetturali:
+
+* vista di contesto
+  ** contiene le interfacce esterne dei sistemi
+  ** se opportuno, differenziata in contesto di business e contesto tecnico
+
+* vista degli elementi costitutivi o dei componenti (composizione degli elementi costitutivi del software)
+* vista di runtime (vista dinamica, interazione tra gli elementi costitutivi del software durante l’esecuzione, state machine)
+* vista di deployment (infrastruttura hardware e tecnica, nonché la mappatura degli elementi costitutivi del software sull’infrastruttura)
+
+Se necessario, si possono usare ulteriori viste per rispondere a ulteriori esigenze e requisiti degli stakeholder, quali la safety funzionale, la vista delle informazioni, la vista operativa o la vista dell'interfaccia utente (R3).
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: 664d76ab | vocab: a874a25a | reviewed: no
+[[LG-04-05]]
+==== OA 04-05 [anteriormente OA 3-4]: Explicar e utilizar visões arquiteturais (R1)
+Os arquitetos de software são capazes de utilizar as seguintes visões arquiteturais:
+
+* visão de contexto
+  ** contém as interfaces externas dos sistemas
+  ** quando adequado, diferenciadas de acordo com o contexto comercial e técnico
+
+* visão de blocos de construção ou componentes (composição dos blocos de construção de software)
+* visão de tempo de execução (visão dinâmica, interação entre blocos de construção de software durante o tempo de execução, máquinas de estado)
+* visão de implantação (infraestrutura técnica e de hardware, bem como o mapeamento dos blocos de construção de software para a infraestrutura)
+
+Visões adicionais podem ser utilizadas conforme necessário para atender a outras preocupações e requisitos das partes interessadas, tais como segurança funcional, visão de informação, visão operacional ou visão de interface do usuário (R3).
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 664d76ab | vocab: f6cdd367 | reviewed: no
+[[LG-04-05]]
+==== LG 04-05 [原 LG 3-4]: 解释和使用架构视图 (R1)
+软件架构师能够使用以下架构视图：
+
+* 上下文视图
+  ** 包含系统的外部接口
+  ** 在适当情况下，按业务上下文和技术上下文加以区分
+
+* 构建块或组件视图（软件构建块的组成）
+* 运行时视图（动态视图，软件构建块在运行时的交互，状态机）
+* 部署视图（硬件和技术基础设施，以及软件构建块在基础设施上的映射）
+
+可根据需要使用其他视图来应对利益相关方的其他关注点和需求，例如功能安全、信息视图、运行视图或用户界面视图 (R3)。
+// end::ZH[]
+
+===== {references}
+<<kruchten95>>, <<rozanskiwoods>>, <<starkelorz>>, <<arc42>>, <<brownc4>>

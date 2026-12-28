@@ -1,0 +1,74 @@
+// Synced from docs/04-documentation/LG-04-08.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-04-08]]
+==== LG 04-08 [previously LG 3-8]: Explain and Document Architectural Decisions (R1-R2)
+
+Software architects are able to:
+
+* systematically make, justify, communicate, and document architectural decisions
+* identify, communicate, and document interdependencies between architecture decisions
+
+Software architects know about Architecture-Decision-Records (ADR, see <<nygard>>) and can apply these to document decisions (R2).
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: c320c583 | vocab: ed3444fd | reviewed: no
+[[LG-04-08]]
+==== OA 04-08 [antes OA 3-8]: Explicar y documentar las decisiones arquitectónicas (R1-R2)
+
+Los arquitectos de software son capaces de:
+
+* tomar, justificar, comunicar y documentar de forma sistemática las decisiones arquitectónicas
+* identificar, comunicar y documentar las interdependencias entre las decisiones de arquitectura
+
+Los arquitectos de software conocen los Registros de Decisiones de Arquitectura (ADR, véase <<nygard>>) y pueden aplicarlos para documentar las decisiones (R2).
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai | en-hash: c320c583 | vocab: 3a6ac02e | reviewed: no
+[[LG-04-08]]
+==== OA 04-08 [ex OA 3-8]: Spiegare e documentare le decisioni architetturali (R1-R2)
+
+Gli architetti software sono in grado di:
+
+* prendere, giustificare, comunicare e documentare in modo sistematico le decisioni architetturali
+* identificare, comunicare e documentare le interdipendenze tra le decisioni architetturali
+
+Gli architetti software conoscono gli Architecture Decision Records (ADR, vedi <<nygard>>) e sono in grado di applicarli per documentare le decisioni (R2).
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: c320c583 | vocab: a874a25a | reviewed: no
+[[LG-04-08]]
+==== OA 04-08 [anteriormente OA 3-8]: Explicar e documentar decisões de arquitetura (R1-R2)
+
+Os arquitetos de software são capazes de:
+
+* tomar, justificar, comunicar e documentar sistematicamente decisões de arquitetura
+* identificar, comunicar e documentar interdependências entre decisões de arquitetura
+
+Os arquitetos de software conhecem os Architecture Decision Records (ADR, consulte <<nygard>>) e podem aplicá-los para documentar decisões de arquitetura (R2).
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: c320c583 | vocab: d09a9edb | reviewed: no
+[[LG-04-08]]
+==== LG 04-08 [原 LG 3-8]: 解释和记录架构决策 (R1-R2)
+
+软件架构师能够：
+
+* 系统地制定、论证、沟通和记录架构决策
+* 识别、沟通并记录架构决策之间的相互依赖关系
+
+软件架构师了解架构决策记录（ADR，参见 <<nygard>>），并能将其应用于记录决策 (R2)。
+
+// end::ZH[]
+
+
+===== {references}
+<<nygard>>

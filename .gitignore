@@ -24,3 +24,6 @@ CLAUDE.md
 
 # DeepL API key, see documentation/translation/translation-concept.adoc
 .env
+
+# Python byte code of the translation tools
+__pycache__/

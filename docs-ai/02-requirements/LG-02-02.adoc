@@ -1,0 +1,228 @@
+// Synced from docs/02-requirements/LG-02-02.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-02-02]]
+==== LG 02-02 [previously LG 2-3]: Clarify and Consider Requirements and Constraints (R1-R3)
+
+Software architects understand that both requirements and constraints can have an impact on the architecture and the architecture work (R2).
+They are able to clarify requirements and constraints and take them into account in the architectural design and development process.
+They understand that their decisions may introduce new requirements or necessitate changes to existing requirements.
+
+
+They should recognize and account for the impact of:
+
+* product-related requirements such as (R1)
+** functional requirements
+** {glossary_url}quality-requirement[quality requirements]
+
+* technological constraints such as 
+** existing or planned hardware and software infrastructure (R1)
+** technological constraints on data structures and interfaces (R2)
+** reference architectures, libraries, components, and frameworks (R1)
+** programming languages (R2)
+
+* organizational constraints such as
+** organizational structure of development teams and of the customer (R1), in particular Conway's law (R2).
+** company and team cultures (R3)
+** partnerships and cooperation agreements (R2)
+** standards, guidelines, and process models (e.g. approval and release processes) (R2)
+** available resources like budget, time, and staff (R1)
+** availability, skill set, and commitment of staff (R1)
+
+* regulatory constraints such as (R2)
+** local and international legal constraints
+** contract and liability issues
+** data protection and privacy laws
+** compliance issues or obligations to provide burden of proof
+
+* trends such as (R3)
+** market trends
+** technology trends (e.g. cloud, microservices, container, generative AI or LLMs)
+** methodology trends (e.g. Agile)
+
+Software architects are able to describe how those factors can influence architecture decisions and can elaborate on the consequences of changing influencing factors by providing examples for some of them (R2).
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 6b981acf | vocab: ed3444fd | reviewed: no
+[[LG-02-02]]
+==== OA 02-02 [antes OA 2-3]: Aclarar y considerar requisitos y restricciones (R1-R3)
+
+Los arquitectos de software comprenden que tanto los requisitos como las restricciones pueden tener un impacto en la arquitectura y en el trabajo de arquitectura (R2).
+Son capaces de aclarar los requisitos y las restricciones, y de tenerlos en cuenta en el proceso de diseño arquitectónico y desarrollo.
+La comprensión es que sus decisiones pueden introducir nuevos requisitos o requerir cambios en los requisitos existentes.
+
+
+Deben reconocer y tener en cuenta el impacto de:
+
+* requisitos relacionados con el producto, tales como (R1)
+** requisitos funcionales
+** {glossary_url}quality-requirement[requisitos de calidad]
+
+* limitaciones tecnológicas como
+** infraestructura de hardware y software existente o prevista (R1)
+** limitaciones tecnológicas en las estructuras de datos y las interfaces (R2)
+** arquitecturas de referencia, librerías, componentes y marcos de trabajo (R1)
+** lenguajes de programación (R2)
+
+* limitaciones organizativas tales como
+** estructura organizativa de los equipos de desarrollo y del cliente (R1), en particular la ley de Conway (R2).
+** culturas de la empresa y de la cultura del equipo (R3)
+** asociaciones y acuerdos de cooperación (R2)
+** normas, directrices y modelos de procesos (p. ej., procesos de aprobación y lanzamiento) (R2)
+** recursos disponibles, como el presupuesto, el tiempo y el personal (R1)
+** disponibilidad, conjunto de habilidades y compromiso del personal (R1)
+
+* restricciones normativas tales como (R2)
+** restricciones legales locales e internacionales
+** cuestiones contractuales y de responsabilidad
+** leyes de protección de datos y privacidad
+** cuestiones de cumplimiento normativo u obligaciones de aportar la carga de la prueba
+
+* tendencias como (R3)
+** tendencias del mercado
+** tendencias tecnológicas (p. ej., la nube, los microservicios, los contenedores, la IA generativa o los LLM)
+** tendencias metodológicas (p. ej., Agile)
+
+Los arquitectos de software son capaces de describir cómo esos factores pueden influir en las decisiones de arquitectura y pueden explicar con detalle las consecuencias de modificar los factores de influencia, aportando ejemplos de algunos de ellos (R2).
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: 6b981acf | vocab: 91b44119 | reviewed: no
+[[LG-02-02]]
+==== OA 02-02 [ex OA 2-3]: Chiarire e considerare requisiti e vincoli (R1-R3)
+
+Gli architetti software comprendono che sia i requisiti che i vincoli possono avere un impatto sull’architettura e sul lavoro architetturale (R2).
+Sono in grado di chiarire i requisiti e i vincoli e di tenerne conto nel processo di progettazione e sviluppo dell’architettura.
+Comprendono che le loro decisioni possono introdurre nuovi requisiti o rendere necessarie modifiche ai requisiti esistenti.
+
+
+Dovrebbero riconoscere e tenere conto dell’impatto di:
+
+* requisiti relativi al prodotto quali (R1)
+** requisiti funzionali
+** {glossary_url}quality-requirement[requisiti di qualità]
+
+* vincoli tecnologici quali
+** infrastruttura hardware e software esistente o pianificata (R1)
+** vincoli tecnologici relativi alle strutture di dati e alle interfacce (R2)
+** architetture di riferimento, librerie, componenti e framework (R1)
+** linguaggi di programmazione (R2)
+
+* vincoli organizzativi quali
+** struttura organizzativa dei team di sviluppo e del cliente (R1), in particolare la legge di Conway (R2).
+** cultura aziendale e di team (R3)
+** partnership e accordi di cooperazione (R2)
+** standard, linee guida e modelli di processo (ad es. processi di approvazione e di release) (R2)
+** risorse disponibili quali budget, tempo e personale (R1)
+** disponibilità, insieme delle competenze e coinvolgimento del personale (R1)
+
+* vincoli normativi quali (R2)
+** vincoli legali locali e internazionali
+** questioni relative ai contratti e alla responsabilità
+** normative in materia di protezione dei dati e privacy
+** questioni di conformità o obblighi di prova
+
+* tendenze quali (R3)
+** trend di mercato
+** trend tecnologici (ad es. cloud, Microservices, container, IA generativa o LLM)
+** trend metodologici (ad es. Agile)
+
+Gli architetti software sono in grado di descrivere in che modo tali fattori possano influenzare le decisioni architetturali e di approfondire le conseguenze di un cambiamento dei fattori di influenza, fornendo esempi per alcuni di essi (R2).
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: 6b981acf | vocab: a874a25a | reviewed: no
+[[LG-02-02]]
+==== OA 02-02 [anteriormente OA 2-3]: Esclarecer e considerar requisitos e restrições (R1-R3)
+
+Os arquitetos de software compreendem que tanto os requisitos quanto as restrições podem ter impacto na arquitetura e no trabalho de arquitetura (R2).
+Eles são capazes de esclarecer requisitos e restrições e levá-los em consideração no projeto de arquitetura e no processo de desenvolvimento.
+Eles compreendem que suas decisões podem introduzir novos requisitos ou exigir alterações nos requisitos existentes.
+
+
+Eles devem reconhecer e levar em conta o impacto de:
+
+* requisitos relacionados com o produto, tais como (R1)
+** requisitos funcionais
+** {glossary_url}quality-requirement[requisitos de qualidade]
+
+* restrições tecnológicas, tais como
+** infraestrutura de hardware e software existente ou planejada (R1)
+** restrições tecnológicas em estruturas de dados e interfaces (R2)
+** arquiteturas de referência, bibliotecas, componentes e frameworks (R1)
+** linguagens de programação (R2)
+
+* restrições organizacionais, tais como
+** estrutura organizacional das equipes de desenvolvimento e do cliente (R1), em particular a lei de Conway (R2).
+** culturas da empresa e da equipe (R3)
+** parcerias e acordos de cooperação (R2)
+** normas, diretrizes e modelos de processo (por exemplo, processos de aprovação e de liberação) (R2)
+** recursos disponíveis, como orçamento, tempo e pessoal (R1)
+** disponibilidade, conjunto de competências e empenho do pessoal (R1)
+
+* restrições regulatórias, tais como (R2)
+** restrições legais locais e internacionais
+** questões contratuais e de responsabilidade
+** leis de proteção de dados e privacidade
+** questões de conformidade ou obrigações de apresentar o ônus da prova
+
+* tendências como (R3)
+** tendências de mercado
+** tendências tecnológicas (por exemplo, nuvem, microsserviços, contêineres, IA generativa ou LLMs)
+** tendências metodológicas (por exemplo, ágil)
+
+Os arquitetos de software são capazes de descrever como esses fatores de influência podem influenciar as decisões de arquitetura e podem explicar as consequências da alteração desses fatores de influência, apresentando exemplos para alguns deles (R2).
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 6b981acf | vocab: f6cdd367 | reviewed: no
+[[LG-02-02]]
+==== LG 02-02 [原 LG 2-3]: 澄清并考虑需求和约束 (R1-R3)
+
+软件架构师理解，需求和约束都会对架构及架构工作产生影响 (R2)。
+他们能够厘清需求和约束，并在架构设计与开发过程中将其纳入考量。
+他们理解，自己的决策可能会引入新需求，或需要对现有需求进行调整。
+
+
+他们应识别并考虑以下因素的影响：
+
+* 与产品相关的需求，例如 (R1)
+** 功能需求
+** {glossary_url}quality-requirement[质量需求]
+
+* 技术约束，例如
+** 现有或计划中的硬件和软件基础设施 (R1)
+** 数据结构和接口的技术约束 (R2)
+** 参考架构、库、组件和框架 (R1)
+** 编程语言 (R2)
+
+* 组织约束，例如
+** 开发团队和客户的组织结构 (R1)，特别是康威定律 (R2)。
+** 公司文化和团队文化 (R3)
+** 伙伴关系与合作协议 (R2)
+** 标准、指导方针和过程模型（例如批准过程和发布过程） (R2)
+** 可用资源，如预算、时间和员工 (R1)
+** 员工的可用性、技能组合和承诺程度 (R1)
+
+* 监管约束，例如 (R2)
+** 地方和国际法律约束
+** 合同与责任问题
+** 数据保护与隐私法律
+** 合规问题或承担举证责任的义务
+
+* 趋势，例如 (R3)
+** 市场趋势
+** 技术趋势（例如：云、微服务、容器、生成式AI或大语言模型（LLM））
+** 方法论趋势（例如敏捷）
+
+软件架构师能够描述这些影响因素如何影响架构决策，并能通过举例说明其中部分影响因素的变化所带来的后果 (R2)。
+
+// end::ZH[]
+
+===== {references}
+<<IREBFoundation>>, <<bass>>, <<gharbietal>>, <<starke>>, <<richardsfundamentals>>, <<pohl>>

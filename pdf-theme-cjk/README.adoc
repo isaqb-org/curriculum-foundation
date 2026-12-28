@@ -1,0 +1,18 @@
+= PDF Theme for Translations in Chinese Characters
+
+The shared iSAQB PDF theme (link:../pdf-theme/[`pdf-theme/`], a git submodule used by all curricula) has no font with Chinese characters.
+This folder adds one for the AI-supported Chinese translation, without changing the shared theme.
+
+`themes/isaqb-cjk-theme.yml`::
+extends the shared theme: same layout, plus the font _Noto Sans SC_ for every character the shared fonts do not have.
+`build.gradle` selects this theme for the languages listed there in `cjkLanguages`, currently ZH.
+
+`fonts/NotoSansSC-Regular.ttf`, `fonts/NotoSansSC-Bold.ttf`::
+Noto Sans SC 2.004, the subset for simplified Chinese (7,333 Chinese characters), unchanged from
+https://fontsource.org/fonts/noto-sans-sc[Fontsource] (`@fontsource/noto-sans-sc` 6.0.0, files `chinese-simplified-400-normal.ttf` and `chinese-simplified-700-normal.ttf`), which repackages the fonts of Google Fonts.
+License: SIL Open Font License 1.1, see `fonts/LICENSE-NotoSansSC.txt`.
+
+The subset does not contain rare characters. The PDF build only prints a warning for a missing character ("Could not locate the character ...") and shows an empty box in the PDF.
+`documentation/translation/tools/check-translations.py` therefore reports every character of `docs-ai/` that one of the two fonts lacks, and fails with `--strict`.
+
+The document attribute `scripts: cjk`, set for Chinese in `docs-ai/config/setup.adoc`, lets the PDF converter break lines between Chinese characters.

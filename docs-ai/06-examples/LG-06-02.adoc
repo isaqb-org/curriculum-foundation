@@ -1,0 +1,49 @@
+// Synced from docs/06-examples/LG-06-02.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-06-02]]
+==== LG 06-02  [previous LG 5-2]: Understand the technical implementation of a solution (R3)
+
+Software architects understand the technical realization (implementation, technical concepts, products used, architectural decisions, solution strategies) of at least one solution.
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: d8d7e659 | vocab: ed3444fd | reviewed: no
+[[LG-06-02]]
+==== OA 06-02 [anterior OA 5-2]: Comprender la implementación técnica de una solución (R3)
+
+Los arquitectos de software comprenden la realización técnica (implementación, conceptos técnicos, productos utilizados, decisiones arquitectónicas, estrategias de solución) de al menos una solución.
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai | en-hash: d8d7e659 | vocab: 3a6ac02e | reviewed: no
+[[LG-06-02]]
+==== OA 06-02 [ex OA 5-2]: Comprendere l'implementazione tecnica di una soluzione (R3)
+
+Gli architetti software comprendono la realizzazione tecnica (implementazione, concetti tecnici, prodotti usati, decisioni architetturali, strategie di soluzione) di almeno una soluzione.
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: d8d7e659 | vocab: a874a25a | reviewed: no
+[[LG-06-02]]
+==== OA 06-02 [anterior OA 5-2]: Compreender a implementação técnica de uma solução (R3)
+
+Os arquitetos de software compreendem a realização técnica (implementação, conceitos técnicos, produtos utilizados, decisões de arquitetura, estratégias de solução) de pelo menos uma solução.
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: d8d7e659 | vocab: d09a9edb | reviewed: no
+[[LG-06-02]]
+==== LG 06-02 [原 LG 5-2]: 理解解决方案的技术实现 (R3)
+
+软件架构师应了解至少一个解决方案的技术实现（包括实现方式、技术概念、使用的产品、架构决策及解决方案策略）。
+
+// end::ZH[]
+
+
+===== {references}
+<<arc42>>, <<starkeetalarc42>>, <<hruschkaetalarc42>>, <<zoerner>>, <<aosa>>

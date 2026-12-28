@@ -1,0 +1,84 @@
+// Synced from docs/01-basics/LG-01-03.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-01-03]]
+==== LG 01-03: Know Long-term Impact of Software Architecture (R3)
+
+Software architects know:
+
+* the relationship between architectural decisions and the future adaptability and maintainability of the system
+* the impact of changes in requirements, technologies or system environment on existing architectural decisions
+* the long-term consequences of architectural decisions on various quality characteristics of the system
+* the interdependencies between IT systems and the supported business and operational processes
+
+They know how to analyze the impact of architectural decisions on the long-term evolution of a system.
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: cfb3cccc | vocab: ed3444fd | reviewed: no
+[[LG-01-03]]
+==== OA 01-03: Conocer el impacto a largo plazo de la arquitectura de software (R3)
+
+Los arquitectos de software conocen:
+
+* la relación entre las decisiones arquitectónicas y la adaptabilidad y mantenibilidad futuras del sistema
+* el impacto de los cambios en los requisitos, las tecnologías o el entorno del sistema sobre las decisiones arquitectónicas existentes
+* las consecuencias a largo plazo de las decisiones arquitectónicas sobre diversas características de calidad del sistema
+* las interdependencias entre los sistemas de TI y los procesos de negocio y operativos a los que dan soporte
+
+Saben cómo analizar el impacto de las decisiones arquitectónicas en la evolución a largo plazo de un sistema.
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: cfb3cccc | vocab: 3a6ac02e | reviewed: no
+[[LG-01-03]]
+==== OA 01-03: Conoscere gli impatti a lungo termine dell'architettura software (R3)
+
+Gli architetti software conoscono:
+
+* la relazione tra le decisioni architetturali e la futura adattabilità e manutenibilità del sistema
+* l’impatto delle modifiche ai requisiti, alle tecnologie o all’ambiente di sistema sulle decisioni architetturali esistenti
+* le conseguenze a lungo termine delle decisioni architetturali sulle varie caratteristiche di qualità del sistema
+* le interdipendenze tra i sistemi IT e i processi di business e operativi supportati
+
+Sanno come analizzare l’impatto delle decisioni architetturali sull’evoluzione di lungo periodo di un sistema.
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: cfb3cccc | vocab: a874a25a | reviewed: no
+[[LG-01-03]]
+==== OA 01-03: Conhecer o impacto de longo prazo da arquitetura de software (R3)
+
+Os arquitetos de software sabem:
+
+* a relação entre as decisões de arquitetura e a adaptabilidade e mantenabilidade futuras do sistema
+* o impacto das mudanças nos requisitos, nas tecnologias ou no ambiente do sistema sobre as decisões de arquitetura existentes
+* as consequências de longo prazo das decisões de arquitetura sobre várias características de qualidade do sistema
+* as interdependências entre os sistemas de TI e os processos operacionais e de negócio que eles suportam
+
+Eles sabem como analisar o impacto das decisões de arquitetura na evolução de longo prazo de um sistema.
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: cfb3cccc | vocab: d09a9edb | reviewed: no
+[[LG-01-03]]
+==== LG 01-03: 了解软件架构的长期影响 (R3)
+
+软件架构师了解：
+
+* 架构决策与系统未来适应性及维护性之间的关系
+* 需求、技术或系统环境的变化对现有架构决策的影响
+* 架构决策对系统各项质量特性的长期后果
+* IT系统与其所支持的业务流程和运营过程之间的相互依赖关系
+
+他们懂得如何分析架构决策对系统长期演进的影响。
+
+// end::ZH[]
+
+===== {references}
+
+<<bass>>, <<lehman>>, <<lehmanwiki>>, <<lilienthal>>, <<ford>>, <<rajlich>>, <<richardsfundamentals>>

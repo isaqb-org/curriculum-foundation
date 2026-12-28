@@ -1,0 +1,68 @@
+// Synced from docs/02-requirements/LG-02-04.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-02-04]]
+==== LG 02-04 [previously LG 4-2]: Formulate Requirements on Qualities (R1-R3)
+
+Software architects:
+
+* can formulate scenarios for given qualities with context, stimulus, response, and measurement for a variety of purposes, e.g., to clarify requirements, provide input for architecture assessments, etc. (R1)
+* understand that a requirement for a given quality should specify a method of analysis (see <<LG-05-02>>) (R1)
+* know that the use of a metric as a target can lead to its  invalidation (R2), as described, e.g., by Goodhart's law (R3)
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 6f72348f | vocab: ed3444fd | reviewed: no
+[[LG-02-04]]
+==== OA 02-04 [antes OA 4-2]: Formular requisitos sobre cualidades (R1-R3)
+
+Arquitectos de software:
+
+* es capaz de formular escenarios para cualidades determinadas, incluyendo el contexto, el estímulo, la respuesta y la medición, con diversos fines, por ejemplo, para aclarar requisitos, aportar información para evaluaciones de arquitectura, etc. (R1)
+* comprender que un requisito relativo a una calidad determinada debe especificar un método de análisis (véase <<LG-05-02>>) (R1)
+* saber que utilizar una métrica como objetivo puede conducir a su invalidación (R2), tal y como describe, por ejemplo, la ley de Goodhart (R3)
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: 6f72348f | vocab: 91b44119 | reviewed: no
+[[LG-02-04]]
+==== OA 02-04 [ex OA 4-2]: Formulare i requisiti relativi alle qualità (R1-R3)
+
+Gli architetti software:
+
+* sono in grado di formulare scenari per determinate qualità, includendo contesto, stimolo, reazione e misurazione, per una varietà di scopi, ad esempio per chiarire i requisiti, fornire input per le valutazioni architetturali, ecc. (R1)
+* comprendono che un requisito relativo a una determinata qualità dovrebbe specificare un metodo di analisi (vedi <<LG-05-02>>) (R1)
+* sanno che l’uso di una metrica come obiettivo può portare alla sua invalidazione (R2), come descritto, ad esempio, dalla legge di Goodhart (R3)
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai-edited | en-hash: 6f72348f | vocab: a874a25a | reviewed: no
+[[LG-02-04]]
+==== OA 02-04 [anteriormente OA 4-2]: Formular Requisitos sobre Qualidades (R1-R3)
+
+Arquitetos de software:
+
+* são capazes de formular cenários para determinadas qualidades, incluindo contexto, estímulo, resposta e medição, para diversos fins, por exemplo, para esclarecer requisitos, fornecer informações para avaliações de arquitetura, etc. (R1)
+* compreendem que um requisito para uma determinada qualidade deve especificar um método de análise (ver <<LG-05-02>>) (R1)
+* sabem que o uso de uma métrica como meta pode levar à sua invalidação (R2), conforme descrito, por exemplo, pela lei de Goodhart (R3)
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: 6f72348f | vocab: d09a9edb | reviewed: no
+[[LG-02-04]]
+==== LG 02-04 [原 LG 4-2]: 制定对质量的需求 (R1-R3)
+
+软件架构师：
+
+* 能够针对给定的质量属性，结合上下文、刺激、响应和测量，为各种目的（例如澄清需求、为架构评估提供输入等）制定场景。 (R1)
+* 理解针对特定质量的需求应指定分析方法（参见 <<LG-05-02>>） (R1)
+* 知道使用度量作为目标可能会导致其失效 (R2)，例如古德哈特定律所描述的那样 (R3)
+
+// end::ZH[]
+
+===== {references}
+<<bass>>, <<q42>>, <<iso25010>>

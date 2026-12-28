@@ -1,0 +1,96 @@
+// Synced from docs/01-basics/LG-01-05.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-01-05]]
+==== LG 01-05 [previously LG 1-9]: Distinction between Software Architecture and other Architectural Domains (R3)
+
+The focus of the iSAQB CPSA Foundation Level is on structures and concepts of individual software systems.
+
+In addition, software architects are familiar with other architectural domains, for example:
+
+* enterprise IT architecture: Structure of application landscapes
+* business and process architecture: Structure of, among other things, business processes
+* information architecture: cross-system structure and use of information and data
+* infrastructure or technology architecture: Structure of the technical infrastructure, hardware,
+  networks, etc.
+* hardware or processor architecture (for hardware-related systems)
+* system architecture (can have various semantics, depending on the definition of "system")
+
+These architectural domains are not the content focus of CPSA-F.
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 29d3fd6a | vocab: ed3444fd | reviewed: no
+[[LG-01-05]]
+==== OA 01-05 [antes OA 1-9]: Distinguir entre arquitectura de software y otros dominios arquitectónicos (R3)
+
+El Foundation Level de CPSA de iSAQB se centra en las estructuras y los conceptos de los sistemas de software individuales.
+
+Además, los arquitectos de software están familiarizados con otros dominios arquitectónicos, por ejemplo:
+
+* arquitectura TIC corporativa: estructura del panorama de aplicaciones
+* arquitectura de negocio y de procesos: estructura de, entre otras cosas, los procesos de negocio
+* arquitectura de la información: estructura y utilización de la información y los datos en todos los sistemas
+* arquitectura de infraestructura o tecnológica: estructura de la infraestructura técnica, el hardware, las redes, etc.
+* arquitectura del hardware o del procesador (para sistemas relacionados con el hardware)
+* arquitectura de sistemas (puede tener diversos significados, dependiendo de la definición de «sistema»)
+
+Estos dominios de arquitectura no constituyen el enfoque temático de CPSA-F.
+// end::ES[]
+
+// tag::IT[]
+// translation: ai | en-hash: 29d3fd6a | vocab: 3a6ac02e | reviewed: no
+[[LG-01-05]]
+==== OA 01-05 [ex OA 1-9]: Distinzione tra architettura software e altri domini di architettura (R3)
+
+Il livello Foundation Level del CPSA dell’iSAQB si concentra sulle strutture e sui concetti dei singoli sistemi software.
+
+Inoltre, gli architetti software hanno familiarità con altri domini di architettura, ad esempio:
+
+* architettura IT aziendale: struttura degli scenari applicativi
+* architettura di business e di processo: struttura, tra l’altro, dei processi di business
+* architettura dell'informazione: struttura e uso trasversale delle informazioni e dei dati tra i sistemi
+* architettura infrastrutturale o tecnologica: struttura dell’infrastruttura tecnica, dell’hardware, delle reti, ecc.
+* architettura del processore o dell’hardware (per i sistemi relativi all'hardware)
+* architettura di sistema (può assumere significati diversi, a seconda della definizione di «sistema»)
+
+Questi domini di architettura non costituiscono il fulcro contenutistico del CPSA-F.
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: 29d3fd6a | vocab: a874a25a | reviewed: no
+[[LG-01-05]]
+==== OA 01-05 [anteriormente OA 1-9]: Distinção entre arquitetura de software e outros domínios de arquitetura (R3)
+
+O foco do Foundation Level do CPSA da iSAQB está nas estruturas e nos conceitos de sistemas de software individuais.
+
+Além disso, os arquitetos de software estão familiarizados com outros domínios de arquitetura, por exemplo:
+
+* arquitetura de TI corporativa: estrutura do panorama de aplicações
+* arquitetura de negócios ou processos: estrutura, entre outras coisas, dos processos de negócio
+* arquitetura de informação: estrutura e uso de informações e dados entre sistemas
+* arquitetura de infraestrutura ou tecnologia: estrutura da infraestrutura técnica, hardware, redes, etc.
+* arquitetura de hardware ou de processador (para sistemas relacionados a hardware)
+* arquitetura de sistema (pode ter vários significados, dependendo da definição de “sistema”)
+
+Esses domínios de arquitetura não constituem o foco de conteúdo do CPSA-F.
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 29d3fd6a | vocab: f6cdd367 | reviewed: no
+[[LG-01-05]]
+==== LG 01-05 [原 LG 1-9]: 软件架构与其他架构领域的区别 (R3)
+
+iSAQB CPSA 基础级认证的重点在于单个软件系统的结构和概念。
+
+此外，软件架构师还熟悉其他架构领域，例如：
+
+* 企业IT架构：应用程序环境的结构
+* 业务和过程架构：业务流程等的结构
+* 信息架构：跨系统的信息与数据结构及其使用
+* 基础设施或技术架构：技术基础设施、硬件、网络等的结构。
+* 硬件或处理器架构（适用于硬件相关系统）
+* 系统架构（根据“系统”的定义不同，其含义可能有所差异）
+
+这些架构领域并非 CPSA-F 的内容重点。
+// end::ZH[]

@@ -1,0 +1,124 @@
+// Synced from docs/03-design/LG-03-06.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-03-06]]
+==== LG 03-06 [previously LG 2-7]: Manage Dependencies between Building Blocks (R1)
+
+Software architects understand dependencies and coupling between building blocks and can use them in a targeted manner. They:
+
+* know and understand different types of dependencies of building blocks (e.g. coupling via use/delegation, messaging/events, composition, creation, inheritance, temporal coupling, coupling via data, data types or hardware)
+* understand how dependencies increase coupling
+* can differentiate between at least the following categories of coupling:
+** static and dynamic coupling 
+** efferent and afferent coupling 
+* know that forgoing static dependencies in favor of dynamic dependencies does not necessarily reduce the underlying coupling
+* can identify coupling and assess its consequences
+* can make justified decisions whether a dependency is appropriate or should be removed in view of the requirements and constraints
+* know and can apply possibilities to reduce or eliminate coupling, for example:
+** patterns
+// (refer to <<LG-2-5, LG 2-5>>)
+** fundamental design principles
+// (refer to <<LG-2-6, LG 2-6>>)
+** externalization of dependencies, i.e. defining concrete dependencies at installation- or runtime, for example by using
+{glossary_url}dependency-injection[Dependency Injection] (R3) (see also <<LG-03-08>>).
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 21ae60eb | vocab: ed3444fd | reviewed: no
+[[LG-03-06]]
+==== OA 03-06 [antes OA 2-7]: Gestionar las dependencias entre bloques estructurales (R1)
+
+Los arquitectos de software comprenden las dependencias y el acoplamiento entre los bloques estructurales y saben utilizarlos de forma específica. Ellos:
+
+* conocer y comprender los diferentes tipos de dependencias de los bloques estructurales (p. ej., acoplamiento mediante uso/delegación, mensajería/eventos, composición, creación, herencia, acoplamiento temporal, acoplamiento mediante datos, tipos de datos o hardware)
+* comprender cómo las dependencias aumentan el acoplamiento
+* se pueden distinguir, al menos, las siguientes categorías de acoplamiento:
+** acoplamiento estático y dinámico
+** acoplamiento eferente y aferente
+* hay que tener en cuenta que renunciar a las dependencias estáticas en favor de las dinámicas no reduce necesariamente el acoplamiento subyacente
+* es capaz de identificar el acoplamiento y evaluar sus consecuencias
+* puede tomar decisiones fundamentadas sobre si una dependencia es adecuada o debe eliminarse, teniendo en cuenta los requisitos y las restricciones
+* conoce y sabe aplicar las posibilidades para reducir o eliminar el acoplamiento, por ejemplo:
+** patrones
+// (refer to <<LG-2-5, LG 2-5>>)
+** principios fundamentales de diseño
+// (refer to <<LG-2-6, LG 2-6>>)
+** externalización de dependencias, es decir, definir dependencias concretas en el momento de la instalación o en tiempo de ejecución, por ejemplo, utilizando {glossary_url}dependency-injection[la inyección de dependencia] (R3) (véase también <<LG-03-08>>).
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: 21ae60eb | vocab: 91b44119 | reviewed: no
+[[LG-03-06]]
+==== OA 03-06 [ex OA 2-7]: Gestire le dipendenze tra building blocks (elementi costitutivi) (R1)
+
+Gli architetti software comprendono le dipendenze e l’accoppiamento tra gli elementi costitutivi e sono in grado di usarli in modo mirato. Essi:
+
+* conoscono e comprendono i diversi tipi di dipendenze degli elementi costitutivi (ad es. accoppiamento tramite uso/delega, messaging/eventi, composizione, creazione, ereditarietà, accoppiamento temporale, accoppiamento tramite dati, tipi di dati o hardware)
+* comprendono in che modo le dipendenze aumentano l’accoppiamento
+* sono in grado di distinguere almeno le seguenti categorie di accoppiamento:
+** accoppiamento statico e dinamico
+** accoppiamento efferente e afferente
+* sanno che rinunciare alle dipendenze statiche a favore di quelle dinamiche non riduce necessariamente l’accoppiamento sottostante
+* sono in grado di identificare l’accoppiamento e valutarne le conseguenze
+* sono in grado di prendere decisioni motivate sul fatto che una dipendenza sia appropriata o vada rimossa alla luce dei requisiti e dei vincoli
+* conoscono e sanno applicare le possibilità per ridurre o eliminare l’accoppiamento, ad esempio:
+** pattern
+// (refer to <<LG-2-5, LG 2-5>>)
+** principi fondamentali di progettazione
+// (refer to <<LG-2-6, LG 2-6>>)
+** esternalizzazione delle dipendenze, ovvero la definizione di dipendenze concrete al momento dell’installazione o in fase di runtime, ad esempio usando {glossary_url}dependency-injection[Dependency Injection] (R3) (vedi anche <<LG-03-08>>).
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai-edited | en-hash: 21ae60eb | vocab: a874a25a | reviewed: no
+[[LG-03-06]]
+==== OA 03-06 [anteriormente OA 2-7]: Gerenciar dependências entre blocos de construção (R1)
+
+Os arquitetos de software compreendem as dependências e o acoplamento entre os blocos de construção e sabem utilizá-los de maneira direcionada. Eles:
+
+* conhecem e compreendem os diferentes tipos de dependências dos blocos de construção (por exemplo, acoplamento por meio de uso/delegação, mensagens/eventos, composição, criação, herança, acoplamento temporal, acoplamento por meio de dados, tipos de dados ou hardware)
+* compreendem como as dependências aumentam o acoplamento
+* são capazes de diferenciar, no mínimo, as seguintes categorias de acoplamento:
+** acoplamento estático e dinâmico
+** acoplamento eferente e aferente
+* sabem que abrir mão de dependências estáticas em favor de dependências dinâmicas não reduz necessariamente o acoplamento subjacente
+* são capazes de identificar o acoplamento e avaliar suas consequências
+* podem tomar decisões fundamentadas sobre se uma dependência é adequada ou deve ser removida, levando em conta os requisitos e as restrições
+* conhecem e sabem aplicar possibilidades para reduzir ou eliminar o acoplamento, por exemplo:
+** padrões
+// (refer to <<LG-2-5, LG 2-5>>)
+** princípios fundamentais de projeto
+// (refer to <<LG-2-6, LG 2-6>>)
+** externalização de dependências, ou seja, a definição de dependências concretas no momento da instalação ou em tempo de execução, por exemplo, utilizando {glossary_url}dependency-injection[a injeção de dependências]  (R3) (consulte também <<LG-03-08>>).
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 21ae60eb | vocab: f6cdd367 | reviewed: no
+[[LG-03-06]]
+==== LG 03-06 [原 LG 2-7]: 管理构建块之间的依赖关系 (R1)
+
+软件架构师理解构建块之间的依赖关系和耦合，并能有针对性地使用它们。他们：
+
+* 了解并掌握构建块的不同类型依赖关系（例如：通过使用/委派、消息传递/事件、组合、创建、继承、时间耦合、数据耦合、数据类型或硬件实现的耦合）
+* 理解依赖关系如何增加耦合度
+* 至少可区分以下几类耦合：
+** 静态耦合与动态耦合
+** 传出耦合与传入耦合
+* 知道用动态依赖关系取代静态依赖关系并不一定能降低底层耦合度
+* 能够识别耦合并评估其后果
+* 能够根据需求和约束，合理判断某项依赖关系是否适当或应予移除
+* 了解并能应用各种方法来降低或消除耦合，例如：
+** 模式
+// (refer to <<LG-2-5, LG 2-5>>)
+** 基本设计原则
+// (refer to <<LG-2-6, LG 2-6>>)
+** 依赖关系的外部化，即在安装时或运行时定义具体的依赖关系，例如通过使用link:{glossary_url}dependency-injection[依赖注入] (R3)（另请参见 <<LG-03-08>>）。
+
+// end::ZH[]
+
+===== {references}
+<<fordhardparts>>

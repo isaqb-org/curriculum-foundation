@@ -1,0 +1,98 @@
+// Synced from docs/03-design/LG-03-02.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-03-02]]
+==== LG 03-02 [previously LG 2-2]: Design Software Architectures (R1)
+
+Software architects are able to:
+
+* design and appropriately communicate and document software architectures based upon known functional and quality requirements for software systems that are neither safety- nor business-critical
+* make structural decisions regarding system decomposition and building-block structure, thereby defining dependencies between building blocks (see <<LG-03-06>>)
+* recognize and justify interdependencies and trade-offs between {glossary_url}architectural-decision[architecture decisions];
+* explain the terms {glossary_url}blackbox[black box] and {glossary_url}whitebox[white box] and apply them purposefully
+* apply stepwise refinement and specification of building blocks
+* design architecture views, especially building-block view, runtime view and deployment view (see <<LG-04-05>>)
+* explain the consequences of decisions on the corresponding source code
+* separate technical and domain-related elements of architectures and justify these decisions
+* identify risks related to architecture decisions.
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: eba0c5f2 | vocab: ed3444fd | reviewed: no
+[[LG-03-02]]
+==== OA 03-02 [antes OA 2-2]: Diseñar arquitecturas de software (R1)
+
+Los arquitectos de software son capaces de:
+
+* diseñar, comunicar y documentar adecuadamente arquitecturas de software basadas en requisitos funcionales y de calidad conocidos para sistemas de software que no sean críticos ni para la seguridad ni para el negocio
+* tomar decisiones estructurales relativas a la descomposición del sistema y a la estructura de los bloques estructurales, definiendo así las dependencias entre los bloques estructurales (véase <<LG-03-06>>)
+* reconocer y justificar las interdependencias y las compensaciones entre {glossary_url}architectural-decision[las decisiones arquitectónicas];
+* explicar los términos {glossary_url}blackbox[caja negra] y {glossary_url}whitebox[caja blanca] y aplicarlos de forma adecuada
+* aplicar el refinamiento gradual y la especificación de los bloques estructurales
+* diseñar vistas de arquitectura, especialmente la vista de bloque estructural, la vista en tiempo de ejecución y la vista de despliegue (véase <<LG-04-05>>)
+* explicar las consecuencias de las decisiones en el código fuente correspondiente
+* separar los elementos técnicos relacionados con el dominio en las arquitecturas y justificar estas decisiones
+* identificar los riesgos relacionados con las decisiones de arquitectura.
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai | en-hash: eba0c5f2 | vocab: 3a6ac02e | reviewed: no
+[[LG-03-02]]
+==== OA 03-02 [ex OA 2-2]: Progettare architetture software (R1)
+
+Gli architetti software sono in grado di:
+
+* progettare, comunicare e documentare in modo appropriato le architetture software sulla base di requisiti funzionali e di qualità noti per sistemi software che non sono né safety-critical né business-critical
+* prendere decisioni strutturali relative alla decomposizione del sistema e alla struttura degli elementi costitutivi, definendo così le dipendenze tra gli elementi costitutivi (vedi <<LG-03-06>>)
+* riconoscere e giustificare le interdipendenze e i trade-off tra {glossary_url}architectural-decision[le decisioni architetturali];
+* spiegare i termini {glossary_url}blackbox[black-box] e {glossary_url}whitebox[white-box] e applicarli in modo mirato
+* applicare l'affinamento graduale e la specifica degli elementi costitutivi
+* progettare le viste architetturali, in particolare la vista degli elementi costitutivi, la vista di runtime e la vista di deployment (vedi <<LG-04-05>>)
+* spiegare le conseguenze delle decisioni sul codice sorgente corrispondente
+* distinguere gli elementi tecnici da quelli relativi al dominio nelle architetture e giustificare tali decisioni
+* identificare i rischi legati alle decisioni architetturali.
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: eba0c5f2 | vocab: a874a25a | reviewed: no
+[[LG-03-02]]
+==== OA 03-02 [anteriormente OA 2-2]: Projetar arquiteturas de software (R1)
+
+Os arquitetos de software são capazes de:
+
+* projetar, comunicar e documentar adequadamente arquiteturas de software com base em requisitos funcionais e de qualidade conhecidos para sistemas de software que não sejam críticos do ponto de vista de segurança nem do ponto de vista de negócios
+* tomar decisões estruturais relativas à decomposição do sistema e à estrutura dos blocos de construção, definindo assim as dependências entre os blocos de construção (ver <<LG-03-06>>)
+* reconhecer e justificar as interdependências e os trade-offs entre {glossary_url}architectural-decision[as decisões de arquitetura];
+* explicar os termos {glossary_url}blackbox[caixa-preta] e {glossary_url}whitebox[caixa-branca] e aplicá-los de forma adequada
+* aplicar o refinamento gradual e a especificação dos blocos de construção
+* projetar visões arquiteturais, especialmente a visão de blocos de construção, a visão de tempo de execução e a visão de implantação (consulte <<LG-04-05>>)
+* explicar as consequências das decisões no código-fonte correspondente
+* separar os elementos técnicos e os relacionados a domínios das arquiteturas e justificar essas decisões
+* identificar riscos relacionados às decisões de arquitetura.
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: eba0c5f2 | vocab: f6cdd367 | reviewed: no
+[[LG-03-02]]
+==== LG 03-02 [原 LG 2-2]: 设计软件架构 (R1)
+
+软件架构师能够：
+
+* 基于已知的功能和质量需求，为既非安全关键型也非业务关键型的软件系统设计软件架构，并进行适当的沟通与文档记录
+* 就系统分解和构建块结构做出结构性决策，从而定义构建块之间的依赖关系（参见 <<LG-03-06>>）
+* 识别并论证link:{glossary_url}architectural-decision[架构决策]之间的相互依赖关系和权衡取舍
+* 解释link:{glossary_url}blackbox[黑盒]和link:{glossary_url}whitebox[白盒]这两个术语，并有针对性地加以应用
+* 对构建块进行逐步细化和规格说明
+* 设计架构视图，特别是构建块视图、运行时视图和部署视图（参见 <<LG-04-05>>）
+* 阐明决策对相应源代码的后果
+* 区分架构中的技术要素与领域相关要素，并说明这些决策的依据
+* 识别与架构决策相关的风险。
+
+// end::ZH[]
+
+===== {references}
+<<kruchten95>>, <<rozanskiwoods>>, <<starkelorz>>, <<arc42>>, <<brownc4>>, <<starke>>

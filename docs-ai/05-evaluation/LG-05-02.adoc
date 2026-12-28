@@ -1,0 +1,164 @@
+// Synced from docs/05-evaluation/LG-05-02.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-05-02]]
+==== LG 05-02 [previously LG 4-3 and 4-4]: Analyze the Qualities of a Software System (R1, R3)
+
+Software architects
+
+* understand that, for any given quality, different analysis methods might be available for a particular software system, such as
+** analysis of the results of acceptance testing (R1)
+** quantitative measurement of run-time behaviour (R1)
+** qualitative evaluation via interviews, surveys, penetration tests etc. (R1)
+** scenario-based analysis (R1)
+** architecture metrics for coupling such as the degree of inbound and outbound dependencies (R1)
+** cost-benefit analysis (R3)
+** Architecture Trade-Off Analysis Method <<bass>> (R3)
+
+* know sources of information for a quality analysis:
+** requirements documentation (R1)
+** architecture documentation (R1)
+** architecture and design models (R1)
+** source code (R1)
+** source-code-related metrics such as lines of code, (cyclomatic) complexity (R1)
+** test cases and test results (R1)
+** errors and their locations in the source code, especially error clusters (R1)
+** other documentation of the system, such as operational or test documentation (R1)
+** run-time event logs and metrics (R1)
+** revision history, such as the rate of change per component (R3)
+
+See also <<LG-02-03>>, <<LG-02-04>>.
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 11689916 | vocab: ed3444fd | reviewed: no
+[[LG-05-02]]
+==== OA 05-02 [anterior OA 4-3 y 4-4]: Analizar las cualidades de un sistema de software (R1, R3)
+
+Arquitectos de software
+
+* comprenda que, para cualquier nivel de calidad dado, pueden existir diferentes métodos de análisis para un sistema de software concreto, tales como
+** análisis de los resultados de las pruebas de aceptación (R1)
+** medición cuantitativa del comportamiento en tiempo de ejecución (R1)
+** evaluación cualitativa mediante entrevistas, encuestas, pruebas de penetración, etc. (R1)
+** análisis basado en escenarios (R1)
+** métricas de arquitectura relativas al acoplamiento, como el grado de dependencias entrantes y salientes (R1)
+** análisis de coste-beneficio (R3)
+** Método de análisis de compensaciones de arquitectura  <<bass>> (R3)
+
+* conocer las fuentes de información para un análisis de calidad:
+** documentación de requisitos (R1)
+** documentación de arquitectura (R1)
+** modelos de arquitectura y diseño (R1)
+** código fuente (R1)
+** métricas relacionadas con el código fuente, como el número de líneas de código o la complejidad ciclomática (R1)
+** casos de prueba y resultados de pruebas (R1)
+** errores y su ubicación en el código fuente, especialmente los grupos de errores (R1)
+** otra documentación del sistema, como la documentación operativa o de pruebas (R1)
+** registros de eventos y métricas en tiempo de ejecución (R1)
+** historial de revisiones, como la tasa de cambio por componente (R3)
+
+Véase también <<LG-02-03>>, <<LG-02-04>>.
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: 11689916 | vocab: 91b44119 | reviewed: no
+[[LG-05-02]]
+==== OA 05-02 [ex OA 4-3 e 4-4]: Analizzare le qualità di un sistema software (R1, R3)
+
+Gli architetti software
+
+* comprendono che, per una data qualità, potrebbero essere disponibili diversi metodi di analisi per un particolare sistema software, quali
+** analisi dei risultati del testing di accettazione (R1)
+** misurazione quantitativa del comportamento in runtime (R1)
+** valutazione qualitativa tramite interviste, sondaggi, penetration test ecc. (R1)
+** analisi basata su scenari (R1)
+** metriche architetturali relative all’accoppiamento, quali il grado delle dipendenze entranti e uscenti (R1)
+** analisi costi-benefici (R3)
+** Architecture Trade-Off Analysis Method <<bass>> (R3)
+
+* conoscono le fonti di informazione per un’analisi della qualità:
+** documentazione dei requisiti (R1)
+** documentazione dell'architettura (R1)
+** modelli di architettura e progettazione (R1)
+** codice sorgente (R1)
+** metriche relative al codice sorgente, quali le linee di codice e la complessità ciclomatica (R1)
+** test case e risultati dei test (R1)
+** errori e loro posizioni nel codice sorgente, in particolare i cluster di errori (R1)
+** altra documentazione relativa al sistema, come la documentazione operativa o di test (R1)
+** log degli eventi di runtime e metriche (R1)
+** cronologia delle revisioni, come il tasso di modifica per componente (R3)
+
+Vedi anche <<LG-02-03>>, <<LG-02-04>>.
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai-edited | en-hash: 11689916 | vocab: a874a25a | reviewed: no
+[[LG-05-02]]
+==== OA 05-02 [anteriormente OA 4-3 e 4-4]: Analisar as qualidades de um sistema de software (R1, R3)
+
+Arquitetos de software
+
+* compreendem que, para qualquer qualidade, diferentes métodos de análise podem estar disponíveis para um determinado sistema de software, tais como
+** análise dos resultados dos testes de aceitação (R1)
+** medição quantitativa do comportamento em tempo de execução (R1)
+** avaliação qualitativa por meio de entrevistas, pesquisas, testes de penetração etc. (R1)
+** análise baseada em cenários (R1)
+** métricas de arquitetura para acoplamento, como o grau de dependências de entrada e saída (R1)
+** análise de custo-benefício (R3)
+** Architecture Trade-Off Analysis Method <<bass>> (R3)
+
+* conhecem as fontes de informação para uma análise de qualidade:
+** documentação de requisitos (R1)
+** documentação de arquitetura (R1)
+** modelos de arquitetura e design (R1)
+** código-fonte (R1)
+** métricas relacionadas ao código-fonte, como linhas de código e complexidade ciclomática (R1)
+** casos de teste e resultados de teste (R1)
+** erros e suas localizações no código-fonte, especialmente agrupamentos de erros (R1)
+** outra documentação do sistema, como documentação operacional ou de teste (R1)
+** logs de eventos e métricas de tempo de execução (R1)
+** histórico de revisões, como a taxa de mudança por componente (R3)
+
+Veja também <<LG-02-03>>, <<LG-02-04>>.
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 11689916 | vocab: f6cdd367 | reviewed: no
+[[LG-05-02]]
+==== LG 05-02 [原 LG 4-3 和 4-4]: 分析软件系统的质量 (R1, R3)
+
+软件架构师
+
+* 理解对于任何给定的质量，针对特定的软件系统可能存在不同的分析方法，例如
+** 验收测试结果的分析 (R1)
+** 运行时行为的定量测量 (R1)
+** 通过访谈、问卷调查、渗透测试等方式进行定性评估。 (R1)
+** 基于场景的分析 (R1)
+** 用于度量耦合度的架构度量指标，例如向内依赖关系和向外依赖关系的程度 (R1)
+** 成本效益分析 (R3)
+** 架构权衡分析方法 <<bass>> (R3)
+
+* 了解质量分析的信息来源：
+** 需求文档 (R1)
+** 架构文档 (R1)
+** 架构与设计模型 (R1)
+** 源代码 (R1)
+** 与源代码相关的度量，例如代码行数、（圈）复杂度 (R1)
+** 测试用例和测试结果 (R1)
+** 错误及其在源代码中的位置，尤其是错误集群 (R1)
+** 系统的其他文档，例如操作文档或测试文档 (R1)
+** 运行时事件日志和度量 (R1)
+** 修订历史，例如每个组件的变更频率 (R3)
+
+另请参见 <<LG-02-03>>， <<LG-02-04>>。
+
+// end::ZH[]
+
+
+===== {references}
+<<bass>>, <<starkelorz>>, <<clementseval>>, <<iso25019>>, <<lilienthal-en>>

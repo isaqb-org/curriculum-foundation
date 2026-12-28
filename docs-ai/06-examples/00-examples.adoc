@@ -1,0 +1,14 @@
+// Synced from docs/06-examples/00-examples.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// header file for curriculum section 5:
+// Examples
+// (c) iSAQB e.V. (https://isaqb.org)
+// ====================================================
+
+include::./01-examples-duration-terms.adoc[{include_configuration}]
+
+=== {learning_goals}
+
+include::./LG-06-01.adoc[{include_configuration}]
+
+include::./LG-06-02.adoc[{include_configuration}]

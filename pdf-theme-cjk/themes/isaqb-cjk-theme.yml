@@ -1,0 +1,33 @@
+# PDF theme for translations written in Chinese characters (currently ZH).
+#
+# It is the shared iSAQB theme of pdf-theme/ (a git submodule) plus a font with Chinese
+# characters: the fonts of the shared theme have none. See ../README.adoc.
+extends: ../../pdf-theme/themes/isaqb-theme.yml
+font:
+  catalog:
+    merge: true
+    # The build knows one folder of fonts, pdf-theme/fonts (several folders do not reach the PDF
+    # converter on Linux and macOS). The paths lead from there to the fonts of this folder.
+    # Chinese has no italics: the upright fonts stand in.
+    Noto Sans SC:
+      normal: ../../pdf-theme-cjk/fonts/NotoSansSC-Regular.ttf
+      bold: ../../pdf-theme-cjk/fonts/NotoSansSC-Bold.ttf
+      italic: ../../pdf-theme-cjk/fonts/NotoSansSC-Regular.ttf
+      bold_italic: ../../pdf-theme-cjk/fonts/NotoSansSC-Bold.ttf
+  # Latin text stays in the fonts of the shared theme. A character they do not have is taken
+  # from the first of these fonts that has it. Noto Sans SC comes first: M+ 1p has part of the
+  # Chinese characters, in Japanese shapes, and a sentence must not mix the two.
+  fallbacks:
+    - Noto Sans SC
+    - M+ 1p Fallback
+# Images are looked up relative to the directory of this file, not of the theme it extends.
+title_page:
+  logo:
+    image: image:../../pdf-theme/isaqb-logo.jpg[pdfwidth=60%,align=center]
+header:
+  recto:
+    right:
+      content: image:../../pdf-theme/isaqb-logo-without-text.jpg[width=138]
+  verso:
+    right:
+      content: image:../../pdf-theme/isaqb-logo-without-text.jpg[width=138]

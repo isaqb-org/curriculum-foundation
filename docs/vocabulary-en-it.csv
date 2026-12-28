@@ -1,0 +1,854 @@
+English,Italian,Status
+abstraction,astrazione,human
+abstraction layer,strato di astrazione,human
+acceptance testing,testing di accettazione,human
+accessibility,accessibilità,human
+activity,attività,human
+activity diagram,activity diagram,human
+adaptability,adattabilità,human
+adapter,Adapter,human
+adjust,adattare,human
+administrator,administrator,human
+administrators,administrator,human
+Advanced Level,Advanced Level,human
+Advanced Level module,modulo Advanced Level,AI-proposed
+advantages and disadvantages of patterns,vantaggi e svantaggi dei pattern,AI-proposed
+afferent coupling,accoppiamento afferente,human
+Agile,Agile,human
+AI,IA,human
+AI agent,agente IA,AI-proposed
+AI-assisted architecture,architettura assistita dall'IA,AI-proposed
+AI-based system,sistema basato sull'IA,AI-proposed
+AI-generated artifact,artefatto generato dall'IA,AI-proposed
+AI-generated output,output generato dall'IA,AI-proposed
+algorithm,algoritmo,human
+analysis,analisi,human
+analysis and assessment,analisi e valutazione,human
+analysis and assessment of software architectures,analisi e valutazione delle architetture software,human
+analysis method,metodo di analisi,human
+analyze,analizzare,human
+analyze the qualities of a software system,analizzare le qualità di un sistema software,human
+application domain,dominio di applicazione,human
+application landscape,scenari applicativi,human
+application landscapes,scenari applicativi,human
+apply,applicare,human
+appropriateness,appropriatezza,human
+approval process,processo di approvazione,human
+architect,architetto,human
+architectural,architetturale,human
+architectural decision,decisione architetturale,human
+architectural design,progettazione architetturale,human
+architectural documentation,documentazione architetturale,human
+architectural domain,dominio architetturale,human
+architectural pattern,pattern architetturale,human
+architectural tactic,tattica architetturale,AI-proposed
+architectural view,vista architetturale,human
+architecturally relevant,architetturalmente rilevante,human
+architecture,architettura,human
+architecture analysis,analisi architetturale,human
+architecture assessment,valutazione architetturale,human
+architecture board,architecture board,human
+architecture decision,decisione architetturale,human
+Architecture Decision Record,Architecture Decision Record,human
+architecture design,progettazione architetturale,human
+architecture development,sviluppo dell'architettura,human
+architecture documentation,documentazione dell'architettura,human
+architecture domain,dominio di architettura,human
+architecture domains,domini di architettura,human
+architecture metric,metrica architetturale,human
+architecture pattern,pattern architetturale,human
+architecture review,revisione dell'architettura,human
+Architecture Trade-Off Analysis Method,Architecture Trade-Off Analysis Method,human
+architecture view,vista architetturale,human
+architecture work,lavoro architetturale,human
+artifact,artefatto,human
+artificial intelligence,intelligenza artificiale,AI-proposed
+assess,valutare,human
+assessment,valutazione,human
+assumption,assunzione,human
+asynchronous,asincrono,human
+authentication mechanism,meccanismo di autenticazione,AI-proposed
+automated deployment,deployment automatizzato,human
+automated test,test automatizzato,AI-proposed
+availability,disponibilità,human
+basic concepts of software architecture,concetti fondamentali dell'architettura software,human
+batch,batch,human
+batch system,sistema batch,human
+be able to,essere in grado di,human
+be familiar with,avere familiarità con,AI-proposed
+being able to,essere in grado di,human
+benefit,beneficio,human
+binary,binario,human
+black box,black-box,human
+blackboard,Blackboard,human
+bottom-up,bottom-up,human
+bottom-up approach,approccio bottom-up,human
+broadcast,broadcast,human
+broker,Broker,human
+budget,budget,human
+buffer time,tempo di riserva,AI-proposed
+building block,elemento costitutivo,human
+building-block view,vista degli elementi costitutivi,human
+burden of proof,obbligo di prova,human
+business analyst,business analyst,human
+business analysts,business analyst,human
+business and process architecture,architettura di business e di processo,human
+business component,componente di business,AI-proposed
+business context,contesto di business,human
+business domain,dominio di business,AI-proposed
+business event,evento di business,AI-proposed
+business goal,obiettivo di business,human
+business intelligence,business intelligence,human
+business model,modello di business,human
+business object,oggetto di business,AI-proposed
+business objective,obiettivo di business,AI-proposed
+business owner,business owner,human
+business owners,business owner,human
+business perspective,prospettiva di business,AI-proposed
+business problem,problema funzionale,human
+business process,processo di business,human
+business process modeling notation,Business Process Modelling Notation,human
+business requirement,requisito di business,AI-proposed
+business role,ruolo di business,AI-proposed
+business rule,regola di business,AI-proposed
+business-critical,business-critical,human
+call-by-reference,Call-by-Reference,human
+call-by-value,Call-by-Value,human
+capability,capacità,AI-proposed
+categorization,categorizzazione,human
+category of patterns,categoria di pattern,human
+causality,causalità,human
+certificate,certificato,human
+certification,certificazione,human
+certification examination,esame di certificazione,human
+Certified Professional for Software Architecture,Certified Professional for Software Architecture,human
+changeability,modificabilità,human
+channel,canale,human
+chapter,capitolo,human
+checklist,checklist,human
+clarify,chiarire,human
+clarify and consider requirements and constraints,chiarire e considerare requisiti e vincoli,human
+class diagram,class diagram,human
+clean architecture,Clean Architecture,human
+client-server system,sistema client/server,human
+closure of operations,chiusura delle operazioni,AI-proposed
+cloud,cloud,human
+code review,revisione del codice,human
+coding agent,agente di programmazione,AI-proposed
+cohesion,coesione,human
+combinator,Combinator,human
+Command-Query-Responsibility-Segregation,Command-Query-Responsibility-Segregation,human
+commitment,coinvolgimento,human
+commonality,elemento comune,human
+communicate,comunicare,human
+communication,comunicazione,human
+company culture,cultura aziendale,human
+complexity,complessità,human
+complexity reduction,riduzione della complessità,human
+compliance,conformità,human
+component,componente,human
+component diagram,component diagram,human
+component view,vista dei componenti,human
+composite-structure diagram,composite-structure diagram,human
+composition,composizione,human
+concept,concetto,human
+conceptual decision,decisione concettuale,human
+conceptual integrity,integrità concettuale,human
+concern,esigenza,human
+concurrency,concorrenza,human
+configurability,configurabilità,human
+conflict,conflitto,human
+conformance,conformità,human
+consequence,conseguenza,human
+consider,considerare,human
+consistency,coerenza,human
+consistency criteria,criteri di coerenza,human
+consistent environment,ambiente coerente,human
+consolidate,consolidare,human
+constraint,vincolo,human
+container,container,human
+contents may be part of the examination,i contenuti possono essere parte dell'esame,human
+contents will be part of the examination,i contenuti saranno parte dell'esame,human
+contents will not be part of examination,i contenuti non sono parte dell'esame,human
+context,contesto,human
+context view,vista di contesto,human
+continuous integration,continuous integration,AI-proposed
+Conway's law,legge di Conway,human
+cooperation agreement,cooperazione,human
+copyright,copyright,human
+correctness,correttezza,human
+correlation between feedback loops and risks,relazione tra cicli di feedback e rischi,human
+cost-benefit analysis,analisi costi-benefici,human
+coupling,accoppiamento,human
+course,corso,human
+course outline,suddivisione del corso,human
+creation,creazione,human
+cross-cutting concept,concetto cross-cutting,human
+cross-cutting concern,cross-cutting concern,human
+cross-cutting concerns,cross-cutting concerns,human
+current version and public repository,versione attuale e archivio pubblico,human
+curriculum,piano di studio,human
+customer,cliente,human
+cyclomatic complexity,complessità ciclomatica,human
+data,dati,human
+data center,data center,human
+data flow,flusso di dati,human
+data model,modello di dati,human
+data modelling,modellazione dei dati,human
+data protection,protezione dei dati,human
+data structure,struttura di dati,human
+data type,tipo di dati,human
+data warehouse,data warehouse,human
+database,database,human
+decide,decidere,human
+deciding on the use of AI in architecture work,decidere sull'uso dell'IA nel lavoro architetturale,AI-proposed
+decision support system,sistema di supporto a decisioni,human
+declarative programming,programmazione dichiarativa,human
+decompose,decomporre,human
+decomposition,decomposizione,human
+decoupling,disaccoppiamento,human
+define,definire,human
+definition,definizione,human
+degradation of critical skills,degrado delle competenze critiche,AI-proposed
+degree of formality,grado di formalità,AI-proposed
+delegation,delega,human
+dependency,dipendenza,human
+dependency injection,Dependency Injection,human
+dependency inversion principle,Dependency Inversion Principle,human
+deployment,deployment,human
+deployment artifact,artefatto di deployment,human
+deployment diagram,deployment diagram,human
+deployment view,vista di deployment,human
+describe,descrivere,human
+describe and communicate software architectures,descrivere e comunicare le architetture software,human
+"describe, explain and apply important architectural patterns","descrivere, spiegare e applicare in modo adeguato i principali pattern architetturali",human
+"describe, explain and apply important patterns","descrivere, spiegare e applicare i principali pattern",AI-proposed
+"describe, explain, and appropriately apply important design patterns","descrivere, spiegare e applicare correttamente i principali pattern di progettazione",human
+description,descrizione,human
+design,progettazione,human
+design and define interfaces,progettare e definire le interfacce,human
+design and development,progettazione e sviluppo,human
+design and development of software architectures,progettazione e sviluppo delle architetture software,human
+design approach,approccio alla progettazione,human
+design construct,costrutto di progettazione,human
+design decision,decisione di progettazione,human
+design model,modello di progettazione,human
+design pattern,pattern di progettazione,human
+design principle,principio di progettazione,human
+design software architectures,progettare architetture software,human
+design technique,tecnica di progettazione,human
+desired behavior,comportamento desiderato,AI-proposed
+determine,determinare,human
+developer,sviluppatore,human
+development,sviluppo,human
+development process,processo di sviluppo,human
+development project,progetto di sviluppo,human
+development team,team di sviluppo,human
+diagram,diagramma,human
+differentiate,differenziare,human
+disclosure,divulgazione,AI-proposed
+discuss,discutere,human
+disposable infrastructure,infrastruttura monouso,human
+distinction between software architecture and other architectural domains,distinzione tra architettura software e altri domini di architettura,human
+distinguish,distinguere,human
+distributed application,applicazione distribuita,human
+distributed system,sistema distribuito,human
+distribution,distribuzione,human
+document and communicate cross-cutting concerns,documentare e comunicare i cross-cutting concerns,human
+document interfaces,documentare le interfacce,human
+documentation,documentazione,human
+documentation format,formato della documentazione,human
+domain,dominio,human
+domain object,oggetto di dominio,human
+domain-driven design,Domain-Driven Design,human
+domain-related,relativo al dominio,human
+domain-specific language,linguaggio specifico di dominio,AI-proposed
+Don't Repeat Yourself,Don't Repeat Yourself,human
+download page,pagina di download,AI-proposed
+driver,driver,human
+drivers,driver,human
+duration,durata,human
+dynamic coupling,accoppiamento dinamico,human
+dynamic dependency,dipendenza dinamica,AI-proposed
+dynamic typing,tipizzazione dinamica,human
+dynamic view,vista dinamica,human
+easy to extend,facile da estendere,human
+easy to learn,facile da imparare,human
+easy to use,facile da usare,human
+edge case,caso limite,AI-proposed
+education and certification program,programma di formazione e certificazione,human
+efferent coupling,accoppiamento efferente,human
+efficiency,efficienza,human
+embedded system,sistema embedded,human
+encapsulation,incapsulamento,human
+energy efficiency,efficienza energetica,human
+enterprise architect,enterprise architect,human
+enterprise architects,enterprise architect,human
+enterprise IT architecture,architettura IT aziendale,human
+entity-relationship diagram,Entity-Relationship diagram,human
+error cluster,cluster di errori,human
+error handling,gestione degli errori,human
+escalation path,percorso di escalation,AI-proposed
+essentials,elementi essenziali,AI-proposed
+ethical externality,esternalità etica,AI-proposed
+evaluate,valutare,human
+evaluate conformance to architectural decisions,valutare la conformità alle decisioni architetturali,human
+evaluation,valutazione,human
+event,evento,human
+event flow,flusso di eventi,AI-proposed
+event log,log degli eventi,human
+event sourcing,Event Sourcing,human
+evolution,evoluzione,human
+evolutionary architecture,architettura evolutiva,human
+exam,esame,human
+examination,esame,human
+example,esempio,human
+examples,esempi,human
+examples of software architectures,esempi di architetture software,human
+excellence,eccellenza,AI-proposed
+exception handling,gestione delle eccezioni,human
+exercise,esercizio,human
+exercises,esercizi,human
+expect errors,aspettarsi errori,human
+explain,spiegare,human
+explain and apply notations/models to describe software architecture,spiegare e applicare notazioni/modelli per descrivere l'architettura software,human
+explain and consider the requirements of technical documentation,spiegare e considerare i requisiti della documentazione tecnica,human
+explain and document architectural decisions,spiegare e documentare le decisioni architetturali,human
+explain and use architectural views,spiegare e applicare le viste architetturali,human
+explain and use design principles,spiegare e applicare principi di progettazione,human
+explicit statement,affermazione esplicita,human
+extensibility,estensibilità,AI-proposed
+external actor,attore esterno,AI-proposed
+external interface,interfaccia esterna,human
+externality,esternalità,AI-proposed
+externalization of dependencies,esternalizzazione delle dipendenze,human
+facade,Facade,human
+feedback,feedback,human
+feedback loop,ciclo di feedback,human
+file,file,human
+filter,filtro,human
+flow chart,flow chart,human
+forbidden action,azione vietata,AI-proposed
+formal education,formazione formale,human
+formal method,metodo formale,AI-proposed
+formal review,revisione formale,human
+formality,formalità,human
+formulate,formulare,human
+formulate requirements on qualities,formulare i requisiti relativi alle qualità,human
+Foundation Level,Foundation Level,human
+framework,framework,human
+fulfil,soddisfare,human
+fulfilling requirements through architecture,soddisfare i requisiti tramite l'architettura,human
+function call,chiamata a funzione,human
+functional architecture,architettura funzionale,human
+functional programming,programmazione funzionale,human
+functional requirement,requisito funzionale,human
+functional safety,safety funzionale,human
+functionality,funzionalità,human
+functionally complete,funzionalmente completo,human
+further development,successivo sviluppo,human
+general term,termine generale,human
+generalization,generalizzazione,human
+generative AI,IA generativa,human
+generic data type,tipo di dati generico,human
+global analysis,analisi globale,human
+global state,stato globale,human
+global variable,variabile globale,human
+Goodhart's law,legge di Goodhart,human
+group of authors,gruppo di autori,human
+GUI,GUI,human
+guideline,linea guida,human
+hard to misuse,difficile da usare impropriamente,human
+hardware,hardware,human
+hardware architecture,architettura hardware,human
+hardware developer,sviluppatore hardware,human
+hardware-related system,sistema relativo all'hardware,human
+harmonise,armonizzare,human
+heuristic,euristica,human
+hexagonal architecture,Hexagonal Architecture,human
+high cohesion,alta coesione,human
+higher programming language,linguaggio di programmazione di alto livello,human
+homogeneity,omogeneità,human
+human-readable,leggibile dall'uomo,human
+identify,identificare,human
+"identify, design and implement cross-cutting concerns","identificare, progettare e implementare i cross-cutting concerns",human
+illustrate,illustrare,human
+immutable infrastructure,infrastruttura immutabile,human
+imperative programming,programmazione imperativa,human
+implement,implementare,human
+implementation,implementazione,human
+implementation approach,approccio di implementazione,human
+implementation technology,tecnologia di implementazione,human
+implicit assumption,assunzione implicita,human
+importance of data and data models,importanza dei dati e dei modelli di dati,human
+important notice,avviso importante,human
+improvement,miglioramento,human
+inbound dependency,dipendenza entrante,human
+incoming dependency,dipendenza entrante,human
+influencing factor,fattore di influenza,human
+information architecture,architettura dell'informazione,human
+information hiding,information hiding,human
+information ownership,proprietà delle informazioni,AI-proposed
+information system,sistema informativo,human
+information view,vista delle informazioni,AI-proposed
+infrastructure,infrastruttura,human
+infrastructure architecture,architettura infrastrutturale,AI-proposed
+infrastructure or technology architecture,architettura infrastrutturale o tecnologica,human
+infrastructure requirement,requisito infrastrutturale,human
+inheritance,ereditarietà,human
+integration,integrazione,human
+integration pattern,pattern di integrazione,AI-proposed
+intellectual property,proprietà intellettuale,AI-proposed
+interaction,interazione,human
+interdependency,interdipendenza,human
+interface,interfaccia,human
+interface segregation principle,Interface Segregation Principle,human
+interface table,tabella delle interfacce,AI-proposed
+interfacing pattern,pattern di interfaccia,human
+internal interface,interfaccia interna,human
+interpreter,Interpreter,human
+interview,intervista,human
+introduction,introduzione,human
+invalidation,invalidazione,human
+isolated testing,testing isolato,human
+issue tracker,issue tracker,human
+IT operator,IT operator,human
+IT operators,IT operator,human
+IT system,sistema IT,human
+iteration,iterazione,human
+iterative approach,approccio iterativo,human
+iterative design,progettazione iterativa,human
+iterative/incremental design,progettazione iterativa/incrementale,human
+justify,giustificare,human
+know,conoscere,human
+know additional resources and tools for documentation,conoscere ulteriori risorse e strumenti per la documentazione,human
+know fundamental principles of software deployment,conoscere i principi fondamentali del deployment del software,human
+know long-term impact of software architecture,conoscere gli impatti a lungo termine dell'architettura software,human
+know reasons for architecture analysis,conoscere le ragioni dell'analisi architetturale,human
+know the challenges of distributed systems,conoscere le sfide dei sistemi distribuiti,human
+"know the relation between requirements, constraints, and solutions","conoscere la relazione tra requisiti, vincoli e soluzioni",human
+knowing,conoscere,human
+knowledge,conoscenza,human
+labor-market pressure,pressione sul mercato del lavoro,AI-proposed
+layer,layer,human
+layers,Layer,human
+learning goal,obiettivo di apprendimento,human
+learning goal not found,obiettivo di apprendimento non trovato,human
+learning goals and relevance for the examination,obiettivi di apprendimento e importanza per l'esame,human
+learning process,processo di apprendimento,AI-proposed
+learning-goal category,categoria dell'obiettivo di apprendimento,human
+legal constraint,vincolo legale,human
+legal notice,note legali,human
+legal risk,rischio legale,AI-proposed
+legend,legenda,AI-proposed
+level of abstraction,livello di astrazione,AI-proposed
+level of detail,livello di dettaglio,human
+LG,OA,human
+liability,responsabilità,human
+library,libreria,human
+license,licenza,human
+license agreement,contratto di licenza,human
+license and copyright,licenza e copyright,AI-proposed
+license model,modello di licenza,human
+lifecycle,ciclo di vita,human
+limitation,limitazione,human
+lines of code,linee di codice,human
+Liskov substitution principle,Liskov Substitution Principle,human
+list of learning goals,indice degli obiettivi di apprendimento,human
+local,locale,human
+logging,logging,human
+long-term evolution,evoluzione di lungo periodo,human
+long-term goal,obiettivo di lungo termine,human
+loose coupling,accoppiamento debole,human
+machine-readable,leggibile dalle macchine,human
+maintainability,manutenibilità,human
+maintenance,manutenzione,human
+manage,gestire,human
+manage dependencies between building blocks,gestire le dipendenze tra building blocks (elementi costitutivi),human
+management,management,human
+mapping,mappatura,human
+market trend,trend di mercato,human
+meaning,significato,human
+measurement,misurazione,human
+memory requirement,consumo di memoria,human
+message exchange,scambio messaggi,human
+message format,formato dei messaggi,AI-proposed
+messaging,messaging,human
+messaging pattern,pattern di messaggistica,AI-proposed
+meta model,metamodello,human
+meta structure,meta-struttura,human
+method,metodo,human
+method of analysis,metodo di analisi,human
+methodology trend,trend metodologico,human
+metric,metrica,human
+microservice,microservizio,human
+microservices,Microservices,human
+misunderstanding,fraintendimento,human
+mobile system,sistema mobile,AI-proposed
+model,modello,human
+model bias,bias del modello,AI-proposed
+model provider,fornitore del modello,AI-proposed
+Model View Controller,Model View Controller,human
+Model View Update,Model View Update,human
+Model View ViewModel,Model View ViewModel,human
+model-based design,progettazione model-based,human
+modelling,modellazione,human
+modelling notation,notazione di modellazione,human
+modifiability,modificabilità,human
+modularization,modularizzazione,human
+multicast,multicast,human
+multipoint,multipunto,human
+namespace,namespace,human
+net teaching time,tempo netto di insegnamento,AI-proposed
+new content,nuovi contenuti,human
+node,nodo,human
+non-standard element,elemento non standard,AI-proposed
+notation,notazione,human
+note,nota,human
+numbered list,elenco numerato,human
+object-oriented programming,programmazione object-oriented,human
+observer,Observer,human
+onion architecture,Onion Architecture,human
+open source,open source,AI-proposed
+open-source ecosystem,ecosistema open source,AI-proposed
+open/closed principle,Open/Closed Principle,human
+operation,operatività,human
+operational documentation,documentazione operativa,human
+operational process,processo operativo,human
+operational view,vista operativa,AI-proposed
+operations,operation,human
+organizational constraint,vincolo organizzativo,human
+organizational structure,struttura organizzativa,human
+organizational unit,unità organizzativa,human
+OSI 7-layer model,modello OSI 7 livelli,human
+out of scope,argomenti non trattati,human
+outbound dependency,dipendenza uscente,human
+outgoing dependency,dipendenza uscente,human
+package,package,human
+package diagram,package diagram,human
+parameter passing,passaggio di parametri,human
+participant,partecipante,human
+partner organization,organizzazione partner,AI-proposed
+partnership,partnership,human
+pattern,pattern,human
+pattern language,linguaggio di pattern,human
+patterns,pattern,human
+penetration test,penetration test,human
+performance,performance,human
+performance efficiency,efficienza prestazionale,human
+persistence,persistenza,human
+persona,persona,AI-proposed
+physical representation,rappresentazione fisica,human
+pipe,pipe,human
+pipes and filters,Pipes and Filters,human
+plugin,plugin,human
+point-to-point,punto-punto,human
+policy,policy,AI-proposed
+political destabilization,destabilizzazione politica,AI-proposed
+ports and adapters,Ports and Adapters,human
+Postel's law,legge di Postel,human
+practical experience,esperienza pratica,human
+predictability,prevedibilità,human
+prefer,preferire,human
+prefer explicit statements over implicit assumptions,preferire affermazioni esplicite ad assunzioni implicite,human
+prerequisite,prerequisito,human
+Presentation Abstraction Control,Presentation Abstraction Control,human
+previous,ex,human
+previously,ex,human
+principle,principio,human
+principle of least astonishment,principle of least astonishment,human
+principle of least surprise,principio della minima sorpresa,human
+privacy,privacy,human
+procedure-oriented,orientato alla procedura,human
+process model,modello di processo,human
+process step,fase del processo,AI-proposed
+processor architecture,architettura del processore,human
+product,prodotto,human
+product management,product management,human
+product owner,product owner,human
+product owners,product owner,human
+product-related requirement,requisito relativo al prodotto,human
+production environment,ambiente di produzione,human
+programming,programmazione,human
+programming language,linguaggio di programmazione,human
+project goal,obiettivo di progetto,human
+project management,project management,human
+project manager,project manager,human
+project managers,project manager,human
+prompt,prompt,AI-proposed
+prompt injection,prompt injection,AI-proposed
+property,proprietà,human
+propose,proporre,human
+protocol,protocollo,human
+proxy,Proxy,human
+public infrastructure,infrastruttura pubblica,AI-proposed
+public repository,archivio pubblico,human
+purpose,obiettivo,human
+QA,QA,human
+qualitative analysis,analisi qualitativa,human
+qualitative evaluation,valutazione qualitativa,human
+qualities,qualità,human
+qualities of a software system,qualità di un sistema software,human
+quality,qualità,human
+quality analysis,analisi della qualità,human
+quality analysis method,metodo di analisi della qualità,human
+quality assurance,quality assurance,human
+quality attribute,attributo di qualità,human
+quality characteristic,caratteristica di qualità,human
+quality goal,obiettivo di qualità,human
+quality management,quality management,human
+quality model,modello di qualità,human
+quality requirement,requisito di qualità,human
+quality scenario,scenario di qualità,human
+quality tree,albero di qualità,human
+quantitative evaluation,valutazione quantitativa,human
+quantitative measurement,misurazione quantitativa,human
+rate of change,tasso di modifica,human
+real-time system,sistema real-time,human
+realization,realizzazione,human
+recognize,riconoscere,human
+"recognize the risks, ethical and societal externalities of AI",riconoscere i rischi e le esternalità etiche e sociali dell'IA,AI-proposed
+recommended duration,durata suggerita,human
+reference architecture,architettura di riferimento,human
+references,riferimenti,human
+refinement,affinamento,human
+registered association,associazione registrata,human
+regulatory body,ente regolatore,AI-proposed
+regulatory constraint,vincolo normativo,human
+relate,mettere in relazione,human
+relate the role of software architects to other stakeholders,mettere in relazione il ruolo degli architetti software con altri stakeholder,human
+relationship,relazione,human
+release,release,human
+release process,processo di release,human
+relevance,rilevanza,human
+relevance for examination,importanza per l'esame,human
+relevance for the examination,importanza per l'esame,human
+relevant terms,termini rilevanti,human
+reliability,affidabilità,human
+remote,remoto,human
+remote procedure call,Remote Procedure Call,human
+repeatable build,build ripetibile,human
+request/response,request-response,human
+requirement,requisito,human
+requirement engineers,requirements engineer,human
+requirements analyst,requirements analyst,human
+requirements and constraints,requisiti e vincoli,human
+requirements documentation,documentazione dei requisiti,human
+requirements engineer,requirements engineer,human
+requirements engineering,ingegneria dei requisiti,human
+requirements engineers,requirements engineer,AI-proposed
+requirements manager,requirements manager,human
+requirements managers,requirements manager,human
+resilient,resiliente,human
+resource,risorsa,human
+resource-oriented,orientato alle risorse,human
+response,reazione,human
+responsibility,responsabilità,human
+reuse,riutilizzo,human
+review,revisione,human
+revision history,cronologia delle revisioni,human
+risk,rischio,human
+risk identification,identificazione dei rischi,human
+robust,robusto,human
+robustness,robustezza,human
+robustness principle,principio di robustezza,human
+role,ruolo,human
+run-time behaviour,comportamento in runtime,human
+runtime,runtime,human
+runtime flexibility,flessibilità a runtime,human
+runtime performance,performance a runtime,AI-proposed
+runtime view,vista di runtime,human
+safety-critical,safety-critical,human
+scalability,scalabilità,human
+scenario,scenario,human
+scenario-based analysis,analisi basata su scenari,human
+scope,ambito di validità,human
+scrutinize,analizzare,human
+section,sezione,human
+security,sicurezza,human
+security risk,rischio di sicurezza,AI-proposed
+see,vedi,human
+see also,vedi anche,human
+select,selezionare,human
+select and use approaches and heuristics for architecture development,selezionare e usare approcci ed euristiche per lo sviluppo dell'architettura,human
+separation of concerns,separazione delle responsabilità,human
+sequence diagram,sequence diagram,human
+service,servizio,human
+service dependency,dipendenza tra servizi,AI-proposed
+service interface,interfaccia di servizio,human
+Service-Level Agreement,Service-Level Agreement,AI-proposed
+service-oriented,orientato ai servizi,AI-proposed
+service-oriented architecture,Service-Oriented Architecture,human
+shared memory,memoria condivisa,human
+short-term goal,obiettivo di breve termine,human
+sign-off process,processo di approvazione,human
+simplicity,semplicità,human
+single responsibility principle,Single Responsibility Principle,human
+skill,competenza,human
+skill set,insieme delle competenze,human
+small- and medium-sized system,sistema di piccole e medie dimensioni,human
+societal externality,esternalità sociale,AI-proposed
+software,software,human
+software architect,architetto software,human
+software architecture,architettura software,human
+software architecture and quality,architettura software e qualità,human
+software deployment,deployment del software,human
+software development,sviluppo software,human
+software system,sistema software,human
+software testing,testing del software,human
+software tool,strumento software,human
+SOLID principles,principi SOLID,human
+solution,soluzione,human
+solution pattern,pattern di soluzione,human
+solution strategy,strategia di soluzione,human
+source code,codice sorgente,human
+specification,specifica,human
+specification and communication,specifica e comunicazione,human
+specification and communication of software architectures,specifica e comunicazione delle architetture software,human
+specify,specificare,human
+split-brain problem,problema dello split-brain,human
+staff,personale,human
+stakeholder,stakeholder,human
+stakeholder concern,esigenza degli stakeholder,human
+stakeholder interview,intervista con gli stakeholder,human
+stakeholder-oriented,stakeholder-oriented,human
+stakeholders,stakeholder,human
+standard,standard,human
+state machine,state machine,human
+state machine diagram,state machine diagram,human
+state of the art,all'avanguardia,human
+stateful,stateful,human
+stateless,stateless,human
+statement of purpose,dichiarazione di intenti,AI-proposed
+static analysis,analisi statica,AI-proposed
+static coupling,accoppiamento statico,human
+static dependency,dipendenza statica,AI-proposed
+static typing,tipizzazione statica,human
+stepwise refinement,affinamento graduale,human
+stimulus,stimolo,human
+storage,storage,human
+strategy,Strategy,human
+streaming,streaming,human
+structural decision,decisione strutturale,human
+structure,struttura,human
+"structure, duration and teaching methods","struttura, durata e metodi didattici",human
+study time,tempo di studio,human
+sub-element,sotto elemento,human
+subject-matter expert,subject-matter expert,human
+subject-matter experts,subject-matter expert,human
+sum,somma,human
+survey,sondaggio,human
+synchronous,sincrono,human
+synergy,sinergia,human
+system,sistema,human
+system analysis,analisi di sistema,human
+system analyst,system analyst,human
+system analysts,system analyst,human
+system architect,architetto di sistema,human
+system architecture,architettura di sistema,human
+system context,contesto del sistema,human
+system decomposition,decomposizione del sistema,human
+system design,progettazione di sistemi,human
+system environment,ambiente di sistema,human
+system vision,visione del sistema,AI-proposed
+systemic risk,rischio sistemico,AI-proposed
+table of contents,indice dei contenuti,human
+tabular representation,rappresentazione tabellare,AI-proposed
+target audience,pubblico destinatario,human
+target group,gruppo target,human
+task,attività,human
+taxonomy,tassonomia,human
+teaching method,metodo didattico,human
+team culture,cultura di team,human
+technical architecture,architettura tecnica,human
+technical concept,concetto tecnico,human
+technical context,contesto tecnico,human
+technical documentation,documentazione tecnica,human
+technical domain,settore tecnico,human
+technical error,errore tecnico,human
+technical implementation,implementazione tecnica,human
+technical infrastructure,infrastruttura tecnica,human
+technical realization,realizzazione tecnica,human
+technical requirement,requisito tecnico,human
+technique,tecnica,human
+technological constraint,vincolo tecnologico,human
+technology architecture,architettura tecnologica,human
+technology stack,stack tecnologico,AI-proposed
+technology trend,trend tecnologico,human
+template,template,human
+template method,Template Method,human
+template-based documentation,documentazione basata su template,human
+templates,template,human
+temporal coupling,accoppiamento temporale,human
+temporal order,ordine temporale,human
+terms and concepts,termini e concetti,human
+test case,test case,human
+test documentation,documentazione di test,human
+test result,risultato dei test,human
+tester,tester,human
+testers,tester,human
+textual,testuale,human
+textual representation,rappresentazione testuale,AI-proposed
+third-party model provider,fornitore terzo del modello,AI-proposed
+this section is not relevant for the exam,questa sezione non è rilevante per l'esame,human
+to design,progettare,human
+to document,documentare,human
+to name,nominare,human
+to outline,delineare,human
+to use,usare,human
+tool,strumento,human
+tool-supported analysis,analisi supportata da strumenti,human
+top-down,top-down,human
+top-down approach,approccio top-down,human
+total,totale,human
+trade-off,trade-off,human
+trainer,formatore,human
+training,formazione,human
+training course,corso di formazione,human
+training provider,training provider,human
+transaction boundary,confine transazionale,AI-proposed
+transmission protocol,protocollo di trasmissione,human
+transport channel,canale di trasporto,human
+trend,trend,human
+type safety,type safety,human
+type system,sistema di tipi,human
+UI,UI,human
+UML diagram,diagramma UML,human
+uncertainty,incertezza,human
+understand,comprendere,human
+understand and explain qualities of a software system,comprendere e spiegare le qualità di un sistema software,human
+understand and explain the goals and benefits of software architecture,comprendere e spiegare obiettivi e benefici dell'architettura software,human
+understand definitions of software architecture,comprendere le definizioni di architettura software,human
+understand stakeholder concerns,comprendere le esigenze degli stakeholder,human
+understand the tasks and responsibilities of software architects,comprendere attività e responsabilità degli architetti software,human
+understand the technical implementation of a solution,comprendere l'implementazione tecnica di una soluzione,human
+understandability,comprensibilità,human
+understanding,comprendere,human
+unexpected situation,situazione inattesa,human
+uniformity,uniformità,human
+unit testing,unit testing,AI-proposed
+usability,usabilità,human
+usage authorization,autorizzazione di utilizzo,human
+usage license,licenza d'uso,human
+use and risks of artificial intelligence,uso e rischi dell'intelligenza artificiale,AI-proposed
+use of AI,uso dell'IA,AI-proposed
+use of business perspective,uso della prospettiva di business,AI-proposed
+user interface,interfaccia utente,human
+user-interface view,vista dell'interfaccia utente,AI-proposed
+verbal communication,comunicazione orale,human
+verification,verifica,AI-proposed
+verification approach,approccio di verifica,AI-proposed
+verification of AI-generated artifacts,verifica degli artefatti generati dall'IA,AI-proposed
+verify,verificare,human
+version control,version control,human
+view,vista,human
+view-based architecture development,sviluppo architetturale view-based,human
+visitor,Visitor,human
+web application,applicazione web,human
+web service,servizio web,human
+what does a foundation level training convey,cosa trasmette una formazione di livello Foundation,human
+what does this curriculum contain,cosa contiene questo piano di studio,human
+white box,white-box,human
+workflow management,controllo del flusso,human
+working copy,copia di lavoro,human
+written communication,comunicazione scritta,human

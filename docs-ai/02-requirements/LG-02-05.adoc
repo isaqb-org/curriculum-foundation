@@ -1,0 +1,55 @@
+// Synced from docs/02-requirements/LG-02-05.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-02-05]]
+==== LG 02-05 [previously LG 1-8]: Prefer Explicit Statements over Implicit Assumptions (R1)
+
+Software architects:
+
+* can make assumptions explicit and thus avoid implicit assumptions
+* know that implicit assumptions can lead to misunderstandings between stakeholders
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 933f9250 | vocab: ed3444fd | reviewed: no
+[[LG-02-05]]
+==== OA 02-05 [antes OA 1-8]: Preferir las declaraciones explícitas a las suposiciones implícitas (R1)
+
+Los arquitectos de software:
+
+* pueden hacer explícitas las suposiciones y, de este modo, evitar las suposiciones implícitas
+* saben que las suposiciones implícitas pueden dar lugar a malentendidos entre las partes interesadas
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: 933f9250 | vocab: 91b44119 | reviewed: no
+[[LG-02-05]]
+==== OA 02-05 [ex OA 1-8]: Preferire affermazioni esplicite ad assunzioni implicite (R1)
+
+Gli architetti software:
+
+* possono rendere esplicite le assunzioni ed evitare così le assunzioni implicite
+* sanno che le assunzioni implicite possono portare a fraintendimenti tra gli stakeholder
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: 933f9250 | vocab: a874a25a | reviewed: no
+[[LG-02-05]]
+==== OA 02-05 [anteriormente OA 1-8]: Preferir declarações explícitas em vez de suposições implícitas (R1)
+
+Arquitetos de software:
+
+* podem tornar as suposições explícitas e, assim, evitar suposições implícitas
+* sabem que suposições implícitas podem levar a mal-entendidos entre as partes interessadas
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: 933f9250 | vocab: d09a9edb | reviewed: no
+[[LG-02-05]]
+==== LG 02-05 [原 LG 1-8]: 优先选择显性陈述而非隐性假设 (R1)
+
+软件架构师：
+
+* 能够将假设显式化，从而避免隐性假设
+* 知道隐性假设会导致利益相关方之间产生误解
+// end::ZH[]

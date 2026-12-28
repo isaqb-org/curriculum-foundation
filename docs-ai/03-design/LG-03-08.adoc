@@ -1,0 +1,182 @@
+// Synced from docs/03-design/LG-03-08.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-03-08]]
+
+==== LG 03-08 [previously LG 2-5]: Describe, Explain and Apply Important Architectural Patterns (R1, R3)
+
+Software architects can explain and provide examples for the following architectural patterns (R1):
+
+* {glossary_url}layers[Layers]
+* {glossary_url}pipes-and-filters[Pipes and Filters]
+* {glossary_url}microservices[Microservices]
+
+Software architects can explain several of the following architectural patterns,
+explain their relevance for concrete systems, and provide examples. (R3)
+
+* {glossary_url}blackboard[Blackboard]
+* {glossary_url}broker[Broker]
+* {glossary_url}cqrs[CQRS (Command-Query-Responsibility-Segregation)]
+* {glossary_url}event-sourcing[Event sourcing]
+* {glossary_url}dependency-injection[Dependency Injection] (see also <<LG-03-06>>)
+* Integration and messaging patterns (e.g. from <<hohpe>>)
+* {glossary_url}remote-procedure-call[Remote procedure call]
+* {glossary_url}model-view-controller[MVC] (Model View Controller),
+  {glossary_url}model-view-viewmodel[MVVM] (Model View ViewModel),
+  {glossary_url}model-view-update[MVU] (Model View Update),
+  {glossary_url}presentation-abstraction-control[PAC] (Presentation Abstraction Control)
+* {glossary_url}plugin[Plugin]
+* {glossary_url}ports-and-adapters[Ports and Adapters] (synonyms: Onion Architecture, Hexagonal Architecture, Clean Architecture)
+* {glossary_url}service-oriented-architecture[SOA] (Service-Oriented Architecture)
+
+Software architects know essential sources for architectural patterns, such as POSA (e.g. <<buschmanna>>) and PoEAA (<<fowler>>) (for information systems). (R3)
+
+They know:
+
+* that patterns are a way of achieving certain qualities for given problems and requirements within given contexts.
+* that there are different categories of patterns.
+* additional sources of patterns that relate to their specific technical or application domain.
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: d1504848 | vocab: ed3444fd | reviewed: no
+[[LG-03-08]]
+
+==== OA 03-08 [antes OA 2-5]: Describir, explicar y aplicar patrones arquitectónicos importantes (R1, R3)
+
+Los arquitectos de software pueden explicar y proporcionar ejemplos de los siguientes patrones arquitectónicos (R1):
+
+* {glossary_url}layers[Capas]
+* {glossary_url}pipes-and-filters[Tuberías y filtros]
+* {glossary_url}microservices[Microservicios]
+
+Los arquitectos de software pueden explicar varios de los siguientes patrones arquitectónicos, explicar su relevancia para sistemas concretos y proporcionar ejemplos. (R3)
+
+* {glossary_url}blackboard[Pizarra]
+* {glossary_url}broker[Intermediario]
+* {glossary_url}cqrs[CQRS (Segregación de responsabilidades de Consultas y Comandos)]
+* {glossary_url}event-sourcing[Aprovisionamiento de eventos]
+* {glossary_url}dependency-injection[Inyección de dependencia] (véase también <<LG-03-06>>)
+* Patrones de integración y mensajería (p. ej., de <<hohpe>>)
+* {glossary_url}remote-procedure-call[Llamada a procedimiento remoto]
+* {glossary_url}model-view-controller[MVC] (Modelo-Vista-Controlador), {glossary_url}model-view-viewmodel[MVVM] (Modelo-Vista-VistaModelo), {glossary_url}model-view-update[MVU] (Modelo-Vista-Actualización), {glossary_url}presentation-abstraction-control[PAC] (Presentación-Abstracción-Control)
+* {glossary_url}plugin[Complemento]
+* {glossary_url}ports-and-adapters[Puertos y adaptadores] (sinónimos: arquitectura de cebolla, arquitectura hexagonal, arquitectura limpia)
+* {glossary_url}service-oriented-architecture[SOA] (Arquitectura orientada a servicios)
+
+Los arquitectos de software conocen las fuentes esenciales de patrones arquitectónicos, como POSA (p. ej., <<buschmanna>>) y PoEAA (<<fowler>>) (para sistemas de información). (R3)
+
+Saben:
+
+* que los patrones son una forma de alcanzar determinadas cualidades para problemas y requisitos concretos dentro de contextos determinados.
+* que existen diferentes categorías de patrones.
+* fuentes adicionales de patrones relacionadas con su ámbito técnico o de aplicación específico.
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: d1504848 | vocab: 91b44119 | reviewed: no
+[[LG-03-08]]
+
+==== OA 03-08 [ex OA 2-5]: Descrivere, spiegare e applicare in modo adeguato i principali pattern architetturali (R1, R3)
+
+Gli architetti software sono in grado di spiegare e fornire esempi dei seguenti pattern architetturali (R1):
+
+* {glossary_url}layers[Layer]
+* {glossary_url}pipes-and-filters[Pipes and Filters]
+* {glossary_url}microservices[Microservices]
+
+Gli architetti software sono in grado di illustrare diversi dei seguenti pattern architetturali, spiegarne la rilevanza per sistemi concreti e fornire esempi. (R3)
+
+* {glossary_url}blackboard[Blackboard]
+* {glossary_url}broker[Broker]
+* {glossary_url}cqrs[CQRS (Command-Query-Responsibility-Segregation)]
+* {glossary_url}event-sourcing[Event Sourcing]
+* {glossary_url}dependency-injection[Dependency Injection] (vedi anche <<LG-03-06>>)
+* Pattern di integrazione e di messaggistica (ad es. da <<hohpe>>)
+* {glossary_url}remote-procedure-call[Remote Procedure Call]
+* {glossary_url}model-view-controller[MVC] (Model View Controller), {glossary_url}model-view-viewmodel[MVVM] (Model View ViewModel), {glossary_url}model-view-update[MVU] (Model View Update), {glossary_url}presentation-abstraction-control[PAC] (Presentation Abstraction Control)
+* {glossary_url}plugin[Plugin]
+* {glossary_url}ports-and-adapters[Ports and Adapters] (sinonimi: Onion Architecture, Hexagonal Architecture, Clean Architecture)
+* {glossary_url}service-oriented-architecture[SOA] (Service-Oriented Architecture)
+
+Gli architetti software conoscono le fonti essenziali relative ai pattern architetturali, quali POSA (ad es. <<buschmanna>>) e PoEAA (<<fowler>>) (per i sistemi informativi). (R3)
+
+Sanno:
+
+* che i pattern sono un modo per ottenere determinate qualità per determinati problemi e requisiti all’interno di contesti specifici.
+* che esistono diverse categorie di pattern.
+* che esistono fonti aggiuntive di pattern relativi al proprio specifico dominio tecnico o di applicazione.
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: d1504848 | vocab: a874a25a | reviewed: no
+[[LG-03-08]]
+
+==== OA 03-08 [anteriormente OA 2-5]: Descrever, explicar e aplicar padrões de arquitetura importantes (R1, R3)
+
+Os arquitetos de software são capazes de explicar e fornecer exemplos dos seguintes padrões de arquitetura (R1):
+
+* {glossary_url}layers[Camadas]
+* {glossary_url}pipes-and-filters[Tubos-e-filtro]
+* {glossary_url}microservices[Microsserviços]
+
+Os arquitetos de software são capazes de explicar vários dos seguintes padrões de arquitetura, explicar sua relevância para sistemas concretos e fornecer exemplos. (R3)
+
+* {glossary_url}blackboard[Quadro negro]
+* {glossary_url}broker[Corretor]
+* {glossary_url}cqrs[CQRS (Command-Query-Responsibility-Segregation)]
+* {glossary_url}event-sourcing[Event sourcing]
+* {glossary_url}dependency-injection[Injeção de Dependência] (veja também <<LG-03-06>>)
+* Padrões de integração e padrões de mensagens (por exemplo, de <<hohpe>>)
+* {glossary_url}remote-procedure-call[Chamada de procedimento remoto]
+* {glossary_url}model-view-controller[MVC] (Modelo-Visão-Controlador), {glossary_url}model-view-viewmodel[MVVM] (Modelo-Visão-ViewModel), {glossary_url}model-view-update[MVU] (Modelo-Visão-Atualização), {glossary_url}presentation-abstraction-control[PAC] (Apresentação-Abstração-Controle)
+* {glossary_url}plugin[Plug-in]
+* {glossary_url}ports-and-adapters[Portas e Adaptadores] (sinônimos: onion architecture, hexagonal architecture, clean architecture)
+* {glossary_url}service-oriented-architecture[SOA] (Arquitetura Orientada a Serviços)
+
+Os arquitetos de software conhecem fontes essenciais de padrões de arquitetura, como POSA (por exemplo, <<buschmanna>>) e PoEAA (<<fowler>>) (para sistemas de informação). (R3)
+
+Eles sabem:
+
+* que os padrões são uma forma de alcançar determinadas qualidades para problemas e requisitos específicos dentro de contextos determinados.
+* que existem diferentes categorias de padrões.
+* fontes adicionais de padrões relacionadas ao seu domínio técnico ou de aplicação específico.
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: d1504848 | vocab: d09a9edb | reviewed: no
+[[LG-03-08]]
+
+==== LG 03-08 [原 LG 2-5]: 描述、解释并应用重要的架构模式 (R1, R3)
+
+软件架构师能够解释以下架构模式并提供示例 (R1)：
+
+* {glossary_url}layers[分层]
+* {glossary_url}pipes-and-filters[管道和过滤器]
+* {glossary_url}microservices[微服务]
+
+软件架构师能够解释以下几种架构模式，阐明它们对具体系统的相关性，并提供示例。 (R3)
+
+* {glossary_url}blackboard[黑板]
+* {glossary_url}broker[代理（Broker）]
+* {glossary_url}cqrs[CQRS（命令查询责任分离）]
+* {glossary_url}event-sourcing[事件溯源]
+* {glossary_url}dependency-injection[依赖注入]（另请参见 <<LG-03-06>>）
+* 集成与消息传递模式（例如来自 <<hohpe>>）
+* {glossary_url}remote-procedure-call[远程过程调用]
+* {glossary_url}model-view-controller[MVC]（模型视图控制器）、link:{glossary_url}model-view-viewmodel[MVVM]（模型视图视图模型）、link:{glossary_url}model-view-update[MVU]（模型视图更新）、link:{glossary_url}presentation-abstraction-control[PAC]（表示抽象控制）
+* {glossary_url}plugin[插件]
+* {glossary_url}ports-and-adapters[端口和适配器]（同义词：洋葱架构、六边形架构、干净架构）
+* {glossary_url}service-oriented-architecture[SOA]（面向服务的架构）
+
+软件架构师了解架构模式的主要来源，例如 POSA（例如 <<buschmanna>>）和 PoEAA （<<fowler>>）（适用于信息系统）。 (R3)
+
+他们了解：
+
+* 模式是一种在给定上下文中，针对特定问题和需求来实现特定质量的方法。
+* 模式分为不同的类别。
+* 与他们特定技术领域或应用领域相关的其他模式来源。
+// end::ZH[]
+
+===== {references}
+<<buschmanna>>, <<buschmannb>>, <<eilebrecht>>, <<fowler>>, <<gof>>, <<hohpe>>, <<pethuru>>
