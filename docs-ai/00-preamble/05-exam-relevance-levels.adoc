@@ -1,0 +1,205 @@
+// Synced from docs/00-preamble/05-exam-relevance-levels.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+=== Learning Goals and Relevance for the Examination
+The structure of the curriculum's chapters follows a set of prioritized learning goals.
+For each learning goal, relevance for the examination of this learning goal or its sub-elements is clearly stated (by the R1, R2, R3 classification, see the table below).
+Every learning goal describes the contents to be taught including their key terms and concepts.
+
+Regarding relevance for the examination, the following categories are used in this curriculum:
+
+
+[cols="1,2,6,2",options="header"]
+|===
+| ID
+| Learning-goal category
+| Meaning
+| Relevance for examination
+
+| R1
+| Being able to 
+| These are the contents participants will be expected to be able to put into practice independently upon completion of the course. Within the course, these contents shall be covered through exercises and discussions.
+| Contents *will be* part of the examination.
+
+| R2
+| Understanding 
+| These are the contents participants are expected to understand in principle.
+They will normally not be the primary focus of exercises in training.
+| Contents *may be* part of the examination.
+
+| R3
+| Knowing 
+| These contents (terms, concepts, methods, practices or similar) can enhance understanding and motivate the topic.
+They may be covered in training if required.
+| Contents will *not be* part of examination.
+|===
+
+If required, the learning goals include references to further reading, standards or other sources.
+The sections "Terms and Concepts" of each chapter list words that are associated with the contents of the chapter.
+Some of them are used in the descriptions of learning goals.
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 02cb6499 | vocab: ed3444fd | reviewed: no
+=== Objetivos de aprendizaje y su relevancia con respecto al examen
+La estructura de los capítulos del programa de estudio sigue un conjunto de objetivos de aprendizaje priorizados.
+Para cada objetivo de aprendizaje, se indica claramente su relevancia para el examen de dicho objetivo o de sus subelementos (mediante la clasificación R1, R2, R3; véase la tabla siguiente).
+Cada objetivo de aprendizaje describe los contenidos que se van a impartir, incluidos sus términos y conceptos clave.
+
+En cuanto a la relevancia para el examen, en este programa de estudio se utilizan las siguientes categorías:
+
+
+[cols="1,2,6,2",options="header"]
+|===
+| ID
+| Categoría del objetivo de aprendizaje
+| Significado
+| Relevancia para el examen
+
+| R1
+| Ser capaz de
+| Estos son los contenidos que se espera que los participantes sean capaces de poner en práctica de forma autónoma al finalizar el curso. A lo largo del curso, estos contenidos se tratarán mediante ejercicios y debates.
+| El contenido *será* parte del examen.
+
+| R2
+| Comprensión
+| Estos son los contenidos que se espera que los participantes comprendan en principio.
+Normalmente, no serán el tema principal de los ejercicios de la formación.
+| El contenido *puede ser* parte del examen.
+
+| R3
+| Conocimiento
+| Estos contenidos (términos, conceptos, métodos, prácticas o similares) pueden facilitar la comprensión y motivar el interés por el tema.
+Pueden tratarse en la formación si es necesario.
+| El contenido *no será* parte del examen.
+|===
+
+Si es necesario, los objetivos de aprendizaje incluyen referencias a lecturas complementarias, normas u otras fuentes.
+Las secciones «Términos y conceptos» de cada capítulo recogen términos relacionados con el contenido del capítulo.
+Algunos de ellos se utilizan en las descripciones de los objetivos de aprendizaje.
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai | en-hash: 02cb6499 | vocab: 3a6ac02e | reviewed: no
+=== Obiettivi di apprendimento e importanza per l'esame
+La struttura dei capitoli del piano di studio segue una serie di obiettivi di apprendimento ordinati per priorità.
+Per ciascun obiettivo di apprendimento, viene chiaramente indicata l’importanza per l’esame di tale obiettivo o dei suoi sotto elementi (tramite la classificazione R1, R2, R3; si veda la tabella sottostante).
+Ogni obiettivo di apprendimento descrive i contenuti da insegnare, compresi i termini e i concetti chiave.
+
+Per quanto riguarda l'importanza per l'esame, in questo piano di studio vengono usate le seguenti categorie:
+
+
+[cols="1,2,6,2",options="header"]
+|===
+| ID
+| Categoria dell'obiettivo di apprendimento
+| Significato
+| Importanza per l'esame
+
+| R1
+| Essere in grado di
+| Si tratta dei contenuti che i partecipanti dovranno essere in grado di mettere in pratica in modo autonomo al termine del corso. Nell’ambito del corso, tali contenuti saranno affrontati attraverso esercizi e discussioni.
+| I contenuti *saranno* parte dell’esame.
+
+| R2
+| Comprendere
+| Questi sono i contenuti che i partecipanti sono tenuti a comprendere in linea di principio.
+Normalmente non costituiranno l’obiettivo principale degli esercizi durante la formazione.
+| I contenuti *possono essere* parte dell'esame.
+
+| R3
+| Conoscere
+| Questi contenuti (termini, concetti, metodi, pratiche o simili) possono favorire la comprensione e stimolare l’interesse per l’argomento.
+Se necessario, potranno essere trattati durante la formazione.
+| I contenuti *non sono* parte dell'esame.
+|===
+
+Se necessario, gli obiettivi di apprendimento includono riferimenti a letture aggiuntive, standard o altre fonti.
+Le sezioni «Termini e concetti» di ciascun capitolo elencano i termini associati ai contenuti del capitolo.
+Alcuni di essi sono usati nelle descrizioni degli obiettivi di apprendimento.
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai-edited | en-hash: 02cb6499 | vocab: a874a25a | reviewed: no
+=== Objetivos de aprendizagem e relevância para o exame
+A estrutura dos capítulos do programa segue um conjunto de objetivos de aprendizagem priorizados.
+Para cada objetivo de aprendizagem, a relevância para o exame desse objetivo ou de seus subelementos é claramente indicada (pela classificação R1, R2, R3; consulte a tabela abaixo).
+Cada objetivo de aprendizagem descreve o conteúdo a ser ensinado, incluindo seus conceitos essenciais.
+
+No que diz respeito à relevância para o exame, as seguintes categorias são utilizadas neste programa:
+
+
+[cols="1,2,6,2",options="header"]
+|===
+| ID
+| Categoria do objetivo de aprendizagem
+| Significado
+| Relevância para o exame
+
+| R1
+| Ser capaz de
+| Esses são os conteúdos que se espera que os participantes sejam capazes de colocar em prática de forma independente após a conclusão do curso. No âmbito do curso, esses conteúdos serão abordados por meio de exercícios e discussões.
+| Os conteúdos *serão* avaliados no exame.
+
+| R2
+| Compreender
+| Esses são os conteúdos que se espera que os participantes compreendam, em princípio.
+Normalmente, eles não serão o foco principal dos exercícios durante o treinamento.
+| Os conteúdos *podem ser* examinados.
+
+| R3
+| Saber
+| Esses conteúdos (termos, conceitos, métodos, práticas ou similares) podem aprimorar a compreensão e estimular o interesse pelo tema.
+Eles podem ser abordados no treinamento, se necessário.
+| Os conteúdos *não* serão examinados.
+|===
+
+Se necessário, os objetivos de aprendizagem incluem referências a leituras complementares, normas ou outras fontes.
+As seções “Conceitos Essenciais” de cada capítulo listam palavras associadas ao conteúdo do capítulo.
+Algumas delas são utilizadas nas descrições dos objetivos de aprendizagem.
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 02cb6499 | vocab: f6cdd367 | reviewed: no
+=== 学习目标与考试的关联性
+课程大纲各章的结构遵循一套按优先级排序的学习目标。
+对于每个学习目标，均明确说明了该学习目标或其子目标与考试的关联性（通过 R1、R2、R3 分类，详见下表）。
+每个学习目标都描述了待教授的内容，包括其中的关键术语和概念。
+
+关于与考试的关联性，本课程大纲使用以下分类：
+
+
+[cols="1,2,6,2",options="header"]
+|===
+| ID
+| 学习目标类别
+| 含义
+| 与考试的关联性
+
+| R1
+| 能够
+| 这些是参与者在完成课程后应能够独立付诸实践的内容。在课程中，这些内容将通过练习和讨论进行讲解。
+| 该内容**将作为**考试的一部分。
+
+| R2
+| 理解
+| 这些是参与者应从原则上理解的内容。
+这些内容通常不会成为培训中练习的主要重点。
+| 该内容**可能是**考试的一部分。
+
+| R3
+| 知道
+| 这些内容（术语、概念、方法、实践或类似内容）有助于加深理解并激发对该主题的兴趣。
+如有需要，培训中可以涉及这些内容。
+| 该内容**不属于**考试内容。
+|===
+
+如有需要，学习目标中会列出延伸阅读资料、标准或其他来源的参考资料。
+各章的“术语和概念”一节列出了与该章内容相关的术语。
+其中部分术语被用于学习目标的描述中。
+
+// end::ZH[]

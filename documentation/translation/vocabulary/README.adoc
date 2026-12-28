@@ -1,0 +1,77 @@
+= Reference Vocabularies
+
+Reference vocabularies for the AI-supported translation of the CPSA-F curriculum, one file per target language, with English as key.
+See link:../translation-concept.adoc[translation concept], section "Reference Vocabulary".
+
+Check the files with `python3 ../tools/check-vocabulary.py`.
+
+== Files
+
+[cols="2,1,3,2,2",options="header"]
+|===
+| File | Target | Human sources | Terms | Extracted
+
+| `en-es.csv` | `es` | 2025.1-rev2-ES (primary), 2021.1-ES | 830 (735 human, 95 ai-proposed) | 2026-12-25
+| `en-it.csv` | `it` | 2025.1-rev2-IT (primary), 2021.1-IT | 853 (750 human, 103 ai-proposed) | 2026-12-27
+| `en-pt.csv` | `pt-BR` | 2021.1-PT | 832 (609 human, 223 ai-proposed) | 2026-12-25
+| `en-zh.csv` | `zh-Hans` | 2023.1-rev3-CN | 853 (587 human, 266 ai-proposed) | 2026-12-27
+| `keep-as-is.csv` | all | – | 61 names and acronyms kept in English | 2026-12-25
+|===
+
+The human translations are archived in link:../sources/README.adoc[`../sources/`]. EN and DE come from the git tags `2021.1-rev0`, `2023.1-rev3` (for Chinese) and `2025.1-rev2`.
+Terms that only occur in the 2027.1 draft are included as `ai-proposed` with the note "new in 2027.1".
+
+== How the vocabularies were built
+
+* EN and the human translation were paired learning goal by learning goal (EN "LG xx-yy", ES/IT/PT "OA xx-yy", ZH "LG x-y" in the numbering of 2023.1).
+* Every `human` entry was checked against the source text. Misses were checked by hand; they are phrases split across table columns or shared-word constructions.
+* Where 2021 and 2025 differ (ES, IT), 2025 wins; the 2021 term is in `note`.
+* Where a human translation is inconsistent, the most frequent form was chosen; the others are in `note`.
+* German was consulted where the English meaning was ambiguous, e.g. to keep _cross-cutting concern_ (Querschnittsthema) and _cross-cutting concept_ (Querschnittskonzept) apart.
+
+== Rule: clear mistranslations are corrected
+
+Where a human translation is clearly wrong, its term is *not* copied. The entry contains the corrected term with status `ai-proposed`, and `note` records the human wording.
+Examples from 2021.1-PT: _evolutionary architecture_ ("arquitetura orientada a modelos"), _table of contents_ ("Índice remissivo"), _business owner_ ("empresário"), _sign-off process_ ("cancelamento de assinatura").
+Examples from 2025.1-ES: titles carried over unchanged from 2021.1 (chapter 5, LG 04-01, 04-06, 06-02), text missing in the translation (_energy efficiency_ in LG 01-02 and 03-10).
+Examples from the Italian sources: _mobile system_ (2021.1-IT "sistemi cellulari"), _static_ and _dynamic dependency_ (2025.1-IT writes "accoppiamento statico/dinamico" in LG 03-06).
+Examples from 2023.1-CN: _generic data type_ ("通用数据类型", which reads as general-purpose data type), _changeability_ ("可互换性", interchangeability), _documentation format_ ("文件格式", file format).
+
+Inconsistent but correct human terms are not errors: the most frequent form is used, the others go into `note`.
+
+== Changing a vocabulary
+
+* Every change must pass `python3 ../tools/check-vocabulary.py`.
+* After every change, run `python3 ../tools/export-website-vocabulary.py` and commit the result. It updates the vocabularies on the website (`docs/vocabulary-en-*.csv`: term, translation and status, without sources and notes).
+* A term confirmed or corrected by a native speaker gets status `reviewed`; the earlier term, the reviewer's GitHub handle and the date go into `note`. `reviewed` outranks `human`, and `human` outranks `ai-proposed`.
+* New English terms get an entry with status `ai-proposed` and the note "new in <release>".
+* Entries are not deleted when a term disappears from the English text.
+* After a change, the glossary is uploaded again and the translation tool is run, see link:../translation-concept.adoc[translation concept], sections "Keeping the vocabularies up to date" and "Human Review".
+
+== Notes for the DeepL export
+
+* Very short or ambiguous entries are kept for human reviewers but should *not* be uploaded to DeepL, because DeepL ignores context and part of speech. Examples: `IT` → `TI` (would match the pronoun "it"), `design` → `projeto`, single verbs like `use`, `know`, `apply`. They are listed in `deepl-exclude.txt`; the export script skips them.
+* In `en-es.csv`, verbs that are also nouns are entered as infinitives (`to document`, `to design`) for the same reason.
+* A verb needs an uploaded entry of its own when its noun is in the glossary. Otherwise DeepL bends the verb to the noun: _evaluate_ became "realizar la evaluación de". This is why `analyze`, `assess`, `communicate` and `evaluate` are not in `deepl-exclude.txt`.
+* A plural gets an entry of its own where DeepL forms or applies it wrongly: `interfaces` in `en-es.csv` (DeepL wrote "interfazes"), `architectural views` and `stakeholders` in `en-pt.csv`.
+* A term kept in English, with the same text in both columns, is not applied reliably. `en-pt.csv` therefore has "parte interessada" for _stakeholder_, which 2021.1-PT used as well.
+* `en-it.csv` keeps the English terms of the Italian translators (_stakeholder_, _cross-cutting concern_, _pattern_, _deployment_, the names of roles and UML diagrams). It has plural entries for them, because a foreign noun does not change in the Italian plural: `patterns` -> "pattern", `project managers` -> "project manager". DeepL still misses some; they are corrected by hand in the text.
+* `en-it.csv` uses the generic form "architetto software" of 2021.1-IT. 2025.1-IT mostly names both genders ("gli/le architetti/e software"), which DeepL cannot form reliably; the notes record that wording.
+* `en-zh.csv` has the same English terms as `en-it.csv`. The 266 terms that 2023.1-CN does not contain, most of them new in 2025.1, are `ai-proposed`. Quality characteristics follow the Chinese standard GB/T 25010 where 2023.1-CN does (维护性, 易用性, 信息安全).
+* `en-zh.csv`: _broker_ and _proxy_ are both "代理" in Chinese. 2023.1-CN adds the English name, "代理（Broker）" and "代理（Proxy）", and so does the vocabulary.
+* `en-zh.csv`: an entry is applied without regard to the context. _communication_ → "沟通" is wrong for communication between systems ("通信"), _requirement_ → "需求" bends _if required_. Such places are corrected by hand in the text.
+* Different EN terms may share one target term (e.g. _assess_ / _evaluate_ → _avaliar_). DeepL allows that; reviewers should be aware of it.
+
+== Known weaknesses of the human sources
+
+2021.1-PT::
+Spanish and Italian leftovers ("Los siguientes temas y conceptos no forman parte del CPSA-F"), some European Portuguese forms (libertação, factores), _stakeholder_ kept in English 12 times and translated 6 times, _design_ mostly "projeto" (collides with _project_).
+
+2025.1-IT::
+Some human terms are debatable and were kept, with a note: "scenari applicativi" (_application landscape_), "obbligo di prova" (_burden of proof_), "coinvolgimento" (_commitment_), "controllo del flusso" (_workflow management_), "all'avanguardia" (_state of the art_; 2021.1-IT: "stato dell'arte"). "Importanza per l'esame" stands for _relevance for the examination_, while _relevance_ alone is "rilevanza". The title of LG 04-04 ("Obiettivo di apprendimento non trovato") is intended, as in English.
+
+2023.1-CN::
+A translation of 2023.1: terms new in 2025.1 are missing. Some human terms are debatable and were kept, with the established alternative in the note: "干净架构" (_clean architecture_; also 整洁架构), "单一责任原则" (_single responsibility principle_; also 单一职责原则), "符号" (_notation_; also 表示法), "架构策略" (_architectural tactic_). The category of R1, "能够或掌握" (_being able to_), is "能够" in the vocabulary, because DeepL wrote the longer form in running text.
+
+2025.1-ES::
+_stakeholder_ as "partes interesadas" (23×) and "implicados" (12×); _cross-cutting concern_ and _cross-cutting concept_ both mostly "conceptos transversales"; _deployment_ partly "implementación" (collides with _implementation_); several learning goal titles still from 2021.1.

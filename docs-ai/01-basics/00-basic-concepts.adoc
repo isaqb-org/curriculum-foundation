@@ -1,0 +1,23 @@
+// Synced from docs/01-basics/00-basic-concepts.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// structure  file for curriculum section 1: Basic Concepts
+// (c) iSAQB e.V. (https://isaqb.org)
+// ====================================================
+
+include::./01-basics-duration-terms.adoc[{include_configuration}]
+
+=== {learning_goals}
+
+include::./LG-01-01.adoc[{include_configuration}]
+
+include::./LG-01-02.adoc[{include_configuration}]
+
+include::./LG-01-03.adoc[{include_configuration}]
+
+include::./LG-01-04.adoc[{include_configuration}]
+
+include::./LG-01-05.adoc[{include_configuration}]
+
+include::./LG-01-06.adoc[{include_configuration}]
+
+include::./LG-01-07.adoc[{include_configuration}]

@@ -1,0 +1,145 @@
+// Synced from docs/04-documentation/LG-04-02.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-04-02]]
+==== LG 04-02 [previously LG 3-2]: Describe and Communicate Software Architectures (R1-R3)
+
+Software architects use documentation to support the design, implementation and further development (also called _maintenance_ or _evolution_) of systems (R2)
+
+Software architects are able to (R1):
+
+* document and communicate architectures for corresponding stakeholder concerns, thereby addressing different target groups, e.g. management, development teams, QA, other software architects, and possibly additional stakeholders
+* consolidate and harmonise the style and content of contributions from different groups of authors
+* develop and implement measures to support the consistency of written and verbal communication, and balance one against the other appropriately
+
+Software architects know (R1):
+
+* the benefits of template-based documentation
+* that various properties of documentation depend on specific properties of the system, its requirements, risks, development process, organization or other factors.
+
+For example, software architects can adjust the following documentation characteristics according to the situation (R3):
+
+* the amount and level of detail of documentation needed
+* the documentation format
+* the accessibility of the documentation
+* formality of documentation (e.g. diagrams compliant to a meta model or simple drawings)
+* formal reviews and sign-off processes for documentation
+
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 3d1d61d7 | vocab: ed3444fd | reviewed: no
+[[LG-04-02]]
+==== OA 04-02 [antes OA 3-2]: Describir y comunicar arquitecturas de software (R1-R3)
+
+Los arquitectos de software utilizan la documentación para respaldar el diseño, la implementación y el desarrollo posterior (también denominado _mantenimiento_ o _evolución_) de los sistemas (R2)
+
+Los arquitectos de software son capaces de (R1):
+
+* documentar y comunicar las arquitecturas para dar respuesta a las preocupaciones de las partes interesadas correspondientes, dirigiéndose así a diferentes grupos destinatarios, por ejemplo, la gestión, los equipos de desarrollo, el control de calidad, otros arquitectos de software y, posiblemente, otras partes interesadas
+* consolidar y armonizar el estilo y el contenido de las aportaciones de los distintos grupos de autores
+* desarrollar y aplicar medidas que favorezcan la consistencia entre la comunicación escrita y la verbal, y equilibrar ambas de forma adecuada
+
+Los arquitectos de software saben que (R1):
+
+* los beneficios de la documentación basada en plantillas
+* que diversas propiedades de la documentación dependen de características específicas del sistema, sus requisitos, riesgos, proceso de desarrollo, organización u otros factores.
+
+Por ejemplo, los arquitectos de software pueden adaptar las siguientes características de la documentación en función de la situación (R3):
+
+* la cantidad y el nivel de detalle de la documentación necesaria
+* el formato de la documentación
+* la accesibilidad de la documentación
+* el grado de formalidad de la documentación (p. ej., diagramas conformes a un metamodelo o simples esquemas)
+* los procesos formales de revisión y aprobación de la documentación
+
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: 3d1d61d7 | vocab: 91b44119 | reviewed: no
+[[LG-04-02]]
+==== OA 04-02 [ex OA 3-2]: Descrivere e comunicare le architetture software (R1-R3)
+
+Gli architetti software usano la documentazione per supportare la progettazione, l’implementazione e il successivo sviluppo (detto anche _manutenzione_ o _evoluzione_) dei sistemi (R2)
+
+Gli architetti software sono in grado di (R1):
+
+* documentare e comunicare le architetture per le corrispondenti esigenze degli stakeholder, rivolgendosi così a diversi gruppi target, ad esempio il management, i team di sviluppo, il QA, altri architetti software ed eventualmente ulteriori stakeholder
+* consolidare e armonizzare lo stile e il contenuto dei contributi provenienti da diversi gruppi di autori
+* sviluppare e attuare misure volte a garantire la coerenza tra la comunicazione scritta e quella orale, bilanciandole adeguatamente l’una rispetto all’altra
+
+Gli architetti software (R1):
+
+* conoscono i benefici della documentazione basata su template
+* sanno che le varie proprietà della documentazione dipendono da caratteristiche specifiche del sistema, dai suoi requisiti, dai rischi, dal processo di sviluppo, dall’organizzazione o da altri fattori.
+
+Ad esempio, gli architetti software possono adattare le seguenti caratteristiche della documentazione in base alla situazione (R3):
+
+* la quantità e il livello di dettaglio della documentazione necessaria
+* il formato della documentazione
+* l’accessibilità della documentazione
+* il grado di formalità della documentazione (ad es. diagrammi conformi a un metamodello o semplici disegni)
+* revisioni formali e processi di approvazione della documentazione
+
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai-edited | en-hash: 3d1d61d7 | vocab: a874a25a | reviewed: no
+[[LG-04-02]]
+==== OA 04-02 [anteriormente OA 3-2]: Descrever e Comunicar Arquiteturas de Software (R1-R3)
+
+Os arquitetos de software utilizam a documentação para apoiar o projeto, a implementação e o desenvolvimento posterior (também chamado de _manutenção_ ou _evolução_) dos sistemas (R2)
+
+Os arquitetos de software são capazes de (R1):
+
+* documentar e comunicar arquiteturas de acordo com as preocupações das partes interessadas correspondentes, atendendo assim a diferentes públicos-alvo, por exemplo, a gerência, equipes de desenvolvimento, QA, outros arquitetos de software e, possivelmente, outras partes interessadas
+* consolidar e harmonizar o estilo e o conteúdo das contribuições de diferentes grupos de autores
+* desenvolver e implementar medidas para apoiar a consistência da comunicação escrita e verbal e equilibrar uma em relação à outra de maneira adequada
+
+Os arquitetos de software sabem (R1):
+
+* quais são os benefícios da documentação baseada em modelos
+* que várias propriedades da documentação dependem de propriedades específicas do sistema, de seus requisitos, riscos, processo de desenvolvimento, organização ou outros fatores.
+
+Por exemplo, os arquitetos de software podem ajustar as seguintes características da documentação de acordo com a situação (R3):
+
+* a quantidade e o nível de detalhe da documentação necessária
+* o formato de documentação
+* a acessibilidade da documentação
+* a formalidade da documentação (por exemplo, diagramas em conformidade com um meta modelo ou desenhos simples)
+* as revisões formais e os processos de aprovação formal da documentação
+
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: 3d1d61d7 | vocab: d09a9edb | reviewed: no
+[[LG-04-02]]
+==== LG 04-02 [原 LG 3-2]: 描述和沟通软件架构 (R1-R3)
+
+软件架构师使用文档来支持系统的设计、实现以及进一步开发（也称为__维护__或__演进__） (R2)
+
+软件架构师能够 (R1)：
+
+* 针对相关利益相关方的关注点，编写并沟通架构，从而满足不同目标群体的需求，例如管理层、开发团队、QA团队、其他软件架构师，以及可能涉及的其他利益相关方
+* 整合并统一不同作者群体所贡献内容的风格和内容
+* 制定并实现相关措施，以确保书面与口头沟通的一致性，并适当平衡二者之间的关系
+
+软件架构师了解 (R1)：
+
+* 基于模板的文档的收益
+* 文档的各种属性取决于系统的具体属性、其需求、风险、开发过程、组织或其他因素。
+
+例如，软件架构师可以根据具体情况调整以下文档特征 (R3)：
+
+* 所需文档的数量和详细程度
+* 文档格式
+* 文档的可访问性
+* 文档的正式程度（例如符合元模型的图或简单草图）
+* 文档的正式评审和签字过程
+
+
+// end::ZH[]

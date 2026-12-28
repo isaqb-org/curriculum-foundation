@@ -1,0 +1,116 @@
+// Synced from docs/03-design/LG-03-09.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-03-09]]
+
+==== LG 03-09 [previously LG 2-5]: Describe, Explain, and Appropriately Apply Important Design Patterns (R3)
+
+Software architects can describe several of the following design patterns, explain their relevance for the architecture and specific systems and give examples.
+
+* {glossary_url}combinator[Combinator]
+* Interfacing patterns like {glossary_url}adapter[Adapter], {glossary_url}facade[Facade],
+  and {glossary_url}proxy[Proxy].
+  Architects should know that these patterns can be used
+  independently of a particular programming language or framework.
+* {glossary_url}interpreter[Interpreter]
+* {glossary_url}observer[Observer]
+* {glossary_url}template-method[Template Method] and {glossary_url}strategy[Strategy]
+* {glossary_url}visitor[Visitor]
+
+Software architects know essential sources for design patterns, such as
+<<gof,GOF>> and <<buschmanna,POSA>>.
+
+
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 94638f17 | vocab: ed3444fd | reviewed: no
+[[LG-03-09]]
+
+==== OA 03-09 [antes OA 2-5]: Describir, explicar y aplicar adecuadamente patrones de diseño importantes (R3)
+
+Los arquitectos de software pueden describir varios de los siguientes patrones de diseño, explicar su relevancia para la arquitectura y para sistemas específicos, y dar ejemplos.
+
+* {glossary_url}combinator[Combinador]
+* Patrones de interfaz como {glossary_url}adapter[Adaptador], {glossary_url}facade[Fachada] y {glossary_url}proxy[Proxy].
+  Los arquitectos deben saber que estos patrones pueden utilizarse independientemente de un lenguaje de programación o marco de trabajo concretos.
+* {glossary_url}interpreter[Intérprete]
+* {glossary_url}observer[Observador]
+* {glossary_url}template-method[Método de plantilla] y {glossary_url}strategy[estrategia]
+* {glossary_url}visitor[Visitante]
+
+Los arquitectos de software conocen las fuentes esenciales sobre patrones de diseño, como <<gof,GOF>> y <<buschmanna,POSA>>.
+
+
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: 94638f17 | vocab: 91b44119 | reviewed: no
+[[LG-03-09]]
+
+==== OA 03-09 [ex OA 2-5]: Descrivere, spiegare e applicare correttamente i principali pattern di progettazione (R3)
+
+Gli architetti software sono in grado di descrivere diversi dei seguenti pattern di progettazione, spiegarne la rilevanza per l’architettura e per sistemi specifici e fornire esempi.
+
+* {glossary_url}combinator[Combinator]
+* Pattern di interfaccia come {glossary_url}adapter[Adapter], {glossary_url}facade[Facade] e {glossary_url}proxy[Proxy].
+  Gli architetti dovrebbero sapere che questi pattern possono essere usati indipendentemente da un particolare linguaggio di programmazione o framework.
+* {glossary_url}interpreter[Interpreter]
+* {glossary_url}observer[Observer]
+* {glossary_url}template-method[Template Method] e {glossary_url}strategy[Strategy]
+* {glossary_url}visitor[Visitor]
+
+Gli architetti software conoscono le fonti fondamentali relative ai pattern di progettazione, quali <<gof,GOF>> e <<buschmanna,POSA>>.
+
+
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: 94638f17 | vocab: a874a25a | reviewed: no
+[[LG-03-09]]
+
+==== OA 03-09 [anteriormente OA 2-5]: Descrever, explicar e aplicar adequadamente os padrões de projeto importantes (R3)
+
+Os arquitetos de software são capazes de descrever vários dos padrões de projeto a seguir, explicar sua relevância para a arquitetura e para sistemas específicos e apresentar exemplos.
+
+* {glossary_url}combinator[Combinador]
+* Padrões de interface, como {glossary_url}adapter[Adaptador], {glossary_url}facade[Fachada] e {glossary_url}proxy[Proxy].
+  Os arquitetos devem saber que esses padrões podem ser usados independentemente de uma linguagem de programação ou framework específico.
+* {glossary_url}interpreter[Intérprete]
+* {glossary_url}observer[Observador]
+* {glossary_url}template-method[Template Method] e {glossary_url}strategy[Estratégia]
+* {glossary_url}visitor[Visitante]
+
+Os arquitetos de software conhecem as fontes essenciais sobre padrões de projeto, como <<gof,GOF>> e <<buschmanna,POSA>>.
+
+
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 94638f17 | vocab: f6cdd367 | reviewed: no
+[[LG-03-09]]
+
+==== LG 03-09 [原 LG 2-5]: 描述、解释并适当应用重要的设计模式 (R3)
+
+软件架构师能够描述以下几种设计模式，阐明它们对架构和具体系统的相关性，并给出示例。
+
+* {glossary_url}combinator[组合子]
+* 接口模式，如link:{glossary_url}adapter[适配器]、link:{glossary_url}facade[外观]和link:{glossary_url}proxy[代理（Proxy）]。
+  架构师应了解，这些模式的使用并不依赖于特定的编程语言或框架。
+* {glossary_url}interpreter[解释器]
+* {glossary_url}observer[观察者]
+* {glossary_url}template-method[模板方法]与link:{glossary_url}strategy[策略]
+* {glossary_url}visitor[访问者]
+
+软件架构师了解设计模式的重要参考资料，例如 <<gof,GOF>> 和 <<buschmanna,POSA>>。
+
+
+
+// end::ZH[]
+
+===== {references}
+<<gof>>, <<buschmanna>>

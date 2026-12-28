@@ -1,0 +1,206 @@
+// Synced from docs/02-requirements/LG-02-01.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-02-01]]
+==== LG 02-01: Understand Stakeholder Concerns (R1,R3)
+
+Architects can identify stakeholders and their concerns, as well as their impact on the software architecture or the design and development process. (R1)
+
+Examples of stakeholders and concerns (R3):
+
+|===
+|Stakeholder |Stakeholder Concern
+
+| product management and product owners
+| e.g., required time for the implementation of the requirements
+
+| developers
+| e.g., components and interfaces to be implemented, protocols, technical requirements and constraints
+
+| requirement engineers, product owners, business analysts
+| e.g., fulfillment of the requirements
+
+| project managers
+| e.g., required time and budget for the implementation, associated risks of the chosen architectural approach
+
+| quality assurance and testers
+| e.g., isolated testing of components
+
+| operations
+| e.g., infrastructure requirements related to operating the system
+
+|===
+
+Software architects can identify potential conflicts between short-term and long-term goals (e.g., business and project goals vs.
+architecture and maintainability goals).
+They understand that they need to involve the relevant stakeholders in order to resolve these conflicts. (R1)
+
+Architects understand that not all stakeholder concerns can or will be translated into requirements, but still need to be considered. (R3)
+
+Architects can use stakeholder concerns to discover missing or conflicting requirements and/or validate requirements and constraints on the architecture, e.g., in stakeholder interviews. (R3)
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: d9bf59e0 | vocab: ed3444fd | reviewed: no
+[[LG-02-01]]
+==== OA 02-01: Comprender las preocupaciones de las partes interesadas (R1,R3)
+
+Los arquitectos pueden identificar a las partes interesadas y sus preocupaciones, así como su impacto en la arquitectura de software o en el proceso de diseño y desarrollo. (R1)
+
+Ejemplos de partes interesadas y sus preocupaciones (R3):
+
+|===
+|Parte interesada |Preocupación de las partes interesadas
+
+| gestión de producto y propietarios de producto
+| p. ej., el tiempo necesario para la implementación de los requisitos
+
+| desarrolladores
+| p. ej., componentes e interfaces que deben implementarse, protocolos, requisitos técnicos y restricciones
+
+| ingenieros de requisitos, propietarios de producto, analistas de negocio
+| p. ej., el cumplimiento de los requisitos
+
+| jefes de proyecto
+| p. ej., el tiempo y el presupuesto necesarios para la implementación, los riesgos asociados al enfoque de arquitectura elegido
+
+| aseguramiento de la calidad y probadores
+| p. ej., pruebas aisladas de componentes
+
+| operaciones
+| p. ej., requisitos de infraestructura relacionados con la operación del sistema
+
+|===
+
+Los arquitectos de software pueden identificar posibles conflictos entre los objetivos a corto plazo y los objetivos a largo plazo (por ejemplo, los objetivos empresariales y del proyecto frente a los objetivos de arquitectura y mantenibilidad).
+Entienden que deben involucrar a las partes interesadas relevantes para resolver estos conflictos. (R1)
+
+Los arquitectos comprenden que no todas las preocupaciones de las partes interesadas pueden traducirse en requisitos, ni se traducirán en ellos, pero que, aun así, deben tenerse en cuenta. (R3)
+
+Los arquitectos pueden utilizar las preocupaciones de las partes interesadas para detectar requisitos que faltan o que son contradictorios y/o para validar los requisitos y las restricciones de la arquitectura, por ejemplo, en entrevistas con las partes interesadas. (R3)
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: d9bf59e0 | vocab: 91b44119 | reviewed: no
+[[LG-02-01]]
+==== OA 02-01: Comprendere le esigenze degli stakeholder (R1,R3)
+
+Gli architetti sono in grado di identificare gli stakeholder e le loro esigenze, nonché il loro impatto sull’architettura software o sul processo di progettazione e sviluppo. (R1)
+
+Esempi di stakeholder ed esigenze (R3):
+
+|===
+|Stakeholder |Esigenza degli stakeholder
+
+| product management e product owner
+| ad es., il tempo necessario per l’implementazione dei requisiti
+
+| sviluppatori
+| ad esempio, componenti e interfacce da implementare, protocolli, requisiti tecnici e vincoli
+
+| requirements engineer, product owner, business analyst
+| ad es., il soddisfacimento dei requisiti
+
+| project manager
+| ad esempio, i tempi e il budget necessari per l’implementazione, i rischi associati all’approccio architetturale scelto
+
+| quality assurance e tester
+| ad es., testing isolato dei componenti
+
+| operation
+| ad esempio, i requisiti infrastrutturali relativi all'operatività del sistema
+
+|===
+
+Gli architetti software sono in grado di identificare potenziali conflitti tra obiettivi di breve termine e obiettivi di lungo termine (ad esempio, obiettivi di business e di progetto rispetto a obiettivi di architettura e di manutenibilità).
+Comprendono che è necessario coinvolgere gli stakeholder rilevanti per risolvere tali conflitti. (R1)
+
+Gli architetti comprendono che non tutte le esigenze degli stakeholder possono o saranno tradotte in requisiti, ma devono comunque essere prese in considerazione. (R3)
+
+Gli architetti possono usare le esigenze degli stakeholder per individuare requisiti mancanti o in conflitto e/o per convalidare i requisiti e i vincoli relativi all’architettura, ad esempio nel corso di interviste con gli stakeholder. (R3)
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: d9bf59e0 | vocab: a874a25a | reviewed: no
+[[LG-02-01]]
+==== OA 02-01: Compreender as Preocupações das Partes Interessadas (R1,R3)
+
+Os arquitetos podem identificar as partes interessadas e suas preocupações, bem como seu impacto na arquitetura de software ou no processo de projeto e desenvolvimento. (R1)
+
+Exemplos de partes interessadas e preocupações (R3):
+
+|===
+|Parte interessada |Preocupação das partes interessadas
+
+| gerenciamento de produtos e product owners
+| por exemplo, o tempo necessário para a implementação dos requisitos
+
+| desenvolvedores
+| por exemplo, componentes e interfaces a serem implementados, protocolos, requisitos técnicos e restrições
+
+| engenheiros de requisitos, product owners, analistas de negócios
+| por exemplo, o cumprimento dos requisitos
+
+| gerentes de projeto
+| por exemplo, tempo e orçamento necessários para a implementação, riscos associados à abordagem de arquitetura escolhida
+
+| garantia de qualidade e testadores
+| por exemplo, testes isolados de componentes
+
+| operações
+| por exemplo, requisitos de infraestrutura relacionados à operação do sistema
+
+|===
+
+Os arquitetos de software podem identificar possíveis conflitos entre objetivos de curto prazo e objetivos de longo prazo (por exemplo, objetivos de negócios e do projeto versus objetivos de arquitetura e de mantenabilidade).
+Eles compreendem que precisam envolver as partes interessadas relevantes para resolver esses conflitos. (R1)
+
+Os arquitetos compreendem que nem todas as preocupações das partes interessadas podem ou serão traduzidas em requisitos, mas ainda assim precisam ser consideradas. (R3)
+
+Os arquitetos podem usar as preocupações das partes interessadas para identificar requisitos ausentes ou conflitantes e/ou validar requisitos e restrições da arquitetura, por exemplo, em entrevistas com partes interessadas. (R3)
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: d9bf59e0 | vocab: d09a9edb | reviewed: no
+[[LG-02-01]]
+==== LG 02-01: 理解利益相关方的关注点 (R1,R3)
+
+架构师能够识别利益相关方及其关注点，并识别这些关注点对软件架构或设计与开发过程的影响。 (R1)
+
+利益相关方及其关注点的示例 (R3)：
+
+|===
+|利益相关方 |利益相关方的关注点
+
+| 产品管理和产品负责人
+| 例如，实现这些需求所需的时间
+
+| 开发人员
+| 例如：待实现的组件和接口、协议、技术需求和约束
+
+| 需求工程师、产品负责人、业务分析师
+| 例如，满足需求
+
+| 项目经理
+| 例如：实现所需的时间和预算，以及所选架构方法相关的风险
+
+| 质量保证和测试人员
+| 例如，组件的隔离测试
+
+| 运营
+| 例如，与系统运行相关的基础设施需求
+
+|===
+
+软件架构师能够识别短期目标与长期目标之间的潜在冲突（例如，业务目标与项目目标以及架构及维护性目标之间的冲突）。
+他们理解，为了解决这些冲突，需要让相关利益相关方参与进来。 (R1)
+
+架构师理解，并非所有利益相关方的关注点都能或都会转化为需求，但仍需予以考虑。 (R3)
+
+架构师可以使用利益相关方的关注点来发现缺失或冲突的需求，和/或验证对架构的需求和约束，例如在利益相关方访谈中。 (R3)
+
+// end::ZH[]

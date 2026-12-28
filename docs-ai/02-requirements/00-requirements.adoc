@@ -1,0 +1,21 @@
+// Synced from docs/02-requirements/00-requirements.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// header file for curriculum section 4:
+// Requirements
+// (c) iSAQB e.V. (https://isaqb.org)
+// ====================================================
+
+include::./01-requirements-duration-terms.adoc[{include_configuration}]
+
+=== {learning_goals}
+
+
+include::./LG-02-01.adoc[{include_configuration}]
+
+include::./LG-02-02.adoc[{include_configuration}]
+
+include::./LG-02-03.adoc[{include_configuration}]
+
+include::./LG-02-04.adoc[{include_configuration}]
+
+include::./LG-02-05.adoc[{include_configuration}]

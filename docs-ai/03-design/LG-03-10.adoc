@@ -1,0 +1,93 @@
+// Synced from docs/03-design/LG-03-10.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-03-10]]
+==== LG 03-10 [previously LG 2-4]: Identify, Design and Implement Cross-Cutting Concerns (R1)
+
+Software architects are able to:
+
+* explain the significance of {glossary_url}cross-cutting-concern[cross-cutting concerns]
+* identify cross-cutting concerns
+* design cross-cutting concepts, for example persistence, communication, GUI, error handling, concurrency, energy efficiency
+* identify and assess potential interdependencies.
+
+Software architects know that such cross-cutting concepts may be re-used across systems.
+
+See also <<LG-04-07>>.
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: b794d9ad | vocab: ed3444fd | reviewed: no
+[[LG-03-10]]
+==== OA 03-10 [antes OA 2-4]: Identificar, diseñar e implementar conceptos transversales (R1)
+
+Los arquitectos de software son capaces de:
+
+* explicar la importancia de {glossary_url}cross-cutting-concern[las cuestiones transversales]
+* identificar las cuestiones transversales
+* diseñar conceptos transversales, por ejemplo, persistencia, comunicación, interfaz gráfica de usuario (GUI), tratamiento de errores, concurrencia y eficiencia energética
+* identificar y evaluar posibles interdependencias.
+
+Los arquitectos de software saben que dichos conceptos transversales pueden utilizarse en distintos sistemas.
+
+Véase también <<LG-04-07>>.
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: b794d9ad | vocab: 91b44119 | reviewed: no
+[[LG-03-10]]
+==== OA 03-10 [ex OA 2-4]: Identificare, progettare e implementare i cross-cutting concerns (R1)
+
+Gli architetti software sono in grado di:
+
+* spiegare il significato dei {glossary_url}cross-cutting-concern[cross-cutting concerns]
+* identificare i cross-cutting concerns
+* progettare concetti cross-cutting, ad esempio persistenza, comunicazione, GUI, gestione degli errori, concorrenza, efficienza energetica
+* identificare e valutare potenziali interdipendenze.
+
+Gli architetti software sanno che tali concetti cross-cutting possono essere usati in diversi sistemi.
+
+Vedi anche <<LG-04-07>>.
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: b794d9ad | vocab: a874a25a | reviewed: no
+[[LG-03-10]]
+==== OA 03-10 [anteriormente OA 2-4]: Identificar, Projetar e Implementar Preocupações Transversais (R1)
+
+Os arquitetos de software são capazes de:
+
+* explicar a importância das {glossary_url}cross-cutting-concern[preocupações transversais]
+* identificar preocupações transversais
+* projetar conceitos transversais, como, por exemplo, persistência, comunicação, interface gráfica do usuário (GUI), tratamento de erros, simultaneidade e eficiência energética
+* identificar e avaliar possíveis interdependências.
+
+Os arquitetos de software sabem que tais conceitos transversais podem ser reutilizados em diferentes sistemas.
+
+Veja também <<LG-04-07>>.
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: b794d9ad | vocab: f6cdd367 | reviewed: no
+[[LG-03-10]]
+==== LG 03-10 [原 LG 2-4]: 识别、设计和实现横切关注点 (R1)
+
+软件架构师能够：
+
+* 解释link:{glossary_url}cross-cutting-concern[横切关注点]的重要性
+* 识别横切关注点
+* 设计横切概念，例如持久化、通信、图形用户界面（GUI）、错误处理、并发性、能效性
+* 识别并评估潜在的相互依赖关系。
+
+软件架构师知道，此类横切概念可在不同系统中复用。
+
+另请参见 <<LG-04-07>>。
+
+// end::ZH[]
+
+===== {references}
+<<starke>>, <<starkelorz>>

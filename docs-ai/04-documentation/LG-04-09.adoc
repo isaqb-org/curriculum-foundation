@@ -1,0 +1,84 @@
+// Synced from docs/04-documentation/LG-04-09.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-04-09]]
+==== LG 04-09 [previously LG 3-9]: Know Additional Resources and Tools for Documentation (R3)
+
+Software architects know:
+
+* basics of several published frameworks for the description of software architectures, for example:
+** ISO/IEC/IEEE 42010, 
+** arc42,
+** C4, see <<brownc4>>
+* ideas and examples of checklists for the creation, documentation, and review of software architectures
+* possible tools for creating and maintaining architectural documentation
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 37c3efc2 | vocab: ed3444fd | reviewed: no
+[[LG-04-09]]
+==== OA 04-09 [antes OA 3-9]: Conocer recursos y herramientas adicionales para la documentación (R3)
+
+Los arquitectos de software conocen:
+
+* los fundamentos de varios marcos de trabajo publicados para la descripción de arquitecturas de software, por ejemplo:
+** ISO/IEC/IEEE 42010,
+** arc42,
+** C4, véase <<brownc4>>
+* ideas y ejemplos de listas de control para la creación, documentación y revisión de arquitecturas de software
+* posibles herramientas para la creación y el mantenimiento de la documentación arquitectónica
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: 37c3efc2 | vocab: 91b44119 | reviewed: no
+[[LG-04-09]]
+==== OA 04-09 [ex OA 3-9]: Conoscere ulteriori risorse e strumenti per la documentazione (R3)
+
+Gli architetti software conoscono:
+
+* i fondamenti di diversi framework pubblicati per la descrizione delle architetture software, ad esempio:
+** ISO/IEC/IEEE 42010,
+** arc42,
+** C4, vedi <<brownc4>>
+* idee ed esempi di checklist per la creazione, la documentazione e la revisione delle architetture software
+* possibili strumenti per la creazione e la gestione della documentazione architetturale
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: 37c3efc2 | vocab: a874a25a | reviewed: no
+[[LG-04-09]]
+==== OA 04-09 [anteriormente OA 3-9]: Conhecer recursos e ferramentas adicionais para documentação (R3)
+
+Os arquitetos de software conhecem:
+
+* noções básicas de vários frameworks publicados para a descrição de arquiteturas de software, por exemplo:
+** ISO/IEC/IEEE 42010,
+** arc42,
+** C4, consulte <<brownc4>>
+* ideias e exemplos de listas de verificação para a criação, documentação e revisão de arquiteturas de software
+* possíveis ferramentas para a criação e manutenção da documentação de arquitetura
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: 37c3efc2 | vocab: d09a9edb | reviewed: no
+[[LG-04-09]]
+==== LG 04-09 [原 LG 3-9]: 了解文档化的其他资源和工具 (R3)
+
+软件架构师应了解：
+
+* 已发布的若干软件架构描述框架的基础知识，例如：
+** ISO/IEC/IEEE 42010,
+** arc42,
+** C4，参见 <<brownc4>>
+* 关于软件架构的创建、文档编制和评审的检查表的思路和示例
+* 用于创建和维护架构文档的可用工具
+
+// end::ZH[]
+
+
+===== {references}
+<<iso42010>>, <<arc42>>, <<brownc4>>

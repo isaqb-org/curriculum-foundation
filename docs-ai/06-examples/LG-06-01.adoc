@@ -1,0 +1,43 @@
+// Synced from docs/06-examples/LG-06-01.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-06-01]]
+==== LG 06-01 [previous LG 5-1]: Know the Relation between Requirements, Constraints, and Solutions (R3)
+Software architects are expected to recognize and comprehend the correlation between requirements and constraints, and the chosen solutions using at least one example.
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 2d8925fa | vocab: ed3444fd | reviewed: no
+[[LG-06-01]]
+==== OA 06-01 [anterior OA 5-1]: Conocer la relación entre las necesidades, restricciones y soluciones (R3)
+Se espera que los arquitectos de software reconozcan y comprendan la correlación entre los requisitos y las restricciones, así como las soluciones elegidas, utilizando al menos un ejemplo.
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai | en-hash: 2d8925fa | vocab: 3a6ac02e | reviewed: no
+[[LG-06-01]]
+==== OA 06-01 [ex OA 5-1]: Conoscere la relazione tra requisiti, vincoli e soluzioni (R3)
+Gli architetti software devono essere in grado di riconoscere e comprendere la correlazione tra requisiti e vincoli, e le soluzioni adottate, usando almeno un esempio.
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: 2d8925fa | vocab: a874a25a | reviewed: no
+[[LG-06-01]]
+==== OA 06-01 [anterior OA 5-1]: Compreender a relação entre requisitos, restrições e soluções (R3)
+Espera-se que os arquitetos de software reconheçam e compreendam a correlação entre requisitos e restrições, bem como as soluções escolhidas, utilizando pelo menos um exemplo.
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: 2d8925fa | vocab: d09a9edb | reviewed: no
+[[LG-06-01]]
+==== LG 06-01 [原 LG 5-1]: 了解需求、约束和解决方案之间的关系 (R3)
+软件架构师应能够使用至少一个示例，识别并理解需求和约束与所选解决方案之间的关联。
+
+// end::ZH[]
+
+===== {references}
+<<arc42>>, <<starkeetalarc42>>, <<hruschkaetalarc42>>, <<zoerner>>, <<aosa>>

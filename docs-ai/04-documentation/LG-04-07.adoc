@@ -1,0 +1,50 @@
+// Synced from docs/04-documentation/LG-04-07.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-04-07]]
+==== LG 04-07 [previously LG 3-06]: Document and Communicate Cross-Cutting Concerns (R2)
+
+Software architects are able to adequately document and communicate typical cross-cutting concerns and the corresponding solution concepts (cross-cutting concepts), e.g., persistence, workflow management, UI, deployment/integration, logging.
+
+See also <<LG-03-10>>
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 6dd50808 | vocab: ed3444fd | reviewed: no
+[[LG-04-07]]
+==== OA 04-07 [antes OA 3-06]: Documentar y comunicar conceptos transversales (R2)
+
+Los arquitectos de software son capaces de documentar y comunicar adecuadamente los conceptos transversales típicos y los conceptos de solución correspondientes (conceptos transversales), por ejemplo, la persistencia, la gestión del flujo de trabajo, la interfaz de usuario, el despliegue/integración y el registro.
+
+Véase también <<LG-03-10>>
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: 6dd50808 | vocab: 91b44119 | reviewed: no
+[[LG-04-07]]
+==== OA 04-07 [ex OA 3-06]: Documentare e comunicare i cross-cutting concerns (R2)
+
+Gli architetti software sono in grado di documentare e comunicare adeguatamente i tipici cross-cutting concerns e i corrispondenti concetti di soluzione (concetti cross-cutting), ad esempio: persistenza, controllo del flusso, UI, deployment/integrazione, logging.
+
+Vedi anche <<LG-03-10>>
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: 6dd50808 | vocab: a874a25a | reviewed: no
+[[LG-04-07]]
+==== OA 04-07 [anteriormente OA 3-06]: Documentar e comunicar preocupações transversais (R2)
+
+Os arquitetos de software são capazes de realizar a documentação e a comunicação adequadas das preocupações transversais típicas e dos conceitos de solução correspondentes (conceitos transversais), por exemplo: persistência, gerenciamento de fluxo de trabalho, interface do usuário, distribuição/integração e logging.
+
+Veja também <<LG-03-10>>
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: 6dd50808 | vocab: d09a9edb | reviewed: no
+[[LG-04-07]]
+==== LG 04-07 [原 LG 3-06]: 记录和沟通横切关注点 (R2)
+
+软件架构师能够充分记录和沟通典型的横切关注点及其相应的解决方案概念（横切概念），例如：持久化、工作流管理、UI、部署/集成、日志记录。
+
+另请参见 <<LG-03-10>>
+// end::ZH[]

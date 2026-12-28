@@ -1,0 +1,198 @@
+// Synced from docs/03-design/LG-03-07.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-03-07]]
+==== LG 03-07 [previously LG 2-9]: Design and Define Interfaces (R1-R3)
+
+Software architects know the critical importance of interfaces for the interaction between architectural building blocks or between the system and external elements. 
+They can design and specify such interfaces.
+
+They know:
+
+* desired characteristics of interfaces and can achieve them in the design (R1):
+** easy to learn, easy to use, easy to extend
+** hard to misuse
+** functionally complete from the perspective of users or building blocks using them.
+
+* the necessity to treat internal and external interfaces differently (R2)
+
+* the distinction between interface and implementation (R1):
+** implementations can be exchanged if required.
+
+* different characteristics of interfaces, for example (R3):
+** Transport channels (for example: TCP/IP as part of the OSI 7-layer model, shared memory)
+** internal or external
+** local or remote
+** synchronous or asynchronous
+** binary (only machine-readable) or textual (also human-readable)
+** stateless or stateful
+** point-to-point or multipoint (broadcast or multicast)
+** Function call (e.g. remote procedure call) or message exchange
+** Batch, request/response or streaming
+
+* Implementation approaches for remote {glossary_url}service[service interfaces], such as (R3):
+** procedure-oriented (e.g. GraphQL or WS-*/SOAP-based web services)
+** resource-oriented (REST, REpresentational State Transfer)
+
+See also <<LG-04-06>>.
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: c3e790ce | vocab: ed3444fd | reviewed: no
+[[LG-03-07]]
+==== OA 03-07 [antes OA 2-9]: Diseñar y definir interfaces (R1-R3)
+
+Los arquitectos de software conocen la importancia fundamental de las interfaces para la interacción entre los bloques estructurales básicos de la arquitectura o entre el sistema y los elementos externos.
+Pueden diseñar y especificar dichas interfaces.
+
+Saben que:
+
+* características deseadas de las interfaces y cómo lograrlas al diseñar (R1):
+** fácil de aprender, fácil de utilizar, fácil de ampliar
+** difícil de utilizar de forma incorrecta
+** funcionalmente completo desde la perspectiva de los usuarios o de los bloques estructurales que los utilizan.
+
+* la necesidad de tratar de forma diferente las interfaces internas y externas (R2)
+
+* la distinción entre interfaz e implementación (R1):
+** las implementaciones pueden intercambiarse si es necesario.
+
+* diferentes características de las interfaces, por ejemplo (R3):
+** Canales de transporte (por ejemplo: TCP/IP como parte del modelo OSI de 7 capas, memoria compartida)
+** interno o externo
+** local o remoto
+** sincrónico o asincrónico
+** binario (solo legible por máquina) o textual (también legible por humanos)
+** sin estado o con estado
+** punto a punto o multipunto (difusión o multidifusión)
+** Llamada de función (p. ej., llamada a procedimiento remoto) o intercambio de mensajes
+** Por lotes, solicitud/respuesta o streaming
+
+* Enfoques de implementación para {glossary_url}service[interfaces de servicios] remotos, tales como (R3):
+** orientado a procedimientos (p. ej., GraphQL o servicios web basados en WS-*/SOAP)
+** orientados a recursos (REST, REpresentational State Transfer)
+
+Véase también <<LG-04-06>>.
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: c3e790ce | vocab: 91b44119 | reviewed: no
+[[LG-03-07]]
+==== OA 03-07 [ex OA 2-9]: Progettare e definire le interfacce (R1-R3)
+
+Gli architetti software conoscono l’importanza fondamentale delle interfacce per l’interazione tra gli elementi costitutivi architetturali o tra il sistema e gli elementi esterni.
+Sono in grado di progettare e specificare tali interfacce.
+
+Conoscono:
+
+* le caratteristiche desiderate delle interfacce e sono in grado di realizzarle in fase di progettazione (R1):
+** facili da imparare, facili da usare, facili da estendere
+** difficili da usare impropriamente
+** funzionalmente complete dal punto di vista degli utenti o degli elementi costitutivi che le usano.
+
+* la necessità di trattare in modo diverso le interfacce interne ed esterne (R2)
+
+* la distinzione tra interfaccia e implementazione (R1):
+** le implementazioni possono essere sostituite se necessario.
+
+* diverse caratteristiche delle interfacce, ad esempio (R3):
+** Canali di trasporto (ad esempio: TCP/IP come parte del modello OSI 7 livelli, memoria condivisa)
+** interne o esterne
+** locali o remote
+** sincrone o asincrone
+** binarie (leggibili dalle macchine) o testuali (leggibili dall'uomo)
+** stateless o stateful
+** punto-punto o multipunto (broadcast o multicast)
+** Chiamata a funzione (ad es. Remote Procedure Call) o scambio messaggi
+** Batch, request-response o streaming
+
+* Approcci di implementazione per {glossary_url}service[le interfacce di servizio] remote, quali (R3):
+** orientati alla procedura (ad es. GraphQL o servizi web basati su WS-*/SOAP)
+** orientati alle risorse (REST, REpresentational State Transfer)
+
+Vedi anche <<LG-04-06>>.
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai-edited | en-hash: c3e790ce | vocab: a874a25a | reviewed: no
+[[LG-03-07]]
+==== OA 03-07 [anteriormente OA 2-9]: Projetar e definir interfaces (R1-R3)
+
+Os arquitetos de software reconhecem a importância crítica das interfaces para a interação entre os blocos de construção da arquitetura ou entre o sistema e elementos externos.
+Eles podem projetar e especificar tais interfaces.
+
+Eles sabem:
+
+* características desejadas das interfaces e como alcançá-las no projeto (R1):
+** fácil de aprender, fácil de usar, fácil de estender
+** difícil de usar indevidamente
+** funcionalmente completa da perspectiva dos usuários ou dos blocos de construção que as utilizam.
+
+* a necessidade de tratar interfaces internas e externas de maneira diferente (R2)
+
+* a distinção entre interface e implementação (R1):
+** as implementações podem ser trocadas, se necessário.
+
+* diferentes características das interfaces, por exemplo (R3):
+** Canais de transporte (por exemplo: TCP/IP como parte do modelo OSI de 7 camadas, memória compartilhada)
+** interno ou externo
+** local ou remoto
+** síncrono ou assíncrono
+** binário (apenas legível por máquina) ou textual (também legível por humanos)
+** sem estado ou com estado
+** ponto a ponto ou multiponto (broadcast ou multicast)
+** Chamada de função (por exemplo, chamada de procedimento remoto) ou troca de mensagens
+** Em lote, requisição/resposta ou streaming
+
+* Abordagens de implementação para {glossary_url}service[interfaces de serviços] remotos, tais como (R3):
+** orientado a procedimentos (por exemplo, GraphQL ou serviços da Web baseados em WS-*/SOAP)
+** orientado a recursos (REST, REpresentational State Transfer)
+
+Veja também <<LG-04-06>>.
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: c3e790ce | vocab: f6cdd367 | reviewed: no
+[[LG-03-07]]
+==== LG 03-07 [原 LG 2-9]: 设计和定义接口 (R1-R3)
+
+软件架构师深知，接口对于架构构建块之间的交互，或系统与外部元素之间的交互具有至关重要的意义。
+他们可以设计并规范此类接口。
+
+他们知道：
+
+* 接口应具备的特性，且可在设计中实现这些特性 (R1)：
+** 易于学习、易于使用、易于扩展
+** 难以误用
+** 从用户或使用这些接口的构建块的角度来看，功能齐全。
+
+* 必须区别对待内部接口和外部接口 (R2)
+
+* 接口与实现之间的区别 (R1)：
+** 如有需要，可以替换实现。
+
+* 接口的不同特征，例如 (R3)：
+** 传输通道（例如：作为 OSI七层模型组成部分的 TCP/IP、共享内存）
+** 内部或外部
+** 本地或远程
+** 同步或异步
+** 二进制（仅机器可读）或文本（也可人类可读）
+** 无状态或有状态
+** 点对点或多点（广播或多播）
+** 函数调用（例如远程过程调用）或消息交换
+** 批处理、请求/响应或流式传输
+
+* 远程link:{glossary_url}service[服务接口]的实现方法，例如 (R3)：
+** 面向过程（例如 GraphQL 或基于 WS-*/SOAP 的 Web服务）
+** 面向资源（REST，Representational State Transfer，表述性状态转移）
+
+另请参见 <<LG-04-06>>。
+
+// end::ZH[]
+
+===== {references}
+<<zimmermann-api>>, <<geewax>>

@@ -1,0 +1,45 @@
+// Synced from docs/05-evaluation/LG-05-03.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-05-03]]
+==== LG 05-03: Evaluate Conformance to Architectural Decisions (R2)
+
+Software architects are able to assess whether the system’s implementation aligns with the architectural design and decisions, using methods such as code and architecture reviews or tool-supported analysis.
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 6a7857d1 | vocab: ed3444fd | reviewed: no
+[[LG-05-03]]
+==== OA 05-03: Evaluar la conformidad con las decisiones arquitectónicas (R2)
+
+Los arquitectos de software son capaces de evaluar si la implementación del sistema se ajusta al diseño arquitectónico y a las decisiones arquitectónicas, utilizando métodos como revisiones de código y de arquitectura o análisis asistidos por herramientas.
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai | en-hash: 6a7857d1 | vocab: 3a6ac02e | reviewed: no
+[[LG-05-03]]
+==== OA 05-03: Valutare la conformità alle decisioni architetturali (R2)
+
+Gli architetti software sono in grado di valutare se l’implementazione del sistema sia in linea con la progettazione architetturale e le decisioni architetturali, utilizzando metodi quali revisioni del codice e dell’architettura o analisi supportate da strumenti.
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: 6a7857d1 | vocab: a874a25a | reviewed: no
+[[LG-05-03]]
+==== OA 05-03: Avaliar a conformidade com as decisões de arquitetura (R2)
+
+Os arquitetos de software são capazes de avaliar se a implementação do sistema está alinhada com o projeto de arquitetura e as decisões de arquitetura, utilizando métodos como revisões de código e arquitetura ou análises apoiadas por ferramentas.
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 6a7857d1 | vocab: f6cdd367 | reviewed: no
+[[LG-05-03]]
+==== LG 05-03: 评估与架构决策的符合性 (R2)
+
+软件架构师能够通过代码评审、架构评审或工具支持的分析等方法，评估系统的实现是否符合架构设计和决策。
+
+// end::ZH[]

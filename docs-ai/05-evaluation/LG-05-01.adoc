@@ -1,0 +1,70 @@
+// Synced from docs/05-evaluation/LG-05-01.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-05-01]]
+==== LG 05-01: Know Reasons for Architecture Analysis (R1)
+
+Software architects understand that there are different possible reasons for performing architecture analysis, for example:
+
+* identify risks and possible improvements in the architecture design (before, during, or after implementation)
+* determine if the architecture design fulfills, or will fulfill, the requirements
+* assess conformance of the implementation to the architecture decisions and design
+* verify that architecturally relevant stakeholder concerns are addressed
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: defc1ca6 | vocab: ed3444fd | reviewed: no
+[[LG-05-01]]
+==== OA 05-01: Conocer las razones para realizar un análisis de la arquitectura (R1)
+
+Los arquitectos de software comprenden que existen diferentes razones posibles para realizar un análisis de la arquitectura, por ejemplo:
+
+* identificar riesgos y posibles mejoras en el diseño arquitectónico (antes, durante o después de la implementación)
+* determinar si el diseño de la arquitectura cumple, o cumplirá, los requisitos
+* evaluar la conformidad de la implementación con las decisiones de arquitectura y el diseño de la arquitectura
+* verificar que se tengan en cuenta las preocupaciones de las partes interesadas relevantes desde el punto de vista arquitectónico
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: defc1ca6 | vocab: 91b44119 | reviewed: no
+[[LG-05-01]]
+==== OA 05-01: Conoscere le ragioni dell'analisi architetturale (R1)
+
+Gli architetti software comprendono che esistono diverse ragioni possibili per eseguire l’analisi architetturale, ad esempio:
+
+* identificare i rischi e i possibili miglioramenti nella progettazione architetturale (prima, durante o dopo l’implementazione)
+* determinare se la progettazione architetturale soddisfa, o soddisferà, i requisiti
+* valutare la conformità dell’implementazione alle decisioni architetturali e alla progettazione architetturale
+* verificare che le esigenze architetturalmente rilevanti degli stakeholder siano state prese in considerazione
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: defc1ca6 | vocab: a874a25a | reviewed: no
+[[LG-05-01]]
+==== OA 05-01: Conhecer as razões para a análise de arquitetura (R1)
+
+Os arquitetos de software compreendem que existem diferentes motivos possíveis para realizar uma análise de arquitetura, por exemplo:
+
+* identificar riscos e possíveis melhorias no projeto de arquitetura (antes, durante ou após a implementação)
+* determinar se o projeto de arquitetura atende, ou atenderá, aos requisitos
+* avaliar a conformidade da implementação com as decisões de arquitetura e o projeto de arquitetura
+* verificar se as preocupações das partes interessadas de relevância arquitetônica foram atendidas
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: defc1ca6 | vocab: d09a9edb | reviewed: no
+[[LG-05-01]]
+==== LG 05-01: 了解进行架构分析的原因 (R1)
+
+软件架构师应理解，进行架构分析可能有不同的原因，例如：
+
+* 识别架构设计中的风险及可能的改进之处（在实现前、实现中或实现后）
+* 确定架构设计是否满足或将满足需求
+* 评估实现是否符合架构决策和设计
+* 验证利益相关方与架构相关的关注点是否已得到处理
+
+// end::ZH[]

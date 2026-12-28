@@ -13,7 +13,7 @@
 
 - Languages other than DE and EN are translated with AI support (DeepL), using a reference vocabulary per language derived from the earlier human translations.
 - English and German remain authoritative. The FLWG keeps both consistent.
-- Translations are stored as language tags in the existing AsciiDoc files, like DE and EN. Every translated block carries a fingerprint marker of its EN source block and its review status.
+- Translations are stored in a tree of their own, `docs-ai/`. It mirrors `docs/` and contains a copy of the English text plus the translations. `docs/` stays German and English only. Every translated block carries a fingerprint marker of its EN source block and its review status.
 - AI-supported translations are marked on the title page, in the page header and on a notice page.
 - Details: [Concept for AI-supported translation](../translation/translation-concept.adoc).
 
@@ -25,7 +25,7 @@
 
 ## Consequences
 
-- The AsciiDoc files grow with every additional language.
+- `docs-ai/` must be brought in sync with `docs/` by a script after every change of the English text.
 - Translations stay marked "not reviewed" until native-speaking reviewers are found.
 - A DeepL API account and key must be managed by iSAQB.
 
@@ -33,6 +33,7 @@
 
 - Remove the languages (option 2 in #876). Rejected: contradicts the international orientation of iSAQB.
 - Pay for human translation (option 3 in #876). Not chosen for now: costly with every release; may still be used for reviews.
+- Store the translations as language tags in the existing files of `docs/`, like DE and EN. This was the first decision. Replaced by `docs-ai/`: with four more languages, every file the FLWG edits would hold six language blocks.
 - Translate fresh at every release without committing the result. Rejected: human corrections and review status would be lost.
 
 ## Related Decisions

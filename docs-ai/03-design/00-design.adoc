@@ -1,0 +1,33 @@
+// Synced from docs/03-design/00-design.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// header file for curriculum section 2: Design
+// (c) iSAQB e.V. (https://isaqb.org)
+// ====================================================
+
+include::./01-design-duration-terms.adoc[{include_configuration}]
+
+=== {learning_goals}
+
+include::./LG-03-01.adoc[{include_configuration}]
+
+include::./LG-03-02.adoc[{include_configuration}]
+
+include::./LG-03-03.adoc[{include_configuration}]
+
+include::./LG-03-04.adoc[{include_configuration}]
+
+include::./LG-03-05.adoc[{include_configuration}]
+
+include::./LG-03-06.adoc[{include_configuration}]
+
+include::./LG-03-07.adoc[{include_configuration}]
+
+include::./LG-03-08.adoc[{include_configuration}]
+
+include::./LG-03-09.adoc[{include_configuration}]
+
+include::./LG-03-10.adoc[{include_configuration}]
+
+include::./LG-03-11.adoc[{include_configuration}]
+
+include::./LG-03-12.adoc[{include_configuration}]

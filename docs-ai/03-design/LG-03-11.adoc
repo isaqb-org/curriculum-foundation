@@ -1,0 +1,98 @@
+// Synced from docs/03-design/LG-03-11.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+
+[[LG-03-11]]
+==== LG 03-11 [previously LG 2-10]: Know Fundamental Principles of Software Deployment (R3)
+
+Software architects:
+
+* know that software deployment is the process of making new or updated software available to its users
+* are able to name and explain fundamental concepts of software deployment:
+** automated deployments
+** repeatable builds
+** consistent environments (e.g. use immutable and disposable infrastructure)
+** put everything under version-control
+** releases are easy-to-undo
+
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 5121fc81 | vocab: ed3444fd | reviewed: no
+
+[[LG-03-11]]
+==== OA 03-11 [antes OA 2-10]: Conocer los principios fundamentales del despliegue de software (R3)
+
+Los arquitectos de software:
+
+* saben que el despliegue de software es el proceso de garantizar la disponibilidad de software nuevo o actualizado para los usuarios
+* son capaces de nombrar y explicar los conceptos fundamentales del despliegue de software:
+** despliegue automatizado
+** compilaciones repetibles
+** entornos consistentes (p. ej., utilizar infraestructura inmutable y desechable)
+** someter todo al control de versiones
+** las versiones son fáciles de deshacer
+
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: 5121fc81 | vocab: 91b44119 | reviewed: no
+
+[[LG-03-11]]
+==== OA 03-11 [ex OA 2-10]: Conoscere i principi fondamentali del deployment del software (R3)
+
+Gli architetti software:
+
+* sanno che il deployment del software è il processo che garantisce la disponibilità del software nuovo o aggiornato agli utenti
+* sono in grado di nominare e spiegare i concetti fondamentali del deployment del software:
+** deployment automatizzato
+** build ripetibile
+** ambienti coerenti (ad es. usare infrastrutture immutabili e monouso)
+** sottoporre tutto al version control
+** le release sono facilmente annullabili
+
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai-edited | en-hash: 5121fc81 | vocab: a874a25a | reviewed: no
+
+[[LG-03-11]]
+==== OA 03-11 [anteriormente OA 2-10]: Conhecer os princípios fundamentais da implantação de software (R3)
+
+Arquitetos de software:
+
+* sabem que a implantação de software é o processo de garantir a disponibilidade de software novo ou atualizado aos usuários
+* são capazes de citar e explicar conceitos fundamentais da implantação de software:
+** implantações automatizadas
+** builds reproduzíveis
+** ambientes consistentes (por exemplo, uso de infraestrutura imutável e descartável)
+** colocar tudo sob controle de versão
+** lançamentos são fáceis de reverter
+
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 5121fc81 | vocab: f6cdd367 | reviewed: no
+
+[[LG-03-11]]
+==== LG 03-11 [原 LG 2-10]: 了解软件部署的基本原则 (R3)
+
+软件架构师：
+
+* 了解软件部署是向用户提供新软件或更新后的软件的过程
+* 能够说出并解释软件部署的基本概念：
+** 自动化部署
+** 可重复构建
+** 一致的环境（例如使用不可变的一次性基础设施）
+** 将所有内容纳入版本控制
+** 发布易于撤销
+
+
+// end::ZH[]
+
+===== {references}
+<<humble>>

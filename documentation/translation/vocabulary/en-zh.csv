@@ -1,0 +1,854 @@
+en,zh,status,source,note
+abstraction,抽象,human,2023.1-CN,
+abstraction layer,抽象层,human,2023.1-CN,
+acceptance testing,验收测试,human,2023.1-CN,
+accessibility,可访问性,human,2023.1-CN,
+activity,活动,human,2023.1-CN,
+activity diagram,活动图,human,2023.1-CN,
+adaptability,适应性,human,2023.1-CN,
+adapter,适配器,human,2023.1-CN,
+adjust,调整,human,2023.1-CN,
+administrator,管理员,human,2023.1-CN,
+administrators,管理员,human,2023.1-CN,
+Advanced Level,高级,human,2023.1-CN,2023.1-CN: 软件架构师高级认证证书
+Advanced Level module,高级模块,ai-proposed,,new in 2027.1
+advantages and disadvantages of patterns,模式的优缺点,ai-proposed,,new in 2027.1
+afferent coupling,传入耦合,ai-proposed,,
+Agile,敏捷,human,2023.1-CN,
+AI,AI,ai-proposed,,acronym kept; 2023.1-CN spells it out once: 人工智能
+AI agent,AI智能体,ai-proposed,,new in 2027.1
+AI-assisted architecture,AI辅助的架构,ai-proposed,,new in 2027.1
+AI-based system,基于AI的系统,ai-proposed,,new in 2027.1
+AI-generated artifact,AI生成的工件,ai-proposed,,new in 2027.1
+AI-generated output,AI生成的输出,ai-proposed,,new in 2027.1
+algorithm,算法,human,2023.1-CN,
+analysis,分析,human,2023.1-CN,
+analysis and assessment,分析与评估,ai-proposed,,
+analysis and assessment of software architectures,软件架构的分析与评估,ai-proposed,,chapter 5 title of 2025.1; formed like the human chapter titles (软件架构的设计与开发)
+analysis method,分析方法,ai-proposed,,
+analyze,分析,human,2023.1-CN,
+analyze the qualities of a software system,分析软件系统的质量,ai-proposed,,LG 05-02
+application domain,应用领域,human,2023.1-CN,
+application landscape,应用程序环境,human,2023.1-CN,established alternative: 应用全景
+application landscapes,应用程序环境,human,2023.1-CN,
+apply,应用,human,2023.1-CN,
+appropriateness,适当性,human,2023.1-CN,
+approval process,批准过程,ai-proposed,,2023.1-CN: 批准和发布过程
+architect,架构师,human,2023.1-CN,
+architectural,架构,human,2023.1-CN,
+architectural decision,架构决策,human,2023.1-CN,
+architectural design,架构设计,human,2023.1-CN,
+architectural documentation,架构文档,human,2023.1-CN,
+architectural domain,架构领域,human,2023.1-CN,2023.1-CN also 架构域 (terms of chapter 1)
+architectural pattern,架构模式,human,2023.1-CN,
+architectural tactic,架构策略,human,2023.1-CN,"2023.1-CN (LG 2-8); established alternative: 架构战术, which keeps tactic apart from strategy"
+architectural view,架构视图,human,2023.1-CN,
+architecturally relevant,与架构相关,human,2023.1-CN,
+architecture,架构,human,2023.1-CN,
+architecture analysis,架构分析,human,2023.1-CN,
+architecture assessment,架构评估,ai-proposed,,
+architecture board,架构委员会,human,2023.1-CN,
+architecture decision,架构决策,human,2023.1-CN,
+Architecture Decision Record,架构决策记录,human,2023.1-CN,acronym ADR kept
+architecture design,架构设计,human,2023.1-CN,
+architecture development,架构开发,human,2023.1-CN,
+architecture documentation,架构文档,human,2023.1-CN,
+architecture domain,架构领域,human,2023.1-CN,2023.1-CN also 架构域 (terms of chapter 1)
+architecture domains,架构领域,human,2023.1-CN,
+architecture metric,架构度量,ai-proposed,,
+architecture pattern,架构模式,human,2023.1-CN,
+architecture review,架构评审,ai-proposed,,
+Architecture Trade-Off Analysis Method,架构权衡分析方法,ai-proposed,,acronym ATAM kept
+architecture view,架构视图,human,2023.1-CN,
+architecture work,架构工作,ai-proposed,,
+artifact,工件,human,2023.1-CN,
+artificial intelligence,人工智能,human,2023.1-CN,
+assess,评估,human,2023.1-CN,
+assessment,评估,human,2023.1-CN,
+assumption,假设,human,2023.1-CN,
+asynchronous,异步,ai-proposed,,
+authentication mechanism,认证机制,ai-proposed,,new in 2027.1
+automated deployment,自动化部署,human,2023.1-CN,
+automated test,自动化测试,ai-proposed,,new in 2027.1
+availability,可用性,human,2023.1-CN,
+basic concepts of software architecture,软件架构的基本概念,human,2023.1-CN,
+batch,批处理,human,2023.1-CN,
+batch system,批处理系统,ai-proposed,,
+be able to,能够,human,2023.1-CN,
+be familiar with,熟悉,human,2023.1-CN,
+being able to,能够,human,2023.1-CN,"R1 category; 2023.1-CN: 能够或掌握, which DeepL then also wrote for every ""are able to"""
+benefit,收益,human,2023.1-CN,
+binary,二进制,ai-proposed,,
+black box,黑盒,human,2023.1-CN,
+blackboard,黑板,human,2023.1-CN,
+bottom-up,自底向上,human,2023.1-CN,2023.1-CN also 自底而上 (LG 2-1)
+bottom-up approach,自底向上方法,human,2023.1-CN,
+broadcast,广播,ai-proposed,,
+broker,代理（Broker）,human,2023.1-CN,"2023.1-CN adds the English name, because proxy is 代理 as well"
+budget,预算,human,2023.1-CN,
+buffer time,缓冲时间,ai-proposed,,new in 2027.1
+building block,构建块,human,2023.1-CN,
+building-block view,构建块视图,human,2023.1-CN,
+burden of proof,举证责任,human,2023.1-CN,
+business analyst,业务分析师,human,2023.1-CN,
+business analysts,业务分析师,human,2023.1-CN,
+business and process architecture,业务和过程架构,human,2023.1-CN,
+business component,业务组件,ai-proposed,,new in 2027.1
+business context,业务上下文,ai-proposed,,
+business domain,业务领域,ai-proposed,,new in 2027.1
+business event,业务事件,ai-proposed,,new in 2027.1
+business goal,业务目标,ai-proposed,,
+business intelligence,商业智能,human,2023.1-CN,
+business model,商业模式,ai-proposed,,
+business object,业务对象,ai-proposed,,new in 2027.1
+business objective,业务目标,ai-proposed,,new in 2027.1
+business owner,业务负责人,human,2023.1-CN,
+business owners,业务负责人,human,2023.1-CN,
+business perspective,业务视角,ai-proposed,,new in 2027.1
+business problem,业务问题,human,2023.1-CN,
+business process,业务流程,human,2023.1-CN,2023.1-CN also 业务过程; the name of BPMN keeps 业务过程
+business process modeling notation,业务过程建模符号,human,2023.1-CN,acronym BPMN kept
+business requirement,业务需求,ai-proposed,,new in 2027.1
+business role,业务角色,ai-proposed,,new in 2027.1
+business rule,业务规则,ai-proposed,,new in 2027.1
+business-critical,业务关键型,human,2023.1-CN,
+call-by-reference,按引用调用,human,2023.1-CN,
+call-by-value,按值调用,human,2023.1-CN,
+capability,能力,ai-proposed,,"2023.1-CN: 功能 (LG 2-5, capabilities of pipes)"
+categorization,分类,ai-proposed,,
+category of patterns,模式类别,ai-proposed,,
+causality,因果关系,human,2023.1-CN,
+certificate,证书,human,2023.1-CN,
+certification,认证,human,2023.1-CN,
+certification examination,认证考试,human,2023.1-CN,
+Certified Professional for Software Architecture,Certified Professional for Software Architecture,human,2023.1-CN,kept in English on the title page; 2023.1-CN glosses it once as 获得授权认证的软件架构专业人员
+changeability,易修改性,ai-proposed,,2023.1-CN: 可互换性 (reads as interchangeability)
+channel,通道,human,2023.1-CN,
+chapter,章,human,2023.1-CN,
+checklist,检查表,human,2023.1-CN,
+clarify,澄清,human,2023.1-CN,
+clarify and consider requirements and constraints,澄清并考虑需求和约束,ai-proposed,,LG 02-02
+class diagram,类图,ai-proposed,,
+clean architecture,干净架构,human,2023.1-CN,2023.1-CN; established alternative: 整洁架构
+client-server system,客户端-服务器系统,human,2023.1-CN,
+closure of operations,闭合操作,human,2023.1-CN,
+cloud,云,ai-proposed,,
+code review,代码评审,ai-proposed,,
+coding agent,编码智能体,ai-proposed,,new in 2027.1
+cohesion,内聚,human,2023.1-CN,
+combinator,组合子,human,2023.1-CN,
+Command-Query-Responsibility-Segregation,命令查询责任分离,human,2023.1-CN,acronym CQRS kept; established alternative: 命令查询职责分离
+commitment,承诺,human,2023.1-CN,
+commonality,相似之处,human,2023.1-CN,
+communicate,沟通,human,2023.1-CN,
+communication,沟通,human,2023.1-CN,between people; as a technical cross-cutting concept 2023.1-CN writes 通信
+company culture,公司文化,ai-proposed,,
+complexity,复杂性,human,2023.1-CN,
+complexity reduction,降低复杂性,human,2023.1-CN,
+compliance,合规,human,2023.1-CN,
+component,组件,human,2023.1-CN,
+component diagram,组件图,ai-proposed,,
+component view,组件视图,human,2023.1-CN,
+composite-structure diagram,复合结构图,human,2023.1-CN,
+composition,组合,human,2023.1-CN,
+concept,概念,human,2023.1-CN,
+conceptual decision,概念性决策,ai-proposed,,
+conceptual integrity,概念完整性,human,2023.1-CN,
+concern,关注点,human,2023.1-CN,
+concurrency,并发性,human,2023.1-CN,
+configurability,可配置性,human,2023.1-CN,
+conflict,冲突,human,2023.1-CN,
+conformance,符合性,ai-proposed,,
+consequence,后果,human,2023.1-CN,
+consider,考虑,human,2023.1-CN,
+consistency,一致性,human,2023.1-CN,
+consistency criteria,一致性准则,human,2023.1-CN,
+consistent environment,一致的环境,human,2023.1-CN,
+consolidate,整合,human,2023.1-CN,
+constraint,约束,human,2023.1-CN,2023.1-CN also 约束条件
+container,容器,ai-proposed,,
+contents may be part of the examination,该内容可能是考试的一部分,ai-proposed,,
+contents will be part of the examination,该内容将作为考试的一部分,ai-proposed,,
+contents will not be part of examination,该内容不属于考试内容,ai-proposed,,
+context,上下文,human,2023.1-CN,
+context view,上下文视图,human,2023.1-CN,
+continuous integration,持续集成,ai-proposed,,new in 2027.1
+Conway's law,康威定律,human,2023.1-CN,
+cooperation agreement,合作协议,human,2023.1-CN,
+copyright,版权,ai-proposed,,
+correctness,正确性,human,2023.1-CN,
+correlation between feedback loops and risks,反馈循环与风险之间的相关性,ai-proposed,,LG 03-05
+cost-benefit analysis,成本效益分析,ai-proposed,,
+coupling,耦合,human,2023.1-CN,
+course,课程,human,2023.1-CN,
+course outline,课程大纲,human,2023.1-CN,the same word as curriculum in 2023.1-CN
+creation,创建,human,2023.1-CN,
+cross-cutting concept,横切概念,human,2023.1-CN,
+cross-cutting concern,横切关注点,ai-proposed,,2023.1-rev3 still wrote cross-cutting concepts (横切概念)
+cross-cutting concerns,横切关注点,ai-proposed,,
+current version and public repository,当前版本和公共存储库,human,2023.1-CN,
+curriculum,课程大纲,human,2023.1-CN,2023.1-CN page header: 教学大纲
+customer,客户,human,2023.1-CN,
+cyclomatic complexity,圈复杂度,ai-proposed,,2023.1-CN: （圈）复杂性
+data,数据,human,2023.1-CN,
+data center,数据中心,human,2023.1-CN,
+data flow,数据流,human,2023.1-CN,
+data model,数据模型,ai-proposed,,
+data modelling,数据建模,ai-proposed,,
+data protection,数据保护,human,2023.1-CN,
+data structure,数据结构,human,2023.1-CN,
+data type,数据类型,human,2023.1-CN,
+data warehouse,数据仓库,human,2023.1-CN,
+database,数据库,human,2023.1-CN,
+decide,决定,human,2023.1-CN,
+deciding on the use of AI in architecture work,决定在架构工作中是否使用AI,ai-proposed,,new in 2027.1
+decision support system,决策支持系统,ai-proposed,,
+declarative programming,声明式编程,ai-proposed,,
+decompose,分解,human,2023.1-CN,
+decomposition,分解,human,2023.1-CN,
+decoupling,解耦,human,2023.1-CN,
+define,定义,human,2023.1-CN,
+definition,定义,human,2023.1-CN,
+degradation of critical skills,关键技能的退化,ai-proposed,,new in 2027.1
+degree of formality,正式程度,ai-proposed,,new in 2027.1
+delegation,委派,human,2023.1-CN,
+dependency,依赖关系,human,2023.1-CN,2023.1-CN also 依赖 (terms of chapter 2)
+dependency injection,依赖注入,human,2023.1-CN,
+dependency inversion principle,依赖反转原则,human,2023.1-CN,2023.1-CN; established alternative: 依赖倒置原则
+deployment,部署,human,2023.1-CN,
+deployment artifact,部署工件,human,2023.1-CN,
+deployment diagram,部署图,human,2023.1-CN,
+deployment view,部署视图,human,2023.1-CN,
+describe,描述,human,2023.1-CN,
+describe and communicate software architectures,描述和沟通软件架构,human,2023.1-CN,LG 04-02
+"describe, explain and apply important architectural patterns",描述、解释并应用重要的架构模式,ai-proposed,,LG 03-08
+"describe, explain and apply important patterns",描述、解释并应用重要的模式,ai-proposed,,new in 2027.1
+"describe, explain, and appropriately apply important design patterns",描述、解释并适当应用重要的设计模式,ai-proposed,,LG 03-09
+description,描述,human,2023.1-CN,
+design,设计,human,2023.1-CN,
+design and define interfaces,设计和定义接口,human,2023.1-CN,LG 03-07
+design and development,设计与开发,human,2023.1-CN,
+design and development of software architectures,软件架构的设计与开发,human,2023.1-CN,
+design approach,设计方法,human,2023.1-CN,
+design construct,设计构造,ai-proposed,,
+design decision,设计决策,human,2023.1-CN,
+design model,设计模型,human,2023.1-CN,
+design pattern,设计模式,ai-proposed,,
+design principle,设计原则,human,2023.1-CN,
+design software architectures,设计软件架构,human,2023.1-CN,LG 03-02
+design technique,设计技术,human,2023.1-CN,
+desired behavior,期望行为,ai-proposed,,new in 2027.1
+determine,确定,human,2023.1-CN,
+developer,开发人员,human,2023.1-CN,
+development,开发,human,2023.1-CN,
+development process,开发过程,human,2023.1-CN,
+development project,开发项目,human,2023.1-CN,
+development team,开发团队,human,2023.1-CN,
+diagram,图,human,2023.1-CN,
+differentiate,区分,human,2023.1-CN,
+disclosure,披露,ai-proposed,,new in 2027.1
+discuss,讨论,human,2023.1-CN,
+disposable infrastructure,一次性基础设施,human,2023.1-CN,
+distinction between software architecture and other architectural domains,软件架构与其他架构领域的区别,ai-proposed,,LG 01-05
+distinguish,区分,human,2023.1-CN,
+distributed application,分布式应用程序,human,2023.1-CN,
+distributed system,分布式系统,human,2023.1-CN,
+distribution,分布,human,2023.1-CN,
+document and communicate cross-cutting concerns,记录和沟通横切关注点,ai-proposed,,LG 04-07
+document interfaces,记录接口,ai-proposed,,LG 04-06
+documentation,文档,human,2023.1-CN,the activity: 文档化
+documentation format,文档格式,ai-proposed,,2023.1-CN: 文件格式 (reads as file format)
+domain,领域,human,2023.1-CN,
+domain object,领域对象,human,2023.1-CN,
+domain-driven design,领域驱动设计,human,2023.1-CN,
+domain-related,领域相关,human,2023.1-CN,
+domain-specific language,领域特定语言,ai-proposed,,
+Don't Repeat Yourself,Don't Repeat Yourself,ai-proposed,,"kept in English like the other names of principles (KISS, YAGNI)"
+download page,下载页面,human,2023.1-CN,
+driver,驱动因素,human,2023.1-CN,
+drivers,驱动因素,human,2023.1-CN,
+duration,时长,human,2023.1-CN,
+dynamic coupling,动态耦合,ai-proposed,,
+dynamic dependency,动态依赖关系,ai-proposed,,
+dynamic typing,动态类型,human,2023.1-CN,
+dynamic view,动态视图,human,2023.1-CN,
+easy to extend,易于扩展,human,2023.1-CN,
+easy to learn,易于学习,human,2023.1-CN,
+easy to use,易于使用,human,2023.1-CN,
+edge case,边界情况,ai-proposed,,new in 2027.1
+education and certification program,培训和认证计划,human,2023.1-CN,
+efferent coupling,传出耦合,ai-proposed,,
+efficiency,效率,human,2023.1-CN,
+embedded system,嵌入式系统,human,2023.1-CN,
+encapsulation,封装,human,2023.1-CN,
+energy efficiency,能效性,human,2023.1-CN,
+enterprise architect,企业架构师,human,2023.1-CN,
+enterprise architects,企业架构师,human,2023.1-CN,
+enterprise IT architecture,企业IT架构,human,2023.1-CN,
+entity-relationship diagram,实体关系图,ai-proposed,,
+error cluster,错误集群,human,2023.1-CN,
+error handling,错误处理,human,2023.1-CN,
+escalation path,升级路径,ai-proposed,,new in 2027.1
+essentials,要点,ai-proposed,,new in 2027.1
+ethical externality,伦理外部性,ai-proposed,,new in 2027.1
+evaluate,评估,human,2023.1-CN,
+evaluate conformance to architectural decisions,评估与架构决策的符合性,ai-proposed,,LG 05-03
+evaluation,评估,human,2023.1-CN,
+event,事件,human,2023.1-CN,
+event flow,事件流,ai-proposed,,new in 2027.1
+event log,事件日志,ai-proposed,,
+event sourcing,事件溯源,human,2023.1-CN,
+evolution,演进,human,2023.1-CN,
+evolutionary architecture,演进式架构,human,2023.1-CN,
+exam,考试,human,2023.1-CN,
+examination,考试,human,2023.1-CN,
+example,示例,human,2023.1-CN,
+examples,示例,human,2023.1-CN,
+examples of software architectures,软件架构的示例,human,2023.1-CN,
+excellence,卓越,ai-proposed,,
+exception handling,异常处理,human,2023.1-CN,
+exercise,练习,human,2023.1-CN,
+exercises,练习,human,2023.1-CN,
+expect errors,预期错误,human,2023.1-CN,
+explain,解释,human,2023.1-CN,
+explain and apply notations/models to describe software architecture,解释并应用符号/模型来描述软件架构,human,2023.1-CN,LG 04-03
+explain and consider the requirements of technical documentation,解释并考虑技术文档的需求,human,2023.1-CN,LG 04-01
+explain and document architectural decisions,解释和记录架构决策,human,2023.1-CN,LG 04-08
+explain and use architectural views,解释和使用架构视图,human,2023.1-CN,LG 04-05
+explain and use design principles,解释和使用设计原则,human,2023.1-CN,LG 03-04
+explicit statement,显性陈述,human,2023.1-CN,
+extensibility,易扩展性,human,2023.1-CN,
+external actor,外部参与者,ai-proposed,,new in 2027.1
+external interface,外部接口,human,2023.1-CN,
+externality,外部性,ai-proposed,,new in 2027.1
+externalization of dependencies,依赖关系的外部化,human,2023.1-CN,
+facade,外观,human,2023.1-CN,
+feedback,反馈,human,2023.1-CN,
+feedback loop,反馈循环,ai-proposed,,
+file,文件,human,2023.1-CN,
+filter,过滤器,human,2023.1-CN,
+flow chart,流程图,human,2023.1-CN,
+forbidden action,禁止的操作,ai-proposed,,new in 2027.1
+formal education,正式教育,human,2023.1-CN,
+formal method,形式化方法,ai-proposed,,new in 2027.1
+formal review,正式评审,human,2023.1-CN,
+formality,正式程度,ai-proposed,,2023.1-CN: 文件形式 (reads as form of the file)
+formulate,制定,human,2023.1-CN,
+formulate requirements on qualities,制定对质量的需求,ai-proposed,,LG 02-04
+Foundation Level,基础级,human,2023.1-CN,
+framework,框架,human,2023.1-CN,
+fulfil,满足,human,2023.1-CN,
+fulfilling requirements through architecture,通过架构满足需求,ai-proposed,,LG 03-01
+function call,函数调用,ai-proposed,,
+functional architecture,功能架构,ai-proposed,,
+functional programming,函数式编程,human,2023.1-CN,
+functional requirement,功能需求,human,2023.1-CN,
+functional safety,功能安全,ai-proposed,,
+functionality,功能,human,2023.1-CN,
+functionally complete,功能齐全,human,2023.1-CN,2023.1-CN: 功能是齐全的
+further development,进一步开发,human,2023.1-CN,
+general term,通用术语,human,2023.1-CN,
+generalization,泛化,human,2023.1-CN,
+generative AI,生成式AI,ai-proposed,,
+generic data type,泛型数据类型,ai-proposed,,"2023.1-CN: 通用数据类型, which reads as general-purpose data type"
+global analysis,整体分析,human,2023.1-CN,2023.1-CN; established alternative: 全局分析
+global state,全局状态,human,2023.1-CN,
+global variable,全局变量,human,2023.1-CN,
+Goodhart's law,古德哈特定律,human,2023.1-CN,2023.1-CN: 古德哈特(Goodhart)定律
+group of authors,作者群体,ai-proposed,,
+GUI,GUI,human,2023.1-CN,2023.1-CN also 图形用户界面 (LG 1-4)
+guideline,指导方针,human,2023.1-CN,2023.1-CN also 指南
+hard to misuse,难以误用,human,2023.1-CN,
+hardware,硬件,human,2023.1-CN,
+hardware architecture,硬件架构,ai-proposed,,
+hardware developer,硬件开发人员,human,2023.1-CN,
+hardware-related system,硬件相关系统,human,2023.1-CN,
+harmonise,协调,human,2023.1-CN,
+heuristic,启发式方法,human,2023.1-CN,2023.1-CN also 启发方法 (LG 2-1)
+hexagonal architecture,六边形架构,human,2023.1-CN,
+high cohesion,高内聚,human,2023.1-CN,
+higher programming language,高级编程语言,human,2023.1-CN,
+homogeneity,同质性,human,2023.1-CN,
+human-readable,人类可读,ai-proposed,,
+identify,识别,human,2023.1-CN,
+"identify, design and implement cross-cutting concerns",识别、设计和实现横切关注点,ai-proposed,,LG 03-10
+illustrate,举例说明,human,2023.1-CN,
+immutable infrastructure,不可变基础设施,ai-proposed,,
+imperative programming,命令式编程,ai-proposed,,
+implement,实现,human,2023.1-CN,
+implementation,实现,human,2023.1-CN,2023.1-CN also 实施
+implementation approach,实现方法,ai-proposed,,
+implementation technology,实现技术,human,2023.1-CN,
+implicit assumption,隐性假设,human,2023.1-CN,
+importance of data and data models,数据和数据模型的重要性,ai-proposed,,LG 01-07
+important notice,重要提示,ai-proposed,,
+improvement,改进,ai-proposed,,
+inbound dependency,向内依赖关系,human,2023.1-CN,2023.1-CN: 向内（inbound）和向外（outbound）依赖关系
+incoming dependency,向内依赖关系,ai-proposed,,new in 2027.1
+influencing factor,影响因素,human,2023.1-CN,
+information architecture,信息架构,human,2023.1-CN,
+information hiding,信息隐藏,human,2023.1-CN,
+information ownership,信息所有权,ai-proposed,,new in 2027.1
+information system,信息系统,human,2023.1-CN,
+information view,信息视图,ai-proposed,,
+infrastructure,基础设施,human,2023.1-CN,
+infrastructure architecture,基础设施架构,ai-proposed,,
+infrastructure or technology architecture,基础设施或技术架构,human,2023.1-CN,
+infrastructure requirement,基础设施需求,ai-proposed,,
+inheritance,继承,human,2023.1-CN,
+integration,集成,human,2023.1-CN,
+integration pattern,集成模式,ai-proposed,,
+intellectual property,知识产权,ai-proposed,,new in 2027.1
+interaction,交互,human,2023.1-CN,
+interdependency,相互依赖关系,human,2023.1-CN,
+interface,接口,human,2023.1-CN,
+interface segregation principle,接口隔离原则,human,2023.1-CN,
+interface table,接口表,ai-proposed,,new in 2027.1
+interfacing pattern,接口模式,human,2023.1-CN,
+internal interface,内部接口,ai-proposed,,
+interpreter,解释器,human,2023.1-CN,
+interview,访谈,ai-proposed,,
+introduction,引言,human,2023.1-CN,
+invalidation,失效,ai-proposed,,2023.1-CN: 导致其无效
+isolated testing,隔离测试,ai-proposed,,
+issue tracker,问题跟踪器,human,2023.1-CN,
+IT operator,IT运营人员,human,2023.1-CN,
+IT operators,IT运营人员,human,2023.1-CN,
+IT system,IT系统,human,2023.1-CN,
+iteration,迭代,human,2023.1-CN,
+iterative approach,迭代方法,human,2023.1-CN,
+iterative design,迭代设计,ai-proposed,,
+iterative/incremental design,迭代/增量设计,human,2023.1-CN,
+justify,论证,human,2023.1-CN,
+know,知道,human,2023.1-CN,2023.1-CN also 了解
+know additional resources and tools for documentation,了解文档化的其他资源和工具,human,2023.1-CN,LG 04-09
+know fundamental principles of software deployment,了解软件部署的基本原则,human,2023.1-CN,LG 03-11
+know long-term impact of software architecture,了解软件架构的长期影响,ai-proposed,,LG 01-03
+know reasons for architecture analysis,了解进行架构分析的原因,ai-proposed,,LG 05-01
+know the challenges of distributed systems,了解分布式系统的挑战,ai-proposed,,LG 03-12
+"know the relation between requirements, constraints, and solutions",了解需求、约束和解决方案之间的关系,human,2023.1-CN,LG 06-01
+knowing,知道,human,2023.1-CN,R3 category
+knowledge,知识,human,2023.1-CN,
+labor-market pressure,劳动力市场压力,ai-proposed,,new in 2027.1
+layer,层,human,2023.1-CN,
+layers,分层,human,2023.1-CN,pattern name; 2023.1-CN: 分层式
+learning goal,学习目标,human,2023.1-CN,
+learning goal not found,未找到学习目标,ai-proposed,,LG 04-04
+learning goals and relevance for the examination,学习目标与考试的关联性,human,2023.1-CN,
+learning process,学习过程,ai-proposed,,new in 2027.1
+learning-goal category,学习目标类别,human,2023.1-CN,
+legal constraint,法律约束,human,2023.1-CN,
+legal notice,法律声明,ai-proposed,,
+legal risk,法律风险,ai-proposed,,new in 2027.1
+legend,图例,ai-proposed,,new in 2027.1
+level of abstraction,抽象层次,ai-proposed,,new in 2027.1
+level of detail,详细程度,human,2023.1-CN,
+LG,LG,human,2023.1-CN,the abbreviation is kept in 2023.1-CN
+liability,责任,human,2023.1-CN,
+library,库,human,2023.1-CN,
+license,许可,human,2023.1-CN,
+license agreement,许可协议,human,2023.1-CN,
+license and copyright,许可与版权,ai-proposed,,new in 2027.1
+license model,许可模式,ai-proposed,,
+lifecycle,生命周期,human,2023.1-CN,2023.1-CN once 生存周期
+limitation,限制,human,2023.1-CN,
+lines of code,代码行,human,2023.1-CN,
+Liskov substitution principle,里氏替换原则,human,2023.1-CN,
+list of learning goals,学习目标列表,human,2023.1-CN,
+local,本地,ai-proposed,,as opposed to remote; for legal constraints 2023.1-CN writes 地方
+logging,日志记录,human,2023.1-CN,
+long-term evolution,长期演进,ai-proposed,,
+long-term goal,长期目标,human,2023.1-CN,
+loose coupling,松散耦合,human,2023.1-CN,2023.1-CN: 松散但功能足够的构建块耦合
+machine-readable,机器可读,ai-proposed,,
+maintainability,维护性,human,2023.1-CN,the term of GB/T 25010
+maintenance,维护,human,2023.1-CN,
+manage,管理,human,2023.1-CN,
+manage dependencies between building blocks,管理构建块之间的依赖关系,human,2023.1-CN,LG 03-06
+management,管理,human,2023.1-CN,as a group of people 2023.1-CN writes 管理层
+mapping,映射,human,2023.1-CN,
+market trend,市场趋势,human,2023.1-CN,
+meaning,含义,human,2023.1-CN,
+measurement,测量,ai-proposed,,2023.1-CN does not translate it on its own (定量评估和评价)
+memory requirement,内存需求,human,2023.1-CN,
+message exchange,消息交换,ai-proposed,,
+message format,消息格式,ai-proposed,,new in 2027.1
+messaging,消息传递,human,2023.1-CN,
+messaging pattern,消息传递模式,human,2023.1-CN,
+meta model,元模型,human,2023.1-CN,
+meta structure,元结构,human,2023.1-CN,
+method,方法,human,2023.1-CN,
+method of analysis,分析方法,ai-proposed,,
+methodology trend,方法论趋势,human,2023.1-CN,
+metric,度量,human,2023.1-CN,
+microservice,微服务,human,2023.1-CN,
+microservices,微服务,human,2023.1-CN,
+misunderstanding,误解,human,2023.1-CN,
+mobile system,移动系统,human,2023.1-CN,
+model,模型,human,2023.1-CN,
+model bias,模型偏见,ai-proposed,,new in 2027.1
+model provider,模型提供商,ai-proposed,,new in 2027.1
+Model View Controller,模型视图控制器,human,2023.1-CN,acronym MVC kept
+Model View Update,模型视图更新,human,2023.1-CN,acronym MVU kept
+Model View ViewModel,模型视图视图模型,human,2023.1-CN,acronym MVVM kept
+model-based design,基于模型的设计,human,2023.1-CN,
+modelling,建模,human,2023.1-CN,
+modelling notation,建模符号,human,2023.1-CN,
+modifiability,易修改性,human,2023.1-CN,
+modularization,模块化,human,2023.1-CN,
+multicast,多播,ai-proposed,,
+multipoint,多点,ai-proposed,,
+namespace,命名空间,human,2023.1-CN,
+net teaching time,净教学时间,ai-proposed,,new in 2027.1
+new content,新内容,ai-proposed,,
+node,节点,human,2023.1-CN,
+non-standard element,非标准元素,ai-proposed,,new in 2027.1
+notation,符号,human,2023.1-CN,2023.1-CN; established alternative: 表示法
+note,注,ai-proposed,,
+numbered list,编号列表,human,2023.1-CN,
+object-oriented programming,面向对象编程,ai-proposed,,
+observer,观察者,human,2023.1-CN,
+onion architecture,洋葱架构,human,2023.1-CN,
+open source,开源,ai-proposed,,new in 2027.1
+open-source ecosystem,开源生态系统,ai-proposed,,new in 2027.1
+open/closed principle,开闭原则,human,2023.1-CN,
+operation,运行,human,2023.1-CN,
+operational documentation,操作文档,ai-proposed,,
+operational process,运营过程,human,2023.1-CN,
+operational view,运行视图,ai-proposed,,
+operations,运营,human,2023.1-CN,
+organizational constraint,组织约束,human,2023.1-CN,
+organizational structure,组织结构,human,2023.1-CN,
+organizational unit,组织单元,human,2023.1-CN,
+OSI 7-layer model,OSI七层模型,ai-proposed,,
+out of scope,培训中不包括的内容,human,2023.1-CN,heading in 2023.1-CN
+outbound dependency,向外依赖关系,human,2023.1-CN,2023.1-CN: 向内（inbound）和向外（outbound）依赖关系
+outgoing dependency,向外依赖关系,ai-proposed,,new in 2027.1
+package,包,human,2023.1-CN,
+package diagram,包图,human,2023.1-CN,2023.1-CN: 封装/包
+parameter passing,参数传递,human,2023.1-CN,
+participant,参与者,human,2023.1-CN,
+partner organization,合作组织,ai-proposed,,new in 2027.1
+partnership,伙伴关系,human,2023.1-CN,
+pattern,模式,human,2023.1-CN,
+pattern language,模式语言,human,2023.1-CN,
+patterns,模式,human,2023.1-CN,
+penetration test,渗透测试,ai-proposed,,
+performance,性能,human,2023.1-CN,
+performance efficiency,性能效率,human,2023.1-CN,the term of GB/T 25010
+persistence,持久化,human,2023.1-CN,
+persona,用户画像,ai-proposed,,new in 2027.1
+physical representation,物理表示,ai-proposed,,
+pipe,管道,human,2023.1-CN,
+pipes and filters,管道和过滤器,human,2023.1-CN,
+plugin,插件,human,2023.1-CN,
+point-to-point,点对点,ai-proposed,,
+policy,策略,ai-proposed,,new in 2027.1
+political destabilization,政治动荡,ai-proposed,,new in 2027.1
+ports and adapters,端口和适配器,human,2023.1-CN,
+Postel's law,伯斯塔尔法则,human,2023.1-CN,
+practical experience,实践经验,human,2023.1-CN,
+predictability,可预测性,human,2023.1-CN,
+prefer,优先选择,ai-proposed,,
+prefer explicit statements over implicit assumptions,优先选择显性陈述而非隐性假设,ai-proposed,,LG 02-05
+prerequisite,前提条件,human,2023.1-CN,2023.1-CN also 先决条件
+Presentation Abstraction Control,表示抽象控制,human,2023.1-CN,acronym PAC kept
+previous,原,ai-proposed,,
+previously,原,ai-proposed,,in the titles of learning goals: [原 LG 2-3]
+principle,原则,human,2023.1-CN,
+principle of least astonishment,最小惊讶原则,ai-proposed,,
+principle of least surprise,最小意外原则,human,2023.1-CN,
+privacy,隐私,human,2023.1-CN,
+procedure-oriented,面向过程,ai-proposed,,
+process model,过程模型,human,2023.1-CN,
+process step,过程步骤,ai-proposed,,new in 2027.1
+processor architecture,处理器架构,human,2023.1-CN,
+product,产品,human,2023.1-CN,"in data modelling (LG 01-07, products and sums): 积类型"
+product management,产品管理,human,2023.1-CN,
+product owner,产品负责人,human,2023.1-CN,
+product owners,产品负责人,human,2023.1-CN,
+product-related requirement,产品相关需求,human,2023.1-CN,
+production environment,生产环境,human,2023.1-CN,
+programming,编程,human,2023.1-CN,
+programming language,编程语言,human,2023.1-CN,2023.1-CN also 程序设计语言
+project goal,项目目标,ai-proposed,,
+project management,项目管理,human,2023.1-CN,
+project manager,项目经理,human,2023.1-CN,
+project managers,项目经理,human,2023.1-CN,
+prompt,提示词,ai-proposed,,new in 2027.1
+prompt injection,提示词注入,ai-proposed,,new in 2027.1
+property,属性,human,2023.1-CN,
+propose,提出,ai-proposed,,
+protocol,协议,ai-proposed,,
+proxy,代理（Proxy）,human,2023.1-CN,"2023.1-CN adds the English name, because broker is 代理 as well"
+public infrastructure,公共基础设施,ai-proposed,,new in 2027.1
+public repository,公共存储库,human,2023.1-CN,
+purpose,目的,human,2023.1-CN,
+QA,QA,human,2023.1-CN,
+qualitative analysis,定性分析,human,2023.1-CN,
+qualitative evaluation,定性评估,ai-proposed,,
+qualities,质量,human,2023.1-CN,
+qualities of a software system,软件系统的质量,ai-proposed,,
+quality,质量,human,2023.1-CN,
+quality analysis,质量分析,ai-proposed,,
+quality analysis method,质量分析方法,ai-proposed,,
+quality assurance,质量保证,human,2023.1-CN,
+quality attribute,质量属性,human,2023.1-CN,
+quality characteristic,质量特性,human,2023.1-CN,
+quality goal,质量目标,ai-proposed,,
+quality management,质量管理,ai-proposed,,
+quality model,质量模型,human,2023.1-CN,
+quality requirement,质量需求,human,2023.1-CN,
+quality scenario,质量场景,human,2023.1-CN,
+quality tree,质量树,human,2023.1-CN,
+quantitative evaluation,定量评估,human,2023.1-CN,
+quantitative measurement,定量测量,ai-proposed,,
+rate of change,变更频率,ai-proposed,,
+real-time system,实时系统,human,2023.1-CN,
+realization,实现,human,2023.1-CN,
+recognize,识别,human,2023.1-CN,
+"recognize the risks, ethical and societal externalities of AI",识别AI的风险以及伦理和社会外部性,ai-proposed,,new in 2027.1
+recommended duration,推荐的时长,human,2023.1-CN,
+reference architecture,参考架构,human,2023.1-CN,
+references,参考资料,human,2023.1-CN,
+refinement,细化,human,2023.1-CN,
+registered association,注册协会,human,2023.1-CN,
+regulatory body,监管机构,ai-proposed,,new in 2027.1
+regulatory constraint,监管约束,human,2023.1-CN,
+relate,联系起来,human,2023.1-CN,
+relate the role of software architects to other stakeholders,将软件架构师的角色与其他利益相关方联系起来,human,2023.1-CN,LG 01-06
+relationship,关系,human,2023.1-CN,
+release,发布,human,2023.1-CN,
+release process,发布过程,human,2023.1-CN,
+relevance,相关性,human,2023.1-CN,
+relevance for examination,与考试的关联性,human,2023.1-CN,
+relevance for the examination,与考试的关联性,human,2023.1-CN,2023.1-CN also 考试相关性
+relevant terms,相关术语,human,2023.1-CN,
+reliability,可靠性,human,2023.1-CN,
+remote,远程,ai-proposed,,
+remote procedure call,远程过程调用,human,2023.1-CN,
+repeatable build,可重复构建,human,2023.1-CN,
+request/response,请求/响应,ai-proposed,,
+requirement,需求,human,2023.1-CN,
+requirement engineers,需求工程师,human,2023.1-CN,
+requirements analyst,需求分析师,ai-proposed,,
+requirements and constraints,需求和约束,human,2023.1-CN,
+requirements documentation,需求文档,ai-proposed,,
+requirements engineer,需求工程师,human,2023.1-CN,
+requirements engineering,需求工程,human,2023.1-CN,
+requirements engineers,需求工程师,human,2023.1-CN,
+requirements manager,需求经理,human,2023.1-CN,
+requirements managers,需求经理,human,2023.1-CN,
+resilient,弹性,human,2023.1-CN,
+resource,资源,human,2023.1-CN,
+resource-oriented,面向资源,human,2023.1-CN,
+response,响应,ai-proposed,,
+responsibility,职责,human,2023.1-CN,
+reuse,复用,human,2023.1-CN,
+review,评审,human,2023.1-CN,
+revision history,修订历史,ai-proposed,,
+risk,风险,human,2023.1-CN,
+risk identification,风险识别,ai-proposed,,
+robust,稳健,human,2023.1-CN,
+robustness,鲁棒性,human,2023.1-CN,"2023.1-CN: 鲁棒性原则, but 稳健 for robust"
+robustness principle,鲁棒性原则,human,2023.1-CN,
+role,角色,human,2023.1-CN,
+run-time behaviour,运行时行为,ai-proposed,,
+runtime,运行时,human,2023.1-CN,
+runtime flexibility,运行时灵活性,human,2023.1-CN,
+runtime performance,运行时性能,human,2023.1-CN,
+runtime view,运行时视图,human,2023.1-CN,
+safety-critical,安全关键型,human,2023.1-CN,
+scalability,可伸缩性,ai-proposed,,
+scenario,场景,human,2023.1-CN,
+scenario-based analysis,基于场景的分析,ai-proposed,,
+scope,作用域,ai-proposed,,of declarations in a programming language; 2023.1-CN: 范围
+scrutinize,仔细检查,human,2023.1-CN,
+section,节,human,2023.1-CN,
+security,信息安全,human,2023.1-CN,the term of GB/T 25010 (信息安全性); safety is 安全
+security risk,安全风险,ai-proposed,,new in 2027.1
+see,参见,human,2023.1-CN,2023.1-CN also 请参阅 and 见
+see also,另请参见,ai-proposed,,
+select,选择,human,2023.1-CN,
+select and use approaches and heuristics for architecture development,选择和使用架构开发的方法和启发式方法,human,2023.1-CN,LG 03-03
+separation of concerns,关注点分离,human,2023.1-CN,acronym SoC kept
+sequence diagram,序列图,human,2023.1-CN,
+service,服务,human,2023.1-CN,
+service dependency,服务依赖关系,ai-proposed,,new in 2027.1
+service interface,服务接口,ai-proposed,,
+Service-Level Agreement,服务级别协议,ai-proposed,,new in 2027.1; acronym SLA kept
+service-oriented,面向服务,human,2023.1-CN,
+service-oriented architecture,面向服务的架构,human,2023.1-CN,acronym SOA kept
+shared memory,共享内存,ai-proposed,,
+short-term goal,短期目标,ai-proposed,,
+sign-off process,签字过程,human,2023.1-CN,2023.1-CN: 正式评审和签字过程
+simplicity,简单性,human,2023.1-CN,
+single responsibility principle,单一责任原则,human,2023.1-CN,2023.1-CN; established alternative: 单一职责原则
+skill,技能,human,2023.1-CN,
+skill set,技能组合,human,2023.1-CN,
+small- and medium-sized system,中小型系统,human,2023.1-CN,
+societal externality,社会外部性,ai-proposed,,new in 2027.1
+software,软件,human,2023.1-CN,
+software architect,软件架构师,human,2023.1-CN,
+software architecture,软件架构,human,2023.1-CN,
+software architecture and quality,软件架构和质量,human,2023.1-CN,chapter title up to 2023.1
+software deployment,软件部署,human,2023.1-CN,
+software development,软件开发,human,2023.1-CN,
+software system,软件系统,human,2023.1-CN,
+software testing,软件测试,human,2023.1-CN,
+software tool,软件工具,human,2023.1-CN,
+SOLID principles,SOLID原则,human,2023.1-CN,
+solution,解决方案,human,2023.1-CN,
+solution pattern,解决方案模式,human,2023.1-CN,
+solution strategy,解决方案策略,human,2023.1-CN,
+source code,源代码,human,2023.1-CN,
+specification,规格说明,human,2023.1-CN,
+specification and communication,规格说明与沟通,human,2023.1-CN,
+specification and communication of software architectures,软件架构的规格说明与沟通,human,2023.1-CN,
+specify,指定,human,2023.1-CN,
+split-brain problem,脑裂问题,human,2023.1-CN,2023.1-CN: “大脑分裂/脑裂”问题
+staff,员工,human,2023.1-CN,2023.1-CN also 人员
+stakeholder,利益相关方,human,2023.1-CN,
+stakeholder concern,利益相关方的关注点,ai-proposed,,composed of the human terms 利益相关方 and 关注点
+stakeholder interview,利益相关方访谈,ai-proposed,,
+stakeholder-oriented,面向利益相关方,human,2023.1-CN,
+stakeholders,利益相关方,human,2023.1-CN,
+standard,标准,human,2023.1-CN,
+state machine,状态机,human,2023.1-CN,
+state machine diagram,状态机图,human,2023.1-CN,
+state of the art,最新,human,2023.1-CN,
+stateful,有状态,ai-proposed,,
+stateless,无状态,ai-proposed,,
+statement of purpose,目的说明,ai-proposed,,new in 2027.1
+static analysis,静态分析,ai-proposed,,new in 2027.1
+static coupling,静态耦合,ai-proposed,,
+static dependency,静态依赖关系,ai-proposed,,
+static typing,静态类型,ai-proposed,,
+stepwise refinement,逐步细化,human,2023.1-CN,
+stimulus,刺激,ai-proposed,,
+storage,存储,ai-proposed,,
+strategy,策略,human,2023.1-CN,
+streaming,流式传输,ai-proposed,,
+structural decision,结构性决策,ai-proposed,,2023.1-CN: 与结构相关的决策
+structure,结构,human,2023.1-CN,
+"structure, duration and teaching methods",结构、时长和教学方法,human,2023.1-CN,
+study time,学习时间,human,2023.1-CN,
+sub-element,子目标,human,2023.1-CN,"of a learning goal, as in 2023.1-CN"
+subject-matter expert,领域专家,human,2023.1-CN,
+subject-matter experts,领域专家,human,2023.1-CN,
+sum,总和,ai-proposed,,"in data modelling (LG 01-07, products and sums): 和类型"
+survey,问卷调查,ai-proposed,,
+synchronous,同步,ai-proposed,,
+synergy,协同效应,ai-proposed,,
+system,系统,human,2023.1-CN,
+system analysis,系统分析,human,2023.1-CN,
+system analyst,系统分析师,human,2023.1-CN,
+system analysts,系统分析师,human,2023.1-CN,
+system architect,系统架构师,ai-proposed,,
+system architecture,系统架构,ai-proposed,,
+system context,系统上下文,human,2023.1-CN,
+system decomposition,系统分解,human,2023.1-CN,
+system design,系统设计,human,2023.1-CN,
+system environment,系统环境,human,2023.1-CN,
+system vision,系统愿景,human,2023.1-CN,
+systemic risk,系统性风险,ai-proposed,,new in 2027.1
+table of contents,目录,human,2023.1-CN,
+tabular representation,表格表示,ai-proposed,,new in 2027.1
+target audience,目标受众,human,2023.1-CN,
+target group,目标群体,human,2023.1-CN,
+task,任务,human,2023.1-CN,
+taxonomy,分类法,ai-proposed,,
+teaching method,教学方法,human,2023.1-CN,
+team culture,团队文化,human,2023.1-CN,
+technical architecture,技术架构,ai-proposed,,
+technical concept,技术概念,human,2023.1-CN,
+technical context,技术上下文,human,2023.1-CN,
+technical documentation,技术文档,human,2023.1-CN,
+technical domain,技术领域,ai-proposed,,
+technical error,技术错误,ai-proposed,,
+technical implementation,技术实现,human,2023.1-CN,
+technical infrastructure,技术基础设施,human,2023.1-CN,
+technical realization,技术实现,human,2023.1-CN,
+technical requirement,技术需求,ai-proposed,,
+technique,技术,human,2023.1-CN,
+technological constraint,技术约束,human,2023.1-CN,
+technology architecture,技术架构,human,2023.1-CN,
+technology stack,技术栈,ai-proposed,,new in 2027.1
+technology trend,技术趋势,human,2023.1-CN,
+template,模板,human,2023.1-CN,
+template method,模板方法,human,2023.1-CN,2023.1-CN: 模板和策略
+template-based documentation,基于模板的文档,human,2023.1-CN,
+templates,模板,human,2023.1-CN,
+temporal coupling,时间耦合,human,2023.1-CN,
+temporal order,时间顺序,human,2023.1-CN,
+terms and concepts,术语和概念,human,2023.1-CN,
+test case,测试用例,human,2023.1-CN,
+test documentation,测试文档,human,2023.1-CN,
+test result,测试结果,human,2023.1-CN,
+tester,测试人员,human,2023.1-CN,
+testers,测试人员,human,2023.1-CN,
+textual,文本,ai-proposed,,
+textual representation,文本表示,ai-proposed,,new in 2027.1
+third-party model provider,第三方模型提供商,ai-proposed,,new in 2027.1
+this section is not relevant for the exam,本节与考试无关,human,2023.1-CN,
+to design,设计,human,2023.1-CN,
+to document,记录,human,2023.1-CN,the verb in 2023.1-CN; also 文档化
+to name,说出,human,2023.1-CN,
+to outline,概述,human,2023.1-CN,
+to use,使用,human,2023.1-CN,
+tool,工具,human,2023.1-CN,
+tool-supported analysis,工具支持的分析,ai-proposed,,
+top-down,自顶向下,human,2023.1-CN,2023.1-CN also 自顶而下 (LG 2-1)
+top-down approach,自顶向下方法,ai-proposed,,
+total,总计,human,2023.1-CN,
+trade-off,权衡,human,2023.1-CN,
+trainer,培训师,human,2023.1-CN,
+training,培训,human,2023.1-CN,
+training course,培训课程,human,2023.1-CN,
+training provider,培训机构,human,2023.1-CN,
+transaction boundary,事务边界,ai-proposed,,new in 2027.1
+transmission protocol,传输协议,ai-proposed,,
+transport channel,传输通道,ai-proposed,,
+trend,趋势,human,2023.1-CN,
+type safety,类型安全,ai-proposed,,
+type system,类型系统,human,2023.1-CN,
+UI,UI,human,2023.1-CN,
+UML diagram,UML图,human,2023.1-CN,
+uncertainty,不确定性,human,2023.1-CN,
+understand,理解,human,2023.1-CN,
+understand and explain qualities of a software system,理解和解释软件系统的质量,ai-proposed,,LG 02-03
+understand and explain the goals and benefits of software architecture,理解和解释软件架构的目标和收益,human,2023.1-CN,LG 01-02
+understand definitions of software architecture,理解软件架构的定义,ai-proposed,,LG 01-01
+understand stakeholder concerns,理解利益相关方的关注点,ai-proposed,,LG 02-01
+understand the tasks and responsibilities of software architects,理解软件架构师的任务和职责,ai-proposed,,LG 01-04
+understand the technical implementation of a solution,理解解决方案的技术实现,ai-proposed,,LG 06-02
+understandability,可理解性,human,2023.1-CN,
+understanding,理解,human,2023.1-CN,R2 category
+unexpected situation,意外情况,ai-proposed,,
+uniformity,统一性,human,2023.1-CN,
+unit testing,单元测试,human,2023.1-CN,
+usability,易用性,human,2023.1-CN,the term of GB/T 25010
+usage authorization,使用授权,human,2023.1-CN,
+usage license,使用许可,human,2023.1-CN,
+use and risks of artificial intelligence,人工智能的使用与风险,ai-proposed,,new in 2027.1
+use of AI,AI的使用,ai-proposed,,new in 2027.1
+use of business perspective,业务视角的使用,ai-proposed,,new in 2027.1
+user interface,用户界面,human,2023.1-CN,
+user-interface view,用户界面视图,ai-proposed,,
+verbal communication,口头沟通,human,2023.1-CN,
+verification,验证,ai-proposed,,new in 2027.1
+verification approach,验证方法,ai-proposed,,new in 2027.1
+verification of AI-generated artifacts,AI生成工件的验证,ai-proposed,,new in 2027.1
+verify,验证,ai-proposed,,
+version control,版本控制,human,2023.1-CN,
+view,视图,human,2023.1-CN,
+view-based architecture development,基于视图的架构开发,human,2023.1-CN,
+visitor,访问者,human,2023.1-CN,
+web application,Web应用程序,human,2023.1-CN,2023.1-CN: web应用程序
+web service,Web服务,ai-proposed,,2023.1-CN: 基于web的服务
+what does a foundation level training convey,基础级培训教授什么,human,2023.1-CN,
+what does this curriculum contain,本课程大纲包含哪些内容,ai-proposed,,
+white box,白盒,human,2023.1-CN,
+workflow management,工作流管理,human,2023.1-CN,
+working copy,工作副本,human,2023.1-CN,
+written communication,书面沟通,ai-proposed,,

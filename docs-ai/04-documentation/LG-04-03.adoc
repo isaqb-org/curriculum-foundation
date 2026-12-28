@@ -1,0 +1,114 @@
+// Synced from docs/04-documentation/LG-04-03.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-04-03]]
+==== LG 04-03 [previously LG 3-3]: Explain and Apply Notations/Models to Describe Software Architecture (R2-R3)
+
+Software architects know at least the following UML diagrams to describe architectural views:
+
+* class, package, component (all R2) and composite-structure diagrams (R3)
+* deployment diagrams (R2)
+* sequence and activity diagrams (R2)
+* state machine diagrams (R3)
+
+Software architects know alternative notations to UML diagrams, for example: (R3)
+
+* Archimate
+* SysML
+* C4, see <<brownc4>>
+* Entity-relationship diagrams, see <<erd>>
+* for runtime views for example flow charts, numbered lists or business-process-modeling-notation (BPMN).
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: f4b89e14 | vocab: ed3444fd | reviewed: no
+[[LG-04-03]]
+==== OA 04-03 [antes OA 3-3]: Explicar y aplicar notaciones/modelos para describir una arquitectura de software (R2-R3)
+
+Los arquitectos de software conocen, como mínimo, los siguientes diagramas UML para describir vistas arquitectónicas:
+
+* diagramas de clases, paquetes, componentes (todos R2) y diagramas de composición-estructura (R3)
+* diagramas de despliegue (R2)
+* diagramas de secuencia y de actividad (R2)
+* diagramas de estado (R3)
+
+Los arquitectos de software conocen notaciones alternativas a los diagramas UML, por ejemplo: (R3)
+
+* ArchiMate
+* SysML
+* C4, véase <<brownc4>>
+* Diagramas de entidad-relación, véase <<erd>>
+* para vistas en tiempo de ejecución, por ejemplo, diagramas de flujo, listas numeradas o Business Process Model & Notation (BPMN).
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: f4b89e14 | vocab: 91b44119 | reviewed: no
+[[LG-04-03]]
+==== OA 04-03 [ex OA 3-3]: Spiegare e applicare notazioni/modelli per descrivere l'architettura software (R2-R3)
+
+Gli architetti software conoscono almeno i seguenti diagrammi UML per descrivere le viste architetturali:
+
+* class, package, component (tutti R2) e composite-structure diagram (R3)
+* deployment diagram (R2)
+* sequence e activity diagram (R2)
+* state machine diagram (R3)
+
+Gli architetti software conoscono notazioni alternative ai diagrammi UML, ad esempio: (R3)
+
+* ArchiMate
+* SysML
+* C4, vedi <<brownc4>>
+* Entity-Relationship diagram, vedi <<erd>>
+* per le viste di runtime, ad esempio flow chart, elenchi numerati o Business Process Modelling Notation (BPMN).
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: f4b89e14 | vocab: a874a25a | reviewed: no
+[[LG-04-03]]
+==== OA 04-03 [anteriormente OA 3-3]: Explicar e aplicar notações/modelos para descrever a arquitetura de software (R2-R3)
+
+Os arquitetos de software conhecem, no mínimo, os seguintes diagramas UML para descrever visões arquiteturais:
+
+* diagramas de classe, pacote, componente (todos R2) e de estrutura composta (R3)
+* diagramas de implantação (R2)
+* diagramas de sequência e de atividade (R2)
+* diagramas de máquinas de estado (R3)
+
+Os arquitetos de software conhecem notações alternativas aos diagramas UML, por exemplo: (R3)
+
+* ArchiMate
+* SysML
+* C4, consulte <<brownc4>>
+* Diagramas de entidade-relacionamento, consulte <<erd>>
+* para visões de tempo de execução, como, por exemplo, fluxogramas, listas numeradas ou a notação de modelagem de processos de negócios (BPMN).
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: f4b89e14 | vocab: f6cdd367 | reviewed: no
+[[LG-04-03]]
+==== LG 04-03 [原 LG 3-3]: 解释并应用符号/模型来描述软件架构 (R2-R3)
+
+软件架构师至少应掌握以下用于描述架构视图的 UML图：
+
+* 类图、包图、组件图（均为 R2）和复合结构图 (R3)
+* 部署图 (R2)
+* 序列图和活动图 (R2)
+* 状态机图 (R3)
+
+软件架构师了解除 UML图之外的其他符号，例如： (R3)
+
+* ArchiMate
+* SysML
+* C4，参见 <<brownc4>>
+* 实体关系图，参见 <<erd>>
+* 对于运行时视图，例如流程图、编号列表或业务过程建模符号（BPMN）。
+
+// end::ZH[]
+
+
+===== {references}
+<<uml>>, <<archimate>>, <<sysml>>, <<brownc4>>, <<erd>>

@@ -1,0 +1,60 @@
+// Synced from docs/00-preamble/06-original-doc.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+=== Current Version and Public Repository
+
+You find the most current version of this document on the official https://public.isaqb.org/curriculum-foundation/[download page] on https://isaqb-org.github.io/.
+
+The document is maintained in a https://github.com/isaqb-org/curriculum-foundation[public repository] at https://github.com/isaqb-org/curriculum-foundation, all changes and modifications are public. 
+
+Please report any issues in our https://github.com/isaqb-org/curriculum-foundation/issues[public issue tracker] on https://github.com/isaqb-org/curriculum-foundation/issues.
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: a8c60d5e | vocab: ed3444fd | reviewed: no
+=== Versión actual y repositorio público
+
+Encontrarás la versión más reciente de este documento en la https://public.isaqb.org/curriculum-foundation/[página de descargas] oficial en https://isaqb-org.github.io/.
+
+El documento se mantiene en un https://github.com/isaqb-org/curriculum-foundation[repositorio público] en https://github.com/isaqb-org/curriculum-foundation, donde todos los cambios y modificaciones son públicos.
+
+Por favor, informa de cualquier incidencia en nuestro https://github.com/isaqb-org/curriculum-foundation/issues[gestor de incidencias público] en https://github.com/isaqb-org/curriculum-foundation/issues.
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai | en-hash: a8c60d5e | vocab: 3a6ac02e | reviewed: no
+=== Versione attuale e archivio pubblico
+
+La versione più recente di questo documento è disponibile sulla https://public.isaqb.org/curriculum-foundation/[pagina di download] ufficiale su https://isaqb-org.github.io/.
+
+Il documento è gestito in un https://github.com/isaqb-org/curriculum-foundation[archivio pubblico] all'indirizzo https://github.com/isaqb-org/curriculum-foundation, tutte le modifiche e gli aggiornamenti sono pubblici.
+
+Si prega di segnalare eventuali problemi nel nostro https://github.com/isaqb-org/curriculum-foundation/issues[sistema pubblico di issue tracker] su https://github.com/isaqb-org/curriculum-foundation/issues.
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: a8c60d5e | vocab: a874a25a | reviewed: no
+=== Versão atual e repositório público
+
+Você encontra a versão atual deste documento na https://public.isaqb.org/curriculum-foundation/[página oficial de download] em https://isaqb-org.github.io/.
+
+O documento é mantido em um https://github.com/isaqb-org/curriculum-foundation[repositório público] em https://github.com/isaqb-org/curriculum-foundation, e todas as alterações e modificações são públicas.
+
+Por favor, relate quaisquer problemas em nosso https://github.com/isaqb-org/curriculum-foundation/issues[rastreador de issues público] em https://github.com/isaqb-org/curriculum-foundation/issues.
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: a8c60d5e | vocab: f6cdd367 | reviewed: no
+=== 当前版本和公共存储库
+
+本文档的最新版本可在官方link:https://public.isaqb.org/curriculum-foundation/[下载页面]（link:https://isaqb-org.github.io/[]）上找到。
+
+本文档在link:https://github.com/isaqb-org/curriculum-foundation[公共存储库]（link:https://github.com/isaqb-org/curriculum-foundation[]）中维护，所有更改和修改均公开可见。
+
+如发现任何问题，请在我们的link:https://github.com/isaqb-org/curriculum-foundation/issues[公开问题跟踪器]（link:https://github.com/isaqb-org/curriculum-foundation/issues[]）中报告。
+
+// end::ZH[]

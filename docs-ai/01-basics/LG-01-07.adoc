@@ -1,0 +1,98 @@
+// Synced from docs/01-basics/LG-01-07.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+[[LG-01-07]]
+==== LG 01-07: Importance of Data and Data Models (R2)
+
+Software architects understand the importance of data and data models (independently of the physical representation) for the architecture.  
+They
+
+* can identify data models that have significant impact on the  architecture. 
+* can design such data models systematically. 
+* understand the difference between {glossary_url}product[products] and {glossary_url}sum[sums] in data modelling.
+
+Software architects
+
+* understand the importance of decoupling data models from their representation in databases, files, and transmission protocols.
+* can explain the impact of data on architecture decisions regarding e.g. storage, security, scalability, reliability, performance etc.
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: ef6d9563 | vocab: ed3444fd | reviewed: no
+[[LG-01-07]]
+==== OA 01-07: Importancia de los datos y los modelos de datos (R2)
+
+Los arquitectos de software comprenden la importancia de los datos y los modelos de datos (independientemente de su representación física) para la arquitectura.
+Ellos
+
+* son capaces de identificar los modelos de datos que tienen un impacto significativo en la arquitectura.
+* son capaces de diseñar dichos modelos de datos de forma sistemática.
+* comprenden la diferencia entre {glossary_url}product[productos] y {glossary_url}sum[sumas] en el modelado de datos.
+
+Arquitectos de software
+
+* comprenden la importancia del desacoplamiento de los modelos de datos de su representación en bases de datos, archivos y protocolos de transmisión.
+* puede explicar el impacto de los datos en las decisiones de arquitectura relativas, por ejemplo, al almacenamiento, la seguridad, la escalabilidad, la fiabilidad, el rendimiento, etc.
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: ef6d9563 | vocab: 91b44119 | reviewed: no
+[[LG-01-07]]
+==== OA 01-07: Importanza dei dati e dei modelli di dati (R2)
+
+Gli architetti software comprendono l’importanza dei dati e dei modelli di dati (indipendentemente dalla rappresentazione fisica) per l’architettura.
+Essi
+
+* sono in grado di identificare i modelli di dati che hanno un impatto significativo sull’architettura.
+* sono in grado di progettare tali modelli di dati in modo sistematico.
+* comprendono la differenza tra {glossary_url}product[prodotti] e {glossary_url}sum[somme] nella modellazione dei dati.
+
+Gli architetti software
+
+* comprendono l’importanza del disaccoppiamento dei modelli di dati dalla loro rappresentazione in database, file e protocolli di trasmissione.
+* sono in grado di spiegare l’impatto dei dati sulle decisioni architetturali relative, ad esempio, allo storage, alla sicurezza, alla scalabilità, all’affidabilità, alla performance, ecc.
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai-edited | en-hash: ef6d9563 | vocab: a874a25a | reviewed: no
+[[LG-01-07]]
+==== OA 01-07: Importância dos dados e dos modelos de dados (R2)
+
+Os arquitetos de software compreendem a importância dos dados e dos modelos de dados (independentemente da representação física) para a arquitetura de software.
+Eles
+
+* são capazes de identificar modelos de dados que têm impacto significativo na arquitetura.
+* são capazes de projetar tais modelos de dados de forma sistemática.
+* compreendem a diferença entre {glossary_url}product[produtos] e {glossary_url}sum[somas] na modelagem de dados.
+
+Arquitetos de software
+
+* compreendem a importância de dissociar os modelos de dados de sua representação em bases de dados, arquivos e protocolos de transmissão.
+* são capazes de explicar o impacto dos dados nas decisões de arquitetura relacionadas, por exemplo, a armazenamento, segurança, escalabilidade, confiabilidade, desempenho etc.
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: ef6d9563 | vocab: f6cdd367 | reviewed: no
+[[LG-01-07]]
+==== LG 01-07: 数据和数据模型的重要性 (R2)
+
+软件架构师理解数据和数据模型（无论其物理表示形式如何）对架构的重要性。
+他们
+
+* 能够识别对架构产生重大影响的数据模型。
+* 能够系统地设计此类数据模型。
+* 理解数据建模中link:{glossary_url}product[积类型（product）]与link:{glossary_url}sum[和类型（sum）]之间的区别。
+
+软件架构师
+
+* 理解将数据模型与其在数据库、文件和传输协议中的表示形式解耦的重要性。
+* 能够解释数据对架构决策（例如存储、信息安全、可伸缩性、可靠性、性能等）的影响。
+
+// end::ZH[]
+
+===== {references}
+<<felleisenetal>>, <<sperberklaeren>>, <<sperberwehr>>, <<kleppmann>>, <<fordhardparts>>

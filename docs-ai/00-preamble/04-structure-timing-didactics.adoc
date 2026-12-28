@@ -1,0 +1,160 @@
+// Synced from docs/00-preamble/04-structure-timing-didactics.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+=== Structure, Duration and Teaching Methods
+
+Study times given in the following sections of the curriculum are just recommendations.
+The duration of a training course should be at least three days, but may as well be longer.
+Providers may vary in their approach to duration, teaching methods, the type and structure of exercises as well as the detailed course outline.
+The types (domains and technologies) of examples and exercises can be determined individually by training providers.
+
+
+[cols="<,>", options="header,footer"]
+|===
+
+| Content | Recommended Duration (min)
+
+| 1. Basic Concepts of Software Architecture | 120
+
+| 2. Requirements and Constraints | 180
+
+| 3. Design and Development | 360
+
+| 4. Specification and Communication | 240
+
+| 5. Analysis and Assessment | 90
+
+| 6. Examples | 90
+
+| Total | 1080
+
+|===
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: d880e299 | vocab: ed3444fd | reviewed: no
+=== Estructura, duración y métodos de enseñanza
+
+Los tiempos lectivos indicados en las siguientes secciones del programa de estudio son meramente orientativos.
+La duración de un curso de formación debe ser de al menos tres días, aunque también puede ser más larga.
+Los proveedores pueden variar en cuanto a la duración, los métodos de enseñanza, el tipo y la estructura de los ejercicios, así como en el esquema del curso.
+Los tipos (dominios y tecnologías) de los ejemplos y ejercicios pueden ser determinados de forma individual por los proveedores de formación.
+
+
+[cols="<,>", options="header,footer"]
+|===
+
+| Contenido | Duración recomendada (min)
+
+| 1. Conceptos básicos de la arquitectura de software | 120
+
+| 2. Requisitos y restricciones | 180
+
+| 3. Diseño y desarrollo | 360
+
+| 4. Especificación y comunicación | 240
+
+| 5. Análisis y evaluación | 90
+
+| 6. Ejemplos | 90
+
+| Total | 1080
+
+|===
+// end::ES[]
+
+// tag::IT[]
+// translation: ai | en-hash: d880e299 | vocab: 3a6ac02e | reviewed: no
+=== Struttura, durata e metodi didattici
+
+I tempi di studio indicati nelle seguenti sezioni del piano di studio sono solo indicativi.
+La durata di un corso di formazione dovrebbe essere di almeno tre giorni, ma può anche essere più lunga.
+I fornitori possono variare nell’approccio alla durata, ai metodi didattici, al tipo e alla struttura degli esercizi, nonché alla suddivisione del corso.
+I tipi (domini e tecnologie) di esempi ed esercizi possono essere stabiliti individualmente dai training provider.
+
+
+[cols="<,>", options="header,footer"]
+|===
+
+| Contenuto | Durata suggerita (min)
+
+| 1. Concetti fondamentali dell’architettura software | 120
+
+| 2. Requisiti e vincoli | 180
+
+| 3. Progettazione e sviluppo | 360
+
+| 4. Specifica e comunicazione | 240
+
+| 5. Analisi e valutazione | 90
+
+| 6. Esempi | 90
+
+| Totale | 1080
+
+|===
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: d880e299 | vocab: a874a25a | reviewed: no
+=== Estrutura, duração, didática
+
+Os tempos de estudo indicados nas seções a seguir do programa são apenas recomendações.
+A duração de um curso de treinamento deve ser de pelo menos três dias, mas pode muito bem ser maior.
+Os fornecedores podem variar em sua abordagem quanto à duração, à didática, ao tipo e à estrutura dos exercícios, bem como à estrutura detalhada do curso.
+Os tipos (domínios e tecnologias) dos exemplos e exercícios podem ser determinados individualmente pelos provedores de treinamentos.
+
+
+[cols="<,>", options="header,footer"]
+|===
+
+| Conteúdo | Duração recomendada (min)
+
+| 1. Conceitos básicos de arquitetura de software | 120
+
+| 2. Requisitos e restrições | 180
+
+| 3. Projeto e desenvolvimento | 360
+
+| 4. Especificação e Comunicação | 240
+
+| 5. Análise e Avaliação | 90
+
+| 6. Exemplos | 90
+
+| Total | 1080
+
+|===
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: d880e299 | vocab: d09a9edb | reviewed: no
+=== 结构、时长和教学方法
+
+课程大纲中后续各节所列的学习时间仅供参考。
+培训课程的时长应至少为三天，但也可以更长。
+各培训机构在课程时长、教学方法、练习类型与结构以及详细课程大纲方面可能存在差异。
+示例和练习的类型（领域和技术）可由培训机构自行确定。
+
+
+[cols="<,>", options="header,footer"]
+|===
+
+| 内容 | 推荐的时长（分钟）
+
+| 1. 软件架构的基本概念 | 120
+
+| 2. 需求和约束 | 180
+
+| 3. 设计与开发 | 360
+
+| 4. 规格说明与沟通 | 240
+
+| 5. 分析与评估 | 90
+
+| 6. 示例 | 90
+
+| 总计 | 1080
+
+|===
+// end::ZH[]

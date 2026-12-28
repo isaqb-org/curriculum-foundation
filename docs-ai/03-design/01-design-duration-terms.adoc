@@ -1,0 +1,166 @@
+// Synced from docs/03-design/01-design-duration-terms.adoc by sync-ai-sources.py. Do not edit the EN block here: change docs/ and sync again.
+
+// tag::EN[]
+== Design and Development of Software Architectures
+
+|===
+| Duration: 270 min. | Excercises: 90 min.
+|===
+
+=== Purpose
+This section aims to enable participants to take architectural decisions in a way that fulfills stakeholder requirements while respecting the given constraints of the system context.
+They will learn to develop architectural designs, make informed decisions on system decomposition and shape dependencies between building blocks.
+To this end, they learn to apply basic approaches and heuristics in architecture development.
+They recognize the importance of design principles and solution patterns and are able to apply them.
+In addition, this section addresses the management of cross-cutting concerns, the principles of software deployment and the challenges of distributed systems.
+
+=== Relevant Terms
+Design; design approach; {glossary_url}architectural-decision[architecture decision]; views; 
+{glossary_url}interface[interfaces];  
+technical concepts and
+{glossary_url}cross-cutting-concern[cross-cutting concerns];
+architectural patterns;
+design patterns;
+pattern languages; 
+design principles; 
+dependencies; 
+coupling; 
+cohesion; 
+top-down and bottom-up approaches; 
+model-based design; 
+iterative design; 
+domain-driven design
+
+// end::EN[]
+
+// tag::ES[]
+// translation: ai | en-hash: 2ddb697b | vocab: ed3444fd | reviewed: no
+== Diseño y desarrollo de arquitecturas de software
+
+|===
+| Duración: 270 min. | Ejercicios: 90 min.
+|===
+
+=== Propósito
+El objetivo de esta sección es capacitar a los participantes para que tomen decisiones arquitectónicas de manera que se satisfagan los requisitos de las partes interesadas, respetando al mismo tiempo las restricciones dadas por el contexto del sistema.
+Aprenderán a desarrollar diseños arquitectónicos, a tomar decisiones fundamentadas sobre la descomposición del sistema y a definir las dependencias entre los bloques estructurales.
+Con este fin, aprenden a aplicar enfoques básicos y heurísticas en el desarrollo de la arquitectura.
+Reconocen la importancia de los principios de diseño y los patrones de solución, y son capaces de aplicarlos.
+Además, esta sección aborda la gestión de las cuestiones transversales, los principios del despliegue de software y los retos de los sistemas distribuidos.
+
+=== Términos fundamentales
+Diseño; enfoque de diseño; {glossary_url}architectural-decision[decisión de arquitectura]; vistas;
+{glossary_url}interface[interfaces];
+conceptos técnicos y {glossary_url}cross-cutting-concern[cuestiones transversales];
+patrones arquitectónicos;
+patrones de diseño;
+lenguajes de patrones;
+principios de diseño;
+dependencias;
+acoplamiento;
+cohesión;
+enfoques descendentes y ascendentes;
+diseño basado en modelos;
+diseño iterativo;
+diseño guiado por el dominio
+
+// end::ES[]
+
+// tag::IT[]
+// translation: ai-edited | en-hash: 2ddb697b | vocab: 91b44119 | reviewed: no
+== Progettazione e sviluppo delle architetture software
+
+|===
+| Durata: 270 min. | Esercizi: 90 min.
+|===
+
+=== Obiettivo
+Questa sezione mira a consentire ai partecipanti di prendere decisioni architetturali in modo da soddisfare i requisiti degli stakeholder, rispettando al contempo i vincoli imposti dal contesto del sistema.
+Impareranno a sviluppare progetti architetturali, a prendere decisioni informate sulla decomposizione del sistema e a definire le dipendenze tra gli elementi costitutivi.
+A tal fine, imparano ad applicare approcci di base ed euristiche nello sviluppo dell’architettura.
+Riconoscono l’importanza dei principi di progettazione e dei pattern di soluzione e sono in grado di applicarli.
+Inoltre, questa sezione affronta la gestione dei cross-cutting concerns, i principi del deployment del software e le sfide dei sistemi distribuiti.
+
+=== Termini rilevanti
+Progettazione; approccio alla progettazione; {glossary_url}architectural-decision[decisione architetturale]; viste;
+{glossary_url}interface[interfacce];
+concetti tecnici e {glossary_url}cross-cutting-concern[cross-cutting concerns];
+pattern architetturale;
+pattern di progettazione;
+linguaggi di pattern;
+principi di progettazione;
+dipendenza;
+accoppiamento;
+coesione;
+approcci top-down e bottom-up;
+progettazione model-based;
+progettazione iterativa;
+Domain-Driven Design
+
+// end::IT[]
+
+// tag::PT[]
+// translation: ai | en-hash: 2ddb697b | vocab: a874a25a | reviewed: no
+== Projeto e desenvolvimento de arquiteturas de software
+
+|===
+| Duração: 270 min. | Exercícios: 90 min.
+|===
+
+=== Propósito
+Esta seção tem como objetivo capacitar os participantes a tomar decisões de arquitetura de forma a atender aos requisitos das partes interessadas, respeitando as restrições estabelecidas pelo contexto do sistema.
+Eles aprenderão a desenvolver projetos de arquitetura, tomar decisões fundamentadas sobre a decomposição do sistema e definir as dependências entre os blocos de construção.
+Para isso, eles aprendem a aplicar abordagens básicas e heurísticas no desenvolvimento de arquiteturas.
+Eles reconhecem a importância dos princípios de projeto e dos padrões de solução e são capazes de aplicá-los.
+Além disso, esta seção aborda o gerenciamento de preocupações transversais, os princípios da implantação de software e os desafios dos sistemas distribuídos.
+
+=== Conceitos essenciais
+Projeto; abordagem de projeto; {glossary_url}architectural-decision[decisão de arquitetura]; visões;
+{glossary_url}interface[interfaces];
+conceitos técnicos e {glossary_url}cross-cutting-concern[preocupações transversais];
+padrões de arquitetura;
+padrões de projeto;
+linguagens de padrões;
+princípios de projeto;
+dependências;
+acoplamento;
+coesão;
+abordagens top-down e bottom-up;
+projeto baseado em modelos;
+projeto iterativo;
+projeto orientado a domínio
+
+// end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 2ddb697b | vocab: f6cdd367 | reviewed: no
+== 软件架构的设计与开发
+
+|===
+| 时长：270 分钟 | 练习：90 分钟
+|===
+
+=== 目的
+本节旨在帮助参与者以一种既能满足利益相关方需求，又能遵守系统上下文既定约束的方式做出架构决策。
+参与者将学习如何制定架构设计方案，就系统分解做出明智决策，并设计构建块之间的依赖关系。
+为此，他们将学习在架构开发中应用基本方法和启发式方法。
+他们认识到设计原则和解决方案模式的重要性，并能够加以应用。
+此外，本节还探讨了横切关注点的管理、软件部署的原则以及分布式系统面临的挑战。
+
+=== 相关术语
+设计；设计方法；link:{glossary_url}architectural-decision[架构决策]；视图；
+{glossary_url}interface[接口]；
+技术概念和link:{glossary_url}cross-cutting-concern[横切关注点]；
+架构模式；
+设计模式；
+模式语言；
+设计原则；
+依赖关系；
+耦合；
+内聚；
+自顶向下和自底向上方法；
+基于模型的设计；
+迭代设计；
+领域驱动设计
+
+// end::ZH[]

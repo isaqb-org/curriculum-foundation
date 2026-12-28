@@ -1,0 +1,27 @@
+include::config/setup.adoc[]
+
+= image:isaqb-logo.jpg[width=150]On Our Translations
+- Certified Professional for Software Architecture (CPSA), Foundation Level -
+:!toc:
+
+link:index.html[Back to the curriculum overview]
+
+The Foundation Level Working Group maintains the German and English versions of this curriculum. Only these two are authoritative. In case of doubt, they take precedence over any translation.
+
+Spanish and Italian are available in two translations: one made by human translators and an AI-supported one. Portuguese (Brazil) and Chinese (simplified) are AI-supported only. No AI-supported translation has been reviewed by native speakers yet. This is how we make AI-supported translations:
+
+. We collect the established terms from earlier human translations in a vocabulary for each language.
+. DeepL translates the English text, using this vocabulary.
+. Scripts check the result, for example for correct terms and for sections that are out of date.
+. Native speakers can review and correct the text. Reviewed text is never overwritten automatically.
+
+Every AI-supported translation is clearly marked as such. The details are in our https://github.com/isaqb-org/curriculum-foundation/blob/{release-version}/documentation/translation/translation-concept.adoc[translation concept].
+
+Found a mistake, or would you like to review? Please https://github.com/isaqb-org/curriculum-foundation/issues[open an issue on GitHub].
+
+== Vocabularies
+
+* link:vocabulary-es.html[English-Spanish]
+* link:vocabulary-it.html[English-Italian]
+* link:vocabulary-pt.html[English-Portuguese (Brazil)]
+* link:vocabulary-zh.html[English-Chinese (simplified)]
