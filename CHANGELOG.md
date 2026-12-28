@@ -78,13 +78,13 @@ Please check the LG references in your slides and exercises:
 
 ## New Content
 
-**Section 5: Data Architecture.** This expands on data modeling as is relevant for architecture and the different facets of modeling and representation.
+**Section 5: Data Architecture.** Covers system-level data architecture: conceptual data modeling and transport formats, storage model and database selection, as well as data access and evolution over time.
 
 | LG | Content |
 |:--|:--|
-| 05-01 (R1-R3) | Covers the basics of data modeling. |
-| 05-02 (R2, R3) | Covers the basics of storage and database choice. |
-| 05-03 (R2, R3) | Covers the evolution of data storage over time. |
+| 05-01 (R1-R3) | Conceptual data modeling (entities, value objects, ERM, products and sums), physical representation, and serialization/transport formats. |
+| 05-02 (R2, R3) | Fundamental storage models and databases, selection criteria, schema-on-write vs. schema-on-read, and polyglot persistence. |
+| 05-03 (R2, R3) | Data access (code-to-storage mapping, impedance mismatch, ORMs) and evolution of stored data and transport formats over time. |
 
 **Section 6: Use and Risks of Artificial Intelligence** ([#824](https://github.com/isaqb-org/curriculum-foundation/issues/824)). The section sets the foundations only. Advanced Level modules AGENTA (AI-assisted architecture) and SWARC4AI (architecture of AI-based systems) cover these topics in depth.
 

@@ -1,0 +1,63 @@
+
+// tag::DE[]
+== Datenarchitektur
+
+|===
+| Dauer: 45 Min. | Übungszeit: 15 Min.
+|===
+
+
+=== Zielsetzung
+
+Ziel dieses Abschnitts ist es, die Teilnehmenden zu befähigen, die Datenarchitektur eines Softwaresystems zu entwerfen.
+Dazu gehören die konzeptuelle Datenmodellierung, die Auswahl geeigneter Speichermodelle und Datenbanksysteme sowie die Gestaltung von Datenzugriff, Datenaustausch und Datenevolution.
+
+
+=== Wesentliche Begriffe
+{glossary_url}data-architecture[Datenarchitektur];
+{glossary_url}data-model[Datenmodell];
+{glossary_url}entity[Entität];
+{glossary_url}attribute[Attribut];
+{glossary_url}value-object[Value Object];
+{glossary_url}product[Produkt];
+{glossary_url}sum[Summe];
+{glossary_url}serialization[Serialisierung];
+{glossary_url}storage-model[Speichermodell];
+{glossary_url}object-relational-mapper[Objekt-relationaler Mapper];
+{glossary_url}impedance-mismatch[Impedance Mismatch];
+{glossary_url}schema[Schema];
+Schema-Evolution;
+Datenmigration
+
+// end::DE[]
+
+// tag::EN[]
+== Data Architecture
+
+|===
+| Duration: 45 min. | Exercises: 15 min.
+|===
+
+
+=== Purpose
+The purpose of this section is to enable participants to design the data architecture of a software system.
+This includes conceptual data modeling, selecting appropriate storage models and database systems, as well as designing data access, data exchange, and data evolution.
+
+=== Relevant Terms
+{glossary_url}data-architecture[Data architecture];
+{glossary_url}data-model[data model];
+{glossary_url}entity[entity];
+{glossary_url}attribute[attribute];
+{glossary_url}value-object[value object];
+{glossary_url}product[product];
+{glossary_url}sum[sum];
+{glossary_url}serialization[serialization];
+{glossary_url}storage-model[storage model];
+{glossary_url}object-relational-mapper[object-relational mapper];
+{glossary_url}impedance-mismatch[impedance mismatch];
+{glossary_url}schema[schema];
+schema evolution;
+data migration
+
+// end::EN[]
+

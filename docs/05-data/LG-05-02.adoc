@@ -9,12 +9,12 @@ Sie
 * können grundlegende Speichermodelle beschreiben und typische Beispiele benennen: (R2)
 ** relational (Tabellen und Spalten, SQL), zum Beispiel PostgreSQL, MySQL, SQLite
 ** Dokument, zum Beispiel MongoDB, CouchDB
-** Key-Value und "wide-column", zum Beispiel Redis, Memcached, Cassandra
-** Graphen, zum Beispiel Neo4j
+** Key-Value und Wide-Column, zum Beispiel Redis, Memcached, Cassandra
+** Graph, zum Beispiel Neo4j
 ** Dateien und Objektspeicher, zum Beispiel Dateisysteme, Amazon S3 und kompatible Speicher
-* können Schema-on-Write- (das Schema ist vor dem Schreiben definiert und gilt) und Schema-on-Read-Ansätze (Struktur wird beim Lesen interpretiert) vergleichen in Bezug auf Datenqualität, Konsistenz, Aufwand für Schema-Evolution und Migration, Query-Komplexität und den Zeitpunkt, zu dem Fehler festgestellt werden. (R3)
-* können erklären, dass die Auswahl eines Speichermodells das Datenmodell beeinflusst und können Situationen identifizieren, wo mehrere Speichermodelle innerhalb eines Systems kombiniert werden (Polyglot-Persistenz). (R3)
-* können objekt-relationale Mapper (ORMs) (zum Beispiel JPA/Hibernate, Entity Framework) beschreiben und das Risiko exzessiver Kopplung, das sie mit sich bringen. (R3)
+* können Speichermodelle vergleichen und anhand von Anforderungen wie Datenstruktur, Abfrage- und Zugriffsmustern, Konsistenz und Skalierbarkeit geeignete Modelle auswählen. (R2)
+* können Schema-on-Write- (das Schema ist vor dem Schreiben definiert und wird durchgesetzt) und Schema-on-Read-Ansätze (Struktur wird beim Lesen interpretiert) im Hinblick auf Datenqualität, Konsistenz, Aufwand für Schema-Evolution und Migration, Query-Komplexität sowie den Zeitpunkt, zu dem Fehler erkannt werden, vergleichen. (R3)
+* können erklären, dass die Auswahl eines Speichermodells das Datenmodell beeinflusst, und Situationen identifizieren, in denen mehrere Speichermodelle innerhalb eines Systems kombiniert werden (Polyglot Persistence / polyglotte Persistenz). (R3)
 
 // end::DE[]
 
@@ -30,13 +30,13 @@ Software architects can select appropriate storage models and database systems f
 ** key-value and wide-column, e.g. Redis, Memcached, Cassandra
 ** graph, e.g. Neo4j
 ** files and object storage, e.g. file systems, Amazon S3 and compatible stores
+* can compare storage models and select suitable ones based on requirements such as data structure, query and access patterns, consistency, and scalability. (R2)
 * can compare schema-on-write (a schema is defined and enforced before writing) and schema-on-read (structure is interpreted while reading) approaches with respect to data quality, consistency, effort for schema evolution and migration, query complexity, and the time at which errors are detected. (R3)
 * can explain that the choice of a storage model influences the data model, and identify situations where several storage models are combined within one system (polyglot persistence). (R3)
-* can describe object-relational mappers (e.g. JPA/Hibernate, Entity Framework) and the risk of excessive coupling they incur. (R3)
 
 // end::EN[]
 
 ===== {references}
 
-<<kleppmann>>
+<<kleppmann>>, <<fordhardparts>>
 
