@@ -3,7 +3,7 @@
 == Datenarchitektur
 
 |===
-| Dauer: 45 Min. | Übungszeit: 15 Min.
+| Lehrzeit: 60 Min. | Übungszeit: 30 Min.
 |===
 
 
@@ -35,7 +35,7 @@ Datenmigration
 == Data Architecture
 
 |===
-| Duration: 45 min. | Exercises: 15 min.
+| Teaching time: 60 min. | Exercise time: 30 min.
 |===
 
 

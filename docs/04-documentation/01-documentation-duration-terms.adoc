@@ -3,7 +3,7 @@
 == Beschreibung und Kommunikation von Softwarearchitekturen
 
 |===
-| Dauer: 180 Min. | Übungszeit: 60 Min.
+| Lehrzeit: 150 Min. | Übungszeit: 90 Min.
 |===
 
 === Zielsetzung
@@ -21,7 +21,7 @@ Außerdem lernen die Teilnehmer:innen, wichtige Architekturentscheidungen, Schni
 == Specification and Communication of Software Architectures
 
 |===
-| Duration: 180 min. | Exercises: 60 min.
+| Teaching time: 150 min. | Exercise time: 90 min.
 |===
 
 === Purpose

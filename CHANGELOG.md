@@ -32,8 +32,8 @@ For all details, see the [full diff](https://github.com/isaqb-org/curriculum-fou
 
 ## At a Glance
 
-* **New section 5 "Data Architecture"** (45 min + 15 min exercises, 3 LGs) replaces the former LG 01-07 "Importance of Data and Data Models".
-* **New section 6 "Use and Risks of Artificial Intelligence"** (60 min, 3 LGs) replaces the former section 5 "Analysis and Assessment" (90 min).
+* **New section 5 "Data Architecture"** (90 min including 30 min of exercises, 3 LGs) replaces the former LG 01-07 "Importance of Data and Data Models".
+* **New section 6 "Use and Risks of Artificial Intelligence"** (60 min including 15 min of exercises, 3 LGs) replaces the former section 5 "Analysis and Assessment" (90 min).
 * **Architecture analysis has been reduced** to a single R1 LG (now LG 03-09). LGs on quality analysis and conformance checking were removed ([#791](https://github.com/isaqb-org/curriculum-foundation/issues/791)).
 * **All patterns are now in one LG** (LG 03-08). The distinction between "architectural patterns" and "design patterns" has been dropped ([#772](https://github.com/isaqb-org/curriculum-foundation/issues/772)).
 * **Higher exam relevance:** Dependency Injection (R3 → R1), DRY (R3 → R2), LG 04-09 documentation frameworks such as arc42 and C4 (R3 → R2).
@@ -48,18 +48,22 @@ Overview of all LGs, old vs. new ([SVG version](./documentation/Mapping-2025-202
 
 ## Structure and Timing
 
-| Section | 2025.1 | 2027.1 (after RC1) |
-|:--|:--|:--|
-| 1 | Basic Concepts: 120 min | Basic Concepts: 105 min |
-| 3 | Design and Development: 360 min | Design and Development: 300 min |
-| 5 | Analysis and Assessment: 90 min (60 + 30 exercises) | Data Architecture: 60 min (45 + 15 exercises) |
-| 6 | Examples: 90 min | Use and Risks of Artificial Intelligence: 60 min (no exercises) |
-| 7 | - | Examples: 90 min |
-| Total | 1080 min | 1035 min |
+The recommended duration remains 1080 minutes (18 hours), with more time for exercises, especially in Design and Development ([#881](https://github.com/isaqb-org/curriculum-foundation/issues/881)).
+All times are in minutes. The teaching and exercise columns show the proposed split for 2027.1 after RC1.
 
-All other section durations are unchanged.
-A new note in the preamble explains that 1035 min nearly equals the net teaching time of three days (4 × 90 min per day).
-It also says that breaks, discussions and buffer time are not included and must be planned in addition ([#779](https://github.com/isaqb-org/curriculum-foundation/issues/779)).
+| Section | 2025.1 | 2027.1 (after RC1) | Teaching | Exercises | Total |
+|:--|:--|:--|--:|--:|--:|
+| 1 | Basic Concepts (120) | Basic Concepts | 75 | 15 | 90 |
+| 2 | Requirements and Constraints (180) | Requirements and Constraints | 90 | 90 | 180 |
+| 3 | Design and Development (360) | Design and Development | 210 | 150 | 360 |
+| 4 | Specification and Communication (240) | Specification and Communication | 150 | 90 | 240 |
+| 5 | Analysis and Assessment (90) | Data Architecture | 60 | 30 | 90 |
+| 6 | Examples (90) | Use and Risks of Artificial Intelligence | 45 | 15 | 60 |
+| 7 | — | Examples | 60 | 0 | 60 |
+| **Total** | **1080** | | **690** | **390** | **1080** |
+
+This schedule fills three days of four 90-minute sessions each.
+Training providers must plan separately for breaks, discussions beyond the curriculum and buffer time ([#779](https://github.com/isaqb-org/curriculum-foundation/issues/779)).
 
 ## LG Numbers with New Meaning
 

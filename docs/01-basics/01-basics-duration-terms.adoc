@@ -3,7 +3,7 @@
 == Grundbegriffe von Softwarearchitektur
 
 |===
-| Dauer: 105 Min. | Übungszeit: Keine
+| Lehrzeit: 75 Min. | Übungszeit: 15 Min.
 |===
 
 
@@ -36,7 +36,7 @@ Einflussfaktoren
 == Basic Concepts of Software Architecture
 
 |===
-| Duration: 105 min. | Exercises: none
+| Teaching time: 75 min. | Exercise time: 15 min.
 |===
 
 

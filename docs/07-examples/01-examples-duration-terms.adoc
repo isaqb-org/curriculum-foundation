@@ -2,7 +2,7 @@
 == Beispiele für Softwarearchitekturen
 
 |===
-| Dauer: 90 Min. | Übungszeit: Keine
+| Lehrzeit: 60 Min. | Übungszeit: 0 Min.
 |===
 
 Dieser Abschnitt MUSS in der Schulung behandelt werden (z. B. anhand eines konkreten praktischen Beispiels), ist jedoch nicht prüfungsrelevant.
@@ -13,7 +13,7 @@ Dieser Abschnitt MUSS in der Schulung behandelt werden (z. B. anhand eines konkr
 // tag::EN[]
 == Examples of Software Architectures
 |===
-| Duration: 90 min. | Exercises: none
+| Teaching time: 60 min. | Exercise time: 0 min.
 |===
 
 This section MUST be covered in training (e.g., using a concrete, practical example), although it is not relevant for the exam.

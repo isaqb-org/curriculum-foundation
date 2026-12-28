@@ -3,7 +3,7 @@
 == Anforderungen und Randbedingungen
 
 |===
-| Dauer: 90 Min. | Übungszeit: 90 Min.
+| Lehrzeit: 90 Min. | Übungszeit: 90 Min.
 |===
 
 === Zielsetzung
@@ -23,7 +23,7 @@ Qualität; Qualitätsmerkmale; DIN/ISO 25010; Q42; Qualitätsszenarien; Kompromi
 == Requirements and Constraints
 
 |===
-| Duration: 90 min. | Exercises: 90 min.
+| Teaching time: 90 min. | Exercise time: 90 min.
 |===
 
 === Purpose

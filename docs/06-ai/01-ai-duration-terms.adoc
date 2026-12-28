@@ -3,7 +3,7 @@
 == Einsatz und Risiken von Künstlicher Intelligenz
 
 |===
-| Dauer: 60 Min. | Übungszeit: 0 Min.
+| Lehrzeit: 45 Min. | Übungszeit: 15 Min.
 |===
 
 === Zielsetzung
@@ -23,7 +23,7 @@ LLM, KI-Agent (z. B. Coding-Agent), KI-generierter Output
 == Use and Risks of Artificial Intelligence
 
 |===
-| Duration: 60 min. | Exercises: 0 min.
+| Teaching time: 45 min. | Exercise time: 15 min.
 |===
 
 === Purpose
