@@ -1,4 +1,4 @@
-// header file for curriculum section 5:
+// header file for curriculum section 6:
 // Use and Risks of Artificial Intelligence
 // (c) iSAQB e.V. (https://isaqb.org)
 // ====================================================
