@@ -399,5 +399,31 @@ class QualityCliTest(unittest.TestCase):
         self.assertIn("DEEPL_AUTH_KEY", result.stdout + result.stderr)
 
 
+class ChineseComparisonTest(unittest.TestCase):
+
+    def test_chinese_text_is_compared_character_by_character(self):
+        value = te.similarity("软件架构师理解需求。", "软件架构师了解需求")
+
+        self.assertGreater(value, 0.7)
+        self.assertLess(value, 1.0)
+
+    def test_same_chinese_text_is_fully_similar_whatever_the_blanks(self):
+        self.assertEqual(1.0, te.similarity("IT 系统的类型", "IT系统的类型"))
+
+    def test_goal_headings_with_a_full_width_colon_are_found(self):
+        text = "\n".join([
+            "LG 1-1：讨论软件架构的定义（R1）",
+            "软件架构师知道若干定义。",
+            "LG1-2：理解目标（R1）",
+            "软件架构师可以说明目标。",
+            "参考资料",
+            "[Bass+ 2021]",
+        ])
+
+        self.assertEqual({(1, 1): "LG 1-1：讨论软件架构的定义（R1） 软件架构师知道若干定义。",
+                          (1, 2): "LG1-2：理解目标（R1） 软件架构师可以说明目标。"},
+                         te.human_goals(text, "LG", "参考资料"))
+
+
 if __name__ == "__main__":
     unittest.main()

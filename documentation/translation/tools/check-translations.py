@@ -18,8 +18,9 @@ Block states:
 The summary also counts the blocks corrected by hand: their marker starts with
 "translation: ai-edited". They are translated again only when their EN block changes.
 
-The script also warns when docs-ai/ is not in sync with docs/ (see sync-ai-sources.py)
-and when the list of learning goals (docs-ai/learning-objectives.adoc) is outdated.
+The script also warns when docs-ai/ is not in sync with docs/ (see sync-ai-sources.py),
+when the list of learning goals (docs-ai/learning-objectives.adoc) is outdated,
+and when docs-ai/ contains a Chinese character that the fonts in pdf-theme-cjk/fonts/ lack.
 
 Options:
   --languages ES,PT   languages to check (default: the languages configured in
@@ -134,6 +135,11 @@ def main():
         elif not lg_list.exists() or lg_list.read_text(encoding="utf-8") != lg_text:
             print(f"WARNING docs-ai/{lg_list.name} is outdated: run check-translations.py --lg-list")
             problems.append(lg_list)
+
+        for rel, number, char in tl.characters_without_glyph(ai_dir):
+            print(f"WARNING docs-ai/{rel}:{number} the fonts in pdf-theme-cjk/fonts/ have no character "
+                  f"{char} (U+{ord(char):04X}): the PDF would show an empty box")
+            problems.append(char)
 
     return 1 if args.strict and problems else 0
 

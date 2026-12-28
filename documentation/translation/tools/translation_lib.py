@@ -6,6 +6,7 @@ import csv
 import difflib
 import hashlib
 import re
+import struct
 import unicodedata
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -165,7 +166,7 @@ def vocabulary_lookup(lang, vocab_dir=VOCAB_DIR):
 
 _NOT_TEXT = (
     (re.compile(r"^\s*(//|\[\[).*$", re.M), ""),                                      # comments, anchors
-    (re.compile(r"(?:\{[\w-]+\}[\w./#%-]*|(?:link:)?https?://[^\s\[\]<>]+)\[([^\]]*)\]"), r"\1"),  # link -> text
+    (re.compile(r"(?:link:)?(?:\{[\w-]+\}[\w./#%-]*|https?://[^\s\[\]<>]+)\[([^\]]*)\]"), r"\1"),  # link -> text
     (re.compile(r"<<[^<>]+>>|https?://\S+|\{[\w-]+\}"), " "),                           # xref, URL, attribute
 )
 
@@ -179,6 +180,17 @@ def plain_text(asciidoc):
 def _fold(text):
     """Lower case without accents."""
     return "".join(c for c in unicodedata.normalize("NFD", text.casefold()) if unicodedata.category(c) != "Mn")
+
+
+CJK = "\u3400-\u4dbf\u4e00-\u9fff"         # Chinese characters
+HAS_CJK = re.compile(f"[{CJK}]")
+WORD = re.compile(rf"[{CJK}]|[^\W_{CJK}]+")
+
+
+def words(text):
+    """The words of a text, in lower case without accents. Chinese is written without blanks
+    between words: there, every character counts as a word."""
+    return WORD.findall(_fold(text))
 
 
 def _stem(word):
@@ -199,7 +211,10 @@ class TermCheck:
         self.terms = []
         for en, target in sorted(entries.items(), key=lambda e: (-len(e[0].split()), -len(e[0]), e[0])):
             words = [re.escape(w) for w in re.split(r"[\s-]+", _fold(en)) if w]
-            stems = [_stem(w) for w in re.findall(r"[^\W_]+", _fold(target))]
+            if HAS_CJK.search(target):
+                stems = "".join(_fold(target).split())      # looked for as it is, see deviations()
+            else:
+                stems = [_stem(w) for w in re.findall(r"[^\W_]+", _fold(target))]
             if not words or not stems:
                 continue
             last = words[-1]
@@ -225,13 +240,16 @@ class TermCheck:
     def deviations(self, en_text, target_text):
         """Return [(EN term, expected counterpart)] for the terms the translation does not use."""
         en = _fold(plain_text(en_text))
-        words = re.findall(r"[^\W_]+", _fold(plain_text(target_text)))
+        folded = _fold(plain_text(target_text))
+        words = WORD.findall(folded)            # a Latin term is a word of its own between Chinese characters
+        joined = "".join(folded.split())        # Chinese: no word boundaries, blanks do not count
         found = []
         for term, target, pattern, stems in self.terms:
             if not pattern.search(en):
                 continue
             en = pattern.sub(lambda m: " " * len(m.group(0)), en)   # a longer term hides shorter ones inside it
-            if not self._uses(words, stems):
+            used = stems in joined if isinstance(stems, str) else self._uses(words, stems)
+            if not used:
                 found.append((term, target))
         return found
 
@@ -713,3 +731,51 @@ def lg_list_text(ai_dir=AI_DOCS_DIR, langs=()):
         out += [f"- <<{anchor}, {title}>>" for _, _, anchor, title in sorted(goals[lang])]
         out += [f"// end::{lang}[]", ""]
     return "\n".join(out)
+
+
+# --------------------------------------------------------------------------
+# characters of the PDF fonts
+
+CJK_FONTS_DIR = REPO_ROOT / "pdf-theme-cjk" / "fonts"
+FIRST_CJK = 0x2E80  # from here on, the PDF takes a character from the fonts in pdf-theme-cjk/
+
+
+def font_code_points(path):
+    """The code points a TrueType font has a glyph for (cmap subtables of format 4 and 12)."""
+    data = Path(path).read_bytes()
+    tables = {data[12 + 16 * i:16 + 16 * i]: struct.unpack(">I", data[20 + 16 * i:24 + 16 * i])[0]
+              for i in range(struct.unpack(">H", data[4:6])[0])}
+    cmap = tables[b"cmap"]
+    points = set()
+    for i in range(struct.unpack(">H", data[cmap + 2:cmap + 4])[0]):
+        at = cmap + struct.unpack(">I", data[cmap + 8 + 8 * i:cmap + 12 + 8 * i])[0]
+        fmt = struct.unpack(">H", data[at:at + 2])[0]
+        if fmt == 12:
+            for g in range(struct.unpack(">I", data[at + 12:at + 16])[0]):
+                start, end = struct.unpack(">II", data[at + 16 + 12 * g:at + 24 + 12 * g])
+                points.update(range(start, end + 1))
+        elif fmt == 4:
+            segments = struct.unpack(">H", data[at + 6:at + 8])[0] // 2
+            ends = struct.unpack(f">{segments}H", data[at + 14:at + 14 + 2 * segments])
+            starts = struct.unpack(f">{segments}H", data[at + 16 + 2 * segments:at + 16 + 4 * segments])
+            for start, end in zip(starts, ends):
+                if end != 0xFFFF:
+                    points.update(range(start, end + 1))
+    return points
+
+
+def characters_without_glyph(ai_dir=AI_DOCS_DIR, fonts_dir=CJK_FONTS_DIR):
+    """(file, line number, character) for each Chinese character of docs-ai/ that one of the fonts lacks.
+
+    The PDF build only prints a warning for such a character: the PDF shows an empty box in its place.
+    """
+    fonts = sorted(Path(fonts_dir).glob("*.ttf"))
+    if not fonts:
+        return []
+    points = set.intersection(*(font_code_points(font) for font in fonts))
+    result = []
+    for path in sorted(Path(ai_dir).rglob("*.adoc")):
+        for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            for char in sorted({c for c in line if ord(c) >= FIRST_CJK and ord(c) not in points}):
+                result.append((path.relative_to(ai_dir).as_posix(), number, char))
+    return result

@@ -364,5 +364,59 @@ class CountTest(unittest.TestCase):
         self.assertEqual(len("Plain text."), te.characters_to_send(lines, VOCAB))
 
 
+class MarkupNextToWordCharactersTest(unittest.TestCase):
+    """AsciiDoc reads *bold* only between blanks or punctuation. Chinese has no blanks."""
+
+    def test_bold_next_to_a_word_character_is_written_with_two_asterisks(self):
+        _, slots = te.protect("architects *can* explain", "LG")
+
+        self.assertEqual("软件架构师**能够**解释", te.restore('软件架构师<g id="1">能够</g>解释', slots))
+
+    def test_emphasis_followed_by_a_word_character_is_written_with_two_underscores(self):
+        _, slots = te.protect("a _hint_ only", "LG")
+
+        self.assertEqual("仅是 __提示__而已", te.restore('仅是 <g id="1">提示</g>而已', slots))
+
+    def test_bold_between_punctuation_keeps_one_asterisk(self):
+        _, slots = te.protect("*Abstraction* in short", "LG")
+
+        self.assertEqual("*抽象*（详见下文）", te.restore('<g id="1">抽象</g>（详见下文）', slots))
+
+    def test_link_behind_a_character_that_is_no_blank_gets_the_link_prefix(self):
+        # AsciiDoc reads "https://...[text]" as a link only behind a blank, a bracket or a quote
+        _, slots = te.protect("see {glossary_url}view[views] here", "LG")
+
+        self.assertEqual("参见link:{glossary_url}view[视图]部分", te.restore('参见<g id="1">视图</g>部分', slots))
+
+    def test_link_behind_a_blank_or_an_opening_parenthesis_stays_as_it_is(self):
+        _, slots = te.protect("see {glossary_url}view[views] here", "LG")
+
+        self.assertEqual("参见 {glossary_url}view[视图]部分", te.restore('参见 <g id="1">视图</g>部分', slots))
+        self.assertEqual("({glossary_url}view[视图])", te.restore('(<g id="1">视图</g>)', slots))
+        self.assertEqual("{glossary_url}view[视图]部分", te.restore('<g id="1">视图</g>部分', slots))
+
+    def test_link_that_has_the_prefix_does_not_get_it_twice(self):
+        _, slots = te.protect("see link:https://example.org/a[the page] here", "LG")
+
+        self.assertEqual("参见link:https://example.org/a[页面]。", te.restore('参见<g id="1">页面</g>。', slots))
+
+    def test_address_followed_by_a_character_that_would_become_part_of_it_is_written_as_link(self):
+        # AsciiDoc ends an address at a blank: "https://ireb.org，国际" would be one address
+        _, slots = te.protect("see https://ireb.org, the board", "LG")
+
+        self.assertEqual("参见 link:https://ireb.org[]，国际委员会", te.restore('参见<x id="1"/>，国际委员会', slots))
+
+    def test_address_between_blanks_and_ascii_punctuation_stays_as_it_is(self):
+        _, slots = te.protect("see https://ireb.org, the board", "LG")
+
+        self.assertEqual("véase https://ireb.org, el consejo", te.restore('véase <x id="1"/>, el consejo', slots))
+        self.assertEqual("(https://ireb.org)", te.restore('(<x id="1"/>)', slots))
+
+    def test_address_behind_a_character_that_is_no_blank_is_written_as_link(self):
+        _, slots = te.protect("(https://ireb.org)", "LG")
+
+        self.assertEqual("（link:https://ireb.org[]）", te.restore('（<x id="1"/>）', slots))
+
+
 if __name__ == "__main__":
     unittest.main()

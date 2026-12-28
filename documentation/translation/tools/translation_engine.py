@@ -50,6 +50,9 @@ INLINE = re.compile(r"""
 """, re.X)
 
 OPENING = "([{¿¡«“‘"
+# AsciiDoc reads "https://..." as a link at the start of a line, behind a blank or behind one of these
+LINK_PREFIX = "<>()[];\"'"
+ADDRESS = re.compile(r"https?://")
 OPENED = object()       # marks, while restoring, that the last thing written opened a wrapping tag
 TOKEN = re.compile(r'<x id="(\d+)"\s*/>|<x id="(\d+)">\s*</x>|<g id="(\d+)">|(</g>)')
 
@@ -97,6 +100,11 @@ def protect(text, lg_abbreviation):
     return convert(text), slots
 
 
+def no_link_prefix(before):
+    """Does the character before an address keep AsciiDoc from reading the address as a link?"""
+    return bool(before) and not before.isspace() and before not in LINK_PREFIX
+
+
 def restore(xml, slots):
     """Convert translated XML back to AsciiDoc. Every tag must occur exactly once."""
     # blanks directly inside a wrapping tag belong outside of it: "*text*", not "* text *"
@@ -104,6 +112,7 @@ def restore(xml, slots):
     xml = re.sub(r"(\s+)(</g>)", r"\2\1", xml)
 
     out, open_tags, seen, pos = [], [], [], 0
+    marks = {}          # id of a wrapping tag -> [index of its opening piece in out, index of its closing piece]
 
     def literal(slot, following):
         """The literal of a placeholder, with the blanks of the source the translator dropped."""
@@ -116,6 +125,13 @@ def restore(xml, slots):
         if slot.get("blank_after") and (following[:1].isalnum() or following[:1] in OPENING
                                         or following.startswith(("<g ", "<x "))):
             result += " "
+        if ADDRESS.match(slot["literal"]):
+            # Chinese text has no blanks: behind a character AsciiDoc does not see the address, and a
+            # character that follows would become part of it. The link macro has neither problem.
+            behind = "" if result.startswith(" ") else before
+            ahead = "" if result.endswith(" ") else following[:1]
+            if no_link_prefix(behind) or (ahead and not ahead.isspace() and not ahead.isascii()):
+                result = result.replace(slot["literal"], f"link:{slot['literal']}[]")
         return result
 
     def text(part):
@@ -129,6 +145,7 @@ def restore(xml, slots):
         if m.group(4):
             if not open_tags:
                 raise MarkupError(f"closing tag without opening tag: {xml!r}")
+            marks[open_tags[-1]].append(len(out))
             out.append(slots[open_tags.pop() - 1]["close"])
             continue
         number = int(m.group(1) or m.group(2) or m.group(3))
@@ -140,6 +157,7 @@ def restore(xml, slots):
             if "open" not in slot:
                 raise MarkupError(f"tag {number} changed its kind: {xml!r}")
             open_tags.append(number)
+            marks[number] = [len(out)]
             out.append(slot["open"])
             out.append(OPENED)
         else:
@@ -152,6 +170,21 @@ def restore(xml, slots):
         raise MarkupError(f"tag not closed: {xml!r}")
     if sorted(seen) != list(range(1, len(slots) + 1)):
         raise MarkupError(f"expected each of {len(slots)} tags once, found {sorted(seen)}: {xml!r}")
+    # "*bold*" and "_emphasis_" are only read as such between blanks or punctuation. Next to a
+    # letter, which is the rule in Chinese, AsciiDoc needs the doubled mark: "**bold**".
+    for number, (first, last) in marks.items():
+        mark = slots[number - 1]["open"]
+        written = "".join(piece for piece in out[:first] if piece is not OPENED)
+        if slots[number - 1]["close"] == "]":
+            # a link with text: behind a character that is no blank it needs the prefix "link:"
+            if not mark.startswith("link:") and not written.endswith("link:") and no_link_prefix(written[-1:]):
+                out[first] = "link:" + mark
+            continue
+        if mark not in ("*", "_"):
+            continue
+        after = "".join(piece for piece in out[last + 1:] if piece is not OPENED)[:1]
+        if re.match(r"\w", written[-1:]) or re.match(r"\w", after):
+            out[first] = out[last] = mark * 2
     return "".join(piece for piece in out if piece is not OPENED)
 
 
@@ -506,9 +539,9 @@ class _Unchanged:
 
 def similarity(a, b):
     """Share of words two texts have in common, in order: 1.0 = same words. Markup, case and
-    punctuation do not count."""
+    punctuation do not count. In Chinese text every character is a word."""
     def words(text):
-        return re.findall(r"[^\W_]+", tl._fold(tl.plain_text(text)))
+        return tl.words(tl.plain_text(text))
     return difflib.SequenceMatcher(None, words(a), words(b), autojunk=False).ratio()
 
 
@@ -533,7 +566,8 @@ def human_goals(text, abbreviation, references_title=None):
     {(chapter, number): text in one line}.
 
     A goal starts at a line "<abbreviation> 01-01: ..." and ends before its references, the
-    next goal or the next chapter. Page headers and footers are left out.
+    next goal or the next chapter. Page headers and footers are left out. The Chinese
+    translation writes a full-width colon, and sometimes no blank before the number.
     """
     lines = []
     pages = [page.split("\n") for page in text.split("\f")]
@@ -548,7 +582,7 @@ def human_goals(text, abbreviation, references_title=None):
             furniture.add(filled[-1])
         lines += [line for i, line in enumerate(page) if i not in furniture]
 
-    start = re.compile(rf"^\s*{re.escape(abbreviation)}\s+(\d+)-(\d+)\s*(?:[\[(][^\])]*[\])])?\s*:")
+    start = re.compile(rf"^\s*{re.escape(abbreviation)}\s*(\d+)-(\d+)\s*(?:[\[(][^\])]*[\])])?\s*[:：]")
     chapter = re.compile(r"^\s*(\d+)\.\s+\S")
     # A list of learning goals at the beginning repeats the headings. Its entries follow each other
     # directly, at most a wrapped title lies between them, and each goal comes again later:

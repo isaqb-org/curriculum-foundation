@@ -125,5 +125,30 @@ class GlossaryTest(unittest.TestCase):
         self.assertIn("duplicate", problems[0])
 
 
+class ChineseTermsTest(unittest.TestCase):
+    """Chinese has no blanks between words: a term is looked for as a string of characters."""
+
+    ENTRIES = {"building block": "构建块", "architecture decision": "架构决策", "IT system": "IT系统"}
+
+    def test_term_inside_a_run_of_chinese_characters_is_found(self):
+        self.assertEqual([], tl.term_deviations("Building blocks and architecture decisions",
+                                                "构建块和架构决策的影响", self.ENTRIES))
+
+    def test_other_chinese_wording_is_a_deviation(self):
+        self.assertEqual([("building block", "构建块")],
+                         tl.term_deviations("a building block", "一个组件", self.ENTRIES))
+
+    def test_latin_term_next_to_chinese_characters_is_found(self):
+        self.assertEqual([], tl.term_deviations("UML for iSAQB members", "面向iSAQB成员的UML基础知识",
+                                                {"UML": "UML", "iSAQB": "iSAQB"}))
+
+    def test_term_made_of_a_link_with_prefix_and_the_text_before_it_is_found(self):
+        self.assertEqual([], tl.term_deviations("high {glossary_url}cohesion[cohesion]",
+                                                "高link:{glossary_url}cohesion[内聚]", {"high cohesion": "高内聚"}))
+
+    def test_blank_between_latin_and_chinese_characters_does_not_count(self):
+        self.assertEqual([], tl.term_deviations("types of IT systems", "不同类型的 IT 系统", self.ENTRIES))
+
+
 if __name__ == "__main__":
     unittest.main()
