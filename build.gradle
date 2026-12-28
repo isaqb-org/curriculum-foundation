@@ -64,6 +64,10 @@ if (aiLanguages) {
         }
     }
 
+    // Languages written in Chinese characters: the shared PDF theme has no font for them.
+    // pdf-theme-cjk/ extends it by one, see pdf-theme-cjk/README.adoc.
+    def cjkLanguages = aiLanguages.intersect(["ZH"])
+
     project(":gradle-tools").afterEvaluate { tools ->
         aiLanguages.each { lang ->
             ["pdf${lang}", "html${lang}"].each { taskName ->
@@ -72,6 +76,19 @@ if (aiLanguages) {
                     baseDir = aiDocs
                     dependsOn rootProject.tasks.named("checkAiTranslations")
                 }
+            }
+        }
+        if (cjkLanguages) {
+            tools.pdfThemes {
+                local 'isaqb-cjk', {
+                    themeDir = rootProject.file("pdf-theme-cjk/themes")
+                    themeName = 'isaqb-cjk'
+                }
+            }
+        }
+        cjkLanguages.each { lang ->
+            tools.tasks.named("pdf${lang}") {
+                theme "isaqb-cjk"
             }
         }
     }
