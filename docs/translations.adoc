@@ -24,3 +24,4 @@ Found a mistake, or would you like to review? Please https://github.com/isaqb-or
 * link:vocabulary-es.html[English-Spanish]
 * link:vocabulary-it.html[English-Italian]
 * link:vocabulary-pt.html[English-Portuguese (Brazil)]
+* link:vocabulary-zh.html[English-Chinese (simplified)]
