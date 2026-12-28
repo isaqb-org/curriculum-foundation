@@ -55,5 +55,19 @@ Os arquitetos de software conhecem e compreendem os pontos em comum entre muitas
 
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai | en-hash: 4778a131 | vocab: d09a9edb | reviewed: no
+[[LG-01-01]]
+==== LG 01-01: 理解软件架构的定义 (R1)
+
+软件架构师了解并理解软件架构多种定义中的相似之处：
+
+* 具有接口和关系的link:{glossary_url}building-block[组件/构建块]
+* “构建块”作为通用术语，“组件”则是其特殊形式
+* 结构、link:{glossary_url}cross-cutting-concern[横切关注点]、原则
+* 架构决策及其对整个系统及其生命周期的后果
+
+// end::ZH[]
+
 ===== {references}
 <<iso42010>>, <<bass>>, <<kruchten>>, <<starkelorz>>

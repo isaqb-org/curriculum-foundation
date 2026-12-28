@@ -70,3 +70,21 @@ Eles devem adaptar sua contribuição ao desenvolvimento do sistema dependendo d
 * arquitetos corporativos e membros do conselho de arquitetura
 
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 584116b6 | vocab: f6cdd367 | reviewed: no
+[[LG-01-06]]
+==== LG 01-06: 将软件架构师的角色与其他利益相关方联系起来 (R1)
+软件架构师能够阐明自己的角色。
+他们应根据具体上下文，并结合其他利益相关方和组织单元的情况，调整其在系统开发中的贡献，特别是针对：
+
+* 产品管理与产品负责人
+* 项目经理
+* 需求工程师（需求分析师或业务分析师、需求经理、系统分析师、业务负责人、领域专家等）
+* 开发人员
+* 质量保证和测试人员
+* IT运营人员和管理员（主要适用于信息系统的生产环境或数据中心）
+* 硬件开发人员和系统架构师（主要适用于嵌入式系统及硬件相关系统）
+* 企业架构师和架构委员会成员
+
+// end::ZH[]

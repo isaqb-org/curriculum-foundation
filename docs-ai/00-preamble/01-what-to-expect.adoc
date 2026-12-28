@@ -130,3 +130,36 @@ Além disso, esses treinamentos abrangem:
 * métodos e técnicas da estado da arte para o desenvolvimento de arquiteturas de software.
 
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: b075d463 | vocab: f6cdd367 | reviewed: no
+=== 本课程大纲包含哪些内容
+本《Certified Professional for Software Architecture——基础级（CPSA-F）》课程大纲概述了担任软件架构师角色所需掌握的核心学习目标。
+
+本课程的结构围绕软件架构师这一角色所承担的基本活动和职责展开：
+
+* 澄清利益相关方的需求和约束
+* 设计和开发软件架构，从而做出结构和概念性决策
+* 与各类利益相关方沟通并记录架构
+* 分析和评估软件架构
+
+
+=== 基础级培训教授什么？
+“Certified Professional for Software Architecture——基础级（CPSA-F）”培训将为参与者提供必要的知识和技能，使其能够设计、定义和记录符合中小型系统需求的软件架构。
+参与者将根据各自的实践经验和现有技能，学习如何基于现有的系统愿景和足够详细的需求，制定架构决策。
+CPSA-F 培训传授软件架构的设计、文档编写和评估方法与原则，这些内容独立于具体的开发过程。
+
+重点在于以下技能的教育与培训：
+
+*	与来自需求、管理、开发、运营和测试等领域的利益相关方讨论并协调关键的架构决策
+*	理解软件架构的核心活动，并针对中小型系统实施相关工作
+*	基于架构视图、架构模式和技术概念，记录并沟通软件架构。
+
+此外，此类培训还涵盖：
+
+* “软件架构”这一术语及其含义
+* 软件架构师的任务与职责
+* 软件架构师在开发项目中的角色
+* 开发软件架构的最新方法和技术。
+
+// end::ZH[]

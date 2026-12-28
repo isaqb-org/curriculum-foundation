@@ -90,5 +90,27 @@ Os arquitetos de software conhecem as fontes essenciais sobre padrões de projet
 
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai-edited | en-hash: 94638f17 | vocab: f6cdd367 | reviewed: no
+[[LG-03-09]]
+
+==== LG 03-09 [原 LG 2-5]: 描述、解释并适当应用重要的设计模式 (R3)
+
+软件架构师能够描述以下几种设计模式，阐明它们对架构和具体系统的相关性，并给出示例。
+
+* {glossary_url}combinator[组合子]
+* 接口模式，如link:{glossary_url}adapter[适配器]、link:{glossary_url}facade[外观]和link:{glossary_url}proxy[代理（Proxy）]。
+  架构师应了解，这些模式的使用并不依赖于特定的编程语言或框架。
+* {glossary_url}interpreter[解释器]
+* {glossary_url}observer[观察者]
+* {glossary_url}template-method[模板方法]与link:{glossary_url}strategy[策略]
+* {glossary_url}visitor[访问者]
+
+软件架构师了解设计模式的重要参考资料，例如 <<gof,GOF>> 和 <<buschmanna,POSA>>。
+
+
+
+// end::ZH[]
+
 ===== {references}
 <<gof>>, <<buschmanna>>

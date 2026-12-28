@@ -75,3 +75,22 @@ Além disso, os arquitetos de software estão familiarizados com outros domínio
 
 Esses domínios de arquitetura não constituem o foco de conteúdo do CPSA-F.
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 29d3fd6a | vocab: f6cdd367 | reviewed: no
+[[LG-01-05]]
+==== LG 01-05 [原 LG 1-9]: 软件架构与其他架构领域的区别 (R3)
+
+iSAQB CPSA 基础级认证的重点在于单个软件系统的结构和概念。
+
+此外，软件架构师还熟悉其他架构领域，例如：
+
+* 企业IT架构：应用程序环境的结构
+* 业务和过程架构：业务流程等的结构
+* 信息架构：跨系统的信息与数据结构及其使用
+* 基础设施或技术架构：技术基础设施、硬件、网络等的结构。
+* 硬件或处理器架构（适用于硬件相关系统）
+* 系统架构（根据“系统”的定义不同，其含义可能有所差异）
+
+这些架构领域并非 CPSA-F 的内容重点。
+// end::ZH[]

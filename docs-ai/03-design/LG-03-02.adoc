@@ -75,5 +75,24 @@ Os arquitetos de software são capazes de:
 
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai-edited | en-hash: eba0c5f2 | vocab: f6cdd367 | reviewed: no
+[[LG-03-02]]
+==== LG 03-02 [原 LG 2-2]: 设计软件架构 (R1)
+
+软件架构师能够：
+
+* 基于已知的功能和质量需求，为既非安全关键型也非业务关键型的软件系统设计软件架构，并进行适当的沟通与文档记录
+* 就系统分解和构建块结构做出结构性决策，从而定义构建块之间的依赖关系（参见 <<LG-03-06>>）
+* 识别并论证link:{glossary_url}architectural-decision[架构决策]之间的相互依赖关系和权衡取舍
+* 解释link:{glossary_url}blackbox[黑盒]和link:{glossary_url}whitebox[白盒]这两个术语，并有针对性地加以应用
+* 对构建块进行逐步细化和规格说明
+* 设计架构视图，特别是构建块视图、运行时视图和部署视图（参见 <<LG-04-05>>）
+* 阐明决策对相应源代码的后果
+* 区分架构中的技术要素与领域相关要素，并说明这些决策的依据
+* 识别与架构决策相关的风险。
+
+// end::ZH[]
+
 ===== {references}
 <<kruchten95>>, <<rozanskiwoods>>, <<starkelorz>>, <<arc42>>, <<brownc4>>, <<starke>>

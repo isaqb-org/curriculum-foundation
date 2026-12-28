@@ -1,4 +1,4 @@
-// Main document of the AI-supported translations (ES, IT, PT).
+// Main document of the AI-supported translations (ES, IT, PT, ZH).
 // Concept: documentation/translation/translation-concept.adoc
 //
 // Counterpart of docs/curriculum-foundation.adoc, maintained by hand.
@@ -20,6 +20,11 @@ endif::[]
 
 ifeval::["{language}" == "PT"]
 = Syllabuspass:q[<br><br>]Certified Professional forpass:q[<br>]Software Architecture (CPSA)^(R)^pass:q[<br><br>]: *Foundation Level*pass:q[<br><br>]_Tradução assistida por IA_
+:toc: left
+endif::[]
+
+ifeval::["{language}" == "ZH"]
+= 课程大纲pass:q[<br><br>]Certified Professional forpass:q[<br>]Software Architecture (CPSA)^(R)^pass:q[<br><br>]: *Foundation Level*pass:q[<br><br>]_AI 辅助翻译_
 :toc: left
 endif::[]
 

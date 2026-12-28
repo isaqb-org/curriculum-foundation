@@ -126,3 +126,35 @@ Os tipos (domínios e tecnologias) dos exemplos e exercícios podem ser determin
 
 |===
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: d880e299 | vocab: d09a9edb | reviewed: no
+=== 结构、时长和教学方法
+
+课程大纲中后续各节所列的学习时间仅供参考。
+培训课程的时长应至少为三天，但也可以更长。
+各培训机构在课程时长、教学方法、练习类型与结构以及详细课程大纲方面可能存在差异。
+示例和练习的类型（领域和技术）可由培训机构自行确定。
+
+
+[cols="<,>", options="header,footer"]
+|===
+
+| 内容 | 推荐的时长（分钟）
+
+| 1. 软件架构的基本概念 | 120
+
+| 2. 需求和约束 | 180
+
+| 3. 设计与开发 | 360
+
+| 4. 规格说明与沟通 | 240
+
+| 5. 分析与评估 | 90
+
+| 6. 示例 | 90
+
+| 总计 | 1080
+
+|===
+// end::ZH[]

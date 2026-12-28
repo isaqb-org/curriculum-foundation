@@ -78,3 +78,23 @@ Eles são capazes de formular tais requisitos utilizando cenários.
 Qualidade; características de qualidade (também chamadas de atributos de qualidade); DIN/ISO 25010; Q42; cenários de qualidade; trade-offs e interações entre características de qualidade; requisitos; restrições; preocupações das partes interessadas
 
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 7cff091f | vocab: f6cdd367 | reviewed: no
+== 需求和约束
+
+|===
+| 时长：90 分钟 | 练习：90 分钟
+|===
+
+=== 目的
+本节旨在加深参与者对利益相关方的关注点、需求以及软件架构质量的理解。
+参与者将学会识别利益相关方对架构决策的影响，并在开发项目的上下文中评估冲突与协同效应。
+通过探索多样化的需求和约束，他们能够深入理解如何有效满足利益相关方的需求并应对项目约束。
+此外，他们认识到软件系统质量作为架构设计驱动因素的重要性。
+他们能够使用场景来制定此类需求。
+
+=== 相关术语
+质量；质量特性（也称为质量属性）；DIN/ISO 25010；Q42；质量场景；质量特性之间的权衡与交互；需求；约束；利益相关方的关注点
+
+// end::ZH[]

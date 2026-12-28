@@ -63,6 +63,22 @@ Os arquitetos de software conhecem:
 
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai | en-hash: 37c3efc2 | vocab: d09a9edb | reviewed: no
+[[LG-04-09]]
+==== LG 04-09 [原 LG 3-9]: 了解文档化的其他资源和工具 (R3)
+
+软件架构师应了解：
+
+* 已发布的若干软件架构描述框架的基础知识，例如：
+** ISO/IEC/IEEE 42010,
+** arc42,
+** C4，参见 <<brownc4>>
+* 关于软件架构的创建、文档编制和评审的检查表的思路和示例
+* 用于创建和维护架构文档的可用工具
+
+// end::ZH[]
+
 
 ===== {references}
 <<iso42010>>, <<arc42>>, <<brownc4>>

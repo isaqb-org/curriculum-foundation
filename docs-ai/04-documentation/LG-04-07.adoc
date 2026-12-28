@@ -38,3 +38,13 @@ Os arquitetos de software são capazes de realizar a documentação e a comunica
 
 Veja também <<LG-03-10>>
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: 6dd50808 | vocab: d09a9edb | reviewed: no
+[[LG-04-07]]
+==== LG 04-07 [原 LG 3-06]: 记录和沟通横切关注点 (R2)
+
+软件架构师能够充分记录和沟通典型的横切关注点及其相应的解决方案概念（横切概念），例如：持久化、工作流管理、UI、部署/集成、日志记录。
+
+另请参见 <<LG-03-10>>
+// end::ZH[]

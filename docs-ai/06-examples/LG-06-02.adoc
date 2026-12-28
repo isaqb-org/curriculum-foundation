@@ -35,6 +35,15 @@ Os arquitetos de software compreendem a realização técnica (implementação, 
 
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai | en-hash: d8d7e659 | vocab: d09a9edb | reviewed: no
+[[LG-06-02]]
+==== LG 06-02 [原 LG 5-2]: 理解解决方案的技术实现 (R3)
+
+软件架构师应了解至少一个解决方案的技术实现（包括实现方式、技术概念、使用的产品、架构决策及解决方案策略）。
+
+// end::ZH[]
+
 
 ===== {references}
 <<arc42>>, <<starkeetalarc42>>, <<hruschkaetalarc42>>, <<zoerner>>, <<aosa>>

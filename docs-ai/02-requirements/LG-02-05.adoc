@@ -42,3 +42,14 @@ Arquitetos de software:
 * podem tornar as suposições explícitas e, assim, evitar suposições implícitas
 * sabem que suposições implícitas podem levar a mal-entendidos entre as partes interessadas
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: 933f9250 | vocab: d09a9edb | reviewed: no
+[[LG-02-05]]
+==== LG 02-05 [原 LG 1-8]: 优先选择显性陈述而非隐性假设 (R1)
+
+软件架构师：
+
+* 能够将假设显式化，从而避免隐性假设
+* 知道隐性假设会导致利益相关方之间产生误解
+// end::ZH[]

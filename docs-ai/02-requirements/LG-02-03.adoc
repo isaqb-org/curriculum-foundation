@@ -103,6 +103,32 @@ Os arquitetos de software podem explicar que:
 Eles compreendem que um único requisito pode estar relacionado a várias qualidades.
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai-edited | en-hash: d464f0ce | vocab: f6cdd367 | reviewed: no
+[[LG-02-03]]
+==== LG 02-03 [原 LG 4-1]: 理解和解释软件系统的质量 (R1)
+
+软件架构师知道，“质量”一词在不同上下文中的使用含义有所不同：
+
+* 在质量管理的上下文中，指“卓越”，以及
+* 在其他上下文中，指“（软件系统的）特定属性”。
+
+本学习目标指的就是后者。
+
+软件架构师能够解释：
+
+* 目前存在多种对软件系统质量进行分类的分类法
+* 某些分类法将功能与质量区分开来，例如 IREB <<IREBFoundation>>
+* 软件架构会影响软件系统的质量属性
+* 影响一项质量可能会波及其他质量，从而需要进行权衡，例如：
+** 可配置性与可靠性
+** 内存需求与性能效率
+** 信息安全与易用性
+** 运行时灵活性与维护性。
+
+他们理解，单个需求可能涉及多个质量属性。
+// end::ZH[]
+
 ===== {references}
 
 <<IREBFoundation>>, <<iso25010>>, <<bass>>, <<q42>>

@@ -87,6 +87,28 @@ Os arquitetos de software conhecem notações alternativas aos diagramas UML, po
 
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai-edited | en-hash: f4b89e14 | vocab: f6cdd367 | reviewed: no
+[[LG-04-03]]
+==== LG 04-03 [原 LG 3-3]: 解释并应用符号/模型来描述软件架构 (R2-R3)
+
+软件架构师至少应掌握以下用于描述架构视图的 UML图：
+
+* 类图、包图、组件图（均为 R2）和复合结构图 (R3)
+* 部署图 (R2)
+* 序列图和活动图 (R2)
+* 状态机图 (R3)
+
+软件架构师了解除 UML图之外的其他符号，例如： (R3)
+
+* ArchiMate
+* SysML
+* C4，参见 <<brownc4>>
+* 实体关系图，参见 <<erd>>
+* 对于运行时视图，例如流程图、编号列表或业务过程建模符号（BPMN）。
+
+// end::ZH[]
+
 
 ===== {references}
 <<uml>>, <<archimate>>, <<sysml>>, <<brownc4>>, <<erd>>

@@ -96,5 +96,29 @@ Os arquitetos de software compreendem as dependências e o acoplamento entre os 
 
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai-edited | en-hash: 21ae60eb | vocab: f6cdd367 | reviewed: no
+[[LG-03-06]]
+==== LG 03-06 [原 LG 2-7]: 管理构建块之间的依赖关系 (R1)
+
+软件架构师理解构建块之间的依赖关系和耦合，并能有针对性地使用它们。他们：
+
+* 了解并掌握构建块的不同类型依赖关系（例如：通过使用/委派、消息传递/事件、组合、创建、继承、时间耦合、数据耦合、数据类型或硬件实现的耦合）
+* 理解依赖关系如何增加耦合度
+* 至少可区分以下几类耦合：
+** 静态耦合与动态耦合
+** 传出耦合与传入耦合
+* 知道用动态依赖关系取代静态依赖关系并不一定能降低底层耦合度
+* 能够识别耦合并评估其后果
+* 能够根据需求和约束，合理判断某项依赖关系是否适当或应予移除
+* 了解并能应用各种方法来降低或消除耦合，例如：
+** 模式
+// (refer to <<LG-2-5, LG 2-5>>)
+** 基本设计原则
+// (refer to <<LG-2-6, LG 2-6>>)
+** 依赖关系的外部化，即在安装时或运行时定义具体的依赖关系，例如通过使用link:{glossary_url}dependency-injection[依赖注入] (R3)（另请参见 <<LG-03-08>>）。
+
+// end::ZH[]
+
 ===== {references}
 <<fordhardparts>>

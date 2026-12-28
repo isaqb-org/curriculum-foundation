@@ -131,3 +131,36 @@ projeto iterativo;
 projeto orientado a domínio
 
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 2ddb697b | vocab: f6cdd367 | reviewed: no
+== 软件架构的设计与开发
+
+|===
+| 时长：270 分钟 | 练习：90 分钟
+|===
+
+=== 目的
+本节旨在帮助参与者以一种既能满足利益相关方需求，又能遵守系统上下文既定约束的方式做出架构决策。
+参与者将学习如何制定架构设计方案，就系统分解做出明智决策，并设计构建块之间的依赖关系。
+为此，他们将学习在架构开发中应用基本方法和启发式方法。
+他们认识到设计原则和解决方案模式的重要性，并能够加以应用。
+此外，本节还探讨了横切关注点的管理、软件部署的原则以及分布式系统面临的挑战。
+
+=== 相关术语
+设计；设计方法；link:{glossary_url}architectural-decision[架构决策]；视图；
+{glossary_url}interface[接口]；
+技术概念和link:{glossary_url}cross-cutting-concern[横切关注点]；
+架构模式；
+设计模式；
+模式语言；
+设计原则；
+依赖关系；
+耦合；
+内聚；
+自顶向下和自底向上方法；
+基于模型的设计；
+迭代设计；
+领域驱动设计
+
+// end::ZH[]

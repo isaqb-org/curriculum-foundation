@@ -163,3 +163,44 @@ Os arquitetos compreendem que nem todas as preocupações das partes interessada
 Os arquitetos podem usar as preocupações das partes interessadas para identificar requisitos ausentes ou conflitantes e/ou validar requisitos e restrições da arquitetura, por exemplo, em entrevistas com partes interessadas. (R3)
 
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: d9bf59e0 | vocab: d09a9edb | reviewed: no
+[[LG-02-01]]
+==== LG 02-01: 理解利益相关方的关注点 (R1,R3)
+
+架构师能够识别利益相关方及其关注点，并识别这些关注点对软件架构或设计与开发过程的影响。 (R1)
+
+利益相关方及其关注点的示例 (R3)：
+
+|===
+|利益相关方 |利益相关方的关注点
+
+| 产品管理和产品负责人
+| 例如，实现这些需求所需的时间
+
+| 开发人员
+| 例如：待实现的组件和接口、协议、技术需求和约束
+
+| 需求工程师、产品负责人、业务分析师
+| 例如，满足需求
+
+| 项目经理
+| 例如：实现所需的时间和预算，以及所选架构方法相关的风险
+
+| 质量保证和测试人员
+| 例如，组件的隔离测试
+
+| 运营
+| 例如，与系统运行相关的基础设施需求
+
+|===
+
+软件架构师能够识别短期目标与长期目标之间的潜在冲突（例如，业务目标与项目目标以及架构及维护性目标之间的冲突）。
+他们理解，为了解决这些冲突，需要让相关利益相关方参与进来。 (R1)
+
+架构师理解，并非所有利益相关方的关注点都能或都会转化为需求，但仍需予以考虑。 (R3)
+
+架构师可以使用利益相关方的关注点来发现缺失或冲突的需求，和/或验证对架构的需求和约束，例如在利益相关方访谈中。 (R3)
+
+// end::ZH[]

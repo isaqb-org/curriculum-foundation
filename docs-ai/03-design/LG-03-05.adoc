@@ -50,3 +50,16 @@ Os arquitetos de software compreendem a necessidade de iterações, especialment
 * compreendem a necessidade de feedback sobre as decisões de arquitetura. (R1)
 * podem obter feedback de outras partes interessadas de maneira sistemática. (R2)
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: c0bb111d | vocab: d09a9edb | reviewed: no
+[[LG-03-05]]
+==== LG 03-05 [原 LG 1-6]: 反馈循环与风险之间的相关性 (R1, R2)
+
+软件架构师理解迭代的必要性，特别是在面临不确定性时做出决策的情况下。他们
+
+* 能够阐明迭代方法对架构决策的影响（涉及风险和可预测性）。 (R1)
+* 能够以迭代方式开展工作并做出决策。 (R1)
+* 理解架构决策中反馈的必要性。 (R1)
+* 能够系统地从其他利益相关方处获取反馈。 (R2)
+// end::ZH[]

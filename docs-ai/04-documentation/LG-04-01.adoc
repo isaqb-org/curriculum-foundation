@@ -51,6 +51,19 @@ Eles sabem que somente o público-alvo pode avaliar a compreensibilidade da docu
 
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai | en-hash: 19ee7f39 | vocab: d09a9edb | reviewed: no
+[[LG-04-01]]
+==== LG 04-01 [原 LG 3-1]: 解释并考虑技术文档的需求 (R1)
+软件架构师了解技术文档的基本需求，并在记录系统时能够考虑并满足这些需求：
+
+* 可理解性、正确性、效率、适当性、维护性
+* 形式、内容及详细程度均应针对文档的目标群体进行调整
+
+他们知道，只有目标受众才能评估技术文档的可理解性。
+
+// end::ZH[]
+
 
 ===== {references}
 <<starkelorz>>, <<zoerner>>, <<clementsdoc>>

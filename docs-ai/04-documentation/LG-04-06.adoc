@@ -38,3 +38,13 @@ Os arquitetos de software são capazes de realizar a documentação e a especifi
 
 Veja também <<LG-03-07>>.
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: 97336c50 | vocab: d09a9edb | reviewed: no
+[[LG-04-06]]
+==== LG 04-06 [原 LG 3-7]: 记录接口 (R1)
+
+软件架构师能够对内部接口和外部接口进行文档记录和规范定义。
+
+另请参见 <<LG-03-07>>。
+// end::ZH[]

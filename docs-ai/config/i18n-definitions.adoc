@@ -22,3 +22,10 @@
 :references: Referências
 :ai-notice-title: Sobre esta tradução
 // end::PT[]
+
+// tag::ZH[]
+:learning_goals: 学习目标
+:introduction: 引言
+:references: 参考资料
+:ai-notice-title: 关于本译文
+// end::ZH[]

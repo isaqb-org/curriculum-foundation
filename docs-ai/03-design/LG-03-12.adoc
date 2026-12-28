@@ -75,5 +75,24 @@ Os arquitetos de software sabem:
 * que é impossível determinar a ordem temporal dos eventos em um sistema distribuído
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai-edited | en-hash: 1760af3c | vocab: f6cdd367 | reviewed: no
+[[LG-03-12]]
+==== LG 03-12 [原 LG 1-11]: 了解分布式系统的挑战 (R3)
+
+软件架构师能够：
+
+* 识别给定软件架构中的分布特征
+* 分析给定业务问题的一致性准则
+* 解释分布式系统中事件的因果关系
+
+软件架构师了解：
+
+* 在分布式系统中，通信可能会失败
+* 现实世界数据库中一致性方面的限制
+* 什么是“脑裂问题”，以及它为何难以解决
+* 在分布式系统中无法确定事件的时间顺序
+// end::ZH[]
+
 ===== {references}
 <<distributedsystems>>, <<buschmannb>>, <<fordhardparts>>, <<miller-distributed>>

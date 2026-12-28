@@ -43,6 +43,17 @@ Observação: O título deste objetivo de aprendizagem foi escolhido intencional
 
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai | en-hash: 248b7072 | vocab: d09a9edb | reviewed: no
+[[LG-04-04]]
+==== LG 04-04 [新]: 未找到学习目标 (R3)
+
+软件架构师能够从容应对意外情况。
+
+注：本学习目标的标题是刻意选定的，并非技术错误。
+
+// end::ZH[]
+
 
 ===== {references}
 <<ietf-http>>

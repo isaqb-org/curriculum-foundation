@@ -55,6 +55,20 @@ Os arquitetos de software conhecem os Architecture Decision Records (ADR, consul
 
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai | en-hash: c320c583 | vocab: d09a9edb | reviewed: no
+[[LG-04-08]]
+==== LG 04-08 [原 LG 3-8]: 解释和记录架构决策 (R1-R2)
+
+软件架构师能够：
+
+* 系统地制定、论证、沟通和记录架构决策
+* 识别、沟通并记录架构决策之间的相互依赖关系
+
+软件架构师了解架构决策记录（ADR，参见 <<nygard>>），并能将其应用于记录决策 (R2)。
+
+// end::ZH[]
+
 
 ===== {references}
 <<nygard>>

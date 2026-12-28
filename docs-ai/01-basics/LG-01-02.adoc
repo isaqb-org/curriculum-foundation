@@ -62,3 +62,19 @@ Os arquitetos de software podem justificar os seguintes objetivos e benefícios 
 * especificar diretrizes arquitetonicamente relevantes para a implementação e operação
 
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: 80a97a60 | vocab: d09a9edb | reviewed: no
+[[LG-01-02]]
+==== LG 01-02: 理解和解释软件架构的目标和收益 (R1)
+
+软件架构师可以论证软件架构具有以下基本目标和收益：
+
+* 支持系统的设计、实现、维护和运行
+* 实现功能需求或确保其能够得到满足
+* 满足可靠性、维护性、易修改性、信息安全、能效性等需求。
+* 确保所有相关link:{glossary_url}stakeholder[利益相关方]都能理解系统的结构和概念
+* 系统地降低复杂性
+* 为实现和运行制定与架构相关的指导方针
+
+// end::ZH[]

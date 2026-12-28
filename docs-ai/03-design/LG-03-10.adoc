@@ -71,5 +71,23 @@ Veja também <<LG-04-07>>.
 
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai-edited | en-hash: b794d9ad | vocab: f6cdd367 | reviewed: no
+[[LG-03-10]]
+==== LG 03-10 [原 LG 2-4]: 识别、设计和实现横切关注点 (R1)
+
+软件架构师能够：
+
+* 解释link:{glossary_url}cross-cutting-concern[横切关注点]的重要性
+* 识别横切关注点
+* 设计横切概念，例如持久化、通信、图形用户界面（GUI）、错误处理、并发性、能效性
+* 识别并评估潜在的相互依赖关系。
+
+软件架构师知道，此类横切概念可在不同系统中复用。
+
+另请参见 <<LG-04-07>>。
+
+// end::ZH[]
+
 ===== {references}
 <<starke>>, <<starkelorz>>

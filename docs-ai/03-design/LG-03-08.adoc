@@ -143,5 +143,40 @@ Eles sabem:
 * fontes adicionais de padrões relacionadas ao seu domínio técnico ou de aplicação específico.
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai | en-hash: d1504848 | vocab: d09a9edb | reviewed: no
+[[LG-03-08]]
+
+==== LG 03-08 [原 LG 2-5]: 描述、解释并应用重要的架构模式 (R1, R3)
+
+软件架构师能够解释以下架构模式并提供示例 (R1)：
+
+* {glossary_url}layers[分层]
+* {glossary_url}pipes-and-filters[管道和过滤器]
+* {glossary_url}microservices[微服务]
+
+软件架构师能够解释以下几种架构模式，阐明它们对具体系统的相关性，并提供示例。 (R3)
+
+* {glossary_url}blackboard[黑板]
+* {glossary_url}broker[代理（Broker）]
+* {glossary_url}cqrs[CQRS（命令查询责任分离）]
+* {glossary_url}event-sourcing[事件溯源]
+* {glossary_url}dependency-injection[依赖注入]（另请参见 <<LG-03-06>>）
+* 集成与消息传递模式（例如来自 <<hohpe>>）
+* {glossary_url}remote-procedure-call[远程过程调用]
+* {glossary_url}model-view-controller[MVC]（模型视图控制器）、link:{glossary_url}model-view-viewmodel[MVVM]（模型视图视图模型）、link:{glossary_url}model-view-update[MVU]（模型视图更新）、link:{glossary_url}presentation-abstraction-control[PAC]（表示抽象控制）
+* {glossary_url}plugin[插件]
+* {glossary_url}ports-and-adapters[端口和适配器]（同义词：洋葱架构、六边形架构、干净架构）
+* {glossary_url}service-oriented-architecture[SOA]（面向服务的架构）
+
+软件架构师了解架构模式的主要来源，例如 POSA（例如 <<buschmanna>>）和 PoEAA （<<fowler>>）（适用于信息系统）。 (R3)
+
+他们了解：
+
+* 模式是一种在给定上下文中，针对特定问题和需求来实现特定质量的方法。
+* 模式分为不同的类别。
+* 与他们特定技术领域或应用领域相关的其他模式来源。
+// end::ZH[]
+
 ===== {references}
 <<buschmanna>>, <<buschmannb>>, <<eilebrecht>>, <<fowler>>, <<gof>>, <<hohpe>>, <<pethuru>>

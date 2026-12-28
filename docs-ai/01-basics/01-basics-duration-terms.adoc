@@ -130,3 +130,36 @@ requisitos;
 fatores de influência
 
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 372143a0 | vocab: f6cdd367 | reviewed: no
+== 软件架构的基本概念
+
+|===
+| 时长：120 分钟 | 练习：无
+|===
+
+
+=== 目的
+本节旨在帮助培训参与者对软件架构的关键术语和概念形成基本理解。
+他们将熟悉各种定义及其相似之处，理解软件架构的基本目标和收益，并能够与其他利益相关方沟通这些内容。
+此外，他们将能够说出并解释软件架构师最重要的任务和职责。
+此外，本节还探讨了软件架构师在更广泛的架构上下文下的角色及其与其他利益相关方的交互，帮助参与者做好准备，以便为各类软件开发项目做出有效贡献。
+
+=== 相关术语
+{glossary_url}software-architecture[软件架构]；
+架构领域；link:{glossary_url}structure[结构]；
+{glossary_url}building-block[构建块]；
+{glossary_url}component[组件]；
+{glossary_url}interface[接口]；
+{glossary_url}relationship[关系]；
+{glossary_url}cross-cutting-concern[横切关注点]；
+软件架构的收益；
+软件架构师及其职责；
+任务与所需技能；
+利益相关方及其关注点；
+需求；
+{glossary_url}constraint[约束]；
+影响因素
+
+// end::ZH[]

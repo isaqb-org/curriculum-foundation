@@ -66,3 +66,20 @@ Além disso, os participantes aprenderão a documentar as principais decisões d
 === Conceitos essenciais
 Visões arquiteturais; estruturas; conceitos (técnicos); documentação; comunicação; descrição; alinhamento com públicos-alvo e preocupações das partes interessadas; estruturas e modelos para descrição e comunicação; contexto do sistema; blocos de construção; visão de blocos de construção; visão de tempo de execução; visão de implantação; nó; canal; artefatos de implantação; mapeamento de blocos de construção para artefatos de implantação; mapeamento de artefatos de implantação para nós; descrição de interfaces e decisões de projeto; UML; ferramentas para documentação
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 868f7805 | vocab: f6cdd367 | reviewed: no
+== 软件架构的规格说明与沟通
+
+|===
+| 时长：180 分钟 | 练习：60 分钟
+|===
+
+=== 目的
+本节旨在帮助参与者以满足重要利益相关方需求并支持开发过程的方式，对软件架构进行记录和沟通。
+重点在于理解技术文档的基本需求，使用适当的模型和符号来描述架构，并应用关键的架构视图。
+此外，参与者还将学习如何记录关键的架构决策、接口和横切关注点，以确保文档清晰、正确且与利益相关方相关。
+
+=== 相关术语
+（架构）视图；结构；（技术）概念；文档；沟通；描述；与目标群体及利益相关方关注点的对齐；描述与沟通的结构和模板；系统上下文；构建块；构建块视图；运行时视图；部署视图；节点；通道；部署工件；将构建块映射到部署工件；将部署工件映射到节点；接口和设计决策的描述；UML；文档编制工具
+// end::ZH[]

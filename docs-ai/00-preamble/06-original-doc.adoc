@@ -46,3 +46,15 @@ O documento é mantido em um https://github.com/isaqb-org/curriculum-foundation[
 Por favor, relate quaisquer problemas em nosso https://github.com/isaqb-org/curriculum-foundation/issues[rastreador de issues público] em https://github.com/isaqb-org/curriculum-foundation/issues.
 
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: a8c60d5e | vocab: f6cdd367 | reviewed: no
+=== 当前版本和公共存储库
+
+本文档的最新版本可在官方link:https://public.isaqb.org/curriculum-foundation/[下载页面]（link:https://isaqb-org.github.io/[]）上找到。
+
+本文档在link:https://github.com/isaqb-org/curriculum-foundation[公共存储库]（link:https://github.com/isaqb-org/curriculum-foundation[]）中维护，所有更改和修改均公开可见。
+
+如发现任何问题，请在我们的link:https://github.com/isaqb-org/curriculum-foundation/issues[公开问题跟踪器]（link:https://github.com/isaqb-org/curriculum-foundation/issues[]）中报告。
+
+// end::ZH[]

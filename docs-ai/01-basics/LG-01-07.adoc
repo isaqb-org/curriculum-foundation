@@ -75,5 +75,24 @@ Arquitetos de software
 
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai-edited | en-hash: ef6d9563 | vocab: f6cdd367 | reviewed: no
+[[LG-01-07]]
+==== LG 01-07: 数据和数据模型的重要性 (R2)
+
+软件架构师理解数据和数据模型（无论其物理表示形式如何）对架构的重要性。
+他们
+
+* 能够识别对架构产生重大影响的数据模型。
+* 能够系统地设计此类数据模型。
+* 理解数据建模中link:{glossary_url}product[积类型（product）]与link:{glossary_url}sum[和类型（sum）]之间的区别。
+
+软件架构师
+
+* 理解将数据模型与其在数据库、文件和传输协议中的表示形式解耦的重要性。
+* 能够解释数据对架构决策（例如存储、信息安全、可伸缩性、可靠性、性能等）的影响。
+
+// end::ZH[]
+
 ===== {references}
 <<felleisenetal>>, <<sperberklaeren>>, <<sperberwehr>>, <<kleppmann>>, <<fordhardparts>>

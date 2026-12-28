@@ -98,3 +98,35 @@ Please report errors or improvements in our public issue tracker: https://github
 This translation has not yet been reviewed by native speakers.
 ====
 // end::PT[]
+
+// tag::ZH[]
+[discrete]
+== {ai-notice-title}
+
+[IMPORTANT]
+====
+本译文借助人工智能（DeepL）完成，依据的是官方英文版 {translation-base} 以及一份参考词汇表。该词汇表源自本课程大纲此前的人工译本（{translation-sources}）。
+
+译文可能存在不准确之处或翻译错误。
+*如有疑义，以官方英文版和德文版为准。*
+iSAQB 基础级工作组负责确保这两个版本保持一致： https://public.isaqb.org/curriculum-foundation/
+
+如发现错误或有改进建议，请在我们的公开问题跟踪器中反馈： https://github.com/isaqb-org/curriculum-foundation/issues
+
+本译文尚未经过母语人士审校。
+====
+
+[IMPORTANT]
+.About this translation
+====
+This translation was created with the support of AI (DeepL), based on the official English version {translation-base} and a reference vocabulary derived from earlier human translations of this curriculum ({translation-sources}).
+
+It may contain inaccuracies or translation errors.
+*In case of doubt, the official English and German versions are authoritative.*
+The iSAQB Foundation Level Working Group ensures that both are consistent: https://public.isaqb.org/curriculum-foundation/
+
+Please report errors or improvements in our public issue tracker: https://github.com/isaqb-org/curriculum-foundation/issues
+
+This translation has not yet been reviewed by native speakers.
+====
+// end::ZH[]

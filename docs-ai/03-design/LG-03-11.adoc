@@ -75,5 +75,24 @@ Arquitetos de software:
 
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai-edited | en-hash: 5121fc81 | vocab: f6cdd367 | reviewed: no
+
+[[LG-03-11]]
+==== LG 03-11 [原 LG 2-10]: 了解软件部署的基本原则 (R3)
+
+软件架构师：
+
+* 了解软件部署是向用户提供新软件或更新后的软件的过程
+* 能够说出并解释软件部署的基本概念：
+** 自动化部署
+** 可重复构建
+** 一致的环境（例如使用不可变的一次性基础设施）
+** 将所有内容纳入版本控制
+** 发布易于撤销
+
+
+// end::ZH[]
+
 ===== {references}
 <<humble>>

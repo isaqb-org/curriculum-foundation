@@ -70,3 +70,21 @@ Ao compreender vários métodos de análise, como testes de aceitação, métric
 
 Análise de arquitetura; Identificação de riscos; Métodos de análise de qualidade; Cenários; Análise baseada em cenários; Métricas; Análise apoiada por ferramentas
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 4d93aac3 | vocab: f6cdd367 | reviewed: no
+== 软件架构的分析与评估
+
+|===
+| 时长：60 分钟 | 练习：30 分钟
+|===
+
+=== 目的
+本节旨在使软件架构师掌握有效进行架构分析所需的技能和知识。
+他们将学会识别风险、评估与架构决策的符合性，并基于系统的设计和实现来评估其整体质量。
+通过了解各种分析方法，例如验收测试、架构度量、基于场景的分析和成本效益分析，架构师可以确保软件架构满足利益相关方的需求，并与预期设计保持一致。
+
+=== 相关术语
+
+架构分析；风险识别；质量分析方法；场景；基于场景的分析；度量指标；工具支持的分析
+// end::ZH[]

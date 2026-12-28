@@ -67,5 +67,22 @@ Os arquitetos de software são capazes de utilizar as seguintes visões arquitet
 Visões adicionais podem ser utilizadas conforme necessário para atender a outras preocupações e requisitos das partes interessadas, tais como segurança funcional, visão de informação, visão operacional ou visão de interface do usuário (R3).
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai-edited | en-hash: 664d76ab | vocab: f6cdd367 | reviewed: no
+[[LG-04-05]]
+==== LG 04-05 [原 LG 3-4]: 解释和使用架构视图 (R1)
+软件架构师能够使用以下架构视图：
+
+* 上下文视图
+  ** 包含系统的外部接口
+  ** 在适当情况下，按业务上下文和技术上下文加以区分
+
+* 构建块或组件视图（软件构建块的组成）
+* 运行时视图（动态视图，软件构建块在运行时的交互，状态机）
+* 部署视图（硬件和技术基础设施，以及软件构建块在基础设施上的映射）
+
+可根据需要使用其他视图来应对利益相关方的其他关注点和需求，例如功能安全、信息视图、运行视图或用户界面视图 (R3)。
+// end::ZH[]
+
 ===== {references}
 <<kruchten95>>, <<rozanskiwoods>>, <<starkelorz>>, <<arc42>>, <<brownc4>>

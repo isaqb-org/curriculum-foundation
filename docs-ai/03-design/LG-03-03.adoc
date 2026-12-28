@@ -58,3 +58,18 @@ Os arquitetos de software são capazes de nomear, explicar e utilizar abordagens
 * projeto baseado em modelos (R3)
 
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: 33cde403 | vocab: d09a9edb | reviewed: no
+[[LG-03-03]]
+==== LG 03-03 [原 LG 2-1]: 选择和使用架构开发的方法和启发式方法 (R1,R3)
+软件架构师能够说出、解释并使用架构开发的基本方法，例如：
+
+* 自顶向下方法和自底向上方法，参见 <<gharbietal>>， <<starke>> (R1)
+* 基于视图的架构开发，参见 <<rozanskiwoods>>， <<kruchten95>> (R1)
+* 领域驱动设计，参见 <<evans>> (R3)
+* 演进式架构，参见 <<ford>> (R3)
+* 整体分析，参见 <<hofmeister>> (R3)
+* 基于模型的设计 (R3)
+
+// end::ZH[]

@@ -223,5 +223,61 @@ Princípio da Responsabilidade Única, Princípio Aberto/Fechado, Princípio de 
 
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai-edited | en-hash: 36501762 | vocab: f6cdd367 | reviewed: no
+
+[[LG-03-04]]
+==== LG 03-04 [原 LG 2-6]: 解释和使用设计原则 (R1-R3)
+
+软件架构师能够解释什么是设计原则。
+他们能够概述这些原则的一般目标及其在软件架构中的应用。 (R2)
+
+软件架构师能够：
+
+* 解释以下设计原则，并能通过示例加以说明
+* 解释这些原则应如何应用
+* 解释需求如何决定应应用哪些原则
+* 阐述设计原则对实现的影响
+* 分析源代码和架构设计，以评估这些设计原则是否已被应用或应予应用
+
+**抽象** (R2)
+
+* 作为得出有用的泛化的一种手段
+* 作为一种设计技术，其中构建块依赖于抽象而非具体实现
+* 接口作为抽象
+
+**模块化** (R1)
+
+* {glossary_url}information-hiding[信息隐藏]与link:{glossary_url}encapsulation[封装]
+* {glossary_url}separation-of-concern[关注点分离] - SoC
+* 构建块之间松散但功能上足够的耦合 (R1)，参见 <<LG-03-06>>
+* 高link:{glossary_url}cohesion[内聚]
+* {glossary_url}open-close-principle[开闭原则]
+* 通过接口或类似抽象实现link:{glossary_url}dependency-inversion[依赖反转原则]
+
+**概念完整性** (R2-R3)
+
+* 即针对相似问题的解决方案具有统一性（同质性、一致性） (R2)
+* 作为实现“最小意外原则”（又称__最小惊讶原则__，POLA）的一种手段 (R3)
+* 里氏替换原则是实现一致性、概念完整性和鲁棒性（从类型安全角度而言）的一种方式 (R3)。
+
+**降低复杂性** (R3)
+
+* 作为 KISS、YAGNI 和 CUPID 背后的驱动因素 <<north-cupid>>
+* DRY（Don't Repeat Yourself，不要重复自己）是避免重复的一种方法
+
+**预期错误** (R2-R3)
+
+* 作为设计稳健且具有弹性的系统的手段 (R3)
+* 作为鲁棒性原则（_伯斯塔尔法则_）的泛化 (R2)
+
+**SOLID原则** (R3)
+
+软件架构师了解 SOLID原则的收益和限制：
+单一责任原则、开闭原则、里氏替换原则、接口隔离原则、依赖反转原则
+
+
+// end::ZH[]
+
 ===== {references}
 <<liskov>>, <<solid>>

@@ -79,3 +79,23 @@ Os seguintes tópicos ou conceitos não fazem parte do CPSA-F:
 O objetivo do treinamento é fornecer os fundamentos para a aquisição dos conhecimentos e habilidades avançadas requeridos para a respectiva aplicação.
 
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 11a40a6b | vocab: f6cdd367 | reviewed: no
+=== 培训中不包括的内容
+本课程大纲反映了iSAQB成员目前认为对实现CPSA-F学习目标所必需且有用的内容。它并非对“软件架构”整个领域的全面描述。
+
+以下主题或概念不属于CPSA-F的范围：
+
+* 具体的实现技术、框架或库
+* 编程或编程语言
+* 特定过程模型
+* 建模符号（如UML）的基础知识或建模本身的基础知识
+* 系统分析与需求工程（请参阅 IREB e. V.（国际需求工程委员会 link:https://ireb.org[]）的培训和认证计划）
+* 软件测试（请参阅 ISTQB e.V.（国际软件测试资格委员会 link:https://istqb.org[]）的培训和认证计划）
+* 项目或产品管理
+* 特定软件工具的介绍。
+
+本培训旨在为满足各应用领域的高级知识和技能需求奠定基础。
+
+// end::ZH[]

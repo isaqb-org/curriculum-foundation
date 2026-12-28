@@ -54,3 +54,17 @@ Arquitetos de software:
 * são capazes de identificar e comunicar possíveis trade-offs entre projetos e seus riscos associados
 
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai | en-hash: 80747c24 | vocab: d09a9edb | reviewed: no
+[[LG-03-01]]
+==== LG 03-01 [原 LG 2-8，新内容]: 通过架构满足需求 (R1)
+
+软件架构师：
+
+* 理解架构活动应以实现或改进特定质量的需求为驱动
+* 能够提出适合满足需求的架构设计
+* 能够评估通过特定的架构活动或决策能够改进哪些质量
+* 能够识别并沟通设计之间的潜在权衡及其相关风险
+
+// end::ZH[]

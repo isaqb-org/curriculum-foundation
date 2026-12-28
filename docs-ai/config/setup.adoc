@@ -1,4 +1,4 @@
-// Configuration of the AI-supported translations (ES, IT, PT).
+// Configuration of the AI-supported translations (ES, IT, PT, ZH).
 // Concept: documentation/translation/translation-concept.adoc
 //
 // The shared settings come from docs/config/setup.adoc.
@@ -29,6 +29,15 @@ ifeval::["{language}" == "PT"]
 :toc-title: Sumário
 :translation-base: 2025.1-rev3
 :translation-sources: 2021.1-PT
+endif::[]
+
+// scripts: lets the PDF converter break lines between Chinese characters
+ifeval::["{language}" == "ZH"]
+:curriculum-header-title: iSAQB 基础级课程大纲 · AI 辅助翻译
+:toc-title: 目录
+:translation-base: 2025.1-rev3
+:translation-sources: 2023.1-rev3-CN
+:scripts: cjk
 endif::[]
 
 // The license and copyright text is not translated: the English text is shown.

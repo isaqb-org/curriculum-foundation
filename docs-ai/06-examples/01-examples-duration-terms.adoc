@@ -42,3 +42,14 @@ Questa sezione non è rilevante per l'esame.
 Esta seção não é relevante para o exame.
 
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: efd5c3d4 | vocab: f6cdd367 | reviewed: no
+== 软件架构的示例
+|===
+| 时长：90 分钟 | 练习：无
+|===
+
+本节与考试无关。
+
+// end::ZH[]

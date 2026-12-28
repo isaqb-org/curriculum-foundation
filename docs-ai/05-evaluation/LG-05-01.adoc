@@ -54,3 +54,17 @@ Os arquitetos de software compreendem que existem diferentes motivos possíveis 
 * verificar se as preocupações das partes interessadas de relevância arquitetônica foram atendidas
 
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: defc1ca6 | vocab: d09a9edb | reviewed: no
+[[LG-05-01]]
+==== LG 05-01: 了解进行架构分析的原因 (R1)
+
+软件架构师应理解，进行架构分析可能有不同的原因，例如：
+
+* 识别架构设计中的风险及可能的改进之处（在实现前、实现中或实现后）
+* 确定架构设计是否满足或将满足需求
+* 评估实现是否符合架构决策和设计
+* 验证利益相关方与架构相关的关注点是否已得到处理
+
+// end::ZH[]

@@ -34,3 +34,12 @@ Gli architetti software sono in grado di valutare se l’implementazione del sis
 Os arquitetos de software são capazes de avaliar se a implementação do sistema está alinhada com o projeto de arquitetura e as decisões de arquitetura, utilizando métodos como revisões de código e arquitetura ou análises apoiadas por ferramentas.
 
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: 6a7857d1 | vocab: f6cdd367 | reviewed: no
+[[LG-05-03]]
+==== LG 05-03: 评估与架构决策的符合性 (R2)
+
+软件架构师能够通过代码评审、架构评审或工具支持的分析等方法，评估系统的实现是否符合架构设计和决策。
+
+// end::ZH[]

@@ -94,3 +94,27 @@ Coordenar e chegar a um acordo sobre quaisquer refinamentos necessários com os 
 Eles devem reconhecer de forma independente a necessidade de iterações em todas as tarefas e apontar possibilidades para um feedback adequado e relevante.
 
 // end::PT[]
+
+// tag::ZH[]
+// translation: ai-edited | en-hash: e5648b66 | vocab: f6cdd367 | reviewed: no
+[[LG-01-04]]
+==== LG 01-04: 理解软件架构师的任务和职责 (R1)
+
+软件架构师负责满足需求并制定解决方案的架构设计。
+根据实际使用的方法或过程模型，他们必须将此职责与项目管理或其他角色的整体项目职责相协调。
+
+软件架构师的任务与职责：
+
+* 澄清并仔细审查需求和约束。
+与相应的利益相关方协调并就任何必要的细化方案达成一致。
+* 决定如何将系统分解为构建块，同时确定构建块之间的依赖关系和接口
+* 就横切关注点做出决策（例如持久化、通信、GUI）
+* 基于视图、架构模式、横切关注点和技术关注点，沟通并记录软件架构
+* 协助架构的实现与实施；必要时将相关利益相关方的反馈集成到架构中；审查并确保源代码与软件架构的一致性
+* 分析和评估软件架构，特别是涉及满足需求的相关风险。
+//Refer to <<LG-4-3>> and <<LG-4-4>>,
+* 识别、突出并向其他利益相关方说明架构决策的后果
+
+他们应独立认识到所有任务中迭代的必要性，并指出提供适当且具有相关性的反馈的可能性。
+
+// end::ZH[]

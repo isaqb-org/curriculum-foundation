@@ -31,5 +31,13 @@ Espera-se que os arquitetos de software reconheçam e compreendam a correlação
 
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai | en-hash: 2d8925fa | vocab: d09a9edb | reviewed: no
+[[LG-06-01]]
+==== LG 06-01 [原 LG 5-1]: 了解需求、约束和解决方案之间的关系 (R3)
+软件架构师应能够使用至少一个示例，识别并理解需求和约束与所选解决方案之间的关联。
+
+// end::ZH[]
+
 ===== {references}
 <<arc42>>, <<starkeetalarc42>>, <<hruschkaetalarc42>>, <<zoerner>>, <<aosa>>

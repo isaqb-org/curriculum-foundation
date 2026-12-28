@@ -63,6 +63,22 @@ Eles sabem como analisar o impacto das decisões de arquitetura na evolução de
 
 // end::PT[]
 
+// tag::ZH[]
+// translation: ai | en-hash: cfb3cccc | vocab: d09a9edb | reviewed: no
+[[LG-01-03]]
+==== LG 01-03: 了解软件架构的长期影响 (R3)
+
+软件架构师了解：
+
+* 架构决策与系统未来适应性及维护性之间的关系
+* 需求、技术或系统环境的变化对现有架构决策的影响
+* 架构决策对系统各项质量特性的长期后果
+* IT系统与其所支持的业务流程和运营过程之间的相互依赖关系
+
+他们懂得如何分析架构决策对系统长期演进的影响。
+
+// end::ZH[]
+
 ===== {references}
 
 <<bass>>, <<lehman>>, <<lehmanwiki>>, <<lilienthal>>, <<ford>>, <<rajlich>>, <<richardsfundamentals>>
