@@ -7,7 +7,7 @@ German and English are the official versions. They are maintained in link:../doc
 [NOTE]
 ====
 On `main`, this folder holds the translations of *2025.1*, as released with `2025.1-rev4`. They are the starting point for 2027.1 and do not match the 2027 text in `docs/` yet.
-`sync-ai-sources.py` brings them in line. The build on `main` does not use this folder yet; the Gradle commands below apply to 2025.1 only (branch `2025.1-rev4-translations`).
+`sync-ai-sources.py` brings them in line. The build on `main` does not use this folder yet; the Gradle commands below apply to 2025.1 only (tag `2025.1-rev4`).
 ====
 
 The translations were created with DeepL and a reference vocabulary derived from earlier human translations.
