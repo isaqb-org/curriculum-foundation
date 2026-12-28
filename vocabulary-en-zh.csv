@@ -1,0 +1,854 @@
+English,Chinese (simplified),Status
+abstraction,抽象,human
+abstraction layer,抽象层,human
+acceptance testing,验收测试,human
+accessibility,可访问性,human
+activity,活动,human
+activity diagram,活动图,human
+adaptability,适应性,human
+adapter,适配器,human
+adjust,调整,human
+administrator,管理员,human
+administrators,管理员,human
+Advanced Level,高级,human
+Advanced Level module,高级模块,AI-proposed
+advantages and disadvantages of patterns,模式的优缺点,AI-proposed
+afferent coupling,传入耦合,AI-proposed
+Agile,敏捷,human
+AI,AI,AI-proposed
+AI agent,AI智能体,AI-proposed
+AI-assisted architecture,AI辅助的架构,AI-proposed
+AI-based system,基于AI的系统,AI-proposed
+AI-generated artifact,AI生成的工件,AI-proposed
+AI-generated output,AI生成的输出,AI-proposed
+algorithm,算法,human
+analysis,分析,human
+analysis and assessment,分析与评估,AI-proposed
+analysis and assessment of software architectures,软件架构的分析与评估,AI-proposed
+analysis method,分析方法,AI-proposed
+analyze,分析,human
+analyze the qualities of a software system,分析软件系统的质量,AI-proposed
+application domain,应用领域,human
+application landscape,应用程序环境,human
+application landscapes,应用程序环境,human
+apply,应用,human
+appropriateness,适当性,human
+approval process,批准过程,AI-proposed
+architect,架构师,human
+architectural,架构,human
+architectural decision,架构决策,human
+architectural design,架构设计,human
+architectural documentation,架构文档,human
+architectural domain,架构领域,human
+architectural pattern,架构模式,human
+architectural tactic,架构策略,human
+architectural view,架构视图,human
+architecturally relevant,与架构相关,human
+architecture,架构,human
+architecture analysis,架构分析,human
+architecture assessment,架构评估,AI-proposed
+architecture board,架构委员会,human
+architecture decision,架构决策,human
+Architecture Decision Record,架构决策记录,human
+architecture design,架构设计,human
+architecture development,架构开发,human
+architecture documentation,架构文档,human
+architecture domain,架构领域,human
+architecture domains,架构领域,human
+architecture metric,架构度量,AI-proposed
+architecture pattern,架构模式,human
+architecture review,架构评审,AI-proposed
+Architecture Trade-Off Analysis Method,架构权衡分析方法,AI-proposed
+architecture view,架构视图,human
+architecture work,架构工作,AI-proposed
+artifact,工件,human
+artificial intelligence,人工智能,human
+assess,评估,human
+assessment,评估,human
+assumption,假设,human
+asynchronous,异步,AI-proposed
+authentication mechanism,认证机制,AI-proposed
+automated deployment,自动化部署,human
+automated test,自动化测试,AI-proposed
+availability,可用性,human
+basic concepts of software architecture,软件架构的基本概念,human
+batch,批处理,human
+batch system,批处理系统,AI-proposed
+be able to,能够,human
+be familiar with,熟悉,human
+being able to,能够,human
+benefit,收益,human
+binary,二进制,AI-proposed
+black box,黑盒,human
+blackboard,黑板,human
+bottom-up,自底向上,human
+bottom-up approach,自底向上方法,human
+broadcast,广播,AI-proposed
+broker,代理（Broker）,human
+budget,预算,human
+buffer time,缓冲时间,AI-proposed
+building block,构建块,human
+building-block view,构建块视图,human
+burden of proof,举证责任,human
+business analyst,业务分析师,human
+business analysts,业务分析师,human
+business and process architecture,业务和过程架构,human
+business component,业务组件,AI-proposed
+business context,业务上下文,AI-proposed
+business domain,业务领域,AI-proposed
+business event,业务事件,AI-proposed
+business goal,业务目标,AI-proposed
+business intelligence,商业智能,human
+business model,商业模式,AI-proposed
+business object,业务对象,AI-proposed
+business objective,业务目标,AI-proposed
+business owner,业务负责人,human
+business owners,业务负责人,human
+business perspective,业务视角,AI-proposed
+business problem,业务问题,human
+business process,业务流程,human
+business process modeling notation,业务过程建模符号,human
+business requirement,业务需求,AI-proposed
+business role,业务角色,AI-proposed
+business rule,业务规则,AI-proposed
+business-critical,业务关键型,human
+call-by-reference,按引用调用,human
+call-by-value,按值调用,human
+capability,能力,AI-proposed
+categorization,分类,AI-proposed
+category of patterns,模式类别,AI-proposed
+causality,因果关系,human
+certificate,证书,human
+certification,认证,human
+certification examination,认证考试,human
+Certified Professional for Software Architecture,Certified Professional for Software Architecture,human
+changeability,易修改性,AI-proposed
+channel,通道,human
+chapter,章,human
+checklist,检查表,human
+clarify,澄清,human
+clarify and consider requirements and constraints,澄清并考虑需求和约束,AI-proposed
+class diagram,类图,AI-proposed
+clean architecture,干净架构,human
+client-server system,客户端-服务器系统,human
+closure of operations,闭合操作,human
+cloud,云,AI-proposed
+code review,代码评审,AI-proposed
+coding agent,编码智能体,AI-proposed
+cohesion,内聚,human
+combinator,组合子,human
+Command-Query-Responsibility-Segregation,命令查询责任分离,human
+commitment,承诺,human
+commonality,相似之处,human
+communicate,沟通,human
+communication,沟通,human
+company culture,公司文化,AI-proposed
+complexity,复杂性,human
+complexity reduction,降低复杂性,human
+compliance,合规,human
+component,组件,human
+component diagram,组件图,AI-proposed
+component view,组件视图,human
+composite-structure diagram,复合结构图,human
+composition,组合,human
+concept,概念,human
+conceptual decision,概念性决策,AI-proposed
+conceptual integrity,概念完整性,human
+concern,关注点,human
+concurrency,并发性,human
+configurability,可配置性,human
+conflict,冲突,human
+conformance,符合性,AI-proposed
+consequence,后果,human
+consider,考虑,human
+consistency,一致性,human
+consistency criteria,一致性准则,human
+consistent environment,一致的环境,human
+consolidate,整合,human
+constraint,约束,human
+container,容器,AI-proposed
+contents may be part of the examination,该内容可能是考试的一部分,AI-proposed
+contents will be part of the examination,该内容将作为考试的一部分,AI-proposed
+contents will not be part of examination,该内容不属于考试内容,AI-proposed
+context,上下文,human
+context view,上下文视图,human
+continuous integration,持续集成,AI-proposed
+Conway's law,康威定律,human
+cooperation agreement,合作协议,human
+copyright,版权,AI-proposed
+correctness,正确性,human
+correlation between feedback loops and risks,反馈循环与风险之间的相关性,AI-proposed
+cost-benefit analysis,成本效益分析,AI-proposed
+coupling,耦合,human
+course,课程,human
+course outline,课程大纲,human
+creation,创建,human
+cross-cutting concept,横切概念,human
+cross-cutting concern,横切关注点,AI-proposed
+cross-cutting concerns,横切关注点,AI-proposed
+current version and public repository,当前版本和公共存储库,human
+curriculum,课程大纲,human
+customer,客户,human
+cyclomatic complexity,圈复杂度,AI-proposed
+data,数据,human
+data center,数据中心,human
+data flow,数据流,human
+data model,数据模型,AI-proposed
+data modelling,数据建模,AI-proposed
+data protection,数据保护,human
+data structure,数据结构,human
+data type,数据类型,human
+data warehouse,数据仓库,human
+database,数据库,human
+decide,决定,human
+deciding on the use of AI in architecture work,决定在架构工作中是否使用AI,AI-proposed
+decision support system,决策支持系统,AI-proposed
+declarative programming,声明式编程,AI-proposed
+decompose,分解,human
+decomposition,分解,human
+decoupling,解耦,human
+define,定义,human
+definition,定义,human
+degradation of critical skills,关键技能的退化,AI-proposed
+degree of formality,正式程度,AI-proposed
+delegation,委派,human
+dependency,依赖关系,human
+dependency injection,依赖注入,human
+dependency inversion principle,依赖反转原则,human
+deployment,部署,human
+deployment artifact,部署工件,human
+deployment diagram,部署图,human
+deployment view,部署视图,human
+describe,描述,human
+describe and communicate software architectures,描述和沟通软件架构,human
+"describe, explain and apply important architectural patterns",描述、解释并应用重要的架构模式,AI-proposed
+"describe, explain and apply important patterns",描述、解释并应用重要的模式,AI-proposed
+"describe, explain, and appropriately apply important design patterns",描述、解释并适当应用重要的设计模式,AI-proposed
+description,描述,human
+design,设计,human
+design and define interfaces,设计和定义接口,human
+design and development,设计与开发,human
+design and development of software architectures,软件架构的设计与开发,human
+design approach,设计方法,human
+design construct,设计构造,AI-proposed
+design decision,设计决策,human
+design model,设计模型,human
+design pattern,设计模式,AI-proposed
+design principle,设计原则,human
+design software architectures,设计软件架构,human
+design technique,设计技术,human
+desired behavior,期望行为,AI-proposed
+determine,确定,human
+developer,开发人员,human
+development,开发,human
+development process,开发过程,human
+development project,开发项目,human
+development team,开发团队,human
+diagram,图,human
+differentiate,区分,human
+disclosure,披露,AI-proposed
+discuss,讨论,human
+disposable infrastructure,一次性基础设施,human
+distinction between software architecture and other architectural domains,软件架构与其他架构领域的区别,AI-proposed
+distinguish,区分,human
+distributed application,分布式应用程序,human
+distributed system,分布式系统,human
+distribution,分布,human
+document and communicate cross-cutting concerns,记录和沟通横切关注点,AI-proposed
+document interfaces,记录接口,AI-proposed
+documentation,文档,human
+documentation format,文档格式,AI-proposed
+domain,领域,human
+domain object,领域对象,human
+domain-driven design,领域驱动设计,human
+domain-related,领域相关,human
+domain-specific language,领域特定语言,AI-proposed
+Don't Repeat Yourself,Don't Repeat Yourself,AI-proposed
+download page,下载页面,human
+driver,驱动因素,human
+drivers,驱动因素,human
+duration,时长,human
+dynamic coupling,动态耦合,AI-proposed
+dynamic dependency,动态依赖关系,AI-proposed
+dynamic typing,动态类型,human
+dynamic view,动态视图,human
+easy to extend,易于扩展,human
+easy to learn,易于学习,human
+easy to use,易于使用,human
+edge case,边界情况,AI-proposed
+education and certification program,培训和认证计划,human
+efferent coupling,传出耦合,AI-proposed
+efficiency,效率,human
+embedded system,嵌入式系统,human
+encapsulation,封装,human
+energy efficiency,能效性,human
+enterprise architect,企业架构师,human
+enterprise architects,企业架构师,human
+enterprise IT architecture,企业IT架构,human
+entity-relationship diagram,实体关系图,AI-proposed
+error cluster,错误集群,human
+error handling,错误处理,human
+escalation path,升级路径,AI-proposed
+essentials,要点,AI-proposed
+ethical externality,伦理外部性,AI-proposed
+evaluate,评估,human
+evaluate conformance to architectural decisions,评估与架构决策的符合性,AI-proposed
+evaluation,评估,human
+event,事件,human
+event flow,事件流,AI-proposed
+event log,事件日志,AI-proposed
+event sourcing,事件溯源,human
+evolution,演进,human
+evolutionary architecture,演进式架构,human
+exam,考试,human
+examination,考试,human
+example,示例,human
+examples,示例,human
+examples of software architectures,软件架构的示例,human
+excellence,卓越,AI-proposed
+exception handling,异常处理,human
+exercise,练习,human
+exercises,练习,human
+expect errors,预期错误,human
+explain,解释,human
+explain and apply notations/models to describe software architecture,解释并应用符号/模型来描述软件架构,human
+explain and consider the requirements of technical documentation,解释并考虑技术文档的需求,human
+explain and document architectural decisions,解释和记录架构决策,human
+explain and use architectural views,解释和使用架构视图,human
+explain and use design principles,解释和使用设计原则,human
+explicit statement,显性陈述,human
+extensibility,易扩展性,human
+external actor,外部参与者,AI-proposed
+external interface,外部接口,human
+externality,外部性,AI-proposed
+externalization of dependencies,依赖关系的外部化,human
+facade,外观,human
+feedback,反馈,human
+feedback loop,反馈循环,AI-proposed
+file,文件,human
+filter,过滤器,human
+flow chart,流程图,human
+forbidden action,禁止的操作,AI-proposed
+formal education,正式教育,human
+formal method,形式化方法,AI-proposed
+formal review,正式评审,human
+formality,正式程度,AI-proposed
+formulate,制定,human
+formulate requirements on qualities,制定对质量的需求,AI-proposed
+Foundation Level,基础级,human
+framework,框架,human
+fulfil,满足,human
+fulfilling requirements through architecture,通过架构满足需求,AI-proposed
+function call,函数调用,AI-proposed
+functional architecture,功能架构,AI-proposed
+functional programming,函数式编程,human
+functional requirement,功能需求,human
+functional safety,功能安全,AI-proposed
+functionality,功能,human
+functionally complete,功能齐全,human
+further development,进一步开发,human
+general term,通用术语,human
+generalization,泛化,human
+generative AI,生成式AI,AI-proposed
+generic data type,泛型数据类型,AI-proposed
+global analysis,整体分析,human
+global state,全局状态,human
+global variable,全局变量,human
+Goodhart's law,古德哈特定律,human
+group of authors,作者群体,AI-proposed
+GUI,GUI,human
+guideline,指导方针,human
+hard to misuse,难以误用,human
+hardware,硬件,human
+hardware architecture,硬件架构,AI-proposed
+hardware developer,硬件开发人员,human
+hardware-related system,硬件相关系统,human
+harmonise,协调,human
+heuristic,启发式方法,human
+hexagonal architecture,六边形架构,human
+high cohesion,高内聚,human
+higher programming language,高级编程语言,human
+homogeneity,同质性,human
+human-readable,人类可读,AI-proposed
+identify,识别,human
+"identify, design and implement cross-cutting concerns",识别、设计和实现横切关注点,AI-proposed
+illustrate,举例说明,human
+immutable infrastructure,不可变基础设施,AI-proposed
+imperative programming,命令式编程,AI-proposed
+implement,实现,human
+implementation,实现,human
+implementation approach,实现方法,AI-proposed
+implementation technology,实现技术,human
+implicit assumption,隐性假设,human
+importance of data and data models,数据和数据模型的重要性,AI-proposed
+important notice,重要提示,AI-proposed
+improvement,改进,AI-proposed
+inbound dependency,向内依赖关系,human
+incoming dependency,向内依赖关系,AI-proposed
+influencing factor,影响因素,human
+information architecture,信息架构,human
+information hiding,信息隐藏,human
+information ownership,信息所有权,AI-proposed
+information system,信息系统,human
+information view,信息视图,AI-proposed
+infrastructure,基础设施,human
+infrastructure architecture,基础设施架构,AI-proposed
+infrastructure or technology architecture,基础设施或技术架构,human
+infrastructure requirement,基础设施需求,AI-proposed
+inheritance,继承,human
+integration,集成,human
+integration pattern,集成模式,AI-proposed
+intellectual property,知识产权,AI-proposed
+interaction,交互,human
+interdependency,相互依赖关系,human
+interface,接口,human
+interface segregation principle,接口隔离原则,human
+interface table,接口表,AI-proposed
+interfacing pattern,接口模式,human
+internal interface,内部接口,AI-proposed
+interpreter,解释器,human
+interview,访谈,AI-proposed
+introduction,引言,human
+invalidation,失效,AI-proposed
+isolated testing,隔离测试,AI-proposed
+issue tracker,问题跟踪器,human
+IT operator,IT运营人员,human
+IT operators,IT运营人员,human
+IT system,IT系统,human
+iteration,迭代,human
+iterative approach,迭代方法,human
+iterative design,迭代设计,AI-proposed
+iterative/incremental design,迭代/增量设计,human
+justify,论证,human
+know,知道,human
+know additional resources and tools for documentation,了解文档化的其他资源和工具,human
+know fundamental principles of software deployment,了解软件部署的基本原则,human
+know long-term impact of software architecture,了解软件架构的长期影响,AI-proposed
+know reasons for architecture analysis,了解进行架构分析的原因,AI-proposed
+know the challenges of distributed systems,了解分布式系统的挑战,AI-proposed
+"know the relation between requirements, constraints, and solutions",了解需求、约束和解决方案之间的关系,human
+knowing,知道,human
+knowledge,知识,human
+labor-market pressure,劳动力市场压力,AI-proposed
+layer,层,human
+layers,分层,human
+learning goal,学习目标,human
+learning goal not found,未找到学习目标,AI-proposed
+learning goals and relevance for the examination,学习目标与考试的关联性,human
+learning process,学习过程,AI-proposed
+learning-goal category,学习目标类别,human
+legal constraint,法律约束,human
+legal notice,法律声明,AI-proposed
+legal risk,法律风险,AI-proposed
+legend,图例,AI-proposed
+level of abstraction,抽象层次,AI-proposed
+level of detail,详细程度,human
+LG,LG,human
+liability,责任,human
+library,库,human
+license,许可,human
+license agreement,许可协议,human
+license and copyright,许可与版权,AI-proposed
+license model,许可模式,AI-proposed
+lifecycle,生命周期,human
+limitation,限制,human
+lines of code,代码行,human
+Liskov substitution principle,里氏替换原则,human
+list of learning goals,学习目标列表,human
+local,本地,AI-proposed
+logging,日志记录,human
+long-term evolution,长期演进,AI-proposed
+long-term goal,长期目标,human
+loose coupling,松散耦合,human
+machine-readable,机器可读,AI-proposed
+maintainability,维护性,human
+maintenance,维护,human
+manage,管理,human
+manage dependencies between building blocks,管理构建块之间的依赖关系,human
+management,管理,human
+mapping,映射,human
+market trend,市场趋势,human
+meaning,含义,human
+measurement,测量,AI-proposed
+memory requirement,内存需求,human
+message exchange,消息交换,AI-proposed
+message format,消息格式,AI-proposed
+messaging,消息传递,human
+messaging pattern,消息传递模式,human
+meta model,元模型,human
+meta structure,元结构,human
+method,方法,human
+method of analysis,分析方法,AI-proposed
+methodology trend,方法论趋势,human
+metric,度量,human
+microservice,微服务,human
+microservices,微服务,human
+misunderstanding,误解,human
+mobile system,移动系统,human
+model,模型,human
+model bias,模型偏见,AI-proposed
+model provider,模型提供商,AI-proposed
+Model View Controller,模型视图控制器,human
+Model View Update,模型视图更新,human
+Model View ViewModel,模型视图视图模型,human
+model-based design,基于模型的设计,human
+modelling,建模,human
+modelling notation,建模符号,human
+modifiability,易修改性,human
+modularization,模块化,human
+multicast,多播,AI-proposed
+multipoint,多点,AI-proposed
+namespace,命名空间,human
+net teaching time,净教学时间,AI-proposed
+new content,新内容,AI-proposed
+node,节点,human
+non-standard element,非标准元素,AI-proposed
+notation,符号,human
+note,注,AI-proposed
+numbered list,编号列表,human
+object-oriented programming,面向对象编程,AI-proposed
+observer,观察者,human
+onion architecture,洋葱架构,human
+open source,开源,AI-proposed
+open-source ecosystem,开源生态系统,AI-proposed
+open/closed principle,开闭原则,human
+operation,运行,human
+operational documentation,操作文档,AI-proposed
+operational process,运营过程,human
+operational view,运行视图,AI-proposed
+operations,运营,human
+organizational constraint,组织约束,human
+organizational structure,组织结构,human
+organizational unit,组织单元,human
+OSI 7-layer model,OSI七层模型,AI-proposed
+out of scope,培训中不包括的内容,human
+outbound dependency,向外依赖关系,human
+outgoing dependency,向外依赖关系,AI-proposed
+package,包,human
+package diagram,包图,human
+parameter passing,参数传递,human
+participant,参与者,human
+partner organization,合作组织,AI-proposed
+partnership,伙伴关系,human
+pattern,模式,human
+pattern language,模式语言,human
+patterns,模式,human
+penetration test,渗透测试,AI-proposed
+performance,性能,human
+performance efficiency,性能效率,human
+persistence,持久化,human
+persona,用户画像,AI-proposed
+physical representation,物理表示,AI-proposed
+pipe,管道,human
+pipes and filters,管道和过滤器,human
+plugin,插件,human
+point-to-point,点对点,AI-proposed
+policy,策略,AI-proposed
+political destabilization,政治动荡,AI-proposed
+ports and adapters,端口和适配器,human
+Postel's law,伯斯塔尔法则,human
+practical experience,实践经验,human
+predictability,可预测性,human
+prefer,优先选择,AI-proposed
+prefer explicit statements over implicit assumptions,优先选择显性陈述而非隐性假设,AI-proposed
+prerequisite,前提条件,human
+Presentation Abstraction Control,表示抽象控制,human
+previous,原,AI-proposed
+previously,原,AI-proposed
+principle,原则,human
+principle of least astonishment,最小惊讶原则,AI-proposed
+principle of least surprise,最小意外原则,human
+privacy,隐私,human
+procedure-oriented,面向过程,AI-proposed
+process model,过程模型,human
+process step,过程步骤,AI-proposed
+processor architecture,处理器架构,human
+product,产品,human
+product management,产品管理,human
+product owner,产品负责人,human
+product owners,产品负责人,human
+product-related requirement,产品相关需求,human
+production environment,生产环境,human
+programming,编程,human
+programming language,编程语言,human
+project goal,项目目标,AI-proposed
+project management,项目管理,human
+project manager,项目经理,human
+project managers,项目经理,human
+prompt,提示词,AI-proposed
+prompt injection,提示词注入,AI-proposed
+property,属性,human
+propose,提出,AI-proposed
+protocol,协议,AI-proposed
+proxy,代理（Proxy）,human
+public infrastructure,公共基础设施,AI-proposed
+public repository,公共存储库,human
+purpose,目的,human
+QA,QA,human
+qualitative analysis,定性分析,human
+qualitative evaluation,定性评估,AI-proposed
+qualities,质量,human
+qualities of a software system,软件系统的质量,AI-proposed
+quality,质量,human
+quality analysis,质量分析,AI-proposed
+quality analysis method,质量分析方法,AI-proposed
+quality assurance,质量保证,human
+quality attribute,质量属性,human
+quality characteristic,质量特性,human
+quality goal,质量目标,AI-proposed
+quality management,质量管理,AI-proposed
+quality model,质量模型,human
+quality requirement,质量需求,human
+quality scenario,质量场景,human
+quality tree,质量树,human
+quantitative evaluation,定量评估,human
+quantitative measurement,定量测量,AI-proposed
+rate of change,变更频率,AI-proposed
+real-time system,实时系统,human
+realization,实现,human
+recognize,识别,human
+"recognize the risks, ethical and societal externalities of AI",识别AI的风险以及伦理和社会外部性,AI-proposed
+recommended duration,推荐的时长,human
+reference architecture,参考架构,human
+references,参考资料,human
+refinement,细化,human
+registered association,注册协会,human
+regulatory body,监管机构,AI-proposed
+regulatory constraint,监管约束,human
+relate,联系起来,human
+relate the role of software architects to other stakeholders,将软件架构师的角色与其他利益相关方联系起来,human
+relationship,关系,human
+release,发布,human
+release process,发布过程,human
+relevance,相关性,human
+relevance for examination,与考试的关联性,human
+relevance for the examination,与考试的关联性,human
+relevant terms,相关术语,human
+reliability,可靠性,human
+remote,远程,AI-proposed
+remote procedure call,远程过程调用,human
+repeatable build,可重复构建,human
+request/response,请求/响应,AI-proposed
+requirement,需求,human
+requirement engineers,需求工程师,human
+requirements analyst,需求分析师,AI-proposed
+requirements and constraints,需求和约束,human
+requirements documentation,需求文档,AI-proposed
+requirements engineer,需求工程师,human
+requirements engineering,需求工程,human
+requirements engineers,需求工程师,human
+requirements manager,需求经理,human
+requirements managers,需求经理,human
+resilient,弹性,human
+resource,资源,human
+resource-oriented,面向资源,human
+response,响应,AI-proposed
+responsibility,职责,human
+reuse,复用,human
+review,评审,human
+revision history,修订历史,AI-proposed
+risk,风险,human
+risk identification,风险识别,AI-proposed
+robust,稳健,human
+robustness,鲁棒性,human
+robustness principle,鲁棒性原则,human
+role,角色,human
+run-time behaviour,运行时行为,AI-proposed
+runtime,运行时,human
+runtime flexibility,运行时灵活性,human
+runtime performance,运行时性能,human
+runtime view,运行时视图,human
+safety-critical,安全关键型,human
+scalability,可伸缩性,AI-proposed
+scenario,场景,human
+scenario-based analysis,基于场景的分析,AI-proposed
+scope,作用域,AI-proposed
+scrutinize,仔细检查,human
+section,节,human
+security,信息安全,human
+security risk,安全风险,AI-proposed
+see,参见,human
+see also,另请参见,AI-proposed
+select,选择,human
+select and use approaches and heuristics for architecture development,选择和使用架构开发的方法和启发式方法,human
+separation of concerns,关注点分离,human
+sequence diagram,序列图,human
+service,服务,human
+service dependency,服务依赖关系,AI-proposed
+service interface,服务接口,AI-proposed
+Service-Level Agreement,服务级别协议,AI-proposed
+service-oriented,面向服务,human
+service-oriented architecture,面向服务的架构,human
+shared memory,共享内存,AI-proposed
+short-term goal,短期目标,AI-proposed
+sign-off process,签字过程,human
+simplicity,简单性,human
+single responsibility principle,单一责任原则,human
+skill,技能,human
+skill set,技能组合,human
+small- and medium-sized system,中小型系统,human
+societal externality,社会外部性,AI-proposed
+software,软件,human
+software architect,软件架构师,human
+software architecture,软件架构,human
+software architecture and quality,软件架构和质量,human
+software deployment,软件部署,human
+software development,软件开发,human
+software system,软件系统,human
+software testing,软件测试,human
+software tool,软件工具,human
+SOLID principles,SOLID原则,human
+solution,解决方案,human
+solution pattern,解决方案模式,human
+solution strategy,解决方案策略,human
+source code,源代码,human
+specification,规格说明,human
+specification and communication,规格说明与沟通,human
+specification and communication of software architectures,软件架构的规格说明与沟通,human
+specify,指定,human
+split-brain problem,脑裂问题,human
+staff,员工,human
+stakeholder,利益相关方,human
+stakeholder concern,利益相关方的关注点,AI-proposed
+stakeholder interview,利益相关方访谈,AI-proposed
+stakeholder-oriented,面向利益相关方,human
+stakeholders,利益相关方,human
+standard,标准,human
+state machine,状态机,human
+state machine diagram,状态机图,human
+state of the art,最新,human
+stateful,有状态,AI-proposed
+stateless,无状态,AI-proposed
+statement of purpose,目的说明,AI-proposed
+static analysis,静态分析,AI-proposed
+static coupling,静态耦合,AI-proposed
+static dependency,静态依赖关系,AI-proposed
+static typing,静态类型,AI-proposed
+stepwise refinement,逐步细化,human
+stimulus,刺激,AI-proposed
+storage,存储,AI-proposed
+strategy,策略,human
+streaming,流式传输,AI-proposed
+structural decision,结构性决策,AI-proposed
+structure,结构,human
+"structure, duration and teaching methods",结构、时长和教学方法,human
+study time,学习时间,human
+sub-element,子目标,human
+subject-matter expert,领域专家,human
+subject-matter experts,领域专家,human
+sum,总和,AI-proposed
+survey,问卷调查,AI-proposed
+synchronous,同步,AI-proposed
+synergy,协同效应,AI-proposed
+system,系统,human
+system analysis,系统分析,human
+system analyst,系统分析师,human
+system analysts,系统分析师,human
+system architect,系统架构师,AI-proposed
+system architecture,系统架构,AI-proposed
+system context,系统上下文,human
+system decomposition,系统分解,human
+system design,系统设计,human
+system environment,系统环境,human
+system vision,系统愿景,human
+systemic risk,系统性风险,AI-proposed
+table of contents,目录,human
+tabular representation,表格表示,AI-proposed
+target audience,目标受众,human
+target group,目标群体,human
+task,任务,human
+taxonomy,分类法,AI-proposed
+teaching method,教学方法,human
+team culture,团队文化,human
+technical architecture,技术架构,AI-proposed
+technical concept,技术概念,human
+technical context,技术上下文,human
+technical documentation,技术文档,human
+technical domain,技术领域,AI-proposed
+technical error,技术错误,AI-proposed
+technical implementation,技术实现,human
+technical infrastructure,技术基础设施,human
+technical realization,技术实现,human
+technical requirement,技术需求,AI-proposed
+technique,技术,human
+technological constraint,技术约束,human
+technology architecture,技术架构,human
+technology stack,技术栈,AI-proposed
+technology trend,技术趋势,human
+template,模板,human
+template method,模板方法,human
+template-based documentation,基于模板的文档,human
+templates,模板,human
+temporal coupling,时间耦合,human
+temporal order,时间顺序,human
+terms and concepts,术语和概念,human
+test case,测试用例,human
+test documentation,测试文档,human
+test result,测试结果,human
+tester,测试人员,human
+testers,测试人员,human
+textual,文本,AI-proposed
+textual representation,文本表示,AI-proposed
+third-party model provider,第三方模型提供商,AI-proposed
+this section is not relevant for the exam,本节与考试无关,human
+to design,设计,human
+to document,记录,human
+to name,说出,human
+to outline,概述,human
+to use,使用,human
+tool,工具,human
+tool-supported analysis,工具支持的分析,AI-proposed
+top-down,自顶向下,human
+top-down approach,自顶向下方法,AI-proposed
+total,总计,human
+trade-off,权衡,human
+trainer,培训师,human
+training,培训,human
+training course,培训课程,human
+training provider,培训机构,human
+transaction boundary,事务边界,AI-proposed
+transmission protocol,传输协议,AI-proposed
+transport channel,传输通道,AI-proposed
+trend,趋势,human
+type safety,类型安全,AI-proposed
+type system,类型系统,human
+UI,UI,human
+UML diagram,UML图,human
+uncertainty,不确定性,human
+understand,理解,human
+understand and explain qualities of a software system,理解和解释软件系统的质量,AI-proposed
+understand and explain the goals and benefits of software architecture,理解和解释软件架构的目标和收益,human
+understand definitions of software architecture,理解软件架构的定义,AI-proposed
+understand stakeholder concerns,理解利益相关方的关注点,AI-proposed
+understand the tasks and responsibilities of software architects,理解软件架构师的任务和职责,AI-proposed
+understand the technical implementation of a solution,理解解决方案的技术实现,AI-proposed
+understandability,可理解性,human
+understanding,理解,human
+unexpected situation,意外情况,AI-proposed
+uniformity,统一性,human
+unit testing,单元测试,human
+usability,易用性,human
+usage authorization,使用授权,human
+usage license,使用许可,human
+use and risks of artificial intelligence,人工智能的使用与风险,AI-proposed
+use of AI,AI的使用,AI-proposed
+use of business perspective,业务视角的使用,AI-proposed
+user interface,用户界面,human
+user-interface view,用户界面视图,AI-proposed
+verbal communication,口头沟通,human
+verification,验证,AI-proposed
+verification approach,验证方法,AI-proposed
+verification of AI-generated artifacts,AI生成工件的验证,AI-proposed
+verify,验证,AI-proposed
+version control,版本控制,human
+view,视图,human
+view-based architecture development,基于视图的架构开发,human
+visitor,访问者,human
+web application,Web应用程序,human
+web service,Web服务,AI-proposed
+what does a foundation level training convey,基础级培训教授什么,human
+what does this curriculum contain,本课程大纲包含哪些内容,AI-proposed
+white box,白盒,human
+workflow management,工作流管理,human
+working copy,工作副本,human
+written communication,书面沟通,AI-proposed
