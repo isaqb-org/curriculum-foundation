@@ -32,14 +32,14 @@ For all details, see the [full diff](https://github.com/isaqb-org/curriculum-fou
 
 ## At a Glance
 
-* **New section 5 "Data Modeling and Persistance"** (45 min, 3 LGs) replaces the former LG 01-07 "Importance of Data and Data Models".
+* **New section 5 "Data Architecture"** (45 min + 15 min exercises, 3 LGs) replaces the former LG 01-07 "Importance of Data and Data Models".
 * **New section 6 "Use and Risks of Artificial Intelligence"** (60 min, 3 LGs) replaces the former section 5 "Analysis and Assessment" (90 min).
 * **Architecture analysis has been reduced** to a single R1 LG (now LG 03-09). LGs on quality analysis and conformance checking were removed ([#791](https://github.com/isaqb-org/curriculum-foundation/issues/791)).
 * **All patterns are now in one LG** (LG 03-08). The distinction between "architectural patterns" and "design patterns" has been dropped ([#772](https://github.com/isaqb-org/curriculum-foundation/issues/772)).
 * **Higher exam relevance:** Dependency Injection (R3 → R1), DRY (R3 → R2), LG 04-09 documentation frameworks such as arc42 and C4 (R3 → R2).
 * **Removed:** SOLID as a block, distributed systems, architecture domains, global analysis, model-based design, ISO/IEC/IEEE 42010.
 * **LG 04-03 (notations)** now requires participants to *read and create* UML diagrams and to *choose* a suitable notation, instead of just *knowing* the diagram types.
-* **Section 6 (Examples) MUST now be covered in training** ([#790](https://github.com/isaqb-org/curriculum-foundation/issues/790)). It is still not relevant for the exam.
+* **Section 7 (Examples, formerly section 6) MUST now be covered in training** ([#790](https://github.com/isaqb-org/curriculum-foundation/issues/790)). It is still not relevant for the exam.
 * The "[previously LG x-y]" and "[new]" markers have been removed from all LG titles.
 
 Overview of all LGs, old vs. new ([SVG version](./documentation/Mapping-2025-2027.svg)):
@@ -48,35 +48,41 @@ Overview of all LGs, old vs. new ([SVG version](./documentation/Mapping-2025-202
 
 ## Structure and Timing
 
-| Section | 2025.1 | 2027.1-RC1 |
+| Section | 2025.1 | 2027.1 (after RC1) |
 |:--|:--|:--|
-| 5 | Analysis and Assessment: 90 min (60 + 30 exercises) | Use and Risks of Artificial Intelligence: 60 min (no exercises) |
-| Total | 1080 min | 1050 min |
+| 1 | Basic Concepts: 120 min | Basic Concepts: 105 min |
+| 3 | Design and Development: 360 min | Design and Development: 300 min |
+| 5 | Analysis and Assessment: 90 min (60 + 30 exercises) | Data Architecture: 60 min (45 + 15 exercises) |
+| 6 | Examples: 90 min | Use and Risks of Artificial Intelligence: 60 min (no exercises) |
+| 7 | - | Examples: 90 min |
+| Total | 1080 min | 1035 min |
 
 All other section durations are unchanged.
-A new note in the preamble explains that 1050 min nearly equals the net teaching time of three days (4 × 90 min per day).
+A new note in the preamble explains that 1035 min nearly equals the net teaching time of three days (4 × 90 min per day).
 It also says that breaks, discussions and buffer time are not included and must be planned in addition ([#779](https://github.com/isaqb-org/curriculum-foundation/issues/779)).
 
 ## LG Numbers with New Meaning
 
 Please check the LG references in your slides and exercises:
 
-| LG | 2025.1 | 2027.1-RC1 |
+| LG | 2025.1 | 2027.1 (after RC1) |
 |:--|:--|:--|
 | 03-08 | Important **Architectural** Patterns (R1, R3) | Important Patterns (R1, R3), including the former LG 03-09 |
-| 03-09 | Important Design Patterns (R3) | Analyze Architecture (R1), formerly LG 05-01 |
-| 03-12 | Challenges of Distributed Systems (R3) | Use of business perspective (R3) |
-| 05-01 | Know Reasons for Architecture Analysis (R1) | Deciding on the Use of AI in Architecture Work (R1, R2) |
-| 05-02 | Analyze the Qualities of a Software System (R1, R3) | Verification of AI-generated Artifacts (R1, R2) |
-| 05-03 | Evaluate Conformance to Architectural Decisions (R2) | Recognize the risks, ethical and societal externalities of AI (R2, R3) |
+| 03-09 | Important Design Patterns (R3) | Identify, Design and Implement Cross-Cutting Concerns (R1), formerly LG 03-10 |
+| 03-10 | Identify, Design and Implement Cross-Cutting Concerns (R1) | Use of business perspective (R3) |
+| 05-01 | Know Reasons for Architecture Analysis (R1) | Design Data Models (R1-R3) |
+| 05-02 | Analyze the Qualities of a Software System (R1, R3) | Select Storage Models and Database Systems (R2, R3) |
+| 05-03 | Evaluate Conformance to Architectural Decisions (R2) | Data Access and Data Evolution (R2, R3) |
+| 06-01 | Know the Relation between Requirements, Constraints, and Solutions (R3) | Deciding on the Use of AI in Architecture Work (R1, R2). The former LG 06-01 is now LG 07-01 |
+| 06-02 | Understand the technical implementation of a solution (R3) | Verification of AI-generated Artifacts (R1, R2). The former LG 06-02 is now LG 07-02 |
 
 ## New Content
 
-**Section 5: Data Modeling and Persistence**  This expands on data modeling as is relevant for architecture and the different facets of modeling and representation.
+**Section 5: Data Architecture.** This expands on data modeling as is relevant for architecture and the different facets of modeling and representation.
 
 | LG | Content |
 |:--|:--|
-| 05-01 (R1, R2) | Covers the basics of data modeling. |
+| 05-01 (R1-R3) | Covers the basics of data modeling. |
 | 05-02 (R2, R3) | Covers the basics of storage and database choice. |
 | 05-03 (R2, R3) | Covers the evolution of data storage over time. |
 
@@ -132,7 +138,7 @@ Please check the LG references in your slides and exercises:
 | in 03-06 patterns, fundamental design principles, externalization of dependencies | R1 | [#862](https://github.com/isaqb-org/curriculum-foundation/issues/862). |
 | in 03-07 implementation approaches for service interfaces | R3 | [#862](https://github.com/isaqb-org/curriculum-foundation/issues/862). |
 | LG 03-12 Challenges of distributed systems | R3 | Moved to "FL II" by FLWG decision ([#828](https://github.com/isaqb-org/curriculum-foundation/issues/828)) |
-| LG 05-02 Analyze the qualities of a software system: analysis methods (acceptance tests, run-time measurement, scenario-based analysis, metrics, ATAM, …) and sources of information for quality analysis | **R1**, R3 | [#791](https://github.com/isaqb-org/curriculum-foundation/issues/791). Covered by the Advanced Level (IMPROVE, AWERT). Static analysis now appears only as a verification approach in LG 05-02 (AI). |
+| LG 05-02 Analyze the qualities of a software system: analysis methods (acceptance tests, run-time measurement, scenario-based analysis, metrics, ATAM, …) and sources of information for quality analysis | **R1**, R3 | [#791](https://github.com/isaqb-org/curriculum-foundation/issues/791). Covered by the Advanced Level (IMPROVE, AWERT). Static analysis now appears only as a verification approach in LG 06-02 (AI). |
 | LG 05-03 Evaluate conformance to architectural decisions | **R2** | [#791](https://github.com/isaqb-org/curriculum-foundation/issues/791) |
 | LG 03-04 SOLID principles as a block | R3 | [#859](https://github.com/isaqb-org/curriculum-foundation/issues/859). The Open/closed and Dependency inversion principles (R1, Modularization) and Liskov (R3, Conceptual integrity) remain. |
 | LG 03-03 Global analysis, model-based design | R3 | [#799](https://github.com/isaqb-org/curriculum-foundation/issues/799), [#800](https://github.com/isaqb-org/curriculum-foundation/issues/800) |
@@ -143,7 +149,7 @@ Please check the LG references in your slides and exercises:
 
 ## Not Changed in RC1 / Still Under Discussion
 
-* **Data and data models (LG 01-07, R2) have not changed** compared to 2025.1. Rewording is still being discussed in [#774](https://github.com/isaqb-org/curriculum-foundation/issues/774) and [#768](https://github.com/isaqb-org/curriculum-foundation/issues/768).
+* **Data and data models (LG 01-07, R2) had not changed in RC1.** After RC1, this LG was replaced by the new section 5. Related discussions: [#774](https://github.com/isaqb-org/curriculum-foundation/issues/774), [#768](https://github.com/isaqb-org/curriculum-foundation/issues/768).
 * Open topics that may affect the final 2027.1 release include agent terminology aligned with AGENTA ([#867](https://github.com/isaqb-org/curriculum-foundation/issues/867)), LG 03-03 approaches ([#839](https://github.com/isaqb-org/curriculum-foundation/issues/839), [#853](https://github.com/isaqb-org/curriculum-foundation/issues/853)) and reorganizing section 4 ([#814](https://github.com/isaqb-org/curriculum-foundation/issues/814)).
 * Future LG wording will follow the new [list of operators](documentation/didactics/operators-learning-goals.md) (verbs such as *name*, *explain*, *assess*), see [#850](https://github.com/isaqb-org/curriculum-foundation/issues/850).
 
