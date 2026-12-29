@@ -1,4 +1,4 @@
-// header file for curriculum section 5:
+// header file for curriculum section 6:
 // Use and Risks of Artificial Intelligence
 // (c) iSAQB e.V. (https://isaqb.org)
 // ====================================================
@@ -7,8 +7,8 @@ include::./01-ai-duration-terms.adoc[{include_configuration}]
 
 === {learning-goals}
 
-include::./LG-05-01.adoc[{include_configuration}]
+include::./LG-06-01.adoc[{include_configuration}]
 
-include::./LG-05-02.adoc[{include_configuration}]
+include::./LG-06-02.adoc[{include_configuration}]
 
-include::./LG-05-03.adoc[{include_configuration}]
+include::./LG-06-03.adoc[{include_configuration}]

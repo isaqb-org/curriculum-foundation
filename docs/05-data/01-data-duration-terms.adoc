@@ -1,0 +1,65 @@
+
+// tag::DE[]
+== Datenarchitektur
+
+|===
+| Lehrzeit: 60 Min. | Übungszeit: 30 Min.
+|===
+
+
+=== Zielsetzung
+
+Dieser Abschnitt führt in die Grundlagen der Datenarchitektur ein.
+Die Teilnehmenden üben die grundlegenden Elemente der konzeptuellen Datenmodellierung und erhalten einen Überblick über Speichermodelle, Datenzugriff, Datenaustausch und Datenevolution.
+Der Entwurf der vollständigen Datenarchitektur eines Systems geht über den Rahmen dieses Abschnitts hinaus.
+
+
+=== Wesentliche Begriffe
+{glossary_url}data-architecture[Datenarchitektur];
+{glossary_url}data-model[Datenmodell];
+{glossary_url}entity[Entität];
+{glossary_url}attribute[Attribut];
+{glossary_url}value-object[Value Object];
+{glossary_url}product[Produkt];
+{glossary_url}sum[Summe];
+{glossary_url}serialization[Serialisierung];
+{glossary_url}storage-model[Speichermodell];
+{glossary_url}object-relational-mapper[Objekt-relationaler Mapper];
+{glossary_url}impedance-mismatch[Impedance Mismatch];
+{glossary_url}schema[Schema];
+{glossary_url}schema-evolution[Schema-Evolution];
+{glossary_url}data-migration[Datenmigration]
+
+// end::DE[]
+
+// tag::EN[]
+== Data Architecture
+
+|===
+| Teaching time: 60 min. | Exercise time: 30 min.
+|===
+
+
+=== Purpose
+This section introduces participants to the fundamentals of data architecture.
+They practice the basic elements of conceptual data modeling and get an overview of storage models, data access, data exchange, and data evolution.
+Designing the complete data architecture of a system is beyond the scope of this section.
+
+=== Relevant Terms
+{glossary_url}data-architecture[Data architecture];
+{glossary_url}data-model[data model];
+{glossary_url}entity[entity];
+{glossary_url}attribute[attribute];
+{glossary_url}value-object[value object];
+{glossary_url}product[product];
+{glossary_url}sum[sum];
+{glossary_url}serialization[serialization];
+{glossary_url}storage-model[storage model];
+{glossary_url}object-relational-mapper[object-relational mapper];
+{glossary_url}impedance-mismatch[impedance mismatch];
+{glossary_url}schema[schema];
+{glossary_url}schema-evolution[schema evolution];
+{glossary_url}data-migration[data migration]
+
+// end::EN[]
+

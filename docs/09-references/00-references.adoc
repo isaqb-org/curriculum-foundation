@@ -64,7 +64,7 @@
 
 // K
 - [[[keeling,Keeling 2017]]] M. Keeling, _Design It!: From Programmer to Software Architect_, Pragmatic Bookshelf, 2017.
-- [[[kleppmann,Kleppmann 2017]]] M. Kleppmann, _Designing Data-Intensive Applications_, O'Reilly, 2017.
+- [[[kleppmann,Kleppmann+2026]]] M. Kleppmann, C. Riccomini, _Designing Data-Intensive Applications_, 2nd ed., O'Reilly, 2026.
 - [[[kruchten95, Kruchten 1995]]] P. Kruchten, "Architectural Blueprints—The ‘4+1’ View Model of Software Architecture," _IEEE Software_, vol. 12, no. 6, pp. 42–50, Nov. 1995.
 - [[[kruchten, Kruchten 2004]]] P. Kruchten, _The Rational Unified Process: An Introduction_, 3rd ed., Addison-Wesley Professional, 2004.
 
@@ -115,6 +115,8 @@
 // U
 - [[[uml,UML]]] "The UML reading room," collection of UML resources. [Online]. Available: <https://www.omg.org/technology/readingroom/UML.htm>. See also <https://www.uml-diagrams.org/>.
 
+// W
+- [[[wlaschin,Wlaschin 2018]]] S. Wlaschin, _Domain Modeling Made Functional_, Pragmatic Bookshelf, 2018.
 
 // Y
 - [[[yorgey,Yorgey 2012]]] B. A. Yorgey, "Monoids: Theme and Variations," in _Proc. 2012 Haskell Symposium_, Sep. 2012, doi: <https://doi.org/10.1145/2364506.2364520>

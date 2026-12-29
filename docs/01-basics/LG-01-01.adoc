@@ -7,7 +7,7 @@ Softwarearchitekt:innen kennen und verstehen die Gemeinsamkeiten vieler Definiti
 * {glossary_url}building-block[Komponenten/Bausteine] mit Schnittstellen und Beziehungen
 * Bausteine als allgemeiner Begriff, Komponenten als eine spezielle Ausprägung davon
 * Strukturen, {glossary_url}cross-cutting-concern[Querschnittsthemen], Prinzipien
-* Architekturentscheidungen und ihre Auswirkungen auf das gesamte System und seinen Lebenszyklus
+* {glossary_url}architectural-decision[Architekturentscheidungen] und ihre Auswirkungen auf das gesamte System und seinen Lebenszyklus
 
 // end::DE[]
 
@@ -20,7 +20,7 @@ Software architects know and understand the commonalities of many definitions of
 * {glossary_url}building-block[components/building blocks] with interfaces and relationships
 * building blocks as a general term, components as a special form thereof
 * structures, {glossary_url}cross-cutting-concern[cross-cutting concerns], principles
-* architecture decisions and their consequences on the entire systems and its lifecycle
+* {glossary_url}architectural-decision[architecture decisions] and their consequences on the entire systems and its lifecycle
 
 // end::EN[]
 

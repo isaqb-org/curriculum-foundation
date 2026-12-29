@@ -6,14 +6,14 @@
 Softwarearchitekt:innen können:
 
 * Softwarearchitekturen auf Basis bekannter funktionaler und Qualitätsanforderungen für nicht sicherheits- oder unternehmenskritische Softwaresysteme entwerfen und angemessen kommunizieren und dokumentieren
-* Strukturentscheidungen hinsichtlich Systemzerlegung und Bausteinstruktur treffen, dabei Abhängigkeiten zwischen Bausteinen festlegen (siehe <<LG-03-06>>)
-* gegenseitige Abhängigkeiten und Abwägungen bezüglich {glossary_url}architectural-decision[Architekturentscheidungen] erkennen und begründen
+* Strukturentscheidungen hinsichtlich {glossary_url}decomposition[Systemzerlegung] und Bausteinstruktur treffen, dabei {glossary_url}dependency[Abhängigkeiten] zwischen Bausteinen festlegen (siehe <<LG-03-06>>)
+* gegenseitige Abhängigkeiten und {glossary_url}tradeoff[Abwägungen] bezüglich {glossary_url}architectural-decision[Architekturentscheidungen] erkennen und begründen
 * Begriffe {glossary_url}blackbox[Blackbox] und {glossary_url}whitebox[Whitebox] erklären und zielgerichtet anwenden
 * schrittweise Verfeinerung und Spezifikation von Bausteinen durchführen
-* Architektursichten entwerfen, insbesondere Baustein-, Laufzeit- und Verteilungssicht (siehe <<LG-04-05>>)
+* {glossary_url}architecture-view[Architektursichten] entwerfen, insbesondere {glossary_url}building-block-view[Baustein-], {glossary_url}runtime-view[Laufzeit-] und {glossary_url}deployment-view[Verteilungssicht] (siehe <<LG-04-05>>)
 * die aus Entscheidungen resultierenden Konsequenzen auf den Quellcode erklären
 * domänenspezifische und technische Bestandteile in Architekturen trennen und diese Trennung begründen
-* Risiken von Architekturentscheidungen identifizieren.
+* {glossary_url}risk[Risiken] von Architekturentscheidungen identifizieren.
 
 // end::DE[]
 
@@ -24,14 +24,14 @@ Softwarearchitekt:innen können:
 Software architects are able to:
 
 * design and appropriately communicate and document software architectures based upon known functional and quality requirements for software systems that are neither safety- nor business-critical
-* make structural decisions regarding system decomposition and building-block structure, thereby defining dependencies between building blocks (see <<LG-03-06>>)
-* recognize and justify interdependencies and trade-offs between {glossary_url}architectural-decision[architecture decisions];
+* make structural decisions regarding system {glossary_url}decomposition[decomposition] and building-block structure, thereby defining {glossary_url}dependency[dependencies] between building blocks (see <<LG-03-06>>)
+* recognize and justify interdependencies and {glossary_url}tradeoff[trade-offs] between {glossary_url}architectural-decision[architecture decisions];
 * explain the terms {glossary_url}blackbox[black box] and {glossary_url}whitebox[white box] and apply them purposefully
 * apply stepwise refinement and specification of building blocks
-* design architecture views, especially building-block view, runtime view and deployment view (see <<LG-04-05>>)
+* design {glossary_url}architecture-view[architecture views], especially {glossary_url}building-block-view[building-block view], {glossary_url}runtime-view[runtime view] and {glossary_url}deployment-view[deployment view] (see <<LG-04-05>>)
 * explain the consequences of decisions on the corresponding source code
 * separate technical and domain-related elements of architectures and justify these decisions
-* identify risks related to architecture decisions.
+* identify {glossary_url}risk[risks] related to architecture decisions.
 
 // end::EN[]
 

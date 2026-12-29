@@ -1,0 +1,14 @@
+// structure file for curriculum section 5: Data Architecture
+// (c) iSAQB e.V. (https://isaqb.org)
+// ====================================================
+
+include::./01-data-duration-terms.adoc[{include_configuration}]
+
+=== {learning-goals}
+
+include::./LG-05-01.adoc[{include_configuration}]
+
+include::./LG-05-02.adoc[{include_configuration}]
+
+include::./LG-05-03.adoc[{include_configuration}]
+

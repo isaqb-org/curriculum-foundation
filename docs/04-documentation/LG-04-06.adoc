@@ -3,7 +3,7 @@
 [[LG-04-06]]
 ==== LZ 04-06: Schnittstellen dokumentieren (R1)
 
-Softwarearchitekt:innen können sowohl interne als auch externe Schnittstellen dokumentieren.
+Softwarearchitekt:innen können sowohl interne als auch externe {glossary_url}interface[Schnittstellen] dokumentieren.
 
 Siehe auch <<LG-03-07>>.
 
@@ -13,7 +13,7 @@ Siehe auch <<LG-03-07>>.
 [[LG-04-06]]
 ==== LG 04-06: Document Interfaces (R1)
 
-Software architects are able to document and specify both internal and external interfaces.
+Software architects are able to document and specify both internal and external {glossary_url}interface[interfaces].
 
 See also <<LG-03-07>>.
 // end::EN[]

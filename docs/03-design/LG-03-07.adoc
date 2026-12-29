@@ -4,7 +4,7 @@
 [[LG-03-07]]
 ==== LZ 03-07: Schnittstellen entwerfen und spezifizieren (R1-R3)
 
-Softwarearchitekt:innen kennen die kritische Bedeutung von Schnittstellen für die Interaktion zwischen Architekturbausteinen oder zwischen dem System und externen Elementen. 
+Softwarearchitekt:innen kennen die kritische Bedeutung von {glossary_url}interface[Schnittstellen] für die Interaktion zwischen Architekturbausteinen oder zwischen dem System und externen Elementen. 
 Sie können solche Schnittstellen entwerfen und spezifizieren.
 
 Sie kennen:
@@ -27,7 +27,7 @@ Sie kennen:
 ** binär (nur maschinenlesbar) oder textuell (auch menschenlesbar)
 ** zustandslos oder zustandsbehaftet
 ** Punkt-zu-Punkt oder Multipunkt (broadcast oder multicast)
-** Funktionsaufruf (etwa: Remote Procedure Call) oder Nachrichtenaustausch
+** Funktionsaufruf (etwa: {glossary_url}remote-procedure-call[Remote Procedure Call]) oder Nachrichtenaustausch
 ** Batch, Request/Response oder Streaming
 
 Siehe auch <<LG-04-06>>.
@@ -37,7 +37,7 @@ Siehe auch <<LG-04-06>>.
 [[LG-03-07]]
 ==== LG 03-07: Design and Define Interfaces (R1-R3)
 
-Software architects know the critical importance of interfaces for the interaction between architectural building blocks or between the system and external elements. 
+Software architects know the critical importance of {glossary_url}interface[interfaces] for the interaction between architectural building blocks or between the system and external elements. 
 They can design and specify such interfaces.
 
 They know:
@@ -60,7 +60,7 @@ They know:
 ** binary (only machine-readable) or textual (also human-readable)
 ** stateless or stateful
 ** point-to-point or multipoint (broadcast or multicast)
-** Function call (e.g. remote procedure call) or message exchange
+** Function call (e.g. {glossary_url}remote-procedure-call[remote procedure call]) or message exchange
 ** Batch, request/response or streaming
 
 See also <<LG-04-06>>.

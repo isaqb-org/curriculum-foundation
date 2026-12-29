@@ -3,10 +3,10 @@
 [[LG-03-06]]
 ==== LZ 03-06: Abhängigkeiten von Bausteinen managen (R1)
 
-Softwarearchitekt:innen verstehen Abhängigkeiten und Kopplung zwischen Bausteinen und können diese gezielt einsetzen.
+Softwarearchitekt:innen verstehen {glossary_url}dependency[Abhängigkeiten] und {glossary_url}coupling[Kopplung] zwischen Bausteinen und können diese gezielt einsetzen.
 Sie:
 
-* kennen und verstehen unterschiedliche Arten der Kopplung von Bausteinen (beispielsweise  Kopplung über Benutzung/Delegation, Nachrichten/Ereignisse, Komposition, Erzeugung, Vererbung, zeitliche Kopplung, Kopplung über Daten, Datentypen oder Hardware)
+* kennen und verstehen unterschiedliche Arten der Kopplung von Bausteinen (beispielsweise  Kopplung über Benutzung/Delegation, Nachrichten/Ereignisse, Komposition, Erzeugung, Vererbung, {glossary_url}temporal-coupling[zeitliche Kopplung], Kopplung über Daten, Datentypen oder Hardware)
 * verstehen, wie Abhängigkeiten die Kopplung vergrößern
 * können mindestens die folgenden Arten von Kopplung unterscheiden:
 ** {glossary_url}static-coupling[statische] und {glossary_url}dynamic-coupling[dynamische] Kopplung
@@ -21,9 +21,9 @@ Sie:
 [[LG-03-06]]
 ==== LG 03-06: Manage Dependencies between Building Blocks (R1)
 
-Software architects understand dependencies and coupling between building blocks and can use them in a targeted manner. They:
+Software architects understand {glossary_url}dependency[dependencies] and {glossary_url}coupling[coupling] between building blocks and can use them in a targeted manner. They:
 
-* know and understand different types of dependencies of building blocks (e.g. coupling via use/delegation, messaging/events, composition, creation, inheritance, temporal coupling, coupling via data, data types or hardware)
+* know and understand different types of dependencies of building blocks (e.g. coupling via use/delegation, messaging/events, composition, creation, inheritance, {glossary_url}temporal-coupling[temporal coupling], coupling via data, data types or hardware)
 * understand how dependencies increase coupling
 * can differentiate between at least the following categories of coupling:
 ** {glossary_url}static-coupling[static] and {glossary_url}dynamic-coupling[dynamic] coupling

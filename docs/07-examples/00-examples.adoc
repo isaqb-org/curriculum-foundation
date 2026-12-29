@@ -1,4 +1,4 @@
-// header file for curriculum section 5:
+// header file for curriculum section 7:
 // Examples
 // (c) iSAQB e.V. (https://isaqb.org)
 // ====================================================
@@ -7,6 +7,6 @@ include::./01-examples-duration-terms.adoc[{include_configuration}]
 
 === {learning-goals}
 
-include::./LG-06-01.adoc[{include_configuration}]
+include::./LG-07-01.adoc[{include_configuration}]
 
-include::./LG-06-02.adoc[{include_configuration}]
+include::./LG-07-02.adoc[{include_configuration}]
