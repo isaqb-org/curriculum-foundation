@@ -6,11 +6,14 @@ include::config/setup.adoc[]
 
 The international Software Architecture Qualification Board (link:https://isaqb.org[iSAQB]) defines curricula on several levels for software architects. You can find download links in the following sections.
 
-The **Foundation Level** curriculum is currently maintained and published in both English (EN) and German (DE). Maintainers from the Foundation-Level-Working-Group and voluntary reviewers collaborate on https://github.com/isaqb-org[GitHub] to improve the curriculum.
+The **Foundation Level** curriculum is maintained in English (EN) and German (DE). Maintainers from the Foundation-Level-Working-Group and voluntary reviewers collaborate on https://github.com/isaqb-org[GitHub] to improve the curriculum.
+
+The German and English versions are authoritative.
 
 == Available Versions
-=== Version 2025.1 (released March 27, 2025 | valid from April 1st, 2025)
+=== Version 2027.1 (valid from April 1st, 2027)
 
+[cols="2,1,1",options="header"]
 |===
 | Version | HTML | PDF
 
@@ -22,41 +25,59 @@ The **Foundation Level** curriculum is currently maintained and published in bot
 | link:{curriculumFileName}-en.html[HTML]
 | link:{curriculumFileName}-en.pdf[PDF]
 
-| Spanish
-| not available
-| link:{curriculumFileName}-es.pdf[PDF]
-
-| Italian
-| not available
-| link:{curriculumFileName}-it.pdf[PDF]
-
-| Portuguese
-| not available
-| link:{curriculumFileName}-pt.pdf[PDF]
-
 |===
 
+link:changes-2025-2027.html[What changed from 2025.1 to 2027.1]: compare all learning goals, old and new (interactive, DE and EN).
 
-=== Version 2023.1 (released March 1st, 2023)
-**ATTENTION: This version of the curriculum is only valid up to and including March 31st, 2025.**
+=== Version 2025.1 (valid until March 31st, 2027)
 
+[cols="2,2",options="header"]
 |===
 | Version | PDF
 
 | German
-| https://github.com/isaqb-org/curriculum-foundation/releases/download/2023.1-rev3/curriculum-foundation-de.pdf[Download]
+| https://github.com/isaqb-org/curriculum-foundation/releases/download/2025.1-rev4/curriculum-foundation-de.pdf[PDF]
 
 | English
-| https://github.com/isaqb-org/curriculum-foundation/releases/download/2023.1-rev3/foundation-curriculum-en.pdf[Download]
+| https://github.com/isaqb-org/curriculum-foundation/releases/download/2025.1-rev4/curriculum-foundation-en.pdf[PDF]
+
+|===
+
+==== Translations of Version 2025.1
+
+There are no translations of version 2027.1 yet. In case of doubt, the German and English versions take precedence. See link:translations.html[On Our Translations].
+
+[cols="3,4,1,3",options="header"]
+|===
+| Language | Translated by | PDF | Vocabulary
 
 | Spanish
-| https://github.com/isaqb-org/curriculum-foundation/releases/download/2023.1-rev3/foundation-curriculum-es.pdf[Download]
+| human translators
+| https://github.com/isaqb-org/curriculum-foundation/releases/download/2025.1-rev4/curriculum-foundation-es.pdf[PDF]
+.2+| link:vocabulary-es.html[English-Spanish]
+
+| Spanish
+| AI-supported (DeepL), not yet reviewed
+| https://github.com/isaqb-org/curriculum-foundation/releases/download/2025.1-rev4/curriculum-foundation-es-ai.pdf[PDF]
 
 | Italian
-| https://github.com/isaqb-org/curriculum-foundation/releases/download/2023.1-rev3/foundation-curriculum-it.pdf[Download]
+| human translators
+| https://github.com/isaqb-org/curriculum-foundation/releases/download/2025.1-rev4/curriculum-foundation-it.pdf[PDF]
+.2+| link:vocabulary-it.html[English-Italian]
 
-| Portuguese
-| https://github.com/isaqb-org/curriculum-foundation/releases/download/2023.1-rev3/foundation-curriculum-pt.pdf[Download]
+| Italian
+| AI-supported (DeepL), not yet reviewed
+| https://github.com/isaqb-org/curriculum-foundation/releases/download/2025.1-rev4/curriculum-foundation-it-ai.pdf[PDF]
+
+| Portuguese (Brazil)
+| AI-supported (DeepL), not yet reviewed
+| https://github.com/isaqb-org/curriculum-foundation/releases/download/2025.1-rev4/curriculum-foundation-pt.pdf[PDF]
+| link:vocabulary-pt.html[English-Portuguese]
+
+| Chinese (simplified)
+| AI-supported (DeepL), not yet reviewed
+| https://github.com/isaqb-org/curriculum-foundation/releases/download/2025.1-rev4/curriculum-foundation-zh.pdf[PDF]
+| link:vocabulary-zh.html[English-Chinese]
 
 |===
 
