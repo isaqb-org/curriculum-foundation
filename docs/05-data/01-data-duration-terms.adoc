@@ -9,8 +9,9 @@
 
 === Zielsetzung
 
-Ziel dieses Abschnitts ist es, die Teilnehmenden zu befähigen, die Datenarchitektur eines Softwaresystems zu entwerfen.
-Dazu gehören die konzeptuelle Datenmodellierung, die Auswahl geeigneter Speichermodelle und Datenbanksysteme sowie die Gestaltung von Datenzugriff, Datenaustausch und Datenevolution.
+Dieser Abschnitt führt in die Grundlagen der Datenarchitektur ein.
+Die Teilnehmenden üben die grundlegenden Elemente der konzeptuellen Datenmodellierung und erhalten einen Überblick über Speichermodelle, Datenzugriff, Datenaustausch und Datenevolution.
+Der Entwurf der vollständigen Datenarchitektur eines Systems geht über den Rahmen dieses Abschnitts hinaus.
 
 
 === Wesentliche Begriffe
@@ -40,8 +41,9 @@ Datenmigration
 
 
 === Purpose
-The purpose of this section is to enable participants to design the data architecture of a software system.
-This includes conceptual data modeling, selecting appropriate storage models and database systems, as well as designing data access, data exchange, and data evolution.
+This section introduces participants to the fundamentals of data architecture.
+They practice the basic elements of conceptual data modeling and get an overview of storage models, data access, data exchange, and data evolution.
+Designing the complete data architecture of a system is beyond the scope of this section.
 
 === Relevant Terms
 {glossary_url}data-architecture[Data architecture];
