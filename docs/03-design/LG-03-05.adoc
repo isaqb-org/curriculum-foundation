@@ -6,7 +6,7 @@
 Softwarearchitekt:innen verstehen die Notwendigkeit von Iterationen, insbesondere bei unter Unsicherheit getroffenen Entscheidungen.
 Sie
   
-* können den Einfluss von iterativem Vorgehen auf Architekturentscheidungen erläutern (hinsichtlich Risiken und Prognostizierbarkeit)  (R1)
+* können den Einfluss von {glossary_url}iterative-development[iterativem Vorgehen] auf {glossary_url}architectural-decision[Architekturentscheidungen] erläutern (hinsichtlich {glossary_url}risk[Risiken] und Prognostizierbarkeit)  (R1)
 * können iterativ arbeiten und entscheiden (R1)
 * verstehen die Notwendigkeit von Rückmeldungen zu Architekturentscheidungen (R1)
 * können von anderen Stakeholdern systematisch Rückmeldung einholen. (R2)
@@ -19,7 +19,7 @@ Sie
 
 Software architects understand the necessity of iterations, especially when decisions are made in the face of uncertainties. They
 
-* are able to explain the influence of iterative approaches on architectural decisions (with regard to risks and predictability). (R1)
+* are able to explain the influence of {glossary_url}iterative-development[iterative approaches] on {glossary_url}architectural-decision[architectural decisions] (with regard to {glossary_url}risk[risks] and predictability). (R1)
 * can work and make decisions iteratively. (R1)
 * understand the necessity for feedback on architecture decisions. (R1)
 * can systematically obtain feedback from other stakeholders. (R2)

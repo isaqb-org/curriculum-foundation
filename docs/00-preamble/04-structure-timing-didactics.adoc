@@ -6,31 +6,33 @@ Die Dauer einer Schulung sollte mindestens 3 Tage betragen, kann aber durchaus l
 Anbieter können sich durch Dauer, Didaktik, Art und Aufbau der Übungen sowie der detaillierten Kursgliederung voneinander unterscheiden.
 Insbesondere die Art (fachliche und technische Domänen) der Beispiele und Übungen können die jeweiligen Schulungsanbieter individuell festlegen.
 
-[cols="<,>", options="header,footer"]
+Die folgende Tabelle zeigt die empfohlenen Zeiten in Minuten.
+
+[cols="7,>2,>2,>2", options="header,footer"]
 |===
 
-| Inhalt | Empfohlene Dauer (min)
+| Abschnitt | Lehrzeit | Übungszeit | Gesamt
 
-| 1. Grundlagen | 105
+| 1. Grundlagen | 75 | 15 | 90
 
-| 2. Anforderungen und Randbedingungen | 180
+| 2. Anforderungen und Randbedingungen | 90 | 90 | 180
 
-| 3. Entwurf und Entwicklung | 300
+| 3. Entwurf und Entwicklung | 210 | 150 | 360
 
-| 4. Beschreibung und Kommunikation | 240
+| 4. Beschreibung und Kommunikation | 150 | 90 | 240
 
-| 5. Datenarchitektur | 60
+| 5. Datenarchitektur | 60 | 30 | 90
 
-| 6. Einsatz und Risiken von Künstlicher Intelligenz | 60
+| 6. Einsatz und Risiken von Künstlicher Intelligenz | 45 | 15 | 60
 
-| 7. Beispiele | 90
+| 7. Beispiele | 60 | 0 | 60
 
-| Summe | 1035
+| Summe | 690 | 390 | 1080
 
 |===
 
-Die Summe der empfohlenen Zeiten (1035 Minuten bzw. 17,25 Stunden) entspricht nahezu der Netto-Lehrzeit einer dreitägigen Schulung (3 Tage à 4 × 90 Minuten = 1080 Minuten).
-Pausen, über Curriculum-Inhalte hinausgehende Diskussionen und Pufferzeiten sind darin nicht enthalten und müssen von Schulungsanbietern zusätzlich eingeplant werden.
+Die empfohlenen 1080 Minuten (18 Stunden) entsprechen drei Schulungstagen mit jeweils vier Einheiten à 90 Minuten.
+Pausen, über die Inhalte des Lehrplans hinausgehende Diskussionen und Pufferzeiten müssen Schulungsanbieter zusätzlich einplanen.
 
 // end::DE[]
 
@@ -42,31 +44,33 @@ The duration of a training course should be at least three days, but may as well
 Providers may vary in their approach to duration, teaching methods, the type and structure of exercises as well as the detailed course outline.
 The types (domains and technologies) of examples and exercises can be determined individually by training providers.
 
+The following table shows the recommended times in minutes.
 
-[cols="<,>", options="header,footer"]
+[cols="7,>2,>2,>2", options="header,footer"]
 |===
 
-| Content | Recommended Duration (min)
+| Section | Teaching | Exercises | Total
 
-| 1. Basic Concepts of Software Architecture | 105
+| 1. Basic Concepts of Software Architecture | 75 | 15 | 90
 
-| 2. Requirements and Constraints | 180
+| 2. Requirements and Constraints | 90 | 90 | 180
 
-| 3. Design and Development | 300
+| 3. Design and Development | 210 | 150 | 360
 
-| 4. Specification and Communication | 240
+| 4. Specification and Communication | 150 | 90 | 240
 
-| 5. Data Architecture | 60
+| 5. Data Architecture | 60 | 30 | 90
 
-| 6. Use and Risks of Artificial Intelligence | 60
+| 6. Use and Risks of Artificial Intelligence | 45 | 15 | 60
 
-| 7. Examples | 90
+| 7. Examples | 60 | 0 | 60
 
-| Total | 1035
+| Total | 690 | 390 | 1080
 
 |===
 
-The sum of recommended durations (1035 minutes, or 17.25 hours) almost equals the net teaching time of a three-day course (3 days of 4 × 90-minute sessions = 1080 minutes). Breaks, discussions beyond the scope of the curriculum, and buffer time are not included and must be planned for separately by training providers.
+The recommended 1080 minutes (18 hours) correspond to three training days with four 90-minute sessions per day.
+Training providers must allow additional time for breaks, discussions beyond the scope of the curriculum, and scheduling buffers.
 
 // end::EN[]
 

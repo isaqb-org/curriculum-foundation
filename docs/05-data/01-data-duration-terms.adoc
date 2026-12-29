@@ -3,7 +3,7 @@
 == Datenarchitektur
 
 |===
-| Dauer: 45 Min. | Übungszeit: 15 Min.
+| Lehrzeit: 60 Min. | Übungszeit: 30 Min.
 |===
 
 
@@ -27,8 +27,8 @@ Der Entwurf der vollständigen Datenarchitektur eines Systems geht über den Rah
 {glossary_url}object-relational-mapper[Objekt-relationaler Mapper];
 {glossary_url}impedance-mismatch[Impedance Mismatch];
 {glossary_url}schema[Schema];
-Schema-Evolution;
-Datenmigration
+{glossary_url}schema-evolution[Schema-Evolution];
+{glossary_url}data-migration[Datenmigration]
 
 // end::DE[]
 
@@ -36,7 +36,7 @@ Datenmigration
 == Data Architecture
 
 |===
-| Duration: 45 min. | Exercises: 15 min.
+| Teaching time: 60 min. | Exercise time: 30 min.
 |===
 
 
@@ -58,8 +58,8 @@ Designing the complete data architecture of a system is beyond the scope of this
 {glossary_url}object-relational-mapper[object-relational mapper];
 {glossary_url}impedance-mismatch[impedance mismatch];
 {glossary_url}schema[schema];
-schema evolution;
-data migration
+{glossary_url}schema-evolution[schema evolution];
+{glossary_url}data-migration[data migration]
 
 // end::EN[]
 

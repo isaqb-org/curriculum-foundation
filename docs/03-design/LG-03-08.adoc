@@ -20,12 +20,12 @@ Softwarearchitekt:innen können einige der folgenden Muster erklären, ihre Rele
 * {glossary_url}template-method[Template Method] und {glossary_url}strategy[Strategy]
 * {glossary_url}visitor[Visitor]
 
-Softwarearchitekt:innen kennen wesentliche Quellen für Muster, beispielsweise <<gof,GOF>> die POSA-Literatur (z.{nbsp}B. <<buschmanna>>) und PoEAA (<<fowler>>) (für Informationssysteme). (R3)
+Softwarearchitekt:innen kennen wesentliche Quellen für Muster, beispielsweise <<gof,GOF>> die {glossary_url}posa[POSA]-Literatur (z.{nbsp}B. <<buschmanna>>) und PoEAA (<<fowler>>) (für Informationssysteme). (R3)
 
 
 Sie wissen:
 
-* dass Muster ein Weg sind, bestimmte Qualitäten für gegebene Probleme und Anforderungen innerhalb gegebener Kontexte zu erreichen.
+* dass {glossary_url}pattern[Muster] ein Weg sind, bestimmte Qualitäten für gegebene Probleme und Anforderungen innerhalb gegebener Kontexte zu erreichen.
 * die Vor- und Nachteile von Mustern.
 * wie sie entscheiden, welche Muster in der Architektur eingesetzt werden.
 * zusätzliche Quellen für Muster, die sich auf ihre spezifische technische oder Anwendungsdomäne beziehen.
@@ -55,11 +55,11 @@ explain their relevance for concrete systems, and provide examples. (R3)
 * {glossary_url}template-method[Template Method] and {glossary_url}strategy[Strategy]
 * {glossary_url}visitor[Visitor]
 
-Software architects know essential sources for patterns, such as <<gof,GOF>>, POSA (e.g. <<buschmanna>>) and PoEAA (<<fowler>>) (for information systems). (R3)
+Software architects know essential sources for patterns, such as <<gof,GOF>>, {glossary_url}posa[POSA] (e.g. <<buschmanna>>) and PoEAA (<<fowler>>) (for information systems). (R3)
 
 They know:
 
-* that patterns are a way of achieving certain qualities for given problems and requirements within given contexts.
+* that {glossary_url}pattern[patterns] are a way of achieving certain qualities for given problems and requirements within given contexts.
 * the advantages and disadvantages of patterns.
 * how to decide which patterns to use in the architecture.
 * additional sources of patterns that relate to their specific technical or application domain.

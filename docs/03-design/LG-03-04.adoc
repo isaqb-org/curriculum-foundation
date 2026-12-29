@@ -3,7 +3,7 @@
 [[LG-03-04]]
 ==== LZ 03-04: Entwurfsprinzipien erläutern und anwenden (R1-R3)
 
-Softwarearchitekt:innen sind in der Lage zu erklären, was Entwurfsprinzipien sind.
+Softwarearchitekt:innen sind in der Lage zu erklären, was {glossary_url}design-principle[Entwurfsprinzipien] sind.
 Sie können deren grundlegende Ziele und deren Anwendung im Hinblick auf Softwarearchitektur skizzieren. (R2)
 
 Softwarearchitekt:innen sind in der Lage:
@@ -15,30 +15,30 @@ Softwarearchitekt:innen sind in der Lage:
 * Quellcode und Architektur zu analysieren, um zu beurteilen, ob diese Entwurfsprinzipien angewendet wurden oder angewendet werden sollten
 
 
-**Abstraktion** (R2)
+**link:{glossary_url}abstraction[Abstraktion]** (R2)
 
 * im Sinne eines Vorgehens zur Erarbeitung zweckmäßiger Generalisierungen
 * als eine Entwurfstechnik, bei dem die Bausteine von Abstraktionen und nicht von Implementierungen abhängen
 * Schnittstellen als Abstraktionen
 
 
-**Modularisierung** (R1)
+**link:{glossary_url}modular-programming[Modularisierung]** (R1)
 
 * Geheimnisprinzip ({glossary_url}information-hiding[Information Hiding]) und {glossary_url}encapsulation[Kapselung]
 * Trennung von Belangen ({glossary_url}separation-of-concern[Separation of Concerns] - SoC)
-* Lose, aber funktionell ausreichende Kopplung von Bausteinen, siehe <<LG-03-06>>
+* Lose, aber funktionell ausreichende {glossary_url}coupling[Kopplung] von Bausteinen, siehe <<LG-03-06>>
 * Hohe {glossary_url}cohesion[Kohäsion]
 * {glossary_url}open-close-principle[Offen/geschlossen-Prinzip]
 * {glossary_url}dependency-inversion[Dependency-Inversion-Prinzip] - Umkehrung von Abhängigkeiten durch Schnittstellen oder ähnliche Abstraktionen
 
-**Konzeptionelle Integrität** (R2-R3)
+**link:{glossary_url}conceptual-integrity[Konzeptionelle Integrität]** (R2-R3)
 
 * bedeutet Einheitlichkeit (Homogenität, Konsistenz) von Lösungen für ähnliche Probleme zu erreichen (R2)
 * als ein Mittel, um das Prinzip der geringsten Überraschung zu erreichen (_principle of least surprise_ oder _principle of least astonishment_ (POLA)) (R3)
 
-**Reduktion von Komplexität** (R2-R3)
+**Reduktion von {glossary_url}complexity[Komplexität]** (R2-R3)
 
-* als Motiv der Prinzipien KISS, YAGNI und CUPID <<north-cupid>> (R3)
+* als Motiv der Prinzipien {glossary_url}kiss-principle[KISS], {glossary_url}yagni-principle[YAGNI] und CUPID <<north-cupid>> (R3)
 * DRY (Don't Repeat Yourself) als eine Möglichkeit, Wiederholungen zu vermeiden  (R2)
 
 // end::DE[]
@@ -48,7 +48,7 @@ Softwarearchitekt:innen sind in der Lage:
 [[LG-03-04]]
 ==== LG 03-04: Explain and Use Design Principles (R1-R3)
 
-Software architects are able to explain what design principles are.
+Software architects are able to explain what {glossary_url}design-principle[design principles] are.
 They can outline their general objectives and their application with regard to software architecture. (R2)
 
 Software architects are able to:
@@ -59,29 +59,29 @@ Software architects are able to:
 * explain the impact of design principles on the implementation
 * analyze source code and architecture designs to evaluate whether these design principles have been applied or should be applied
 
-**Abstraction** (R2)
+**link:{glossary_url}abstraction[Abstraction]** (R2)
 
 * in the sense of a means for deriving useful generalizations
 * as a design technique, where building blocks are dependent on the abstractions rather than depending on implementations
 * interfaces as abstractions
 
-**Modularization** (R1)
+**link:{glossary_url}modular-programming[Modularization]** (R1)
 
 * {glossary_url}information-hiding[information hiding] and {glossary_url}encapsulation[encapsulation]
 * {glossary_url}separation-of-concern[separation of concerns] - SoC
-* loose, but functionally sufficient, coupling (R1) of building blocks, see <<LG-03-06>>
+* loose, but functionally sufficient, {glossary_url}coupling[coupling] (R1) of building blocks, see <<LG-03-06>>
 * high {glossary_url}cohesion[cohesion]
 * {glossary_url}open-close-principle[Open/closed principle]
 * {glossary_url}dependency-inversion[Dependency inversion principle] by means of interfaces or similar abstractions
 
-**Conceptual integrity** (R2-R3)
+**link:{glossary_url}conceptual-integrity[Conceptual integrity]** (R2-R3)
 
 * meaning uniformity (homogeneity, consistency) of solutions for similar problems (R2)
 * as a means to achieve the principle of least surprise (aka  _principle of least astonishment_, POLA) (R3)
 
-**Complexity reduction** (R2-R3)
+**link:{glossary_url}complexity[Complexity] reduction** (R2-R3)
 
-* as the driving factor behind KISS, YAGNI, and CUPID <<north-cupid>> (R3)
+* as the driving factor behind {glossary_url}kiss-principle[KISS], {glossary_url}yagni-principle[YAGNI], and CUPID <<north-cupid>> (R3)
 * DRY (Don't Repeat Yourself) as one option to avoid repetitions (R2)
 
 // end::EN[]

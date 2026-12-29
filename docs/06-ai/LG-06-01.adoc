@@ -5,7 +5,7 @@
 
 Softwarearchitekt:innen:
 
-* können anhand benannter Kriterien entscheiden, ob und wie KI für eine gegebene Aufgabe eingesetzt wird, und dies als Architekturentscheidung begründen (R2)
+* können anhand benannter Kriterien entscheiden, ob und wie KI für eine gegebene Aufgabe eingesetzt wird, und dies als {glossary_url}architectural-decision[Architekturentscheidung] begründen (R2)
 * können erklären, warum beim Delegieren von Aufgaben an KI-Agenten die Konsequenzen impliziter Annahmen verstärkt werden: Agenten können auf mehrdeutige, unvollständige oder widersprüchliche Anweisungen auf eine Art reagieren, wie es Menschen nicht tun würden (R1)
 
 // end::DE[]
@@ -16,7 +16,7 @@ Softwarearchitekt:innen:
 
 Software architects:
 
-* can decide, based on stated criteria, whether and how to use AI for a given task, and justify this as an architectural decision (R2)
+* can decide, based on stated criteria, whether and how to use AI for a given task, and justify this as an {glossary_url}architectural-decision[architectural decision] (R2)
 * can explain why delegating tasks to AI agents amplifies the consequences of implicit assumptions: agents may act on ambiguous, incomplete, or contradictory instructions in ways a human would not (R1)
 
 // end::EN[]

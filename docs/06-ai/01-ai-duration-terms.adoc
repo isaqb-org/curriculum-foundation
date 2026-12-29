@@ -3,7 +3,7 @@
 == Einsatz und Risiken von Künstlicher Intelligenz
 
 |===
-| Dauer: 60 Min. | Übungszeit: 0 Min.
+| Lehrzeit: 45 Min. | Übungszeit: 15 Min.
 |===
 
 === Zielsetzung
@@ -15,7 +15,7 @@ Die Architektur von KI-basierten System wird vom Advanced-Level-Modul SWARC4AI <
 
 ===	Wesentliche Begriffe
 
-LLM, KI-Agent (z. B. Coding-Agent), KI-generierter Output
+{glossary_url}llm[LLM], {glossary_url}ai-agent[KI-Agent] (z. B. Coding-Agent), KI-generierter Output
 
 // end::DE[]
 
@@ -23,7 +23,7 @@ LLM, KI-Agent (z. B. Coding-Agent), KI-generierter Output
 == Use and Risks of Artificial Intelligence
 
 |===
-| Duration: 60 min. | Exercises: 0 min.
+| Teaching time: 45 min. | Exercise time: 15 min.
 |===
 
 === Purpose
@@ -35,7 +35,7 @@ The architecture of AI-based systems is covered by Advanced Level module SWARC4A
 
 === Relevant Terms
 
-LLM, AI agent (e.g. coding agent), AI-generated output
+{glossary_url}llm[LLM], {glossary_url}ai-agent[AI agent] (e.g. coding agent), AI-generated output
 
 // end::EN[]
 
