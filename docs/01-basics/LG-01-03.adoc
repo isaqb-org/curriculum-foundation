@@ -6,9 +6,9 @@
 
 Softwarearchitekt:innen kennen
 
-* den Zusammenhang zwischen Architekturentscheidungen und der zukünftigen Anpassbarkeit und Wartbarkeit des Systems
+* den Zusammenhang zwischen {glossary_url}architectural-decision[Architekturentscheidungen] und der zukünftigen Anpassbarkeit und Wartbarkeit des Systems
 * die Auswirkungen durch Änderungen von Anforderungen, Technologien oder Systemumgebung auf bestehende Architekturentscheidungen
-* die langfristigen Konsequenzen von Architekturentscheidungen auf verschiedene Qualitätsmerkmale des Systems
+* die langfristigen Konsequenzen von Architekturentscheidungen auf verschiedene {glossary_url}quality-characteristic[Qualitätsmerkmale] des Systems
 * die Wechselwirkungen zwischen IT-Systemen und den unterstützten Geschäfts- und Betriebsprozessen
 
 Sie wissen, wie sie die Auswirkungen von Architekturentscheidungen auf die langfristige Entwicklung eines Systems analysieren können.
@@ -20,9 +20,9 @@ Sie wissen, wie sie die Auswirkungen von Architekturentscheidungen auf die langf
 
 Software architects know:
 
-* the relationship between architectural decisions and the future adaptability and maintainability of the system
+* the relationship between {glossary_url}architectural-decision[architectural decisions] and the future adaptability and maintainability of the system
 * the impact of changes in requirements, technologies or system environment on existing architectural decisions
-* the long-term consequences of architectural decisions on various quality characteristics of the system
+* the long-term consequences of architectural decisions on various {glossary_url}quality-characteristic[quality characteristics] of the system
 * the interdependencies between IT systems and the supported business and operational processes
 
 They know how to analyze the impact of architectural decisions on the long-term evolution of a system.

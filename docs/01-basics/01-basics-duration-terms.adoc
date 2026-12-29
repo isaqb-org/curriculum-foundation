@@ -25,7 +25,7 @@ Nutzen von Softwarearchitektur;
 Softwarearchitekt:innen und deren Verantwortlichkeiten;
 Rolle;
 Aufgaben und benötigte Fähigkeiten;
-Stakeholder und deren Anliegen;
+{glossary_url}stakeholder[Stakeholder] und deren {glossary_url}concern[Anliegen];
 Anforderungen;
 {glossary_url}constraint[Randbedingungen];
 Einflussfaktoren
@@ -56,7 +56,7 @@ architecture domains; {glossary_url}structure[structure];
 benefits of software architecture;
 software architects and their responsibilities;
 tasks and required skills;
-stakeholders and their concerns;
+{glossary_url}stakeholder[stakeholders] and their {glossary_url}concern[concerns];
 requirements;
 {glossary_url}constraint[constraints];
 influencing factors

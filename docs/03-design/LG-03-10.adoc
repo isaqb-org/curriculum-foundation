@@ -7,7 +7,7 @@ Softwarearchitekt:innen können:
 
 * die Bedeutung von {glossary_url}cross-cutting-concern[Querschnittsthemen] erklären
 * solche Querschnittsthemen identifizieren
-* Querschnittskonzepte entwerfen, unter anderem Persistenz, Kommunikation, GUI, Fehlerbehandlung, Nebenläufigkeit, Energieeffizienz
+* {glossary_url}cross-cutting-concept[Querschnittskonzepte] entwerfen, unter anderem Persistenz, Kommunikation, GUI, Fehlerbehandlung, {glossary_url}concurrency[Nebenläufigkeit], Energieeffizienz
 * mögliche wechselseitige Abhängigkeiten erkennen und beurteilen.
 
 Softwarearchitekt:innen wissen, dass solche Querschnittskonzepte systemübergreifend wiederverwendbar sein können.
@@ -23,7 +23,7 @@ Software architects are able to:
 
 * explain the significance of {glossary_url}cross-cutting-concern[cross-cutting concerns]
 * identify cross-cutting concerns
-* design cross-cutting concepts, for example persistence, communication, GUI, error handling, concurrency, energy efficiency
+* design {glossary_url}cross-cutting-concept[cross-cutting concepts], for example persistence, communication, GUI, error handling, {glossary_url}concurrency[concurrency], energy efficiency
 * identify and assess potential interdependencies.
 
 Software architects know that such cross-cutting concepts may be re-used across systems.

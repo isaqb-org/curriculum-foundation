@@ -19,17 +19,17 @@ Darüber hinaus wird in diesem Abschnitt der Umgang mit Querschnittsthemen thema
 Entwurf; 
 Vorgehen beim Entwurf; 
 {glossary_url}architectural-decision[Architekturentscheidung]; 
-Sichten; 
+{glossary_url}architecture-view[Sichten]; 
 {glossary_url}interface[Schnittstellen];
-technische Konzepte und Querschnittsthemen; 
-Muster; 
+technische Konzepte und {glossary_url}cross-cutting-concern[Querschnittsthemen]; 
+{glossary_url}pattern[Muster]; 
 Mustersprachen; 
-Entwurfsprinzipien; 
-Abhängigkeiten;
-Kopplung; 
-Kohäsion; 
-Top-down- und Bottom-up-Vorgehen;
-iterativer Entwurf
+{glossary_url}design-principle[Entwurfsprinzipien]; 
+{glossary_url}dependency[Abhängigkeiten];
+{glossary_url}coupling[Kopplung]; 
+{glossary_url}cohesion[Kohäsion]; 
+{glossary_url}top-down[Top-down-] und {glossary_url}bottom-up[Bottom-up-Vorgehen];
+{glossary_url}iterative-development[iterativer Entwurf]
 
 // end::DE[]
 
@@ -48,17 +48,17 @@ They recognize the importance of design principles and solution patterns and are
 In addition, this section addresses the management of cross-cutting concerns.
 
 === Relevant Terms
-Design; design approach; {glossary_url}architectural-decision[architecture decision]; views; 
+Design; design approach; {glossary_url}architectural-decision[architecture decision]; {glossary_url}architecture-view[views]; 
 {glossary_url}interface[interfaces];  
 technical concepts and
 {glossary_url}cross-cutting-concern[cross-cutting concerns];
-patterns;
+{glossary_url}pattern[patterns];
 pattern languages; 
-design principles; 
-dependencies; 
-coupling; 
-cohesion; 
-top-down and bottom-up approaches; 
-iterative design
+{glossary_url}design-principle[design principles]; 
+{glossary_url}dependency[dependencies]; 
+{glossary_url}coupling[coupling]; 
+{glossary_url}cohesion[cohesion]; 
+{glossary_url}top-down[top-down] and {glossary_url}bottom-up[bottom-up] approaches; 
+{glossary_url}iterative-development[iterative design]
 
 // end::EN[]
