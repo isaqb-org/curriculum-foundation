@@ -23,7 +23,7 @@ Vorgehen beim Entwurf;
 {glossary_url}interface[Schnittstellen];
 technische Konzepte und {glossary_url}cross-cutting-concern[Querschnittsthemen]; 
 {glossary_url}pattern[Muster]; 
-Mustersprachen; 
+{glossary_url}pattern-language[Mustersprachen]; 
 {glossary_url}design-principle[Entwurfsprinzipien]; 
 {glossary_url}dependency[Abhängigkeiten];
 {glossary_url}coupling[Kopplung]; 
@@ -53,7 +53,7 @@ Design; design approach; {glossary_url}architectural-decision[architecture decis
 technical concepts and
 {glossary_url}cross-cutting-concern[cross-cutting concerns];
 {glossary_url}pattern[patterns];
-pattern languages; 
+{glossary_url}pattern-language[pattern languages]; 
 {glossary_url}design-principle[design principles]; 
 {glossary_url}dependency[dependencies]; 
 {glossary_url}coupling[coupling]; 

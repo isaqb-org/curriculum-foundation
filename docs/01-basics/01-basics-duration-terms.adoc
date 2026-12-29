@@ -14,7 +14,7 @@ Weiterhin können sie die wichtigsten Aufgaben und Verantwortlichkeiten von Soft
 
 === Wesentliche Begriffe
 {glossary_url}software-architecture[Softwarearchitektur];
-Architekturdomänen;
+{glossary_url}architecture-domain[Architekturdomänen];
 {glossary_url}structure[Struktur];
 {glossary_url}building-block[Bausteine];
 {glossary_url}component[Komponenten];
@@ -22,13 +22,13 @@ Architekturdomänen;
 {glossary_url}relationship[Beziehungen];
 {glossary_url}cross-cutting-concern[Querschnittsthemen];
 Nutzen von Softwarearchitektur;
-Softwarearchitekt:innen und deren Verantwortlichkeiten;
+{glossary_url}software-architect[Softwarearchitekt:innen] und deren Verantwortlichkeiten;
 Rolle;
 Aufgaben und benötigte Fähigkeiten;
 {glossary_url}stakeholder[Stakeholder] und deren {glossary_url}concern[Anliegen];
-Anforderungen;
+{glossary_url}requirement[Anforderungen];
 {glossary_url}constraint[Randbedingungen];
-Einflussfaktoren
+{glossary_url}influencing-factor[Einflussfaktoren]
 
 // end::DE[]
 
@@ -47,19 +47,19 @@ Furthermore, they will be able to name and explain the most important tasks and 
 
 === Relevant Terms
 {glossary_url}software-architecture[Software architecture];
-architecture domains; {glossary_url}structure[structure];
+{glossary_url}architecture-domain[architecture domains]; {glossary_url}structure[structure];
 {glossary_url}building-block[building blocks];
 {glossary_url}component[components];
 {glossary_url}interface[interfaces];
 {glossary_url}relationship[relationships];
 {glossary_url}cross-cutting-concern[cross-cutting concerns];
 benefits of software architecture;
-software architects and their responsibilities;
+{glossary_url}software-architect[software architects] and their responsibilities;
 tasks and required skills;
 {glossary_url}stakeholder[stakeholders] and their {glossary_url}concern[concerns];
-requirements;
+{glossary_url}requirement[requirements];
 {glossary_url}constraint[constraints];
-influencing factors
+{glossary_url}influencing-factor[influencing factors]
 
 // end::EN[]
 

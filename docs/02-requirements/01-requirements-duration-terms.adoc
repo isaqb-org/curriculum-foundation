@@ -14,7 +14,7 @@ Weiterhin erkennen sie die Bedeutung von Qualitäten eines Softwaresystems als e
 Sie können solche Anforderungen mit Hilfe von Szenarien formulieren.
 
 === Wesentliche Begriffe
-{glossary_url}quality[Qualität]; {glossary_url}quality-characteristic[Qualitätsmerkmale]; {glossary_url}iso-25010[DIN/ISO 25010]; Q42; {glossary_url}scenario[Qualitätsszenarien]; {glossary_url}tradeoff[Kompromisse/Wechselwirkungen] von Qualitätseigenschaften; Anforderungen; {glossary_url}constraint[Randbedingungen]; {glossary_url}concern[Stakeholder-Anliegen]
+{glossary_url}quality[Qualität]; {glossary_url}quality-characteristic[Qualitätsmerkmale]; {glossary_url}iso-25010[DIN/ISO 25010]; {glossary_url}q42[Q42]; {glossary_url}scenario[Qualitätsszenarien]; {glossary_url}tradeoff[Kompromisse/Wechselwirkungen] von Qualitätseigenschaften; {glossary_url}requirement[Anforderungen]; {glossary_url}constraint[Randbedingungen]; {glossary_url}concern[Stakeholder-Anliegen]
 
 
 // end::DE[]
@@ -34,6 +34,6 @@ Additionally, they recognize the significance of software system qualities as dr
 They can formulate such requirements using scenarios.
 
 === Relevant Terms
-{glossary_url}quality[Quality]; {glossary_url}quality-characteristic[quality characteristics] (also called quality attributes); {glossary_url}iso-25010[DIN/ISO 25010]; Q42; {glossary_url}scenario[quality scenarios]; {glossary_url}tradeoff[tradeoffs] and interactions between quality characteristics; requirements; {glossary_url}constraint[constraints]; {glossary_url}concern[stakeholder concerns]
+{glossary_url}quality[Quality]; {glossary_url}quality-characteristic[quality characteristics] (also called quality attributes); {glossary_url}iso-25010[DIN/ISO 25010]; {glossary_url}q42[Q42]; {glossary_url}scenario[quality scenarios]; {glossary_url}tradeoff[tradeoffs] and interactions between quality characteristics; {glossary_url}requirement[requirements]; {glossary_url}constraint[constraints]; {glossary_url}concern[stakeholder concerns]
 
 // end::EN[]
