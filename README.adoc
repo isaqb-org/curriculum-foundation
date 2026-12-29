@@ -370,6 +370,10 @@ Output is written to `build/`, named `<CURRICULUM_FILE>-<lang>.pdf` / `.html`, t
 with an `index.html` overview page. The launcher pulls the builder image on first run and
 reuses it afterward.
 
+Full and HTML builds also create `build/changes-2025-2027.html`, the interactive comparison of all learning goals.
+This step needs Python 3; without it, a local build skips the page.
+If the build stops because the mapping does not match the curriculum, update `documentation/tools/mapping-2025-2027.py`.
+
 ==== Build configuration
 
 `build.config` in the repository root holds the per-curriculum settings:

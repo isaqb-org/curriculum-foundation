@@ -6,9 +6,11 @@ Usage (from the repository root):
     rsvg-convert -z 2 documentation/Mapping-2025-2027.svg -o documentation/Mapping-2025-2027.png
 
 To update: edit SECTIONS. Before drawing, the script compares LG numbers, R-levels
-and section times with the .adoc files (2027.1) and with the git tag 2025.1-rev2.
+and section times with the .adoc files (2027.1) and with the saved 2025.1 sources in
+curriculum-2025.1.json. That file never changes; it was created from the git tag
+2025.1-rev2 with: python3 documentation/tools/mapping-2025-2027.py --snapshot
 It stops without writing anything if they differ.
-No dependencies beyond the Python standard library and git.
+No dependencies beyond the Python standard library (and git for --snapshot).
 
 SECTIONS: (old section, old time, new section, new time, rows)
 Row:      (old LG, short title, R-level, status, new LG or None, Intermediate text lines or None)
@@ -16,9 +18,10 @@ New LG:   (number, short title, R-level, status, note)
 Old status: k=kept, s=partly to Intermediate, g=to Intermediate, m=moved within Foundation, x=removed
 New status: u=unchanged, c=content changed, n=new, r=renumbered
 """
-import glob, html, re, subprocess, sys
+import glob, html, json, pathlib, re, subprocess, sys
 
 OLD_TAG = "2025.1-rev2"
+SNAPSHOT = pathlib.Path(__file__).with_name("curriculum-2025.1.json")
 SECTIONS = [
 ("1 Basic Concepts","120 min","1 Basic Concepts","90 min",[
  ("01-01","Definitions of Software Architecture","R1","k",("01-01","Definitions of Software Architecture","R1","u",""),None),
@@ -89,11 +92,19 @@ def lgs_and_times(texts):
 def git(*args):
     return subprocess.run(["git", *args], capture_output=True, text=True, check=True).stdout
 
+def save_snapshot():
+    """Save the 2025.1 sources, because the release build has no git tags."""
+    paths = [p for p in git("ls-tree", "-r", "--name-only", OLD_TAG, "docs").split() if re.match(r"docs/0[1-6]-.*\.adoc$", p)]
+    SNAPSHOT.write_text(json.dumps({p: git("show", f"{OLD_TAG}:{p}") for p in paths}, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
+
+def old_sources():
+    """[(path, text)] of the 2025.1 curriculum."""
+    return list(json.loads(SNAPSHOT.read_text(encoding="utf-8")).items())
+
 def check():
     """Return all differences between SECTIONS and the curriculum sources."""
     new_src = [(p, open(p, encoding="utf-8").read()) for p in glob.glob("docs/0[1-7]-*/*.adoc")]
-    old_paths = [p for p in git("ls-tree", "-r", "--name-only", OLD_TAG, "docs").split() if re.match(r"docs/0[1-6]-.*\.adoc$", p)]
-    old_src = [(p, git("show", f"{OLD_TAG}:{p}")) for p in old_paths]
+    old_src = old_sources()
     old, new, old_t, new_t = {}, {}, {}, {}
     for so, mo, sn, mn, rows in SECTIONS:
         if so: old_t[so[0]] = int(mo.split()[0])
@@ -204,6 +215,7 @@ def draw(old_total, new_total):
 
 if __name__ == "__main__":
     if len(sys.argv) != 2: sys.exit(__doc__)
+    if sys.argv[1] == "--snapshot": sys.exit(save_snapshot())
     errors, old_total, new_total = check()
     if errors: sys.exit("Diagram data does not match the curriculum:\n  " + "\n  ".join(errors))
     with open(sys.argv[1], "w", encoding="utf-8") as f: f.write(draw(old_total, new_total))

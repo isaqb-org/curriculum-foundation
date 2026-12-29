@@ -19,6 +19,17 @@ if [ -f "$REPO_ROOT/build.config" ]; then
   . "$REPO_ROOT/build.config"
 fi
 
+# Only in this repository: interactive comparison 2025.1 -> 2027.1 (full and HTML builds).
+# Needs Python 3. Without it, local builds skip the page; CI builds fail.
+case "${1:-html}" in
+  html)
+    if [ -n "${CI:-}" ] || command -v python3 >/dev/null 2>&1; then
+      (cd "$REPO_ROOT" && python3 documentation/tools/changes-page/build.py)
+    else
+      echo "Python 3 not found: skipping build/changes-2025-2027.html" >&2
+    fi ;;
+esac
+
 docker pull "$ref" >/dev/null
 
 docker run --rm \
@@ -31,10 +42,5 @@ docker run --rm \
   -e "PREPRESS=${PREPRESS:-}" \
   -e "RELEASE_VERSION=${RELEASE_VERSION:-LocalBuild}" \
   "$ref" "$@"
-
-# Static additions, e.g. interactive pages: published unchanged next to the curriculum.
-if [ -d "$REPO_ROOT/docs/static" ]; then
-  cp -R "$REPO_ROOT/docs/static/." "$REPO_ROOT/build/"
-fi
 
 echo "Done. Output in $REPO_ROOT/build/"

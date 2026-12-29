@@ -1,21 +1,20 @@
 #!/usr/bin/env python3
-"""Generate the interactive page "What changed from 2025.1 to 2027.1" (docs/static/changes-2025-2027.html).
+"""Generate the interactive page "What changed from 2025.1 to 2027.1" (build/changes-2025-2027.html).
 
-Usage (from the repository root):
-    python3 documentation/tools/changes-page/build.py           # write the page
-    python3 documentation/tools/changes-page/build.py --check   # only check that the committed page is current
+curriculum-build.sh and curriculum-build.bat run this on every full or HTML build, so the
+page always shows the current wording. To run it alone, from the repository root:
+    python3 documentation/tools/changes-page/build.py
 
 One source for both views: the mapping comes from documentation/tools/mapping-2025-2027.py,
-titles, R-levels, times and wording come from the .adoc files (2027.1) and the git tag
-2025.1-rev2 (2025.1). The result is a single file without external requests.
-
-The page is committed, because the release build has no git tags to compare with.
-No dependencies beyond the Python standard library and git.
+titles, R-levels, times and wording come from the .adoc files (2027.1) and from the saved
+2025.1 sources. The result is a single file without external requests.
+If the mapping no longer matches the curriculum, the script lists the differences and fails.
+No dependencies beyond the Python standard library.
 """
 import base64, difflib, glob, importlib.util, json, pathlib, re, sys
 
 HERE = pathlib.Path(__file__).parent
-OUT = pathlib.Path("docs/static/changes-2025-2027.html")
+OUT = pathlib.Path("build/changes-2025-2027.html")
 
 spec = importlib.util.spec_from_file_location("mapping", HERE.parent / "mapping-2025-2027.py")
 mapping = importlib.util.module_from_spec(spec); spec.loader.exec_module(mapping)
@@ -134,9 +133,8 @@ def compare(old, new):
 
 def build():
     errors, _, _ = mapping.check()
-    if errors: sys.exit("Mapping does not match the curriculum:\n  " + "\n  ".join(errors))
-    old_paths = [p for p in mapping.git("ls-tree", "-r", "--name-only", mapping.OLD_TAG, "docs").split() if re.match(r"docs/0[1-6]-.*\.adoc$", p)]
-    old, old_sections = read_curriculum((p, mapping.git("show", f"{mapping.OLD_TAG}:{p}")) for p in old_paths)
+    if errors: sys.exit("Interactive page: documentation/tools/mapping-2025-2027.py does not match the curriculum:\n  " + "\n  ".join(errors))
+    old, old_sections = read_curriculum(mapping.old_sources())
     new, new_sections = read_curriculum((p, open(p, encoding="utf-8").read()) for p in sorted(glob.glob("docs/0[1-7]-*/*.adoc")))
     data = []
     for so, _, sn, _, rows in mapping.SECTIONS:
@@ -167,10 +165,6 @@ def build():
 
 if __name__ == "__main__":
     page, data = build()
-    if "--check" in sys.argv:
-        if not OUT.exists() or OUT.read_text(encoding="utf-8") != page: sys.exit(f"{OUT} is outdated: run {__file__}")
-        print(f"{OUT} is up to date")
-    else:
-        OUT.parent.mkdir(exist_ok=True)
-        OUT.write_text(page, encoding="utf-8")
-        print(f"{OUT}: {len(page) // 1024} KB, {sum(len(s['rows']) for s in data)} rows")
+    OUT.parent.mkdir(exist_ok=True)
+    OUT.write_text(page, encoding="utf-8")
+    print(f"  -> {OUT}")

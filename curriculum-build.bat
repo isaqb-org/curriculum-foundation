@@ -22,6 +22,18 @@ if defined SUFFIX_TAGS      set "ENVOPTS=%ENVOPTS% -e SUFFIX_TAGS=%SUFFIX_TAGS%"
 if defined PREPRESS         set "ENVOPTS=%ENVOPTS% -e PREPRESS=%PREPRESS%"
 if not defined RELEASE_VERSION set "RELEASE_VERSION=LocalBuild"
 
+rem Only in this repository: interactive comparison 2025.1 to 2027.1 (full and HTML builds).
+rem Needs Python 3. Without it, the page is skipped.
+set "PAGE="
+if "%~1"=="" set "PAGE=1"
+if /i "%~1"=="html" set "PAGE=1"
+if defined PAGE python --version >nul 2>&1 || set "PAGE="
+if defined PAGE (
+  pushd "%REPO_ROOT%"
+  python documentation\tools\changes-page\build.py || (popd & exit /b 1)
+  popd
+)
+
 docker pull "%REF%" >nul || exit /b 1
 
 docker run --rm ^
@@ -31,9 +43,6 @@ docker run --rm ^
   -e "RELEASE_VERSION=%RELEASE_VERSION%" ^
   "%REF%" %*
 if errorlevel 1 exit /b 1
-
-rem Static additions, e.g. interactive pages: published unchanged next to the curriculum.
-if exist "%REPO_ROOT%\docs\static\" xcopy "%REPO_ROOT%\docs\static" "%REPO_ROOT%\build\" /E /I /Y /Q >nul || exit /b 1
 
 echo Done. Output in %REPO_ROOT%\build\
 endlocal
