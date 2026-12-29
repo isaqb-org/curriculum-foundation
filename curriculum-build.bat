@@ -32,5 +32,8 @@ docker run --rm ^
   "%REF%" %*
 if errorlevel 1 exit /b 1
 
+rem Static additions, e.g. interactive pages: published unchanged next to the curriculum.
+if exist "%REPO_ROOT%\docs\static\" xcopy "%REPO_ROOT%\docs\static" "%REPO_ROOT%\build\" /E /I /Y /Q >nul || exit /b 1
+
 echo Done. Output in %REPO_ROOT%\build\
 endlocal

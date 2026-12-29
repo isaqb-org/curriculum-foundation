@@ -48,6 +48,10 @@ Overview of all LGs: 2025.1, 2027.1 (after RC1), and content planned for the Int
 
 ![Mapping V2025 to V2027](./documentation/Mapping-2025-2027.png)
 
+**Interactive version (from RC2 on):** [compare the old and new wording of every LG](https://public.isaqb.org/curriculum-foundation/release-candidate/changes-2025-2027.html), with search and filters, in English and German.
+
+[![Interactive comparison: LG 02-05 with its wording in 2025.1 and 2027.1 side by side](./documentation/changes-2025-2027-interactive.png)](https://public.isaqb.org/curriculum-foundation/release-candidate/changes-2025-2027.html)
+
 ## New Timing
 
 The recommended duration remains 1080 minutes (18 hours): three days of four 90-minute sessions each.

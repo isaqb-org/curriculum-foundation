@@ -32,4 +32,9 @@ docker run --rm \
   -e "RELEASE_VERSION=${RELEASE_VERSION:-LocalBuild}" \
   "$ref" "$@"
 
+# Static additions, e.g. interactive pages: published unchanged next to the curriculum.
+if [ -d "$REPO_ROOT/docs/static" ]; then
+  cp -R "$REPO_ROOT/docs/static/." "$REPO_ROOT/build/"
+fi
+
 echo "Done. Output in $REPO_ROOT/build/"
