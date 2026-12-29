@@ -1,18 +1,18 @@
 // tag::DE[]
 [[LG-04-05]]
 ==== LZ 04-05: Architektursichten erläutern und anwenden (R1)
-Softwarearchitekt:innen können folgende Architektursichten anwenden:
+Softwarearchitekt:innen können folgende {glossary_url}architecture-view[Architektursichten] anwenden:
 
-* Kontextsicht (auch genannt Kontextabgrenzung)
+* {glossary_url}context-view[Kontextsicht] (auch genannt Kontextabgrenzung)
   ** enthält die externen Schnittstellen von Systemen
-  ** bei Bedarf differenziert nach fachlichem und technischem Kontext
+  ** bei Bedarf differenziert nach {glossary_url}business-context[fachlichem] und {glossary_url}technical-context[technischem Kontext]
 
-* Baustein- oder Komponentensicht (Aufbau des Systems aus Softwarebausteinen)
+* {glossary_url}building-block-view[Baustein- oder Komponentensicht] (Aufbau des Systems aus Softwarebausteinen)
 ** Technologie-Stacks, spezifische Frameworks, Bibliotheken oder andere Produkte, die bei der Entwicklung oder dem Betrieb von Systemen zum Einsatz kommen
-** Interne Schnittstellen, einschließlich technischer Kanäle/Protokolle für die Kommunikation (REST, AMQP, JDBC) sowie Nachrichtenformate
-** Authentifizierungsmechanismen
-* Laufzeitsicht (dynamische Sicht, Zusammenwirken der Softwarebausteine zur Laufzeit, Zustandsmodelle)
-* Verteilungs-/Deploymentsicht (Hardware und technische Infrastruktur sowie Abbildung von Softwarebausteinen auf diese Infrastruktur)
+** Interne Schnittstellen, einschließlich technischer Kanäle/Protokolle für die Kommunikation ({glossary_url}rest[REST], AMQP, JDBC) sowie Nachrichtenformate
+** {glossary_url}authentication[Authentifizierungsmechanismen]
+* {glossary_url}runtime-view[Laufzeitsicht] (dynamische Sicht, Zusammenwirken der Softwarebausteine zur Laufzeit, Zustandsmodelle)
+* {glossary_url}deployment-view[Verteilungs-/Deploymentsicht] (Hardware und technische Infrastruktur sowie Abbildung von Softwarebausteinen auf diese Infrastruktur)
 
 Zusätzliche Sichten können nach Bedarf verwendet werden, um weitere Anliegen oder Anforderungen von Stakeholdern zu berücksichtigen.  (R3)
 // end::DE[]
@@ -20,18 +20,18 @@ Zusätzliche Sichten können nach Bedarf verwendet werden, um weitere Anliegen o
 // tag::EN[]
 [[LG-04-05]]
 ==== LG 04-05: Explain and Use Architectural Views (R1)
-Software architects are able to use the following architectural views:
+Software architects are able to use the following {glossary_url}architecture-view[architectural views]:
 
-* context view
+* {glossary_url}context-view[context view]
   ** contains the external interfaces of systems 
-  ** when appropriate differentiated according to business and technical context
+  ** when appropriate differentiated according to {glossary_url}business-context[business] and {glossary_url}technical-context[technical context]
 
-* building block or component view (composition of software building blocks)
+* {glossary_url}building-block-view[building block or component view] (composition of software building blocks)
 ** technology stacks, specific frameworks, libraries or other products used in development or operation of systems
-** internal interfaces, including technical channels/protocols used for communication  (REST, AMQP, JDBC), and message formats
-** authentication mechanisms
-* runtime view (dynamic view, interaction between software building blocks at runtime, state machines)
-* deployment view (hardware and technical infrastructure as well as the mapping of software building blocks onto the infrastructure)
+** internal interfaces, including technical channels/protocols used for communication  ({glossary_url}rest[REST], AMQP, JDBC), and message formats
+** {glossary_url}authentication[authentication] mechanisms
+* {glossary_url}runtime-view[runtime view] (dynamic view, interaction between software building blocks at runtime, state machines)
+* {glossary_url}deployment-view[deployment view] (hardware and technical infrastructure as well as the mapping of software building blocks onto the infrastructure)
 
 
 Additional views might be used as needed to address further stakeholder concerns and requirements. (R3)

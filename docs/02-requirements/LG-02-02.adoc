@@ -3,7 +3,7 @@
 [[LG-02-02]]
 ==== LZ 02-02: Anforderungen und Randbedingungen klären und berücksichtigen können (R1-R3)
 
-Softwarearchitekt:innen verstehen, dass sowohl Anforderungen als auch Randbedingungen Auswirkungen auf die Architektur und die Architekturarbeit haben können (R2).
+Softwarearchitekt:innen verstehen, dass sowohl Anforderungen als auch {glossary_url}constraint[Randbedingungen] Auswirkungen auf die Architektur und die Architekturarbeit haben können (R2).
 Sie sind in der Lage, Anforderungen und Randbedingungen zu klären und beim Architekturentwurf und im Entwicklungsprozess zu berücksichtigen.
 Sie verstehen, dass ihre Entscheidungen zu zusätzlichen Anforderungen führen oder Änderungen an bestehenden Anforderungen erforderlich machen können.
 
@@ -35,10 +35,10 @@ Sie erkennen und berücksichtigen den Einfluss von:
 
 * Trends wie (R3)
 ** Markttrends
-** Technologietrends (z.{nbsp}B. Cloud, Microservices, Container, generative KI oder LLMs)
+** Technologietrends (z.{nbsp}B. {glossary_url}cloud[Cloud], {glossary_url}microservice[Microservices], Container, generative KI oder {glossary_url}llm[LLMs])
 ** Methodik-Trends (z.{nbsp}B. Agilität)
 
-Softwarearchitekt:innen können beschreiben, wie diese Einflüsse auf Architekturentscheidungen wirken, und sie können die Konsequenzen einer Änderung der Einflussfaktoren anhand von Beispielen erläutern (R2).
+Softwarearchitekt:innen können beschreiben, wie diese Einflüsse auf {glossary_url}architectural-decision[Architekturentscheidungen] wirken, und sie können die Konsequenzen einer Änderung der Einflussfaktoren anhand von Beispielen erläutern (R2).
 
 
 // end::DE[]
@@ -47,7 +47,7 @@ Softwarearchitekt:innen können beschreiben, wie diese Einflüsse auf Architektu
 [[LG-02-02]]
 ==== LG 02-02: Clarify and Consider Requirements and Constraints (R1-R3)
 
-Software architects understand that both requirements and constraints can have an impact on the architecture and the architecture work (R2).
+Software architects understand that both requirements and {glossary_url}constraint[constraints] can have an impact on the architecture and the architecture work (R2).
 They are able to clarify requirements and constraints and take them into account in the architectural design and development process.
 They understand that their decisions may introduce new requirements or necessitate changes to existing requirements.
 
@@ -80,10 +80,10 @@ They should recognize and account for the impact of:
 
 * trends such as (R3)
 ** market trends
-** technology trends (e.g. cloud, microservices, container, generative AI or LLMs)
+** technology trends (e.g. {glossary_url}cloud[cloud], {glossary_url}microservice[microservices], container, generative AI or {glossary_url}llm[LLMs])
 ** methodology trends (e.g. Agile)
 
-Software architects are able to describe how those factors can influence architecture decisions and can elaborate on the consequences of changing influencing factors by providing examples for some of them (R2).
+Software architects are able to describe how those factors can influence {glossary_url}architectural-decision[architecture decisions] and can elaborate on the consequences of changing influencing factors by providing examples for some of them (R2).
 
 // end::EN[]
 

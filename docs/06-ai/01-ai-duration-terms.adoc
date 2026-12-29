@@ -15,7 +15,7 @@ Die Architektur von KI-basierten System wird vom Advanced-Level-Modul SWARC4AI <
 
 ===	Wesentliche Begriffe
 
-LLM, KI-Agent (z. B. Coding-Agent), KI-generierter Output
+{glossary_url}llm[LLM], {glossary_url}ai-agent[KI-Agent] (z. B. Coding-Agent), KI-generierter Output
 
 // end::DE[]
 
@@ -35,7 +35,7 @@ The architecture of AI-based systems is covered by Advanced Level module SWARC4A
 
 === Relevant Terms
 
-LLM, AI agent (e.g. coding agent), AI-generated output
+{glossary_url}llm[LLM], {glossary_url}ai-agent[AI agent] (e.g. coding agent), AI-generated output
 
 // end::EN[]
 
