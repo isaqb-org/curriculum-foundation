@@ -30,11 +30,64 @@ image:https://img.shields.io/github/commits-since/isaqb-org/{repo-name}/latest.s
 
 |===
 
-== Changes 2027.1 to 2025.1
+== What Changes from 2025.1 to 2027.1
+
+The curriculum has 36 learning goals (LGs) instead of 38. The recommended duration is still 18 hours, with more time for exercises.
+
+// Keep in step with "Changed Learning Goals" in CHANGELOG.md.
+[cols="3,4,5",options="header"]
+|===
+| Change | 2025.1 | 2027.1
+
+| *New section*
+| --
+| *5 Data Architecture* +
+LG 05-01 to 05-03. Replaces LG 01-07 (data and data models)
+
+| *New section*
+| --
+| *6 Use and Risks of Artificial Intelligence* +
+LG 06-01 to 06-03
+
+| *New learning goal*
+| --
+| LG 03-10 Use of business perspective
+
+| *Removed section*
+| 5 Analysis and Assessment +
+LG 05-01 to 05-03
+| --
+
+| *Removed learning goals*
+| LG 01-05 Other architectural domains +
+LG 01-06 Role of architects and other stakeholders +
+LG 03-11 Software deployment +
+LG 03-12 Distributed systems
+| LG 01-06, 03-11 and 03-12 are planned for the new Intermediate Level
+
+| *Merged*
+| LG 03-08 Architectural patterns +
+LG 03-09 Design patterns
+| LG 03-08 Important patterns
+
+| *Renumbered*
+| LG 03-10 Cross-cutting concerns +
+Section 6 Examples (LG 06-01, 06-02)
+| LG 03-09 +
+Section 7 (LG 07-01, 07-02), now mandatory in training
+
+| *Higher exam relevance*
+| R3
+| R1: Dependency Injection, Adapter, Facade (LG 03-08) +
+R2: DRY (LG 03-04), arc42 and C4 (LG 04-09)
+
+|===
+
+Several other learning goals were shortened or extended. For details, see:
+
 - link:changes-2025-2027.html[Compare all learning goals, old and new] (interactive, DE and EN)
+- link:https://github.com/isaqb-org/curriculum-foundation/blob/main/CHANGELOG.md[Notes for trainers] (changelog on GitHub)
 
-== Changes 2025.1 to 2023.1
-(to be done)
+== Feedback
 
-== Changes 2023 compared to 2021.1
-- link:https://github.com/isaqb-org/curriculum-foundation/blob/main/CHANGELOG.md[CHANGELOG.md on GitHub]
+This is a release candidate. Please report errors and suggestions in our link:https://github.com/isaqb-org/{repo-name}/issues[issue tracker].
