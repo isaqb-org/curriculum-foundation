@@ -1,12 +1,13 @@
 ## Table of Contents
-- [Trainer Notes: 2025.1 → 2027.1-RC1](#trainer-notes-20251--20271-rc1)
+- [Trainer Notes: 2025.1 → 2027.1-RC2](#trainer-notes-20251--20271-rc2)
   - [At a Glance](#at-a-glance)
+  - [Changed Learning Goals](#changed-learning-goals)
   - [New Timing](#new-timing)
   - [LG Numbers with New Meaning](#lg-numbers-with-new-meaning)
   - [New Content](#new-content)
   - [Changed Content (R1/R2)](#changed-content-r1r2)
   - [Deleted Content](#deleted-content)
-  - [Not Changed in RC1 / Still Under Discussion](#not-changed-in-rc1--still-under-discussion)
+  - [Still Under Discussion](#still-under-discussion)
 - [Changes in 2025.1-rev4](#changes-in-20251-rev4)
   - [Translations](#translations)
   - [Website](#website)
@@ -27,37 +28,76 @@
 > * RC: Release candidate
   
 
-# Trainer Notes: 2025.1 → 2027.1-RC1
+# Trainer Notes: 2025.1 → 2027.1-RC2
 
 A short guide for trainers and training providers to the changes that affect training material.
-It compares release `2025.1-rev2` with the state of 2027.1 after RC1 and focuses on R1/R2 content.
-It therefore includes changes made since `2027.1-RC1`, especially the split into Foundation and Intermediate ([#862](https://github.com/isaqb-org/curriculum-foundation/issues/862)).
+It compares release `2025.1-rev2` with `2027.1-RC2` and focuses on R1/R2 content.
+Much has changed since `2027.1-RC1`, especially through the split into Foundation and Intermediate ([#862](https://github.com/isaqb-org/curriculum-foundation/issues/862)).
 Wording is quoted from the EN version; DE has been changed the same way.
 Purely editorial changes (typos, references, build) are not listed.
-For all details, see the [diff up to RC1](https://github.com/isaqb-org/curriculum-foundation/compare/2025.1-rev2...2027.1-RC1), the [diff since RC1](https://github.com/isaqb-org/curriculum-foundation/compare/2027.1-RC1...main) and the [closed issues labelled V2027](https://github.com/isaqb-org/curriculum-foundation/issues?q=is%3Aissue+is%3Aclosed+label%3AV2027).
+For all details, see the [full diff](https://github.com/isaqb-org/curriculum-foundation/compare/2025.1-rev2...2027.1-RC2), the [diff since RC1](https://github.com/isaqb-org/curriculum-foundation/compare/2027.1-RC1...2027.1-RC2) and the [closed issues labelled V2027](https://github.com/isaqb-org/curriculum-foundation/issues?q=is%3Aissue+is%3Aclosed+label%3AV2027).
 
 **This is a release candidate. Your feedback is welcome in the [issue tracker](https://github.com/isaqb-org/curriculum-foundation/issues).**
 
 ## At a Glance
 
 * **New section 5 "Data Architecture"** (90 min including 30 min of exercises, 3 LGs) replaces the former LG 01-07 "Importance of Data and Data Models".
-* **New section 6 "Use and Risks of Artificial Intelligence"** (60 min including 15 min of exercises, 3 LGs) replaces the former section 5 "Analysis and Assessment" (90 min).
+* **New section 6 "Use and Risks of Artificial Intelligence"** (60 min including 15 min of exercises, 3 LGs): when to use AI in architecture work, how to verify its output, and which risks it brings ([#824](https://github.com/isaqb-org/curriculum-foundation/issues/824)).
 * **Architecture analysis is no longer part of Foundation.** All LGs of the former section 5 were removed; several CPSA-A modules cover analysis and evaluation ([#791](https://github.com/isaqb-org/curriculum-foundation/issues/791), [#862](https://github.com/isaqb-org/curriculum-foundation/issues/862)).
-* **Some content moves to the planned Intermediate level** ([#862](https://github.com/isaqb-org/curriculum-foundation/issues/862)): the role of architects among other stakeholders, Domain-Driven Design, evolutionary architecture, Liskov, "Expect errors", approaches for remote service interfaces, many patterns (e.g. Microservices), deployment and distributed systems.
+* **Some content was taken out of Foundation and is planned for the new Intermediate Level** ([#862](https://github.com/isaqb-org/curriculum-foundation/issues/862)): the role of architects among other stakeholders, Domain-Driven Design, evolutionary architecture, Liskov, "Expect errors", approaches for remote service interfaces, many patterns (e.g. Microservices), deployment and distributed systems.
 * **All patterns are now in one LG** (LG 03-08). The distinction between "architectural patterns" and "design patterns" has been dropped ([#772](https://github.com/isaqb-org/curriculum-foundation/issues/772)).
 * **Higher exam relevance:** Dependency Injection (R3 → R1), DRY (R3 → R2), LG 04-09 documentation frameworks such as arc42 and C4 (R3 → R2).
-* **Removed:** SOLID as a block, architecture domains, global analysis, model-based design, ISO/IEC/IEEE 42010.
+* **Removed without replacement:** SOLID as a block, architecture domains, global analysis, model-based design, ISO/IEC/IEEE 42010.
 * **LG 04-03 (notations)** now requires participants to *read and create* UML diagrams and to *choose* a suitable notation, instead of just *knowing* the diagram types.
 * **Section 7 (Examples, formerly section 6) MUST now be covered in training** ([#790](https://github.com/isaqb-org/curriculum-foundation/issues/790)). It is still not relevant for the exam.
 * The "[previously LG x-y]" and "[new]" markers have been removed from all LG titles.
 
-Overview of all LGs: 2025.1, 2027.1 (after RC1), and content planned for the Intermediate Level ([SVG version](./documentation/Mapping-2025-2027.svg)):
+Overview of all LGs: 2025.1, 2027.1-RC2, and content planned for the Intermediate Level ([SVG version](./documentation/Mapping-2025-2027.svg)):
 
 ![Mapping V2025 to V2027](./documentation/Mapping-2025-2027.png)
 
-**Interactive version (from RC2 on):** [compare the old and new wording of every LG](https://public.isaqb.org/curriculum-foundation/release-candidate/changes-2025-2027.html), with search and filters, in English and German.
+**Interactive version:** [compare the old and new wording of every LG](https://public.isaqb.org/curriculum-foundation/release-candidate/changes-2025-2027.html), with search and filters, in English and German.
 
 [![Interactive comparison: LG 02-05 with its wording in 2025.1 and 2027.1 side by side](./documentation/changes-2025-2027-interactive.png)](https://public.isaqb.org/curriculum-foundation/release-candidate/changes-2025-2027.html)
+
+## Changed Learning Goals
+
+One row per LG that was changed, moved, added or removed. The sections below give the details.
+"→ Intermediate" marks content that is planned for the Intermediate Level and no longer part of Foundation.
+
+| 2025.1 | 2027.1-RC2 | R-level | Change |
+|:--|:--|:--|:--|
+| 01-05 Other architectural domains | — | R3 | **Removed** |
+| 01-06 Role of architects and other stakeholders | — | R1 | **Removed** → Intermediate |
+| 01-07 Data and data models | 05-01 to 05-03 | R2 | **Replaced** by the new section 5 |
+| 02-05 Explicit statements | 02-05 | R1 → R1, R2 | **Extended:** write explicit specifications (R2), explain what makes them good (R1) |
+| 03-03 Approaches and heuristics | 03-03 | R1, R3 → R1 | **Reduced:** Domain-Driven Design and evolutionary architecture (R3) → Intermediate; global analysis and model-based design (R3) removed |
+| 03-04 Design principles | 03-04 | R1-R3 | **Reduced:** Liskov (R3) and "Expect errors" (R2, R3) → Intermediate; SOLID as a block (R3) removed. **DRY is now R2** (was R3) |
+| 03-06 Dependencies | 03-06 | R1 | **Reduced:** possibilities to reduce coupling (R1) removed; "incoming and outgoing dependencies" replaces "efferent and afferent coupling" |
+| 03-07 Interfaces | 03-07 | R1-R3 | **Reduced:** implementation approaches for remote service interfaces (R3) → Intermediate |
+| 03-08 Architectural patterns | 03-08 Patterns | R1, R3 | **Changed:** Dependency Injection, Adapter and Facade are now R1 (were R3); **Microservices (R1)** and most R3 patterns → Intermediate |
+| 03-09 Design patterns | 03-08 Patterns | R3 → R1, R3 | **Merged** into 03-08; Proxy → Intermediate |
+| 03-10 Cross-cutting concerns | 03-09 | R1 | **Renumbered** |
+| 03-11 Software deployment | — | R3 | **Removed** → Intermediate |
+| 03-12 Distributed systems | — | R3 | **Removed** → Intermediate |
+| — | 03-10 Business perspective | R3 | **New** |
+| 04-02 Describe and communicate architectures | 04-02 | R1-R3 | **Reduced:** harmonizing contributions from several authors (R1) removed; formality and formal reviews (R3) removed |
+| 04-03 Notations | 04-03 | R2-R3 | **Changed:** read and create UML diagrams, choose and justify a notation, quality criteria for diagrams (all R2) |
+| 04-05 Architectural views | 04-05 | R1 | **Extended:** technical details in the building block view; examples of additional views (R3) removed |
+| 04-09 Resources and tools | 04-09 | R3 → R2 | **Higher level:** arc42 and C4 are now R2; ISO/IEC/IEEE 42010 removed |
+| 05-01 Reasons for architecture analysis | — | R1 | **Removed** |
+| 05-02 Analyzing qualities | — | R1, R3 | **Removed** |
+| 05-03 Conformance to decisions | — | R2 | **Removed** |
+| — | 05-01 Data models | R1-R3 | **New** |
+| — | 05-02 Storage models and databases | R2, R3 | **New** |
+| — | 05-03 Data access and evolution | R2, R3 | **New** |
+| — | 06-01 Deciding on the use of AI | R1, R2 | **New** |
+| — | 06-02 Verification of AI-generated artifacts | R1, R2 | **New** |
+| — | 06-03 Risks and externalities of AI | R2, R3 | **New** |
+| 06-01 Requirements, constraints, solutions | 07-01 | R3 | **Renumbered** |
+| 06-02 Technical implementation of a solution | 07-02 | R3 | **Renumbered** |
+
+All other LGs are unchanged, except for typos, cross-references and terminology: 01-01 to 01-04, 02-01 to 02-04, 03-01, 03-02, 03-05, 04-01, 04-04 and 04-06 to 04-08.
 
 ## New Timing
 
@@ -65,7 +105,7 @@ The recommended duration remains 1080 minutes (18 hours): three days of four 90-
 Exercises now take up 390 instead of 270 minutes ([#881](https://github.com/isaqb-org/curriculum-foundation/issues/881)).
 All times are in minutes, shown as total (teaching + exercises).
 
-| Section in 2027.1 (after RC1) | 2025.1 | 2027.1 (after RC1) | Change | Why |
+| Section in 2027.1-RC2 | 2025.1 | 2027.1-RC2 | Change | Why |
 |:--|--:|--:|--:|:--|
 | 1. Basic Concepts | 120 (120 + 0) | 90 (75 + 15) | −30 | Data and data models moved to the new section 5. |
 | 2. Requirements and Constraints | 180 (90 + 90) | 180 (90 + 90) | 0 | Unchanged. |
@@ -84,7 +124,7 @@ Training providers must plan separately for breaks, discussions beyond the curri
 
 Please check the LG references in your slides and exercises:
 
-| LG | 2025.1 | 2027.1 (after RC1) |
+| LG | 2025.1 | 2027.1-RC2 |
 |:--|:--|:--|
 | 03-08 | Important **Architectural** Patterns (R1, R3) | Important Patterns (R1, R3), including the former LG 03-09 |
 | 03-09 | Important Design Patterns (R3) | Identify, Design and Implement Cross-Cutting Concerns (R1), formerly LG 03-10 |
@@ -98,12 +138,14 @@ Please check the LG references in your slides and exercises:
 ## New Content
 
 **Section 5: Data Architecture.** Introduces the fundamentals of data architecture: basic elements of conceptual data modeling, with an overview of storage models, data access, data exchange, and data evolution. Designing the complete data architecture of a system is beyond its scope.
+It replaces LG 01-07 (R2), "Importance of Data and Data Models", and covers the topic in more depth.
+Only the basic elements of data models are R1.
 
 | LG | Content |
 |:--|:--|
-| 05-01 (R1-R3) | Conceptual data modeling (entities, value objects, ERM, products and sums), **make illegal states unrepresentable** (R2, [#767](https://github.com/isaqb-org/curriculum-foundation/issues/767)), physical representation, and serialization/transport formats. |
-| 05-02 (R2, R3) | Fundamental storage models and databases, selection criteria, schema-on-write vs. schema-on-read, and polyglot persistence. |
-| 05-03 (R2, R3) | Data access (code-to-storage mapping, impedance mismatch, ORMs) and evolution of stored data and transport formats over time. |
+| 05-01 (R1-R3) | Apply the basic elements of conceptual data models: entities, attributes, relationships, value objects (R1). Describe entity-relationship models and map them to a relational schema (R2). Model data as products and sums (R2). **Make illegal states unrepresentable** (R2, [#767](https://github.com/isaqb-org/curriculum-foundation/issues/767)). Tell validation from plausibility checks, represent sums in tables and JSON, compare transport formats (R3). |
+| 05-02 (R2, R3) | Describe the fundamental storage models, compare them and select suitable ones based on requirements (R2). Compare schema-on-write and schema-on-read; explain polyglot persistence (R3). |
+| 05-03 (R2, R3) | Describe the mapping between code and stored data, and explain the impedance mismatch (R2). Describe schema and data migration, and keep stored data and transport formats compatible (R2). Describe object-relational mappers and their pitfalls (R3). |
 
 **Section 6: Use and Risks of Artificial Intelligence** ([#824](https://github.com/isaqb-org/curriculum-foundation/issues/824)). The section sets the foundations only. Advanced Level modules AGENTA (AI-assisted architecture) and SWARC4AI (architecture of AI-based systems) cover these topics in depth.
 
@@ -125,7 +167,7 @@ Please check the LG references in your slides and exercises:
 
 ## Changed Content (R1/R2)
 
-| LG | 2025.1-rev2 | 2027.1 (after RC1) |
+| LG | 2025.1-rev2 | 2027.1-RC2 |
 |:--|:--|:--|
 | 02-05 | *Prefer Explicit Statements over Implicit Assumptions* (R1). Participants "know that implicit assumptions can lead to misunderstandings" | Now (R1, R2). Participants "can explain why implicit assumptions can lead to misunderstandings" (R1), plus the new items above |
 | 03-03 | "name, explain, and use **fundamental approaches of** architecture development" | "name, explain, and use **approaches that support** architecture development" |
@@ -148,31 +190,34 @@ Please check the LG references in your slides and exercises:
 
 ## Deleted Content
 
+"Moved to Intermediate" means planned for the Intermediate Level, which has not been published yet.
+
 | Former LG / item | Level | Note |
 |:--|:--|:--|
 | LG 01-05 Distinction from other architectural domains | R3 | [#787](https://github.com/isaqb-org/curriculum-foundation/issues/787). |
 | LG 01-06 Relate the Role of Software Architects to Other Stakeholders | R1 | Moved to Intermediate ([#862](https://github.com/isaqb-org/curriculum-foundation/issues/862)). |
+| LG 01-07 Importance of Data and Data Models | R2 | Replaced by the new section 5. The impact of data on security, scalability, reliability and performance is no longer a separate item. |
 | in 03-03 Domain-Driven Design, Evolutionary Architecture | R3 | Moved to Intermediate ([#862](https://github.com/isaqb-org/curriculum-foundation/issues/862)). |
+| LG 03-03 Global analysis, model-based design | R3 | [#799](https://github.com/isaqb-org/curriculum-foundation/issues/799), [#800](https://github.com/isaqb-org/curriculum-foundation/issues/800) |
 | in 03-04 Liskov, Expect Errors | R2, R3 | Moved to Intermediate ([#862](https://github.com/isaqb-org/curriculum-foundation/issues/862)). |
+| LG 03-04 SOLID principles as a block | R3 | [#859](https://github.com/isaqb-org/curriculum-foundation/issues/859). The Open/closed and Dependency inversion principles (R1, Modularization) remain. |
 | in 03-06 possibilities to reduce or eliminate coupling: patterns, fundamental design principles, externalization of dependencies | R1, R3 | [#862](https://github.com/isaqb-org/curriculum-foundation/issues/862). Dependency Injection is now R1 in LG 03-08. |
 | in 03-07 implementation approaches for remote service interfaces | R3 | Moved to Intermediate ([#862](https://github.com/isaqb-org/curriculum-foundation/issues/862)). |
 | in 03-08 Microservices | **R1** | Moved to Intermediate ([#862](https://github.com/isaqb-org/curriculum-foundation/issues/862)). |
 | in 03-08 Blackboard, Broker, CQRS, Event sourcing, integration and messaging patterns, RPC, MVC/MVVM/MVU/PAC, Plugin, Ports and Adapters, SOA; in the former 03-09 Proxy | R3 | Moved to Intermediate ([#862](https://github.com/isaqb-org/curriculum-foundation/issues/862)). |
+| LG 03-08 "that there are different categories of patterns" | R3 | follows from merging the pattern LGs |
 | LG 03-11 Know Fundamental Principles of Software Deployment | R3 | Moved to Intermediate ([#862](https://github.com/isaqb-org/curriculum-foundation/issues/862)). |
 | LG 03-12 Challenges of distributed systems | R3 | Moved to Intermediate ([#828](https://github.com/isaqb-org/curriculum-foundation/issues/828), [#862](https://github.com/isaqb-org/curriculum-foundation/issues/862)). |
+| LG 04-02 "consolidate and harmonise the style and content of contributions from different groups of authors" | **R1** | [#792](https://github.com/isaqb-org/curriculum-foundation/issues/792) |
+| LG 04-02 formality of documentation, formal reviews and sign-off processes | R3 | [#794](https://github.com/isaqb-org/curriculum-foundation/issues/794) |
 | LG 05-01 Know Reasons for Architecture Analysis | **R1** | Was LG 03-09 in RC1, then removed ([#862](https://github.com/isaqb-org/curriculum-foundation/issues/862)). |
 | LG 05-02 Analyze the qualities of a software system: analysis methods (acceptance tests, run-time measurement, scenario-based analysis, metrics, ATAM, …) and sources of information for quality analysis | **R1**, R3 | [#791](https://github.com/isaqb-org/curriculum-foundation/issues/791). Static analysis now appears only as a verification approach in LG 06-02 (AI). |
 | LG 05-03 Evaluate conformance to architectural decisions | **R2** | [#791](https://github.com/isaqb-org/curriculum-foundation/issues/791) |
-| LG 03-04 SOLID principles as a block | R3 | [#859](https://github.com/isaqb-org/curriculum-foundation/issues/859). The Open/closed and Dependency inversion principles (R1, Modularization) remain. |
-| LG 03-03 Global analysis, model-based design | R3 | [#799](https://github.com/isaqb-org/curriculum-foundation/issues/799), [#800](https://github.com/isaqb-org/curriculum-foundation/issues/800) |
-| LG 03-08 "that there are different categories of patterns" | R3 | follows from merging the pattern LGs |
-| LG 04-02 "consolidate and harmonise the style and content of contributions from different groups of authors" | **R1** | [#792](https://github.com/isaqb-org/curriculum-foundation/issues/792) |
-| LG 04-02 formality of documentation, formal reviews and sign-off processes | R3 | [#794](https://github.com/isaqb-org/curriculum-foundation/issues/794) |
 | ISO/IEC/IEEE 42010 (LG 04-09, references of LG 01-01) | R3 | [#798](https://github.com/isaqb-org/curriculum-foundation/issues/798) |
 
-## Not Changed in RC1 / Still Under Discussion
+## Still Under Discussion
 
-* **Data and data models (LG 01-07, R2) had not changed in RC1.** After RC1, this LG was replaced by the new section 5. Related discussions: [#774](https://github.com/isaqb-org/curriculum-foundation/issues/774), [#768](https://github.com/isaqb-org/curriculum-foundation/issues/768).
+* Wording and levels of data modeling in section 5 ([#774](https://github.com/isaqb-org/curriculum-foundation/issues/774), [#768](https://github.com/isaqb-org/curriculum-foundation/issues/768)).
 * Open topics that may affect the final 2027.1 release include agent terminology aligned with AGENTA ([#867](https://github.com/isaqb-org/curriculum-foundation/issues/867)) and reorganizing section 4 ([#814](https://github.com/isaqb-org/curriculum-foundation/issues/814)).
 * Future LG wording will follow the new [list of operators](documentation/didactics/operators-learning-goals.md) (verbs such as *name*, *explain*, *assess*), see [#850](https://github.com/isaqb-org/curriculum-foundation/issues/850).
 

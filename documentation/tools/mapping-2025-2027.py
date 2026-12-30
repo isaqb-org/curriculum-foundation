@@ -159,7 +159,7 @@ def arrow(path, kind):
 def draw(old_total, new_total):
     text(24, 34, "CPSA-F: what moved from 2025.1 to 2027.1", 20, weight=700)
     text(24, 54, "Learning goals (LG) with R-levels and recommended times", 12, "#55595f")
-    for x, w, a, b in ((XO, OW, "2025.1", f"{old_total} min"), (XN, NW, "2027.1 Foundation (after RC1)", f"{new_total} min"),
+    for x, w, a, b in ((XO, OW, "2025.1", f"{old_total} min"), (XN, NW, "2027.1 Foundation (RC2)", f"{new_total} min"),
                        (XI, IW, "Intermediate Level", "planned")):
         text(x, 84, a, 14, weight=700)
         text(x + w, 84, b, 11.5, "#55595f", anchor="end")
