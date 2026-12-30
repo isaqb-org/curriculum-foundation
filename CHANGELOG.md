@@ -37,6 +37,8 @@ Wording is quoted from the EN version; DE has been changed the same way.
 Purely editorial changes (typos, references, build) are not listed.
 For all details, see the [full diff](https://github.com/isaqb-org/curriculum-foundation/compare/2025.1-rev2...2027.1-RC2), the [diff since RC1](https://github.com/isaqb-org/curriculum-foundation/compare/2027.1-RC1...2027.1-RC2) and the [closed issues labelled V2027](https://github.com/isaqb-org/curriculum-foundation/issues?q=is%3Aissue+is%3Aclosed+label%3AV2027).
 
+**Upcoming: `2027.1-RC3`, planned for January 30th, 2027 at the latest.**
+
 **This is a release candidate. Your feedback is welcome in the [issue tracker](https://github.com/isaqb-org/curriculum-foundation/issues).**
 
 ## At a Glance

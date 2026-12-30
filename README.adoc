@@ -263,6 +263,7 @@ Usage of new version is mandatory in all trainings given in any language.
 * Announcements: major versions (2019.x, 2021.x) are announced to training providers at least 3-4 month in advance--usually at the iSAQB members meeting.
 * RC1: About 4-6 month prior to release, training providers receive the first release candidate (RC1) for review and comments.
 * RC2: 6-8 weeks prior to release they receive the final release candidate RC2, which is _feature frozen_ (meaning neither learning goals nor priorities will substantially change, only bugs and typos will be fixed).
+* For version 2027.1, there will be an additional release candidate, RC3, planned for January 30th, 2027 at the latest.
 * Final version (e.g. 2021.1) will be made public on iSAQB.org and iSAQB.com
 * Released versions will be tagged in git.
 
