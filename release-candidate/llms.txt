@@ -1,0 +1,15 @@
+# Curriculum for Certified Professional for Software Architecture (CPSA)® Foundation Level
+
+> Release candidate 2027.1-RC2 of this iSAQB curriculum. Each Markdown file contains the complete curriculum in one language.
+
+## Curriculum
+
+- [DE](curriculum-foundation-de.md)
+- [EN](curriculum-foundation-en.md)
+
+## Optional
+
+- [curriculum-foundation-de.pdf](curriculum-foundation-de.pdf)
+- [curriculum-foundation-en.pdf](curriculum-foundation-en.pdf)
+- [curriculum-foundation-de.html](curriculum-foundation-de.html)
+- [curriculum-foundation-en.html](curriculum-foundation-en.html)

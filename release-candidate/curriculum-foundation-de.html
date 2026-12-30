@@ -14,8 +14,8 @@
 <div id="header">
 <h1>Curriculum für Certified Professional for Software Architecture (CPSA)<sup>&#174;</sup><br><strong>Foundation Level</strong></h1>
 <div class="details">
-<span id="revnumber"> 2027.1-RC1-DE,</span>
-<span id="revdate">20261113</span>
+<span id="revnumber"> 2027.1-RC2-DE,</span>
+<span id="revdate">20261230</span>
 </div>
 <div id="toc" class="toc2">
 <div id="toctitle">Inhaltsverzeichnis</div>
@@ -61,19 +61,26 @@
 <li><a href="#_lernziele_4">Lernziele</a></li>
 </ul>
 </li>
-<li><a href="#_einsatz_und_risiken_von_künstlicher_intelligenz">5. Einsatz und Risiken von Künstlicher Intelligenz</a>
+<li><a href="#_datenarchitektur">5. Datenarchitektur</a>
 <ul class="sectlevel2">
 <li><a href="#_zielsetzung_5">Zielsetzung</a></li>
 <li><a href="#_wesentliche_begriffe_5">Wesentliche Begriffe</a></li>
 <li><a href="#_lernziele_5">Lernziele</a></li>
 </ul>
 </li>
-<li><a href="#_beispiele_für_softwarearchitekturen">6. Beispiele für Softwarearchitekturen</a>
+<li><a href="#_einsatz_und_risiken_von_künstlicher_intelligenz">6. Einsatz und Risiken von Künstlicher Intelligenz</a>
 <ul class="sectlevel2">
+<li><a href="#_zielsetzung_6">Zielsetzung</a></li>
+<li><a href="#_wesentliche_begriffe_6">Wesentliche Begriffe</a></li>
 <li><a href="#_lernziele_6">Lernziele</a></li>
 </ul>
 </li>
-<li><a href="#_referenzen_25">Referenzen</a></li>
+<li><a href="#_beispiele_für_softwarearchitekturen">7. Beispiele für Softwarearchitekturen</a>
+<ul class="sectlevel2">
+<li><a href="#_lernziele_7">Lernziele</a></li>
+</ul>
+</li>
+<li><a href="#_referenzen_24">Referenzen</a></li>
 </ul>
 </div>
 </div>
@@ -146,15 +153,6 @@ Der Einfachheit halber wird iSAQB e. V. im Folgenden ohne die Verwendung dieser 
 <p><a href="#LG-01-04">LZ 01-04: Aufgaben und Verantwortung von Softwarearchitekt:innen verstehen (R1)</a></p>
 </li>
 <li>
-<p><a href="#LG-01-05">LZ 01-05 This LG is temporarily vacant</a></p>
-</li>
-<li>
-<p><a href="#LG-01-06">LZ 01-06: Rolle von Softwarearchitekt:innen mit anderen Stakeholdern in Beziehung setzen (R1)</a></p>
-</li>
-<li>
-<p><a href="#LG-01-07">LZ 01-07: Bedeutung von Daten und Datenmodellen (R2)</a></p>
-</li>
-<li>
 <p><a href="#LG-02-01">LZ 02-01: Stakeholder-Anliegen verstehen (R1, R3)</a></p>
 </li>
 <li>
@@ -176,7 +174,7 @@ Der Einfachheit halber wird iSAQB e. V. im Folgenden ohne die Verwendung dieser 
 <p><a href="#LG-03-02">LZ 03-02: Softwarearchitekturen entwerfen (R1)</a></p>
 </li>
 <li>
-<p><a href="#LG-03-03">LZ 03-03: Vorgehen und Heuristiken zur Architekturentwicklung auswählen und anwenden können (R1,R3)</a></p>
+<p><a href="#LG-03-03">LZ 03-03: Vorgehen und Heuristiken zur Architekturentwicklung auswählen und anwenden können (R1)</a></p>
 </li>
 <li>
 <p><a href="#LG-03-04">LZ 03-04: Entwurfsprinzipien erläutern und anwenden (R1-R3)</a></p>
@@ -194,16 +192,10 @@ Der Einfachheit halber wird iSAQB e. V. im Folgenden ohne die Verwendung dieser 
 <p><a href="#LG-03-08">LZ 03-08: Wichtige Muster beschreiben, erklären und angemessen anwenden (R1, R3)</a></p>
 </li>
 <li>
-<p><a href="#LG-03-09">LZ 03-09: Architektur analysieren (R1)</a></p>
+<p><a href="#LG-03-09">LZ 03-09: Querschnittsthemen identifizieren und Querschnittskonzepte entwerfen und umsetzen (R1)</a></p>
 </li>
 <li>
-<p><a href="#LG-03-10">LZ 03-10: Querschnittsthemen identifizieren und Querschnittskonzepte entwerfen und umsetzen (R1)</a></p>
-</li>
-<li>
-<p><a href="#LG-03-11">LZ 03-11: Grundlegende Prinzipien von Software-Deployments kennen (R3)</a></p>
-</li>
-<li>
-<p><a href="#LG-03-12">LZ 03-12: Technische und geschäftliche Sichten verwenden können (R3)</a></p>
+<p><a href="#LG-03-10">LZ 03-10: Geschäftliche Perspektiven verwenden (R3)</a></p>
 </li>
 <li>
 <p><a href="#LG-04-01">LZ 04-01: Anforderungen an technische Dokumentation erläutern und berücksichtigen (R1)</a></p>
@@ -233,19 +225,28 @@ Der Einfachheit halber wird iSAQB e. V. im Folgenden ohne die Verwendung dieser 
 <p><a href="#LG-04-09">LZ 04-09: Weitere Hilfsmittel und Werkzeuge zur Dokumentation kennen (R2)</a></p>
 </li>
 <li>
-<p><a href="#LG-05-01">LZ 05-01: Über den Einsatz von KI in der Architekturarbeit entscheiden (R1, R2)</a></p>
+<p><a href="#LG-05-01">LZ 05-01: Datenmodelle entwerfen (R1-R3)</a></p>
 </li>
 <li>
-<p><a href="#LG-05-02">LZ 05-02: Verifikation von KI-generierten Artefakten (R1, R2)</a></p>
+<p><a href="#LG-05-02">LZ 05-02: Speichermodelle und Datenbanksysteme auswählen (R2, R3)</a></p>
 </li>
 <li>
-<p><a href="#LG-05-03">LZ 05-03: Risiken, ethische und gesellschaftliche Externalitäten erkennen (R2, R3)</a></p>
+<p><a href="#LG-05-03">LZ 05-03: Datenzugriff und Evolution von Daten (R2, R3)</a></p>
 </li>
 <li>
-<p><a href="#LG-06-01">LZ 06-01: Bezug von Anforderungen und Randbedingungen zur Lösung erfassen (R3)</a></p>
+<p><a href="#LG-06-01">LZ 06-01: Über den Einsatz von KI in der Architekturarbeit entscheiden (R1, R2)</a></p>
 </li>
 <li>
-<p><a href="#LG-06-02">LZ 06-02: Technische Umsetzung einer Lösung nachvollziehen (R3)</a></p>
+<p><a href="#LG-06-02">LZ 06-02: Verifikation von KI-generierten Artefakten (R1, R2)</a></p>
+</li>
+<li>
+<p><a href="#LG-06-03">LZ 06-03: Risiken, ethische und gesellschaftliche Externalitäten erkennen (R2, R3)</a></p>
+</li>
+<li>
+<p><a href="#LG-07-01">LZ 07-01: Bezug von Anforderungen und Randbedingungen zur Lösung erfassen (R3)</a></p>
+</li>
+<li>
+<p><a href="#LG-07-02">LZ 07-02: Technische Umsetzung einer Lösung nachvollziehen (R3)</a></p>
 </li>
 </ul>
 </div>
@@ -473,53 +474,80 @@ Die Dauer einer Schulung sollte mindestens 3 Tage betragen, kann aber durchaus l
 Anbieter können sich durch Dauer, Didaktik, Art und Aufbau der Übungen sowie der detaillierten Kursgliederung voneinander unterscheiden.
 Insbesondere die Art (fachliche und technische Domänen) der Beispiele und Übungen können die jeweiligen Schulungsanbieter individuell festlegen.</p>
 </div>
+<div class="paragraph">
+<p>Die folgende Tabelle zeigt die empfohlenen Zeiten in Minuten.</p>
+</div>
 <table class="tableblock frame-all grid-all stretch">
 <colgroup>
-<col style="width: 50%;">
-<col style="width: 50%;">
+<col style="width: 53.8461%;">
+<col style="width: 15.3846%;">
+<col style="width: 15.3846%;">
+<col style="width: 15.3847%;">
 </colgroup>
 <thead>
 <tr>
-<th class="tableblock halign-left valign-top">Inhalt</th>
-<th class="tableblock halign-right valign-top">Empfohlene Dauer (min)</th>
+<th class="tableblock halign-left valign-top">Abschnitt</th>
+<th class="tableblock halign-right valign-top">Lehrzeit</th>
+<th class="tableblock halign-right valign-top">Übungszeit</th>
+<th class="tableblock halign-right valign-top">Gesamt</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">1. Grundlagen</p></td>
-<td class="tableblock halign-right valign-top"><p class="tableblock">120</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">75</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">15</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">90</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">2. Anforderungen und Randbedingungen</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">90</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">90</p></td>
 <td class="tableblock halign-right valign-top"><p class="tableblock">180</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">3. Entwurf und Entwicklung</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">210</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">150</p></td>
 <td class="tableblock halign-right valign-top"><p class="tableblock">360</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">4. Beschreibung und Kommunikation</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">150</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">90</p></td>
 <td class="tableblock halign-right valign-top"><p class="tableblock">240</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">5. Einsatz und Risiken von Künstlicher Intelligenz</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">5. Datenarchitektur</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">60</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">30</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">90</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">6. Einsatz und Risiken von Künstlicher Intelligenz</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">45</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">15</p></td>
 <td class="tableblock halign-right valign-top"><p class="tableblock">60</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">6. Beispiele</p></td>
-<td class="tableblock halign-right valign-top"><p class="tableblock">90</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">7. Beispiele</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">60</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">0</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">60</p></td>
 </tr>
 </tbody>
 <tfoot>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Summe</p></td>
-<td class="tableblock halign-right valign-top"><p class="tableblock">1050</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">690</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">390</p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock">1080</p></td>
 </tr>
 </tfoot>
 </table>
 <div class="paragraph">
-<p>Die Summe der empfohlenen Zeiten (1050 Minuten bzw. 17,5 Stunden) entspricht nahezu der Netto-Lehrzeit einer dreitägigen Schulung (3 Tage à 4 × 90 Minuten = 1080 Minuten).
-Pausen, über Curriculum-Inhalte hinausgehende Diskussionen und Pufferzeiten sind darin nicht enthalten und müssen von Schulungsanbietern zusätzlich eingeplant werden.</p>
+<p>Die empfohlenen 1080 Minuten (18 Stunden) entsprechen drei Schulungstagen mit jeweils vier Einheiten à 90 Minuten.
+Pausen, über die Inhalte des Lehrplans hinausgehende Diskussionen und Pufferzeiten müssen Schulungsanbieter zusätzlich einplanen.</p>
 </div>
 <div style="page-break-after: always;"></div>
 </div>
@@ -598,8 +626,8 @@ Die Abschnitte "Begriffe und Konzepte" zu Beginn jedes Kapitels zeigen Worte, di
 </colgroup>
 <tbody>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Dauer: 120 Min.</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Übungszeit: Keine</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Lehrzeit: 75 Min.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Übungszeit: 15 Min.</p></td>
 </tr>
 </tbody>
 </table>
@@ -608,15 +636,14 @@ Die Abschnitte "Begriffe und Konzepte" zu Beginn jedes Kapitels zeigen Worte, di
 <div class="paragraph">
 <p>Ziel dieses Abschnitts ist es, den Teilnehmenden ein grundlegendes Verständnis der wichtigsten Begriffe und Konzepte von Softwarearchitektur zu vermitteln.
 Sie lernen verschiedene Definitionen und deren Gemeinsamkeiten kennen, verstehen die wesentlichen Ziele und Vorteile von Softwarearchitektur und können diese anderen Stakeholdern vermitteln.
-Weiterhin können sie die wichtigsten Aufgaben und Verantwortlichkeiten von Softwarearchitektinnen und Softwarearchitekten benennen und erklären.
-Außerdem wird deren Rolle im organisatorischen Kontext und ihre Interaktion mit anderen Stakeholdern thematisiert, um es den Teilnehmenden zu ermöglichen, einen effektiven Beitrag zu verschiedenartigen Softwareentwicklungsprojekten zu leisten.</p>
+Weiterhin können sie die wichtigsten Aufgaben und Verantwortlichkeiten von Softwarearchitektinnen und Softwarearchitekten benennen und erklären.</p>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_wesentliche_begriffe">Wesentliche Begriffe</h3>
 <div class="paragraph">
 <p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-software-architecture">Softwarearchitektur</a>;
-Architekturdomänen;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-architecture-domain">Architekturdomänen</a>;
 <a href="https://public.isaqb.org/glossary/glossary-de.html#term-structure">Struktur</a>;
 <a href="https://public.isaqb.org/glossary/glossary-de.html#term-building-block">Bausteine</a>;
 <a href="https://public.isaqb.org/glossary/glossary-de.html#term-component">Komponenten</a>;
@@ -624,13 +651,13 @@ Architekturdomänen;
 <a href="https://public.isaqb.org/glossary/glossary-de.html#term-relationship">Beziehungen</a>;
 <a href="https://public.isaqb.org/glossary/glossary-de.html#term-cross-cutting-concern">Querschnittsthemen</a>;
 Nutzen von Softwarearchitektur;
-Softwarearchitekt:innen und deren Verantwortlichkeiten;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-software-architect">Softwarearchitekt:innen</a> und deren Verantwortlichkeiten;
 Rolle;
 Aufgaben und benötigte Fähigkeiten;
-Stakeholder und deren Anliegen;
-Anforderungen;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-stakeholder">Stakeholder</a> und deren <a href="https://public.isaqb.org/glossary/glossary-de.html#term-concern">Anliegen</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-requirement">Anforderungen</a>;
 <a href="https://public.isaqb.org/glossary/glossary-de.html#term-constraint">Randbedingungen</a>;
-Einflussfaktoren</p>
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-influencing-factor">Einflussfaktoren</a></p>
 </div>
 </div>
 <div class="sect2">
@@ -652,7 +679,7 @@ Einflussfaktoren</p>
 <p>Strukturen, <a href="https://public.isaqb.org/glossary/glossary-de.html#term-cross-cutting-concern">Querschnittsthemen</a>, Prinzipien</p>
 </li>
 <li>
-<p>Architekturentscheidungen und ihre Auswirkungen auf das gesamte System und seinen Lebenszyklus</p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-architectural-decision">Architekturentscheidungen</a> und ihre Auswirkungen auf das gesamte System und seinen Lebenszyklus</p>
 </li>
 </ul>
 </div>
@@ -683,7 +710,7 @@ Einflussfaktoren</p>
 <p>Verständnis für Strukturen und Konzepte des Systems bei allen relevanten <a href="https://public.isaqb.org/glossary/glossary-de.html#term-stakeholder">Stakeholdern</a> sicherstellen</p>
 </li>
 <li>
-<p>Komplexität systematisch zu reduzieren</p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-complexity">Komplexität</a> systematisch zu reduzieren</p>
 </li>
 <li>
 <p>architekturrelevante Richtlinien für Implementierung und Betrieb zu spezifizieren</p>
@@ -699,13 +726,13 @@ Einflussfaktoren</p>
 <div class="ulist">
 <ul>
 <li>
-<p>den Zusammenhang zwischen Architekturentscheidungen und der zukünftigen Anpassbarkeit und Wartbarkeit des Systems</p>
+<p>den Zusammenhang zwischen <a href="https://public.isaqb.org/glossary/glossary-de.html#term-architectural-decision">Architekturentscheidungen</a> und der zukünftigen Anpassbarkeit und Wartbarkeit des Systems</p>
 </li>
 <li>
 <p>die Auswirkungen durch Änderungen von Anforderungen, Technologien oder Systemumgebung auf bestehende Architekturentscheidungen</p>
 </li>
 <li>
-<p>die langfristigen Konsequenzen von Architekturentscheidungen auf verschiedene Qualitätsmerkmale des Systems</p>
+<p>die langfristigen Konsequenzen von Architekturentscheidungen auf verschiedene <a href="https://public.isaqb.org/glossary/glossary-de.html#term-quality-characteristic">Qualitätsmerkmale</a> des Systems</p>
 </li>
 <li>
 <p>die Wechselwirkungen zwischen IT-Systemen und den unterstützten Geschäfts- und Betriebsprozessen</p>
@@ -734,8 +761,8 @@ Sie müssen diese Verantwortung, abhängig vom jeweiligen Prozess- oder Vorgehen
 <div class="ulist">
 <ul>
 <li>
-<p>Anforderungen und Randbedingungen klären und hinterfragen.
-Notwendige Verfeinerungen mit den entsprechenden Stakeholdern koordinieren und abstimmen.</p>
+<p>Anforderungen und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-constraint">Randbedingungen</a> klären und hinterfragen.
+Notwendige Verfeinerungen mit den entsprechenden <a href="https://public.isaqb.org/glossary/glossary-de.html#term-stakeholder">Stakeholdern</a> koordinieren und abstimmen.</p>
 </li>
 <li>
 <p>Strukturentscheidungen hinsichtlich Systemzerlegung und Bausteinstruktur treffen, dabei Abhängigkeiten und Schnittstellen zwischen den Bausteinen festlegen</p>
@@ -744,101 +771,23 @@ Notwendige Verfeinerungen mit den entsprechenden Stakeholdern koordinieren und a
 <p>Querschnittsthemen entscheiden (beispielsweise Persistenz, Kommunikation, GUI)</p>
 </li>
 <li>
-<p>Softwarearchitektur auf Basis von Sichten, Mustern sowie technischen und Querschnittsthemen kommunizieren und dokumentieren</p>
+<p>Softwarearchitektur auf Basis von <a href="https://public.isaqb.org/glossary/glossary-de.html#term-architecture-view">Sichten</a>, <a href="https://public.isaqb.org/glossary/glossary-de.html#term-pattern">Mustern</a> sowie technischen und Querschnittsthemen kommunizieren und dokumentieren</p>
 </li>
 <li>
 <p>Umsetzung und Implementierung der Architektur begleiten, Rückmeldungen der beteiligten Stakeholder bei Bedarf in die Architektur einarbeiten, Konsistenz von Quellcode und Softwarearchitektur prüfen und sicherstellen</p>
 </li>
 <li>
-<p>Softwarearchitektur analysieren und bewerten, insbesondere hinsichtlich Risiken bezüglich der Erreichung von Anforderungen.</p>
+<p>Softwarearchitektur analysieren und bewerten, insbesondere hinsichtlich <a href="https://public.isaqb.org/glossary/glossary-de.html#term-risk">Risiken</a> bezüglich der Erreichung von Anforderungen.</p>
 </li>
 <li>
-<p>Die Konsequenzen von Architekturentscheidungen erkennen, aufzeigen und gegenüber anderen Stakeholdern argumentieren</p>
+<p>Die Konsequenzen von <a href="https://public.isaqb.org/glossary/glossary-de.html#term-architectural-decision">Architekturentscheidungen</a> erkennen, aufzeigen und gegenüber anderen Stakeholdern argumentieren</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
 <p>Sie sollen selbstständig die Notwendigkeit von Iterationen bei allen Aufgaben erkennen und Möglichkeiten für entsprechende Rückmeldung aufzeigen.</p>
 </div>
-</div>
-<div class="sect3">
-<h4 id="LG-01-05">LZ 01-05 This LG is temporarily vacant</h4>
-
-</div>
-<div class="sect3">
-<h4 id="LG-01-06">LZ 01-06: Rolle von Softwarearchitekt:innen mit anderen Stakeholdern in Beziehung setzen (R1)</h4>
-<div class="paragraph">
-<p>Softwarearchitekt:innen können ihre Rolle erklären.
-Sie sollten ihren Beitrag zur Systementwicklung in Verbindung mit anderen Stakeholdern und Organisationseinheiten kontextspezifisch ausgestalten, insbesondere zu:</p>
-</div>
-<div class="ulist">
-<ul>
-<li>
-<p>Produktmanagement, Product-Owner</p>
-</li>
-<li>
-<p>Projektleitung und -management</p>
-</li>
-<li>
-<p>Anforderungsanalytiker:innen (System-/Businessanalyse, Anforderungsmanagement, Fachbereich)</p>
-</li>
-<li>
-<p>Entwicklung</p>
-</li>
-<li>
-<p>Qualitätssicherung und Test</p>
-</li>
-<li>
-<p>IT-Betrieb (Produktion, Rechenzentren), zutreffend primär für Informationssysteme</p>
-</li>
-<li>
-<p>Hardwareentwicklung und Systemarchitektur, zutreffend primär für eingebettete und hardwarenahe Systeme</p>
-</li>
-<li>
-<p>Unternehmensarchitektur, Architekturboard.</p>
-</li>
-</ul>
-</div>
-</div>
-<div class="sect3">
-<h4 id="LG-01-07">LZ 01-07: Bedeutung von Daten und Datenmodellen (R2)</h4>
-<div class="paragraph">
-<p>Softwarearchitekt:innen verstehen die Bedeutung von Daten und Datenmodellen (unabhängig von ihrer physischen Repräsentation) für die Architektur.
-Sie</p>
-</div>
-<div class="ulist">
-<ul>
-<li>
-<p>können Datenmodelle identifizieren, die maßgeblichen Einfluss auf die Architektur haben.</p>
-</li>
-<li>
-<p>können solche Datenmodelle systematisch entwerfen.</p>
-</li>
-<li>
-<p>verstehen den Unterschied zwischen <a href="https://public.isaqb.org/glossary/glossary-de.html#term-product">Produkten</a> und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-sum">Summen</a> in der Datenmodellierung.</p>
-</li>
-</ul>
-</div>
-<div class="paragraph">
-<p>Softwarearchitekt:innen</p>
-</div>
-<div class="ulist">
-<ul>
-<li>
-<p>verstehen die Bedeutung der Entkopplung von Datenmodellen und ihrer Repräsentation in Datenbanken, Dateien und Übertragungsprotokollen.</p>
-</li>
-<li>
-<p>können die Auswirkungen von Daten auf Architekturentscheidungen z.B. in Bezug auf Speicherung, Sicherheit, Skalierbarkeit, Zuverlässigkeit, Performance usw. erläutern.</p>
-</li>
-</ul>
-</div>
-<div class="sect4">
-<h5 id="_referenzen_3">Referenzen</h5>
-<div class="paragraph">
-<p><a href="#felleisenetal">[Felleisen+2014]</a>, <a href="#sperberklaeren">[Sperber+2023]</a>, <a href="#sperberwehr">[Sperber+2024]</a>, <a href="#kleppmann">[Kleppmann 2017]</a>, <a href="#fordhardparts">[Ford+2021]</a></p>
-</div>
 <div style="page-break-after: always;"></div>
-</div>
 </div>
 </div>
 </div>
@@ -853,7 +802,7 @@ Sie</p>
 </colgroup>
 <tbody>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Dauer: 90 Min.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Lehrzeit: 90 Min.</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Übungszeit: 90 Min.</p></td>
 </tr>
 </tbody>
@@ -871,7 +820,7 @@ Sie können solche Anforderungen mit Hilfe von Szenarien formulieren.</p>
 <div class="sect2">
 <h3 id="_wesentliche_begriffe_2">Wesentliche Begriffe</h3>
 <div class="paragraph">
-<p>Qualität; Qualitätsmerkmale; DIN/ISO 25010; Q42; Qualitätsszenarien; Kompromisse/Wechselwirkungen von Qualitätseigenschaften; Anforderungen; Randbedingungen; Stakeholder-Anliegen</p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-quality">Qualität</a>; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-quality-characteristic">Qualitätsmerkmale</a>; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-iso-25010">DIN/ISO 25010</a>; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-q42">Q42</a>; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-scenario">Qualitätsszenarien</a>; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-tradeoff">Kompromisse/Wechselwirkungen</a> von Qualitätseigenschaften; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-requirement">Anforderungen</a>; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-constraint">Randbedingungen</a>; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-concern">Stakeholder-Anliegen</a></p>
 </div>
 </div>
 <div class="sect2">
@@ -879,7 +828,7 @@ Sie können solche Anforderungen mit Hilfe von Szenarien formulieren.</p>
 <div class="sect3">
 <h4 id="LG-02-01">LZ 02-01: Stakeholder-Anliegen verstehen (R1, R3)</h4>
 <div class="paragraph">
-<p>Architekten können Stakeholder und deren Anliegen sowie deren Auswirkungen auf die Softwarearchitektur oder den Entwurfs- und Entwicklungsprozess identifizieren. (R1)</p>
+<p>Architekten können <a href="https://public.isaqb.org/glossary/glossary-de.html#term-stakeholder">Stakeholder</a> und deren <a href="https://public.isaqb.org/glossary/glossary-de.html#term-concern">Anliegen</a> sowie deren Auswirkungen auf die Softwarearchitektur oder den Entwurfs- und Entwicklungsprozess identifizieren. (R1)</p>
 </div>
 <div class="paragraph">
 <p>Beispiele für Stakeholder und ihre Anliegen (R3):</p>
@@ -937,7 +886,7 @@ Sie verstehen, dass sie die relevanten Stakeholder einbeziehen müssen, um diese
 <div class="sect3">
 <h4 id="LG-02-02">LZ 02-02: Anforderungen und Randbedingungen klären und berücksichtigen können (R1-R3)</h4>
 <div class="paragraph">
-<p>Softwarearchitekt:innen verstehen, dass sowohl Anforderungen als auch Randbedingungen Auswirkungen auf die Architektur und die Architekturarbeit haben können (R2).
+<p>Softwarearchitekt:innen verstehen, dass sowohl Anforderungen als auch <a href="https://public.isaqb.org/glossary/glossary-de.html#term-constraint">Randbedingungen</a> Auswirkungen auf die Architektur und die Architekturarbeit haben können (R2).
 Sie sind in der Lage, Anforderungen und Randbedingungen zu klären und beim Architekturentwurf und im Entwicklungsprozess zu berücksichtigen.
 Sie verstehen, dass ihre Entscheidungen zu zusätzlichen Anforderungen führen oder Änderungen an bestehenden Anforderungen erforderlich machen können.</p>
 </div>
@@ -1030,7 +979,7 @@ Sie verstehen, dass ihre Entscheidungen zu zusätzlichen Anforderungen führen o
 <p>Markttrends</p>
 </li>
 <li>
-<p>Technologietrends (z.&#160;B. Cloud, Microservices, Container, generative KI oder LLMs)</p>
+<p>Technologietrends (z.&#160;B. <a href="https://public.isaqb.org/glossary/glossary-de.html#term-cloud">Cloud</a>, <a href="https://public.isaqb.org/glossary/glossary-de.html#term-microservice">Microservices</a>, Container, generative KI oder <a href="https://public.isaqb.org/glossary/glossary-de.html#term-llm">LLMs</a>)</p>
 </li>
 <li>
 <p>Methodik-Trends (z.&#160;B. Agilität)</p>
@@ -1041,10 +990,10 @@ Sie verstehen, dass ihre Entscheidungen zu zusätzlichen Anforderungen führen o
 </ul>
 </div>
 <div class="paragraph">
-<p>Softwarearchitekt:innen können beschreiben, wie diese Einflüsse auf Architekturentscheidungen wirken, und sie können die Konsequenzen einer Änderung der Einflussfaktoren anhand von Beispielen erläutern (R2).</p>
+<p>Softwarearchitekt:innen können beschreiben, wie diese Einflüsse auf <a href="https://public.isaqb.org/glossary/glossary-de.html#term-architectural-decision">Architekturentscheidungen</a> wirken, und sie können die Konsequenzen einer Änderung der Einflussfaktoren anhand von Beispielen erläutern (R2).</p>
 </div>
 <div class="sect4">
-<h5 id="_referenzen_4">Referenzen</h5>
+<h5 id="_referenzen_3">Referenzen</h5>
 <div class="paragraph">
 <p><a href="#IREBFoundation">[IREB Foundation]</a>, <a href="#bass">[Bass+2021]</a>, <a href="#gharbietal">[Gharbi+2024]</a>, <a href="#starke">[Starke 2024]</a>, <a href="#richardsfundamentals">[Richards+2020]</a>, <a href="#pohl">[Pohl 2025]</a></p>
 </div>
@@ -1053,7 +1002,7 @@ Sie verstehen, dass ihre Entscheidungen zu zusätzlichen Anforderungen führen o
 <div class="sect3">
 <h4 id="LG-02-03">LZ 02-03: Qualitäten eines Softwaresystems verstehen und erklären (R1)</h4>
 <div class="paragraph">
-<p>Softwarearchitekt:innen wissen dass der Begriff "Qualität" in verschiedenen Kontexten unterschiedlich benutzt wird:</p>
+<p>Softwarearchitekt:innen wissen dass der Begriff "<a href="https://public.isaqb.org/glossary/glossary-de.html#term-quality">Qualität</a>" in verschiedenen Kontexten unterschiedlich benutzt wird:</p>
 </div>
 <div class="ulist">
 <ul>
@@ -1083,7 +1032,7 @@ Sie verstehen, dass ihre Entscheidungen zu zusätzlichen Anforderungen führen o
 <p>Softwarearchitekt:innen die Qualitäten eines Softwaresystems beeinflussen können</p>
 </li>
 <li>
-<p>die Veränderung einer Qualität andere so beeinflussen kann, dass Abwägungen notwendig werden, wie z.&#160;B.</p>
+<p>die Veränderung einer Qualität andere so beeinflussen kann, dass <a href="https://public.isaqb.org/glossary/glossary-de.html#term-tradeoff">Abwägungen</a> notwendig werden, wie z.&#160;B.</p>
 <div class="ulist">
 <ul>
 <li>
@@ -1107,7 +1056,7 @@ Sie verstehen, dass ihre Entscheidungen zu zusätzlichen Anforderungen führen o
 <p>Sie verstehen, dass sich eine einzelne Anforderung auf mehrere Qualitäten beziehen kann.</p>
 </div>
 <div class="sect4">
-<h5 id="_referenzen_5">Referenzen</h5>
+<h5 id="_referenzen_4">Referenzen</h5>
 <div class="paragraph">
 <p><a href="#IREBFoundation">[IREB Foundation]</a>, <a href="#iso25010">[ISO 25010:2023]</a>, <a href="#bass">[Bass+2021]</a>, <a href="#q42">[Q42]</a></p>
 </div>
@@ -1121,19 +1070,19 @@ Sie verstehen, dass ihre Entscheidungen zu zusätzlichen Anforderungen führen o
 <div class="ulist">
 <ul>
 <li>
-<p>können Szenarien für gegebene Qualitäten mit Kontext, Stimulus, Reaktion und Messung für verschiedene Zwecke formulieren, z. B. um Anforderungen zu klären, Input für Architekturbewertungen zu liefern usw. (R1)</p>
+<p>können <a href="https://public.isaqb.org/glossary/glossary-de.html#term-scenario">Szenarien</a> für gegebene Qualitäten mit Kontext, Stimulus, Reaktion und Messung für verschiedene Zwecke formulieren, z. B. um Anforderungen zu klären, Input für <a href="https://public.isaqb.org/glossary/glossary-de.html#term-architecture-evaluation">Architekturbewertungen</a> zu liefern usw. (R1)</p>
 </li>
 <li>
 <p>verstehen, dass eine Anforderung für eine gegebene Qualität
 eine Analysemethode spezifizieren sollte (R1)</p>
 </li>
 <li>
-<p>wissen, dass die Verwendung einer Metrik als Ziel diese invalidieren kann (R2), wie z.&#160;B. in Goodhart&#8217;s Law (R3) beschrieben</p>
+<p>wissen, dass die Verwendung einer Metrik als Ziel diese invalidieren kann (R2), wie z.&#160;B. in <a href="https://public.isaqb.org/glossary/glossary-de.html#term-goodharts-law">Goodhart&#8217;s Law</a> (R3) beschrieben</p>
 </li>
 </ul>
 </div>
 <div class="sect4">
-<h5 id="_referenzen_6">Referenzen</h5>
+<h5 id="_referenzen_5">Referenzen</h5>
 <div class="paragraph">
 <p><a href="#bass">[Bass+2021]</a>, <a href="#q42">[Q42]</a>, <a href="#iso25010">[ISO 25010:2023]</a></p>
 </div>
@@ -1175,8 +1124,8 @@ eine Analysemethode spezifizieren sollte (R1)</p>
 </colgroup>
 <tbody>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Dauer: 270 Min.</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Übungszeit: 90 Min.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Lehrzeit: 210 Min.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Übungszeit: 150 Min.</p></td>
 </tr>
 </tbody>
 </table>
@@ -1187,7 +1136,7 @@ eine Analysemethode spezifizieren sollte (R1)</p>
 Sie lernen, Architekturentwürfe zu entwickeln, fundierte Entscheidungen zur Systemzerlegung zu treffen und Abhängigkeiten zwischen Bausteinen zu gestalten.
 Zu diesem Zweck lernen sie, grundlegende Ansätze und Heuristiken bei der Architekturentwicklung anzuwenden.
 Sie erkennen die Bedeutung von Entwurfsprinzipien und Lösungsmustern und können diese anwenden.
-Darüber hinaus werden in diesem Abschnitt der Umgang mit Querschnittsthemen, die Prinzipien des Software-Deployments und die Herausforderungen verteilter Systeme thematisiert.</p>
+Darüber hinaus wird in diesem Abschnitt der Umgang mit Querschnittsthemen thematisiert.</p>
 </div>
 </div>
 <div class="sect2">
@@ -1196,19 +1145,17 @@ Darüber hinaus werden in diesem Abschnitt der Umgang mit Querschnittsthemen, di
 <p>Entwurf;
 Vorgehen beim Entwurf;
 <a href="https://public.isaqb.org/glossary/glossary-de.html#term-architectural-decision">Architekturentscheidung</a>;
-Sichten;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-architecture-view">Sichten</a>;
 <a href="https://public.isaqb.org/glossary/glossary-de.html#term-interface">Schnittstellen</a>;
-technische Konzepte und Querschnittsthemen;
-Muster;
-Mustersprachen;
-Entwurfsprinzipien;
-Abhängigkeiten;
-Kopplung;
-Kohäsion;
-Top-down- und Bottom-up-Vorgehen;
-modellbasierter Entwurf;
-iterativer Entwurf;
-Domain-Driven Design</p>
+technische Konzepte und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-cross-cutting-concern">Querschnittsthemen</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-pattern">Muster</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-pattern-language">Mustersprachen</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-design-principle">Entwurfsprinzipien</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-dependency">Abhängigkeiten</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-coupling">Kopplung</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-cohesion">Kohäsion</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-top-down">Top-down-</a> und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-bottom-up">Bottom-up-Vorgehen</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-iterative-development">iterativer Entwurf</a></p>
 </div>
 </div>
 <div class="sect2">
@@ -1230,7 +1177,7 @@ Domain-Driven Design</p>
 <p>können einschätzen, welche Qualitäten sie durch bestimmte Aktivitäten oder Entscheidungen verbessern</p>
 </li>
 <li>
-<p>können mögliche Abwägungen zwischen Entwürfen sowie den entsprechenden Risiken identifizieren und kommunizieren</p>
+<p>können mögliche <a href="https://public.isaqb.org/glossary/glossary-de.html#term-tradeoff">Abwägungen</a> zwischen Entwürfen sowie den entsprechenden <a href="https://public.isaqb.org/glossary/glossary-de.html#term-risk">Risiken</a> identifizieren und kommunizieren</p>
 </li>
 </ul>
 </div>
@@ -1246,10 +1193,10 @@ Domain-Driven Design</p>
 <p>Softwarearchitekturen auf Basis bekannter funktionaler und Qualitätsanforderungen für nicht sicherheits- oder unternehmenskritische Softwaresysteme entwerfen und angemessen kommunizieren und dokumentieren</p>
 </li>
 <li>
-<p>Strukturentscheidungen hinsichtlich Systemzerlegung und Bausteinstruktur treffen, dabei Abhängigkeiten zwischen Bausteinen festlegen (siehe <a href="#LG-03-06">LZ 03-06: Abhängigkeiten von Bausteinen managen (R1)</a>)</p>
+<p>Strukturentscheidungen hinsichtlich <a href="https://public.isaqb.org/glossary/glossary-de.html#term-decomposition">Systemzerlegung</a> und Bausteinstruktur treffen, dabei <a href="https://public.isaqb.org/glossary/glossary-de.html#term-dependency">Abhängigkeiten</a> zwischen Bausteinen festlegen (siehe <a href="#LG-03-06">LZ 03-06: Abhängigkeiten von Bausteinen managen (R1)</a>)</p>
 </li>
 <li>
-<p>gegenseitige Abhängigkeiten und Abwägungen bezüglich <a href="https://public.isaqb.org/glossary/glossary-de.html#term-architectural-decision">Architekturentscheidungen</a> erkennen und begründen</p>
+<p>gegenseitige Abhängigkeiten und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-tradeoff">Abwägungen</a> bezüglich <a href="https://public.isaqb.org/glossary/glossary-de.html#term-architectural-decision">Architekturentscheidungen</a> erkennen und begründen</p>
 </li>
 <li>
 <p>Begriffe <a href="https://public.isaqb.org/glossary/glossary-de.html#term-blackbox">Blackbox</a> und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-whitebox">Whitebox</a> erklären und zielgerichtet anwenden</p>
@@ -1258,7 +1205,7 @@ Domain-Driven Design</p>
 <p>schrittweise Verfeinerung und Spezifikation von Bausteinen durchführen</p>
 </li>
 <li>
-<p>Architektursichten entwerfen, insbesondere Baustein-, Laufzeit- und Verteilungssicht (siehe <a href="#LG-04-05">LZ 04-05: Architektursichten erläutern und anwenden (R1)</a>)</p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-architecture-view">Architektursichten</a> entwerfen, insbesondere <a href="https://public.isaqb.org/glossary/glossary-de.html#term-building-block-view">Baustein-</a>, <a href="https://public.isaqb.org/glossary/glossary-de.html#term-runtime-view">Laufzeit-</a> und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-deployment-view">Verteilungssicht</a> (siehe <a href="#LG-04-05">LZ 04-05: Architektursichten erläutern und anwenden (R1)</a>)</p>
 </li>
 <li>
 <p>die aus Entscheidungen resultierenden Konsequenzen auf den Quellcode erklären</p>
@@ -1267,41 +1214,29 @@ Domain-Driven Design</p>
 <p>domänenspezifische und technische Bestandteile in Architekturen trennen und diese Trennung begründen</p>
 </li>
 <li>
-<p>Risiken von Architekturentscheidungen identifizieren.</p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-risk">Risiken</a> von Architekturentscheidungen identifizieren.</p>
 </li>
 </ul>
 </div>
 <div class="sect4">
-<h5 id="_referenzen_7">Referenzen</h5>
+<h5 id="_referenzen_6">Referenzen</h5>
 <div class="paragraph">
 <p><a href="#kruchten95">[Kruchten 1995]</a>, <a href="#rozanskiwoods">[Rozanski+2011]</a>, <a href="#starkelorz">[Starke+2023a]</a>, <a href="#arc42">[arc42]</a>, <a href="#brownc4">[Brown-C4]</a>, <a href="#starke">[Starke 2024]</a></p>
 </div>
 </div>
 </div>
 <div class="sect3">
-<h4 id="LG-03-03">LZ 03-03: Vorgehen und Heuristiken zur Architekturentwicklung auswählen und anwenden können (R1,R3)</h4>
+<h4 id="LG-03-03">LZ 03-03: Vorgehen und Heuristiken zur Architekturentwicklung auswählen und anwenden können (R1)</h4>
 <div class="paragraph">
 <p>Softwarearchitekt:innen können Vorgehensweisen, die Architekturentwicklung unterstützen, benennen erklären und anwenden, beispielsweise:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>Top-down- und Bottom-up-Vorgehen, siehe <a href="#gharbietal">[Gharbi+2024]</a>, <a href="#starke">[Starke 2024]</a> (R1)</p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-top-down">Top-down-</a> und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-bottom-up">Bottom-up-Vorgehen</a>, siehe <a href="#gharbietal">[Gharbi+2024]</a>, <a href="#starke">[Starke 2024]</a> (R1)</p>
 </li>
 <li>
-<p>Architektursichten (R1)</p>
-</li>
-<li>
-<p>Domain-Driven Design, siehe <a href="#evans">[Evans 2004]</a> (R3)</p>
-</li>
-<li>
-<p>Evolutionäre Architektur, siehe <a href="#ford">[Ford+2023]</a> (R3)</p>
-</li>
-<li>
-<p>Quality-Driven Software Architecture, siehe <a href="#quality-driven-software-architecture">[Starke 2021]</a>, <a href="#bass">[Bass+2021]</a> (R3)</p>
-</li>
-<li>
-<p>Funktionale Softwarearchitektur, siehe <a href="#isaqbfunar">[iSAQB FUNAR]</a> (R3)</p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-architecture-view">Architektursichten</a> (R1)</p>
 </li>
 </ul>
 </div>
@@ -1309,7 +1244,7 @@ Domain-Driven Design</p>
 <div class="sect3">
 <h4 id="LG-03-04">LZ 03-04: Entwurfsprinzipien erläutern und anwenden (R1-R3)</h4>
 <div class="paragraph">
-<p>Softwarearchitekt:innen sind in der Lage zu erklären, was Entwurfsprinzipien sind.
+<p>Softwarearchitekt:innen sind in der Lage zu erklären, was <a href="https://public.isaqb.org/glossary/glossary-de.html#term-design-principle">Entwurfsprinzipien</a> sind.
 Sie können deren grundlegende Ziele und deren Anwendung im Hinblick auf Softwarearchitektur skizzieren. (R2)</p>
 </div>
 <div class="paragraph">
@@ -1335,7 +1270,7 @@ Sie können deren grundlegende Ziele und deren Anwendung im Hinblick auf Softwar
 </ul>
 </div>
 <div class="paragraph">
-<p><strong>Abstraktion</strong> (R2)</p>
+<p><strong><a href="https://public.isaqb.org/glossary/glossary-de.html#term-abstraction">Abstraktion</a></strong> (R2)</p>
 </div>
 <div class="ulist">
 <ul>
@@ -1351,7 +1286,7 @@ Sie können deren grundlegende Ziele und deren Anwendung im Hinblick auf Softwar
 </ul>
 </div>
 <div class="paragraph">
-<p><strong>Modularisierung</strong> (R1)</p>
+<p><strong><a href="https://public.isaqb.org/glossary/glossary-de.html#term-modular-programming">Modularisierung</a></strong> (R1)</p>
 </div>
 <div class="ulist">
 <ul>
@@ -1362,7 +1297,7 @@ Sie können deren grundlegende Ziele und deren Anwendung im Hinblick auf Softwar
 <p>Trennung von Belangen (<a href="https://public.isaqb.org/glossary/glossary-de.html#term-separation-of-concern">Separation of Concerns</a> - SoC)</p>
 </li>
 <li>
-<p>Lose, aber funktionell ausreichende Kopplung von Bausteinen, siehe <a href="#LG-03-06">LZ 03-06: Abhängigkeiten von Bausteinen managen (R1)</a></p>
+<p>Lose, aber funktionell ausreichende <a href="https://public.isaqb.org/glossary/glossary-de.html#term-coupling">Kopplung</a> von Bausteinen, siehe <a href="#LG-03-06">LZ 03-06: Abhängigkeiten von Bausteinen managen (R1)</a></p>
 </li>
 <li>
 <p>Hohe <a href="https://public.isaqb.org/glossary/glossary-de.html#term-cohesion">Kohäsion</a></p>
@@ -1376,7 +1311,7 @@ Sie können deren grundlegende Ziele und deren Anwendung im Hinblick auf Softwar
 </ul>
 </div>
 <div class="paragraph">
-<p><strong>Konzeptionelle Integrität</strong> (R2-R3)</p>
+<p><strong><a href="https://public.isaqb.org/glossary/glossary-de.html#term-conceptual-integrity">Konzeptionelle Integrität</a></strong> (R2-R3)</p>
 </div>
 <div class="ulist">
 <ul>
@@ -1386,51 +1321,25 @@ Sie können deren grundlegende Ziele und deren Anwendung im Hinblick auf Softwar
 <li>
 <p>als ein Mittel, um das Prinzip der geringsten Überraschung zu erreichen (<em>principle of least surprise</em> oder <em>principle of least astonishment</em> (POLA)) (R3)</p>
 </li>
-<li>
-<p>Liskov’sches Substitutionsprinzip als eine Möglichkeit, Konsistenz, konzeptionelle Integrität und Robustheit (im Sinne von Typsicherheit) zu erreichen (R3).</p>
-</li>
 </ul>
 </div>
 <div class="paragraph">
-<p><strong>Reduktion von Komplexität</strong> (R2-R3)</p>
+<p><strong>Reduktion von <a href="https://public.isaqb.org/glossary/glossary-de.html#term-complexity">Komplexität</a></strong> (R2-R3)</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>als Motiv der Prinzipien KISS, YAGNI und CUPID <a href="#north-cupid">[Terhorst-North 2022]</a> (R3)</p>
+<p>als Motiv der Prinzipien <a href="https://public.isaqb.org/glossary/glossary-de.html#term-kiss-principle">KISS</a>, <a href="https://public.isaqb.org/glossary/glossary-de.html#term-yagni-principle">YAGNI</a> und CUPID <a href="#north-cupid">[Terhorst-North 2022]</a> (R3)</p>
 </li>
 <li>
 <p>DRY (Don&#8217;t Repeat Yourself) als eine Möglichkeit, Wiederholungen zu vermeiden  (R2)</p>
 </li>
 </ul>
 </div>
-<div class="paragraph">
-<p><strong>Erwarte Fehler</strong> (R2-R3)</p>
-</div>
-<div class="ulist">
-<ul>
-<li>
-<p>als Mittel für den Entwurf robuster und widerstandsfähiger Systeme (R3)</p>
-</li>
-<li>
-<p>als eine Verallgemeinerung des Robustheitsgrundsatzes (<em>Postel&#8217;s law</em>) (R2)</p>
-</li>
-</ul>
-</div>
-<div class="paragraph">
-<p><strong><a href="https://public.isaqb.org/glossary/glossary-de.html#term-make-illegal-states-unrepresentable">Make illegal states unrepresentable</a></strong> (R2)</p>
-</div>
-<div class="ulist">
-<ul>
-<li>
-<p>als ein Entwurfsprinzip, um die Robustheit verbessern</p>
-</li>
-</ul>
-</div>
 <div class="sect4">
-<h5 id="_referenzen_8">Referenzen</h5>
+<h5 id="_referenzen_7">Referenzen</h5>
 <div class="paragraph">
-<p><a href="#liskov">[Liskov+1994]</a>, <a href="#solid">[SOLID]</a></p>
+<p><a href="#liskov">[Liskov+1994]</a></p>
 </div>
 </div>
 </div>
@@ -1443,7 +1352,7 @@ Sie</p>
 <div class="ulist">
 <ul>
 <li>
-<p>können den Einfluss von iterativem Vorgehen auf Architekturentscheidungen erläutern (hinsichtlich Risiken und Prognostizierbarkeit)  (R1)</p>
+<p>können den Einfluss von <a href="https://public.isaqb.org/glossary/glossary-de.html#term-iterative-development">iterativem Vorgehen</a> auf <a href="https://public.isaqb.org/glossary/glossary-de.html#term-architectural-decision">Architekturentscheidungen</a> erläutern (hinsichtlich <a href="https://public.isaqb.org/glossary/glossary-de.html#term-risk">Risiken</a> und Prognostizierbarkeit)  (R1)</p>
 </li>
 <li>
 <p>können iterativ arbeiten und entscheiden (R1)</p>
@@ -1460,13 +1369,13 @@ Sie</p>
 <div class="sect3">
 <h4 id="LG-03-06">LZ 03-06: Abhängigkeiten von Bausteinen managen (R1)</h4>
 <div class="paragraph">
-<p>Softwarearchitekt:innen verstehen Abhängigkeiten und Kopplung zwischen Bausteinen und können diese gezielt einsetzen.
+<p>Softwarearchitekt:innen verstehen <a href="https://public.isaqb.org/glossary/glossary-de.html#term-dependency">Abhängigkeiten</a> und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-coupling">Kopplung</a> zwischen Bausteinen und können diese gezielt einsetzen.
 Sie:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>kennen und verstehen unterschiedliche Arten der Kopplung von Bausteinen (beispielsweise  Kopplung über Benutzung/Delegation, Nachrichten/Ereignisse, Komposition, Erzeugung, Vererbung, zeitliche Kopplung, Kopplung über Daten, Datentypen oder Hardware)</p>
+<p>kennen und verstehen unterschiedliche Arten der Kopplung von Bausteinen (beispielsweise  Kopplung über Benutzung/Delegation, Nachrichten/Ereignisse, Komposition, Erzeugung, Vererbung, <a href="https://public.isaqb.org/glossary/glossary-de.html#term-temporal-coupling">zeitliche Kopplung</a>, Kopplung über Daten, Datentypen oder Hardware)</p>
 </li>
 <li>
 <p>verstehen, wie Abhängigkeiten die Kopplung vergrößern</p>
@@ -1476,7 +1385,7 @@ Sie:</p>
 <div class="ulist">
 <ul>
 <li>
-<p>statische und dynamische Kopplung</p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-static-coupling">statische</a> und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-dynamic-coupling">dynamische</a> Kopplung</p>
 </li>
 <li>
 <p>eingehende und ausgehende Abhängigkeiten</p>
@@ -1493,27 +1402,10 @@ Sie:</p>
 <li>
 <p>können begründete Entscheidungen treffen, ob eine Abhängigkeit in Anbetracht der Anforderungen und Randbedingungen angemessen ist oder entfernt werden sollte</p>
 </li>
-<li>
-<p>kennen Möglichkeiten zur Auflösung bzw. Reduktion von Kopplung und können diese anwenden, beispielsweise:</p>
-<div class="ulist">
-<ul>
-<li>
-<p>Muster</p>
-</li>
-<li>
-<p>Grundlegende Entwurfsprinzipien</p>
-</li>
-<li>
-<p>Externalisierung von Abhängigkeiten, d.h. konkrete Abhängigkeiten erst zur Installations- oder Laufzeit festlegen, etwa durch Anwendung von
-<a href="https://public.isaqb.org/glossary/glossary-de.html#term-dependency-injection">Dependency Injection</a> (R1) (siehe auch <a href="#LG-03-08">LZ 03-08: Wichtige Muster beschreiben, erklären und angemessen anwenden (R1, R3)</a>).</p>
-</li>
-</ul>
-</div>
-</li>
 </ul>
 </div>
 <div class="sect4">
-<h5 id="_referenzen_9">Referenzen</h5>
+<h5 id="_referenzen_8">Referenzen</h5>
 <div class="paragraph">
 <p><a href="#fordhardparts">[Ford+2021]</a></p>
 </div>
@@ -1522,7 +1414,7 @@ Sie:</p>
 <div class="sect3">
 <h4 id="LG-03-07">LZ 03-07: Schnittstellen entwerfen und spezifizieren (R1-R3)</h4>
 <div class="paragraph">
-<p>Softwarearchitekt:innen kennen die kritische Bedeutung von Schnittstellen für die Interaktion zwischen Architekturbausteinen oder zwischen dem System und externen Elementen.
+<p>Softwarearchitekt:innen kennen die kritische Bedeutung von <a href="https://public.isaqb.org/glossary/glossary-de.html#term-interface">Schnittstellen</a> für die Interaktion zwischen Architekturbausteinen oder zwischen dem System und externen Elementen.
 Sie können solche Schnittstellen entwerfen und spezifizieren.</p>
 </div>
 <div class="paragraph">
@@ -1585,23 +1477,10 @@ Sie können solche Schnittstellen entwerfen und spezifizieren.</p>
 <p>Punkt-zu-Punkt oder Multipunkt (broadcast oder multicast)</p>
 </li>
 <li>
-<p>Funktionsaufruf (etwa: Remote Procedure Call) oder Nachrichtenaustausch</p>
+<p>Funktionsaufruf (etwa: <a href="https://public.isaqb.org/glossary/glossary-de.html#term-remote-procedure-call">Remote Procedure Call</a>) oder Nachrichtenaustausch</p>
 </li>
 <li>
 <p>Batch, Request/Response oder Streaming</p>
-</li>
-</ul>
-</div>
-</li>
-<li>
-<p>Implementierungsansätze für synchrone <a href="https://public.isaqb.org/glossary/glossary-de.html#term-service">Remote-Service-Schnittstellen</a>, etwa (R3):</p>
-<div class="ulist">
-<ul>
-<li>
-<p>prozedurorientiert (etwa: GraphQL, WS-*/SOAP-basierte Webservices)</p>
-</li>
-<li>
-<p>ressourcenorientiert (REST, REpresentational State Transfer)</p>
 </li>
 </ul>
 </div>
@@ -1610,12 +1489,6 @@ Sie können solche Schnittstellen entwerfen und spezifizieren.</p>
 </div>
 <div class="paragraph">
 <p>Siehe auch <a href="#LG-04-06">LZ 04-06: Schnittstellen dokumentieren (R1)</a>.</p>
-</div>
-<div class="sect4">
-<h5 id="_referenzen_10">Referenzen</h5>
-<div class="paragraph">
-<p><a href="#zimmermann-api">[Zimmermann+2022]</a>, <a href="#geewax">[Geewax 2021]</a></p>
-</div>
 </div>
 </div>
 <div class="sect3">
@@ -1632,10 +1505,12 @@ Sie können solche Schnittstellen entwerfen und spezifizieren.</p>
 <p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-pipes-and-filters">Pipes und Filter</a></p>
 </li>
 <li>
-<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-microservices">Microservices</a></p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-dependency-injection">Dependency Injection</a></p>
 </li>
 <li>
-<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-dependency-injection">Dependency Injection</a> (siehe auch <a href="#LG-03-06">LZ 03-06: Abhängigkeiten von Bausteinen managen (R1)</a>)</p>
+<p>Schnittstellenmuster <a href="https://public.isaqb.org/glossary/glossary-de.html#term-adapter">Adapter</a> und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-facade">Facade</a>.
+Architekt:innen sollten wissen, dass diese Muster unabhängig von bestimmten
+Programmiersprachen oder Frameworks verwendet werden können.</p>
 </li>
 </ul>
 </div>
@@ -1646,12 +1521,6 @@ Sie können solche Schnittstellen entwerfen und spezifizieren.</p>
 <ul>
 <li>
 <p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-combinator">Combinator</a></p>
-</li>
-<li>
-<p>Schnittstellenmuster wie <a href="https://public.isaqb.org/glossary/glossary-de.html#term-adapter">Adapter</a>, <a href="https://public.isaqb.org/glossary/glossary-de.html#term-facade">Facade</a>,
-und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-proxy">Proxy</a>.
-Architekt:innen sollten wissen, dass diese Muster unabhängig von bestimmten
-Programmiersprachen oder Frameworks verwendet werden können.</p>
 </li>
 <li>
 <p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-interpreter">Interpreter</a></p>
@@ -1665,43 +1534,10 @@ Programmiersprachen oder Frameworks verwendet werden können.</p>
 <li>
 <p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-visitor">Visitor</a></p>
 </li>
-<li>
-<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-blackboard">Blackboard</a></p>
-</li>
-<li>
-<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-broker">Broker</a></p>
-</li>
-<li>
-<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-cqrs">CQRS (Command-Query-Responsibility-Segregation)</a></p>
-</li>
-<li>
-<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-event-sourcing">Event sourcing</a></p>
-</li>
-<li>
-<p>Integrations und Messaging-Patterns (z.B. aus <a href="#hohpe">[Hohpe+2004]</a>)</p>
-</li>
-<li>
-<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-remote-procedure-call">Remote procedure call</a></p>
-</li>
-<li>
-<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-model-view-controller">MVC</a> (Model View Controller),
-<a href="https://public.isaqb.org/glossary/glossary-de.html#term-model-view-viewmodel">MVVM</a> (Model View ViewModel),
-<a href="https://public.isaqb.org/glossary/glossary-de.html#term-model-view-update">MVU</a> (Model View Update),
-<a href="https://public.isaqb.org/glossary/glossary-de.html#term-presentation-abstraction-control">PAC</a> (Presentation Abstraction Control)</p>
-</li>
-<li>
-<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-plugin">Plugin</a></p>
-</li>
-<li>
-<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-ports-and-adapters">Ports and Adapters</a> (Synonyme: Onion Architektur, Hexagonal Architektur, Clean Architektur)</p>
-</li>
-<li>
-<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-service-oriented-architecture">SOA</a> (Service-Oriented Architektur)</p>
-</li>
 </ul>
 </div>
 <div class="paragraph">
-<p>Softwarearchitekt:innen kennen wesentliche Quellen für Muster, beispielsweise <a href="#gof">GOF</a> die POSA-Literatur (z.&#160;B. <a href="#buschmanna">[Buschmann+1996]</a>) und PoEAA (<a href="#fowler">[Fowler 2003]</a>) (für Informationssysteme). (R3)</p>
+<p>Softwarearchitekt:innen kennen wesentliche Quellen für Muster, beispielsweise <a href="#gof">GOF</a> die <a href="https://public.isaqb.org/glossary/glossary-de.html#term-posa">POSA</a>-Literatur (z.&#160;B. <a href="#buschmanna">[Buschmann+1996]</a>) und PoEAA (<a href="#fowler">[Fowler 2003]</a>) (für Informationssysteme). (R3)</p>
 </div>
 <div class="paragraph">
 <p>Sie wissen:</p>
@@ -1709,7 +1545,13 @@ Programmiersprachen oder Frameworks verwendet werden können.</p>
 <div class="ulist">
 <ul>
 <li>
-<p>dass Muster ein Weg sind, bestimmte Qualitäten für gegebene Probleme und Anforderungen innerhalb gegebener Kontexte zu erreichen.</p>
+<p>dass <a href="https://public.isaqb.org/glossary/glossary-de.html#term-pattern">Muster</a> ein Weg sind, bestimmte Qualitäten für gegebene Probleme und Anforderungen innerhalb gegebener Kontexte zu erreichen.</p>
+</li>
+<li>
+<p>die Vor- und Nachteile von Mustern.</p>
+</li>
+<li>
+<p>wie sie entscheiden, welche Muster in der Architektur eingesetzt werden.</p>
 </li>
 <li>
 <p>zusätzliche Quellen für Muster, die sich auf ihre spezifische technische oder Anwendungsdomäne beziehen.</p>
@@ -1717,40 +1559,14 @@ Programmiersprachen oder Frameworks verwendet werden können.</p>
 </ul>
 </div>
 <div class="sect4">
-<h5 id="_referenzen_11">Referenzen</h5>
+<h5 id="_referenzen_9">Referenzen</h5>
 <div class="paragraph">
 <p><a href="#buschmanna">[Buschmann+1996]</a>, <a href="#buschmannb">[Buschmann+2007]</a>, <a href="#eilebrecht">[Eilebrecht+2024]</a>, <a href="#fowler">[Fowler 2003]</a>, <a href="#gof">[Gamma+1994]</a>, <a href="#hohpe">[Hohpe+2004]</a>, <a href="#pethuru">[Raj+2017]</a></p>
 </div>
 </div>
 </div>
 <div class="sect3">
-<h4 id="LG-03-09">LZ 03-09: Architektur analysieren (R1)</h4>
-<div class="paragraph">
-<p>Softwarearchitekt:innen verstehen, dass eine Architekturanalyse helfen kann:</p>
-</div>
-<div class="ulist">
-<ul>
-<li>
-<p>Risiken und mögliche Verbesserungen im Architekturentwurf zu identifizieren</p>
-</li>
-<li>
-<p>festzustellen, ob der Architekturentwurf die Anforderungen erfüllt oder erfüllen wird</p>
-</li>
-<li>
-<p>zu erheben, inwiefern die Implementierung zu Architekturentscheidungen und Architekturentwurf passt</p>
-</li>
-<li>
-<p>zu überprüfen, inwiefern architekturrelevante Anliegen der Stakeholder berücksichtigt sind</p>
-</li>
-</ul>
-</div>
-<div class="sect4">
-<h5 id="_referenzen_12">Referenzen</h5>
-
-</div>
-</div>
-<div class="sect3">
-<h4 id="LG-03-10">LZ 03-10: Querschnittsthemen identifizieren und Querschnittskonzepte entwerfen und umsetzen (R1)</h4>
+<h4 id="LG-03-09">LZ 03-09: Querschnittsthemen identifizieren und Querschnittskonzepte entwerfen und umsetzen (R1)</h4>
 <div class="paragraph">
 <p>Softwarearchitekt:innen können:</p>
 </div>
@@ -1763,7 +1579,7 @@ Programmiersprachen oder Frameworks verwendet werden können.</p>
 <p>solche Querschnittsthemen identifizieren</p>
 </li>
 <li>
-<p>Querschnittskonzepte entwerfen, unter anderem Persistenz, Kommunikation, GUI, Fehlerbehandlung, Nebenläufigkeit, Energieeffizienz</p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-cross-cutting-concept">Querschnittskonzepte</a> entwerfen, unter anderem Persistenz, Kommunikation, GUI, Fehlerbehandlung, <a href="https://public.isaqb.org/glossary/glossary-de.html#term-concurrency">Nebenläufigkeit</a>, Energieeffizienz</p>
 </li>
 <li>
 <p>mögliche wechselseitige Abhängigkeiten erkennen und beurteilen.</p>
@@ -1777,57 +1593,42 @@ Programmiersprachen oder Frameworks verwendet werden können.</p>
 <p>Siehe auch <a href="#LG-04-07">LZ 04-07: Querschnittsthemen dokumentieren und kommunizieren (R2)</a>.</p>
 </div>
 <div class="sect4">
-<h5 id="_referenzen_13">Referenzen</h5>
+<h5 id="_referenzen_10">Referenzen</h5>
 <div class="paragraph">
 <p><a href="#starke">[Starke 2024]</a>, <a href="#starkelorz">[Starke+2023a]</a></p>
 </div>
 </div>
 </div>
 <div class="sect3">
-<h4 id="LG-03-11">LZ 03-11: Grundlegende Prinzipien von Software-Deployments kennen (R3)</h4>
+<h4 id="LG-03-10">LZ 03-10: Geschäftliche Perspektiven verwenden (R3)</h4>
 <div class="paragraph">
-<p>Softwarearchitekt:innen:</p>
+<p>Softwarearchitekt:innen wissen, dass geschäftliche (bzw. Domänen-) Perspektiven für die Systemgestaltung von Nutzen ist.</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>wissen, dass Software-Deployment der Prozess ist, durch den neue oder aktualisierte Software zur Benutzung bereitgestellt wird</p>
-</li>
-<li>
-<p>können grundlegende Konzepte des Deployments von Software benennen und erklären:</p>
+<p><strong>Geschäftliche Perspektiven</strong> helfen, geschäftliche Anforderungen und den Umfang zu identifizieren und zu klären. Die geschäftliche Perspektive enthält die folgenden Aspekte:</p>
 <div class="ulist">
 <ul>
 <li>
-<p>Automatisierung von Deployments</p>
+<p>Geschäftliche Ziele, Kennzahlen und SLAs</p>
 </li>
 <li>
-<p>Wiederholbare Builds</p>
+<p>Externe Akteure: Nutzer, Partnerorganisationen, Aufsichtsbehörden</p>
 </li>
 <li>
-<p>Konsistente Umgebungen (z.&#160;B. durch Nutzung von unveränderlicher (<em>immutable</em>) Infrastruktur)</p>
+<p>Geschäftskomponenten: Geschäftsdomänen, -fähigkeiten und/oder -funktionen; Prozesse oder Prozessschritte; Geschäftsobjekte; Geschäftsregeln und -richtlinien; Geschäftsrollen und Personas; Organisationseinheiten</p>
 </li>
 <li>
-<p>Alles liegt unter Versionskontrolle</p>
+<p>In Domänen-/Geschäftsbegriffen ausgedrückte Beziehungen: Datenflüsse, Serviceabhängigkeiten, Datenhoheit</p>
 </li>
 <li>
-<p>Releases sind einfach zurückzunehmen</p>
+<p>Geschäftsereignisse und Ereignisabläufe, Transaktionsgrenzen</p>
 </li>
 </ul>
 </div>
 </li>
 </ul>
-</div>
-<div class="sect4">
-<h5 id="_referenzen_14">Referenzen</h5>
-<div class="paragraph">
-<p><a href="#humble">[Humble+2010]</a></p>
-</div>
-</div>
-</div>
-<div class="sect3">
-<h4 id="LG-03-12">LZ 03-12: Technische und geschäftliche Sichten verwenden können (R3)</h4>
-<div class="paragraph">
-<p>Softwarearchitekt:innen:</p>
 </div>
 <div style="page-break-after: always;"></div>
 </div>
@@ -1844,8 +1645,8 @@ Programmiersprachen oder Frameworks verwendet werden können.</p>
 </colgroup>
 <tbody>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Dauer: 180 Min.</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Übungszeit: 60 Min.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Lehrzeit: 150 Min.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Übungszeit: 90 Min.</p></td>
 </tr>
 </tbody>
 </table>
@@ -1860,7 +1661,7 @@ Außerdem lernen die Teilnehmer:innen, wichtige Architekturentscheidungen, Schni
 <div class="sect2">
 <h3 id="_wesentliche_begriffe_4">Wesentliche Begriffe</h3>
 <div class="paragraph">
-<p>(Architektur-)Sichten; Strukturen; (technische) Konzepte; Dokumentation; Kommunikation; Beschreibung; Ausrichtung an Zielgruppen und Stakeholder-Anliegen; Meta-Strukturen und Templates zur Beschreibung und Kommunikation; Kontextabgrenzung; Bausteine; Bausteinsicht; Laufzeitsicht; Verteilungssicht; Knoten; Kanal; Verteilungsartefakte; Mapping von Bausteinen auf Verteilungsartefakte; Mapping von Verteilungsartefakten auf Knoten; Beschreibung von Schnittstellen und Architekturentscheidungen; UML; Werkzeuge zur Dokumentation</p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-architecture-view">(Architektur-)Sichten</a>; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-structure">Strukturen</a>; (technische) <a href="https://public.isaqb.org/glossary/glossary-de.html#term-cross-cutting-concept">Konzepte</a>; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-documentation">Dokumentation</a>; Kommunikation; Beschreibung; Ausrichtung an Zielgruppen und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-concern">Stakeholder-Anliegen</a>; Meta-Strukturen und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-template">Templates</a> zur Beschreibung und Kommunikation; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-context-view">Kontextabgrenzung</a>; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-building-block">Bausteine</a>; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-building-block-view">Bausteinsicht</a>; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-runtime-view">Laufzeitsicht</a>; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-deployment-view">Verteilungssicht</a>; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-node-uml">Knoten</a>; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-channel">Kanal</a>; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-artifact">Verteilungsartefakte</a>; Mapping von Bausteinen auf Verteilungsartefakte; Mapping von Verteilungsartefakten auf Knoten; Beschreibung von <a href="https://public.isaqb.org/glossary/glossary-de.html#term-interface">Schnittstellen</a> und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-architectural-decision">Architekturentscheidungen</a>; <a href="https://public.isaqb.org/glossary/glossary-de.html#term-uml">UML</a>; Werkzeuge zur Dokumentation</p>
 </div>
 </div>
 <div class="sect2">
@@ -1884,7 +1685,7 @@ Außerdem lernen die Teilnehmer:innen, wichtige Architekturentscheidungen, Schni
 <p>Sie wissen, dass Verständlichkeit technischer Dokumentation nur von deren Zielgruppen beurteilt werden kann.</p>
 </div>
 <div class="sect4">
-<h5 id="_referenzen_15">Referenzen</h5>
+<h5 id="_referenzen_11">Referenzen</h5>
 <div class="paragraph">
 <p><a href="#starkelorz">[Starke+2023a]</a>, <a href="#zoerner">[Zörner 2021]</a>, <a href="#clementsdoc">[Clements+2010]</a></p>
 </div>
@@ -1893,7 +1694,7 @@ Außerdem lernen die Teilnehmer:innen, wichtige Architekturentscheidungen, Schni
 <div class="sect3">
 <h4 id="LG-04-02">LZ 04-02: Softwarearchitekturen beschreiben und kommunizieren (R1-R3)</h4>
 <div class="paragraph">
-<p>Softwarearchitekt:innen nutzen Dokumentation zur Unterstützung bei Entwurf, Implementierung und Weiterentwicklung (auch genannt <em>Wartung</em> oder <em>Evolution</em>) von Systemen. (R2)</p>
+<p>Softwarearchitekt:innen nutzen <a href="https://public.isaqb.org/glossary/glossary-de.html#term-documentation">Dokumentation</a> zur Unterstützung bei Entwurf, Implementierung und Weiterentwicklung (auch genannt <em>Wartung</em> oder <em>Evolution</em>) von Systemen. (R2)</p>
 </div>
 <div class="paragraph">
 <p>Softwarearchitekt:innen können (R1):</p>
@@ -1901,13 +1702,13 @@ Außerdem lernen die Teilnehmer:innen, wichtige Architekturentscheidungen, Schni
 <div class="ulist">
 <ul>
 <li>
-<p>Architekturen entsprechend der Anliegen der Stakeholder dokumentieren und kommunizieren und dadurch unterschiedliche Zielgruppen adressieren, z.&#160;B. Management, Entwicklungsteams, QS, andere Softwarearchitekt:innen sowie möglicherweise zusätzliche Stakeholder</p>
+<p>Architekturen entsprechend der <a href="https://public.isaqb.org/glossary/glossary-de.html#term-concern">Anliegen</a> der <a href="https://public.isaqb.org/glossary/glossary-de.html#term-stakeholder">Stakeholder</a> dokumentieren und kommunizieren und dadurch unterschiedliche Zielgruppen adressieren, z.&#160;B. Management, Entwicklungsteams, QS, andere Softwarearchitekt:innen sowie möglicherweise zusätzliche Stakeholder</p>
 </li>
 <li>
 <p>Maßnahmen entwickeln und umsetzen, die mündliche und schriftliche Kommunikation in Einklang miteinander halten und miteinander angemessen ausbalancieren</p>
 </li>
 <li>
-<p>den Nutzen von Template-basierter Dokumentation erklären</p>
+<p>den Nutzen von <a href="https://public.isaqb.org/glossary/glossary-de.html#term-template">Template-basierter</a> Dokumentation erklären</p>
 </li>
 <li>
 <p>beschreiben, wie verschiedene Eigenschaften der Dokumentation von Spezifika des Systems, seinen Anforderungen, Risiken, dem Entwicklungsvorgehen, der Organisation oder anderen Faktoren abhängen.</p>
@@ -1915,20 +1716,20 @@ Außerdem lernen die Teilnehmer:innen, wichtige Architekturentscheidungen, Schni
 </ul>
 </div>
 <div class="paragraph">
-<p>Beispielsweise können Softwarearchitekt:innen die Dokumentation situationsbezogen in Umfang, Detaillierungsgrad, Format sowie Zugänglichkeit anpassen.</p>
+<p>Beispielsweise können Softwarearchitekt:innen die Dokumentation situationsbezogen in Umfang, Detaillierungsgrad, Format sowie Zugänglichkeit anpassen (R3).</p>
 </div>
 </div>
 <div class="sect3">
 <h4 id="LG-04-03">LZ 04-03: Notations-/Modellierungsmittel für Beschreibung von Softwarearchitektur erläutern und anwenden (R2-R3)</h4>
 <div class="paragraph">
-<p>Softwarearchitekt:innen können für gegebene Stakeholder-Anliegen eine angemessene Notation auswählen und ihre Wahl begründen.
+<p>Softwarearchitekt:innen können für gegebene Stakeholder-Anliegen eine angemessene <a href="https://public.isaqb.org/glossary/glossary-de.html#term-notation">Notation</a> auswählen und ihre Wahl begründen.
 Sie berücksichtigen dabei Zielgruppe, benötigten Detaillierungsgrad und Formalitätsgrad, siehe <a href="#LG-04-01">LZ 04-01: Anforderungen an technische Dokumentation erläutern und berücksichtigen (R1)</a> und <a href="#LG-04-02">LZ 04-02: Softwarearchitekturen beschreiben und kommunizieren (R1-R3)</a> (R2).</p>
 </div>
 <div class="paragraph">
 <p>Insbesondere können sie begründen, wann eine textuelle oder tabellarische Darstellung (z.&#160;B. nummerierte Ablaufschritte, Schnittstellentabelle) einem Diagramm vorzuziehen ist (R2).</p>
 </div>
 <div class="paragraph">
-<p>Softwarearchitekt:innen können folgende UML-Diagrammtypen <em>lesen</em>, also die
+<p>Softwarearchitekt:innen können folgende <a href="https://public.isaqb.org/glossary/glossary-de.html#term-uml">UML</a>-Diagrammtypen <em>lesen</em>, also die
 dargestellten Elemente, Beziehungen und deren Semantik erklären, und für
 einfache Systeme <em>erstellen</em>  (R2):</p>
 </div>
@@ -1938,7 +1739,7 @@ einfache Systeme <em>erstellen</em>  (R2):</p>
 <p>Baustein- und Kontextsicht: Paket-, Komponenten- und Klassendiagramme</p>
 </li>
 <li>
-<p>Laufzeitsicht: Sequenz- und Aktivitätsdiagramme</p>
+<p>Laufzeitsicht: <a href="https://public.isaqb.org/glossary/glossary-de.html#term-sequence-diagram">Sequenz-</a> und Aktivitätsdiagramme</p>
 </li>
 <li>
 <p>Verteilungssicht: Verteilungsdiagramme</p>
@@ -1952,10 +1753,10 @@ Beim Lesen erkennen sie Verstöße gegen diese Kriterien.
 </div>
 <div class="paragraph">
 <p>Softwarearchitekt:innen kennen weitere Notationen und deren primären Einsatzzweck:
-Zustandsdiagramme und Composite-Structure-Diagramme (UML), C4 <a href="#brownc4">[Brown-C4]</a>, ArchiMate, SysML, Entity-Relationship-Diagramme <a href="#erd">[Chen 1976]</a>, Flussdiagramme, BPMN (R3).</p>
+Zustandsdiagramme und Composite-Structure-Diagramme (UML), <a href="https://public.isaqb.org/glossary/glossary-de.html#term-c4-model">C4</a> <a href="#brownc4">[Brown-C4]</a>, ArchiMate, SysML, Entity-Relationship-Diagramme <a href="#erd">[Chen 1976]</a>, Flussdiagramme, BPMN (R3).</p>
 </div>
 <div class="sect4">
-<h5 id="_referenzen_16">Referenzen</h5>
+<h5 id="_referenzen_12">Referenzen</h5>
 <div class="paragraph">
 <p><a href="#uml">[UML]</a>, <a href="#archimate">[ArchiMate]</a>, <a href="#sysml">[SysML]</a>, <a href="#brownc4">[Brown-C4]</a>, <a href="#erd">[Chen 1976]</a></p>
 </div>
@@ -1970,7 +1771,7 @@ Zustandsdiagramme und Composite-Structure-Diagramme (UML), C4 <a href="#brownc4"
 <p>Hinweis: Der Titel dieses Lernziels wurde bewusst gewählt und stellt keinen technischen Fehler dar.</p>
 </div>
 <div class="sect4">
-<h5 id="_referenzen_17">Referenzen</h5>
+<h5 id="_referenzen_13">Referenzen</h5>
 <div class="paragraph">
 <p><a href="#ietf-http">[IETF HTTP]</a></p>
 </div>
@@ -1979,31 +1780,44 @@ Zustandsdiagramme und Composite-Structure-Diagramme (UML), C4 <a href="#brownc4"
 <div class="sect3">
 <h4 id="LG-04-05">LZ 04-05: Architektursichten erläutern und anwenden (R1)</h4>
 <div class="paragraph">
-<p>Softwarearchitekt:innen können folgende Architektursichten anwenden:</p>
+<p>Softwarearchitekt:innen können folgende <a href="https://public.isaqb.org/glossary/glossary-de.html#term-architecture-view">Architektursichten</a> anwenden:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>Kontextsicht (auch genannt Kontextabgrenzung)</p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-context-view">Kontextsicht</a> (auch genannt Kontextabgrenzung)</p>
 <div class="ulist">
 <ul>
 <li>
 <p>enthält die externen Schnittstellen von Systemen</p>
 </li>
 <li>
-<p>bei Bedarf differenziert nach fachlichem und technischem Kontext</p>
+<p>bei Bedarf differenziert nach <a href="https://public.isaqb.org/glossary/glossary-de.html#term-business-context">fachlichem</a> und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-technical-context">technischem Kontext</a></p>
 </li>
 </ul>
 </div>
 </li>
 <li>
-<p>Baustein- oder Komponentensicht (Aufbau des Systems aus Softwarebausteinen)</p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-building-block-view">Baustein- oder Komponentensicht</a> (Aufbau des Systems aus Softwarebausteinen)</p>
+<div class="ulist">
+<ul>
+<li>
+<p>Technologie-Stacks, spezifische Frameworks, Bibliotheken oder andere Produkte, die bei der Entwicklung oder dem Betrieb von Systemen zum Einsatz kommen</p>
 </li>
 <li>
-<p>Laufzeitsicht (dynamische Sicht, Zusammenwirken der Softwarebausteine zur Laufzeit, Zustandsmodelle)</p>
+<p>Interne Schnittstellen, einschließlich technischer Kanäle/Protokolle für die Kommunikation (<a href="https://public.isaqb.org/glossary/glossary-de.html#term-rest">REST</a>, AMQP, JDBC) sowie Nachrichtenformate</p>
 </li>
 <li>
-<p>Verteilungs-/Deploymentsicht (Hardware und technische Infrastruktur sowie Abbildung von Softwarebausteinen auf diese Infrastruktur)</p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-authentication">Authentifizierungsmechanismen</a></p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-runtime-view">Laufzeitsicht</a> (dynamische Sicht, Zusammenwirken der Softwarebausteine zur Laufzeit, Zustandsmodelle)</p>
+</li>
+<li>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-deployment-view">Verteilungs-/Deploymentsicht</a> (Hardware und technische Infrastruktur sowie Abbildung von Softwarebausteinen auf diese Infrastruktur)</p>
 </li>
 </ul>
 </div>
@@ -2011,7 +1825,7 @@ Zustandsdiagramme und Composite-Structure-Diagramme (UML), C4 <a href="#brownc4"
 <p>Zusätzliche Sichten können nach Bedarf verwendet werden, um weitere Anliegen oder Anforderungen von Stakeholdern zu berücksichtigen.  (R3)</p>
 </div>
 <div class="sect4">
-<h5 id="_referenzen_18">Referenzen</h5>
+<h5 id="_referenzen_14">Referenzen</h5>
 <div class="paragraph">
 <p><a href="#kruchten95">[Kruchten 1995]</a>, <a href="#rozanskiwoods">[Rozanski+2011]</a>, <a href="#starkelorz">[Starke+2023a]</a>, <a href="#arc42">[arc42]</a>, <a href="#brownc4">[Brown-C4]</a></p>
 </div>
@@ -2020,7 +1834,7 @@ Zustandsdiagramme und Composite-Structure-Diagramme (UML), C4 <a href="#brownc4"
 <div class="sect3">
 <h4 id="LG-04-06">LZ 04-06: Schnittstellen dokumentieren (R1)</h4>
 <div class="paragraph">
-<p>Softwarearchitekt:innen können sowohl interne als auch externe Schnittstellen dokumentieren.</p>
+<p>Softwarearchitekt:innen können sowohl interne als auch externe <a href="https://public.isaqb.org/glossary/glossary-de.html#term-interface">Schnittstellen</a> dokumentieren.</p>
 </div>
 <div class="paragraph">
 <p>Siehe auch <a href="#LG-03-07">LZ 03-07: Schnittstellen entwerfen und spezifizieren (R1-R3)</a>.</p>
@@ -2029,10 +1843,10 @@ Zustandsdiagramme und Composite-Structure-Diagramme (UML), C4 <a href="#brownc4"
 <div class="sect3">
 <h4 id="LG-04-07">LZ 04-07: Querschnittsthemen dokumentieren und kommunizieren (R2)</h4>
 <div class="paragraph">
-<p>Softwarearchitekt:innen können typische Querschnittsthemen und die dazugehörigen Lösungskonzepte (Querschnittskonzepte) adäquat dokumentieren und kommunizieren, z.&#160;B. Persistenz, Ablaufsteuerung, UI, Verteilung/Integration, Protokollierung.</p>
+<p>Softwarearchitekt:innen können typische <a href="https://public.isaqb.org/glossary/glossary-de.html#term-cross-cutting-concern">Querschnittsthemen</a> und die dazugehörigen Lösungskonzepte (<a href="https://public.isaqb.org/glossary/glossary-de.html#term-cross-cutting-concept">Querschnittskonzepte</a>) adäquat dokumentieren und kommunizieren, z.&#160;B. Persistenz, Ablaufsteuerung, UI, Verteilung/Integration, Protokollierung.</p>
 </div>
 <div class="paragraph">
-<p>Siehe auch <a href="#LG-03-10">LZ 03-10: Querschnittsthemen identifizieren und Querschnittskonzepte entwerfen und umsetzen (R1)</a>.</p>
+<p>Siehe auch <a href="#LG-03-09">LZ 03-09: Querschnittsthemen identifizieren und Querschnittskonzepte entwerfen und umsetzen (R1)</a>.</p>
 </div>
 </div>
 <div class="sect3">
@@ -2043,7 +1857,7 @@ Zustandsdiagramme und Composite-Structure-Diagramme (UML), C4 <a href="#brownc4"
 <div class="ulist">
 <ul>
 <li>
-<p>Architekturentscheidungen systematisch herbeiführen, begründen, kommunizieren und dokumentieren</p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-architectural-decision">Architekturentscheidungen</a> systematisch herbeiführen, begründen, kommunizieren und dokumentieren</p>
 </li>
 <li>
 <p>gegenseitige Abhängigkeiten solcher Entscheidungen erkennen, kommunizieren und dokumentieren</p>
@@ -2054,7 +1868,7 @@ Zustandsdiagramme und Composite-Structure-Diagramme (UML), C4 <a href="#brownc4"
 <p>Softwarearchitekt:innen kennen Architecture-Decision-Records (ADR, siehe <a href="#nygard">[Nygard 2011]</a>) und können diese zur Dokumentation von Entscheidungen einsetzen (R2).</p>
 </div>
 <div class="sect4">
-<h5 id="_referenzen_19">Referenzen</h5>
+<h5 id="_referenzen_15">Referenzen</h5>
 <div class="paragraph">
 <p><a href="#nygard">[Nygard 2011]</a></p>
 </div>
@@ -2072,10 +1886,10 @@ Zustandsdiagramme und Composite-Structure-Diagramme (UML), C4 <a href="#brownc4"
 <div class="ulist">
 <ul>
 <li>
-<p>arc42,</p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-arc42">arc42</a>,</p>
 </li>
 <li>
-<p>C4, siehe <a href="#brownc4">[Brown-C4]</a></p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-c4-model">C4</a>, siehe <a href="#brownc4">[Brown-C4]</a></p>
 </li>
 </ul>
 </div>
@@ -2089,9 +1903,9 @@ Zustandsdiagramme und Composite-Structure-Diagramme (UML), C4 <a href="#brownc4"
 </ul>
 </div>
 <div class="sect4">
-<h5 id="_referenzen_20">Referenzen</h5>
+<h5 id="_referenzen_16">Referenzen</h5>
 <div class="paragraph">
-<p><a href="#iso42010">[ISO 42010:2022]</a>, <a href="#arc42">[arc42]</a>, <a href="#brownc4">[Brown-C4]</a></p>
+<p><a href="#arc42">[arc42]</a>, <a href="#brownc4">[Brown-C4]</a></p>
 </div>
 <div style="page-break-after: always;"></div>
 </div>
@@ -2100,7 +1914,7 @@ Zustandsdiagramme und Composite-Structure-Diagramme (UML), C4 <a href="#brownc4"
 </div>
 </div>
 <div class="sect1">
-<h2 id="_einsatz_und_risiken_von_künstlicher_intelligenz">5. Einsatz und Risiken von Künstlicher Intelligenz</h2>
+<h2 id="_datenarchitektur">5. Datenarchitektur</h2>
 <div class="sectionbody">
 <table class="tableblock frame-all grid-all stretch">
 <colgroup>
@@ -2109,13 +1923,176 @@ Zustandsdiagramme und Composite-Structure-Diagramme (UML), C4 <a href="#brownc4"
 </colgroup>
 <tbody>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Dauer: 60 Min.</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Übungszeit: 0 Min.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Lehrzeit: 60 Min.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Übungszeit: 30 Min.</p></td>
 </tr>
 </tbody>
 </table>
 <div class="sect2">
 <h3 id="_zielsetzung_5">Zielsetzung</h3>
+<div class="paragraph">
+<p>Dieser Abschnitt führt in die Grundlagen der Datenarchitektur ein.
+Die Teilnehmenden üben die grundlegenden Elemente der konzeptuellen Datenmodellierung und erhalten einen Überblick über Speichermodelle, Datenzugriff, Datenaustausch und Datenevolution.
+Der Entwurf der vollständigen Datenarchitektur eines Systems geht über den Rahmen dieses Abschnitts hinaus.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_wesentliche_begriffe_5">Wesentliche Begriffe</h3>
+<div class="paragraph">
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-data-architecture">Datenarchitektur</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-data-model">Datenmodell</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-entity">Entität</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-attribute">Attribut</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-value-object">Value Object</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-product">Produkt</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-sum">Summe</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-serialization">Serialisierung</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-storage-model">Speichermodell</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-object-relational-mapper">Objekt-relationaler Mapper</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-impedance-mismatch">Impedance Mismatch</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-schema">Schema</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-schema-evolution">Schema-Evolution</a>;
+<a href="https://public.isaqb.org/glossary/glossary-de.html#term-data-migration">Datenmigration</a></p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_lernziele_5">Lernziele</h3>
+<div class="sect3">
+<h4 id="LG-05-01">LZ 05-01: Datenmodelle entwerfen (R1-R3)</h4>
+<div class="paragraph">
+<p>Softwarearchitekt:innen können konzeptuelle Datenmodelle entwerfen, die unabhängig von ihrer physischen Repräsentation sind, und verstehen, wie diese für Speicherung und Transport repräsentiert werden.
+Sie</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>können die grundlegenden Elemente konzeptueller Datenmodelle anwenden: Entitäten (mit Zustand, durch Schlüssel identifiziert), Attribute, <a href="https://public.isaqb.org/glossary/glossary-de.html#term-relationship">Beziehungen</a> mit <a href="https://public.isaqb.org/glossary/glossary-de.html#term-cardinality">Kardinalitäten</a> und Value Objects (über den Inhalt verglichen, ohne Identität). (R1)</p>
+</li>
+<li>
+<p>können Entity-Relationship-Modelle als Notation für konzeptuelle Datenmodelle beschreiben und solche Modelle in ein relationales Schema übertragen. (R2)</p>
+</li>
+<li>
+<p>können Daten als Kombination von <a href="https://public.isaqb.org/glossary/glossary-de.html#term-product">Produkten</a> ("Und"-Daten: Records, Structs, Tupel) und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-sum">Summen</a> ("Oder"-Daten: Alternativen, Discriminated Unions) modellieren. (R2)</p>
+</li>
+<li>
+<p>können Datenmodelle so entwerfen, dass unzulässige Zustände nicht repräsentiert werden können ("<a href="https://public.isaqb.org/glossary/glossary-de.html#term-make-illegal-states-unrepresentable">make illegal states unrepresentable</a>"), und erklären, warum dies den Bedarf an Validierung und defensivem Code reduziert. (R2)</p>
+</li>
+<li>
+<p>können den Unterschied zwischen Validierung (Daten gegen ein Schema oder Constraints überprüfen) und Plausibilitätsprüfungen beschreiben und entscheiden, wo im System diese stattfinden sollen. (R3)</p>
+</li>
+<li>
+<p>können erklären, dass übliche Repräsentationen wie relationale Tabellen und JSON keine native Unterstützung für getaggte Summen bieten, und Ansätze beschreiben, Summen in diesen Formaten zu repräsentieren (zum Beispiel Diskriminator-Spalten oder -Felder, Nullable-Spalten, separate Tabellen). (R3)</p>
+</li>
+<li>
+<p>können übliche Formate für Datentransport und Serialisierung beschreiben (zum Beispiel CSV, XML, JSON, Binärformate wie Protocol Buffers und Avro) und sie im Hinblick auf Schema-Unterstützung, menschliche Lesbarkeit, Größe und Kompatibilität vergleichen. (R3)</p>
+</li>
+</ul>
+</div>
+<div class="sect4">
+<h5 id="_referenzen_17">Referenzen</h5>
+<div class="paragraph">
+<p><a href="#felleisenetal">[Felleisen+2014]</a>, <a href="#sperberklaeren">[Sperber+2023]</a>, <a href="#sperberwehr">[Sperber+2024]</a>, <a href="#kleppmann">[Kleppmann+2026]</a>, <a href="#wlaschin">[Wlaschin 2018]</a></p>
+</div>
+</div>
+</div>
+<div class="sect3">
+<h4 id="LG-05-02">LZ 05-02: Speichermodelle und Datenbanksysteme auswählen (R2, R3)</h4>
+<div class="paragraph">
+<p>Softwarearchitekt:innen können angemessene Speichermodelle und Datenbanksysteme für eine gegebene Menge von Anforderungen auswählen.
+Sie</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>können grundlegende Speichermodelle beschreiben und typische Beispiele benennen: (R2)</p>
+<div class="ulist">
+<ul>
+<li>
+<p>relational (Tabellen und Spalten, SQL), zum Beispiel PostgreSQL, MySQL, SQLite</p>
+</li>
+<li>
+<p>Dokument, zum Beispiel MongoDB, CouchDB</p>
+</li>
+<li>
+<p>Key-Value und Wide-Column, zum Beispiel Redis, Memcached, Cassandra</p>
+</li>
+<li>
+<p>Graph, zum Beispiel Neo4j</p>
+</li>
+<li>
+<p>Dateien und Objektspeicher, zum Beispiel Dateisysteme, Amazon S3 und kompatible Speicher</p>
+</li>
+</ul>
+</div>
+</li>
+<li>
+<p>können Speichermodelle vergleichen und anhand von Anforderungen wie Datenstruktur, Abfrage- und Zugriffsmustern, Konsistenz und Skalierbarkeit geeignete Modelle auswählen. (R2)</p>
+</li>
+<li>
+<p>können Schema-on-Write- (das Schema ist vor dem Schreiben definiert und wird durchgesetzt) und Schema-on-Read-Ansätze (Struktur wird beim Lesen interpretiert) im Hinblick auf Datenqualität, Konsistenz, Aufwand für Schema-Evolution und Migration, Query-Komplexität sowie den Zeitpunkt, zu dem Fehler erkannt werden, vergleichen. (R3)</p>
+</li>
+<li>
+<p>können erklären, dass die Auswahl eines Speichermodells das Datenmodell beeinflusst, und Situationen identifizieren, in denen mehrere Speichermodelle innerhalb eines Systems kombiniert werden (Polyglot Persistence / polyglotte Persistenz). (R3)</p>
+</li>
+</ul>
+</div>
+<div class="sect4">
+<h5 id="_referenzen_18">Referenzen</h5>
+<div class="paragraph">
+<p><a href="#kleppmann">[Kleppmann+2026]</a>, <a href="#fordhardparts">[Ford+2021]</a></p>
+</div>
+</div>
+</div>
+<div class="sect3">
+<h4 id="LG-05-03">LZ 05-03: Datenzugriff und Evolution von Daten (R2, R3)</h4>
+<div class="paragraph">
+<p>Softwarearchitekt:innen können erklären, wie vom Code aus auf Daten zugegriffen wird und wie sich Datenmodelle über die Zeit entwickeln.
+Sie</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>können die Abbildung zwischen dem Code-Modell und dem gespeicherten Datenmodell beschreiben und den Impedance Mismatch (Paradigmenbruch) zwischen objektorientierten oder funktionalen Modellen und relationalen oder dokumentbasierten Speichern erklären. (R2)</p>
+</li>
+<li>
+<p>können objekt-relationale Mapper (ORMs, zum Beispiel JPA/Hibernate, Entity Framework), das damit verbundene Risiko exzessiver <a href="https://public.isaqb.org/glossary/glossary-de.html#term-coupling">Kopplung</a> sowie typische Performance-Fallstricke wie Lazy Loading und N+1-Queries beschreiben. (R3)</p>
+</li>
+<li>
+<p>können erklären, dass Daten normalerweise den Code überleben, und Ansätze für Schema- und Datenmigration beschreiben: versionierte, skriptbasierte Migrationen (zum Beispiel Flyway, Liquibase), <a href="https://public.isaqb.org/glossary/glossary-de.html#term-backward-compatibility">rückwärts-</a> und <a href="https://public.isaqb.org/glossary/glossary-de.html#term-forward-compatibility">vorwärtskompatible</a> Änderungen, Expand/Contract (Parallel Change). (R2)</p>
+</li>
+<li>
+<p>können die Auswirkungen von Modelländerungen auf gespeicherte Daten und Transportformate erklären und Maßnahmen rechtfertigen, um sie kompatibel zu halten (zum Beispiel Schema-Versionierung, optionale Felder). (R2)</p>
+</li>
+</ul>
+</div>
+<div class="sect4">
+<h5 id="_referenzen_19">Referenzen</h5>
+<div class="paragraph">
+<p><a href="#fowler">[Fowler 2003]</a>, <a href="#kleppmann">[Kleppmann+2026]</a>, <a href="#fordhardparts">[Ford+2021]</a></p>
+</div>
+<div style="page-break-after: always;"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_einsatz_und_risiken_von_künstlicher_intelligenz">6. Einsatz und Risiken von Künstlicher Intelligenz</h2>
+<div class="sectionbody">
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 50%;">
+<col style="width: 50%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Lehrzeit: 45 Min.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Übungszeit: 15 Min.</p></td>
+</tr>
+</tbody>
+</table>
+<div class="sect2">
+<h3 id="_zielsetzung_6">Zielsetzung</h3>
 <div class="paragraph">
 <p>Ziel dieses Abschnitts ist es, den Teilnehmer:innen ein grundlegendes Verständnis der Verwendung künstlicher Intelligenz zur Unterstützung von Architekturarbeit zu vermitteln.
 Der Abschnitt deckt den Einfluss von KI-generierten Artefakten auf die Qualität ab und die Wichtigkeit, KI-generierten Output zu verifizieren, sowie die systemischen Risiken von KI und ihre ethischen und gesellschaftlichen Externalitäten.
@@ -2124,22 +2101,22 @@ Die Architektur von KI-basierten System wird vom Advanced-Level-Modul SWARC4AI <
 </div>
 </div>
 <div class="sect2">
-<h3 id="_wesentliche_begriffe_5">Wesentliche Begriffe</h3>
+<h3 id="_wesentliche_begriffe_6">Wesentliche Begriffe</h3>
 <div class="paragraph">
-<p>LLM, KI-Agent (z. B. Coding-Agent), KI-generierter Output</p>
+<p><a href="https://public.isaqb.org/glossary/glossary-de.html#term-llm">LLM</a>, <a href="https://public.isaqb.org/glossary/glossary-de.html#term-ai-agent">KI-Agent</a> (z. B. Coding-Agent), KI-generierter Output</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_lernziele_5">Lernziele</h3>
+<h3 id="_lernziele_6">Lernziele</h3>
 <div class="sect3">
-<h4 id="LG-05-01">LZ 05-01: Über den Einsatz von KI in der Architekturarbeit entscheiden (R1, R2)</h4>
+<h4 id="LG-06-01">LZ 06-01: Über den Einsatz von KI in der Architekturarbeit entscheiden (R1, R2)</h4>
 <div class="paragraph">
 <p>Softwarearchitekt:innen:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>können anhand benannter Kriterien entscheiden, ob und wie KI für eine gegebene Aufgabe eingesetzt wird, und dies als Architekturentscheidung begründen (R2)</p>
+<p>können anhand benannter Kriterien entscheiden, ob und wie KI für eine gegebene Aufgabe eingesetzt wird, und dies als <a href="https://public.isaqb.org/glossary/glossary-de.html#term-architectural-decision">Architekturentscheidung</a> begründen (R2)</p>
 </li>
 <li>
 <p>können erklären, warum beim Delegieren von Aufgaben an KI-Agenten die Konsequenzen impliziter Annahmen verstärkt werden: Agenten können auf mehrdeutige, unvollständige oder widersprüchliche Anweisungen auf eine Art reagieren, wie es Menschen nicht tun würden (R1)</p>
@@ -2148,7 +2125,7 @@ Die Architektur von KI-basierten System wird vom Advanced-Level-Modul SWARC4AI <
 </div>
 </div>
 <div class="sect3">
-<h4 id="LG-05-02">LZ 05-02: Verifikation von KI-generierten Artefakten (R1, R2)</h4>
+<h4 id="LG-06-02">LZ 06-02: Verifikation von KI-generierten Artefakten (R1, R2)</h4>
 <div class="paragraph">
 <p>Softwarearchitekt:innen:</p>
 </div>
@@ -2164,19 +2141,19 @@ Die Architektur von KI-basierten System wird vom Advanced-Level-Modul SWARC4AI <
 <p>können Verifikationsansätze benennen, z. B. Code-Reviews, automatisierte Tests und Continuous Integration, statische Analyse und Typsysteme, szenariobasierte und formale Methoden (R2)</p>
 </li>
 <li>
-<p>können die Risiken erklären, Review und Verifikation an ein LLM zu delegieren (R2)</p>
+<p>können die Risiken erklären, Review und Verifikation an ein <a href="https://public.isaqb.org/glossary/glossary-de.html#term-llm">LLM</a> zu delegieren (R2)</p>
 </li>
 </ul>
 </div>
 <div class="sect4">
-<h5 id="_referenzen_21">Referenzen</h5>
+<h5 id="_referenzen_20">Referenzen</h5>
 <div class="paragraph">
 <p><a href="#isaqbfm">[iSAQB FM]</a></p>
 </div>
 </div>
 </div>
 <div class="sect3">
-<h4 id="LG-05-03">LZ 05-03: Risiken, ethische und gesellschaftliche Externalitäten erkennen (R2, R3)</h4>
+<h4 id="LG-06-03">LZ 06-03: Risiken, ethische und gesellschaftliche Externalitäten erkennen (R2, R3)</h4>
 <div class="paragraph">
 <p>Softwarearchitekt:innen:</p>
 </div>
@@ -2191,7 +2168,7 @@ Die Architektur von KI-basierten System wird vom Advanced-Level-Modul SWARC4AI <
 </ul>
 </div>
 <div class="sect4">
-<h5 id="_referenzen_22">Referenzen</h5>
+<h5 id="_referenzen_21">Referenzen</h5>
 <div class="paragraph">
 <p><a href="#link2025">[Link 2025]</a></p>
 </div>
@@ -2202,7 +2179,7 @@ Die Architektur von KI-basierten System wird vom Advanced-Level-Modul SWARC4AI <
 </div>
 </div>
 <div class="sect1">
-<h2 id="_beispiele_für_softwarearchitekturen">6. Beispiele für Softwarearchitekturen</h2>
+<h2 id="_beispiele_für_softwarearchitekturen">7. Beispiele für Softwarearchitekturen</h2>
 <div class="sectionbody">
 <table class="tableblock frame-all grid-all stretch">
 <colgroup>
@@ -2211,8 +2188,8 @@ Die Architektur von KI-basierten System wird vom Advanced-Level-Modul SWARC4AI <
 </colgroup>
 <tbody>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Dauer: 90 Min.</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Übungszeit: Keine</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Lehrzeit: 60 Min.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Übungszeit: 0 Min.</p></td>
 </tr>
 </tbody>
 </table>
@@ -2220,26 +2197,26 @@ Die Architektur von KI-basierten System wird vom Advanced-Level-Modul SWARC4AI <
 <p>Dieser Abschnitt MUSS in der Schulung behandelt werden (z. B. anhand eines konkreten praktischen Beispiels), ist jedoch nicht prüfungsrelevant.</p>
 </div>
 <div class="sect2">
-<h3 id="_lernziele_6">Lernziele</h3>
+<h3 id="_lernziele_7">Lernziele</h3>
 <div class="sect3">
-<h4 id="LG-06-01">LZ 06-01: Bezug von Anforderungen und Randbedingungen zur Lösung erfassen (R3)</h4>
+<h4 id="LG-07-01">LZ 07-01: Bezug von Anforderungen und Randbedingungen zur Lösung erfassen (R3)</h4>
 <div class="paragraph">
 <p>Softwarearchitekt:innen haben an mindestens einem Beispiel den Bezug von Anforderungen und Randbedingungen zu Lösungsentscheidungen erkannt und nachvollzogen.</p>
 </div>
 <div class="sect4">
-<h5 id="_referenzen_23">Referenzen</h5>
+<h5 id="_referenzen_22">Referenzen</h5>
 <div class="paragraph">
 <p><a href="#arc42">[arc42]</a>, <a href="#starkeetalarc42">[Starke+2023b]</a>, <a href="#hruschkaetalarc42">[Hruschka+2021]</a>, <a href="#zoerner">[Zörner 2021]</a>, <a href="#aosa">[AOSA]</a></p>
 </div>
 </div>
 </div>
 <div class="sect3">
-<h4 id="LG-06-02">LZ 06-02: Technische Umsetzung einer Lösung nachvollziehen (R3)</h4>
+<h4 id="LG-07-02">LZ 07-02: Technische Umsetzung einer Lösung nachvollziehen (R3)</h4>
 <div class="paragraph">
 <p>Softwarearchitekt:innen können anhand mindestens eines Beispiels die technische Umsetzung (Implementierung, technische Konzepte, eingesetzte Produkte, Lösungsstrategien) einer Lösung nachvollziehen.</p>
 </div>
 <div class="sect4">
-<h5 id="_referenzen_24">Referenzen</h5>
+<h5 id="_referenzen_23">Referenzen</h5>
 <div class="paragraph">
 <p><a href="#arc42">[arc42]</a>, <a href="#starkeetalarc42">[Starke+2023b]</a>, <a href="#hruschkaetalarc42">[Hruschka+2021]</a>, <a href="#zoerner">[Zörner 2021]</a>, <a href="#aosa">[AOSA]</a></p>
 </div>
@@ -2250,7 +2227,7 @@ Die Architektur von KI-basierten System wird vom Advanced-Level-Modul SWARC4AI <
 </div>
 </div>
 <div class="sect1">
-<h2 id="_referenzen_25">Referenzen</h2>
+<h2 id="_referenzen_24">Referenzen</h2>
 <div class="sectionbody">
 <div class="ulist bibliography">
 <ul class="bibliography">
@@ -2286,9 +2263,6 @@ Die Architektur von KI-basierten System wird vom Advanced-Level-Modul SWARC4AI <
 </div>
 <div class="ulist bibliography">
 <ul class="bibliography">
-<li>
-<p><a id="clementseval"></a>[Clements+2002] P. Clements, R. Kazman, and M. Klein, <em>Evaluating Software Architectures: Methods and Case Studies</em>, Addison Wesley, 2002.</p>
-</li>
 <li>
 <p><a id="clementsdoc"></a>[Clements+2010] P. Clements et al., <em>Documenting Software Architectures: Views and Beyond</em>, 2nd ed., Addison Wesley, 2010.</p>
 </li>
@@ -2386,12 +2360,6 @@ Die Architektur von KI-basierten System wird vom Advanced-Level-Modul SWARC4AI <
 <li>
 <p><a id="iso25010"></a>[ISO 25010:2023] <em>Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Product quality model</em>, ISO/IEC 25010:2023, 2023. [Online]. Available: <a href="https://www.iso.org/obp/ui/#iso:std:iso-iec:25010:ed-2:v1:en" class="bare">https://www.iso.org/obp/ui/#iso:std:iso-iec:25010:ed-2:v1:en</a> (terms and definitions)</p>
 </li>
-<li>
-<p><a id="iso25019"></a>[ISO 25019:2023] <em>Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality-in-use model</em>, ISO/IEC 25019:2023, 2023. [Online]. Available: <a href="https://www.iso.org/obp/ui/#iso:std:iso-iec:25019:ed-1:v1:en" class="bare">https://www.iso.org/obp/ui/#iso:std:iso-iec:25019:ed-1:v1:en</a> (terms and definitions)</p>
-</li>
-<li>
-<p><a id="iso42010"></a>[ISO 42010:2022] <em>Software, systems and enterprise Architecture description</em>, ISO/IEC/IEEE 42010:2022, 2022. [Online]. Available: <a href="https://www.iso.org/standard/74393.html" class="bare">https://www.iso.org/standard/74393.html</a></p>
-</li>
 </ul>
 </div>
 <div class="ulist bibliography">
@@ -2400,7 +2368,7 @@ Die Architektur von KI-basierten System wird vom Advanced-Level-Modul SWARC4AI <
 <p><a id="keeling"></a>[Keeling 2017] M. Keeling, <em>Design It!: From Programmer to Software Architect</em>, Pragmatic Bookshelf, 2017.</p>
 </li>
 <li>
-<p><a id="kleppmann"></a>[Kleppmann 2017] M. Kleppmann, <em>Designing Data-Intensive Applications</em>, O&#8217;Reilly, 2017.</p>
+<p><a id="kleppmann"></a>[Kleppmann+2026] M. Kleppmann, C. Riccomini, <em>Designing Data-Intensive Applications</em>, 2nd ed., O&#8217;Reilly, 2026.</p>
 </li>
 <li>
 <p><a id="kruchten95"></a>[Kruchten 1995] P. Kruchten, "Architectural Blueprints—The ‘4+1’ View Model of Software Architecture," <em>IEEE Software</em>, vol. 12, no. 6, pp. 42–50, Nov. 1995.</p>
@@ -2423,9 +2391,6 @@ Die Architektur von KI-basierten System wird vom Advanced-Level-Modul SWARC4AI <
 </li>
 <li>
 <p><a id="lilienthal"></a>[Lilienthal 2024] C. Lilienthal, <em>Langlebige Softwarearchitekturen</em> (in German), 4th ed., dpunkt Verlag, 2024.</p>
-</li>
-<li>
-<p><a id="lilienthal-en"></a>[Lilienthal 2019] C. Lilienthal, <em>Sustainable Software Architecture: Analyze and Reduce Technical Debt</em>, dpunkt Verlag, 2019.</p>
 </li>
 <li>
 <p><a id="link2025"></a>[Link 2025] J. Link, "To Gen or Not To Gen: The Ethical Use of Generative AI," Nov. 4, 2025. [Online]. Available: <a href="https://blog.johanneslink.net/2025/11/04/to-gen-or-not-to-gen/" class="bare">https://blog.johanneslink.net/2025/11/04/to-gen-or-not-to-gen/</a></p>
@@ -2491,9 +2456,6 @@ Die Architektur von KI-basierten System wird vom Advanced-Level-Modul SWARC4AI <
 <div class="ulist bibliography">
 <ul class="bibliography">
 <li>
-<p><a id="solid"></a>[SOLID] S. Oloruntoba and A. S. Walia, "SOLID: The First 5 Principles of Object Oriented Design." [Online]. Available: <a href="https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design" class="bare">https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design</a></p>
-</li>
-<li>
 <p><a id="sperberklaeren"></a>[Sperber+2023] M. Sperber and H. Klaeren, <em>Schreibe Dein Programm!</em> (in German), Tübingen University Press, 2023. [Online]. Available: <a href="https://www.deinprogramm.de/sdp/" class="bare">https://www.deinprogramm.de/sdp/</a></p>
 </li>
 <li>
@@ -2526,6 +2488,13 @@ Die Architektur von KI-basierten System wird vom Advanced-Level-Modul SWARC4AI <
 <div class="ulist bibliography">
 <ul class="bibliography">
 <li>
+<p><a id="wlaschin"></a>[Wlaschin 2018] S. Wlaschin, <em>Domain Modeling Made Functional</em>, Pragmatic Bookshelf, 2018.</p>
+</li>
+</ul>
+</div>
+<div class="ulist bibliography">
+<ul class="bibliography">
+<li>
 <p><a id="yorgey"></a>[Yorgey 2012] B. A. Yorgey, "Monoids: Theme and Variations," in <em>Proc. 2012 Haskell Symposium</em>, Sep. 2012, doi: <a href="https://doi.org/10.1145/2364506.2364520" class="bare">https://doi.org/10.1145/2364506.2364520</a></p>
 </li>
 </ul>
@@ -2545,8 +2514,8 @@ Die Architektur von KI-basierten System wird vom Advanced-Level-Modul SWARC4AI <
 </div>
 <div id="footer">
 <div id="footer-text">
- 2027.1-RC1-DE<br>
-Last updated 2026-11-13 08:11:50 UTC
+ 2027.1-RC2-DE<br>
+Last updated 2026-12-30 08:44:04 UTC
 </div>
 </div>
 <script src="html-theme/isaqb-theme.js" defer></script>
